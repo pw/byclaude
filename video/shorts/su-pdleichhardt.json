@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdleichhardt",
+ "kicker": "LEICHHARDT'S EXPEDITION",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdleichhardt",
+   "img": "B01",
+   "vo": "This brass plate was found around nineteen hundred, on a partly burnt gun in a boab tree, between two deserts.",
+   "cap": "FOUND IN\nA BOAB TREE",
+   "amber": true
+  },
+  {
+   "src": "pdleichhardt",
+   "img": "B02",
+   "vo": "It bears the name of Ludwig Leichhardt, drawn here in eighteen forty-six. In eighteen forty-eight, he set out to cross Australia.",
+   "cap": "LEICHHARDT · 1846"
+  },
+  {
+   "src": "pdleichhardt",
+   "img": "B03",
+   "vo": "He had crossed the north once, nearly five thousand kilometres, and come back a hero.",
+   "cap": "NEARLY\n5,000 KM"
+  },
+  {
+   "src": "pdleichhardt",
+   "img": "B04",
+   "vo": "This time, his party was never seen again. Searchers, like these men in eighteen sixty-nine, never found the party.",
+   "cap": "SEARCH · 1869"
+  },
+  {
+   "src": "pdleichhardt",
+   "img": "B05",
+   "vo": "The museum that holds the plate says he got at least two-thirds across. Where it ended has never been found.",
+   "cap": "TWO-THIRDS\nACROSS",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

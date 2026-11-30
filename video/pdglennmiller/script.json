@@ -1,0 +1,228 @@
+{
+ "title": "Glenn Miller's Last Flight",
+ "subtitle": "The English Channel · 15 December 1944",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Glenn Miller was one of the biggest stars in American music. Then he boarded a small plane that was never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "Publicity photograph of Glenn Miller with his trombone, smiling over his shoulder, from a Billboard magazine advertisement of 16 May 1942 (before he joined the Army). Do not put 1944 on this beat."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He had joined the Army in nineteen forty-two, and by forty-four led the Army Air Forces band in England.",
+   "cap": "MAJOR\nGLENN MILLER",
+   "img": "B02",
+   "picture": "US Army photograph of Major Glenn Miller in Army Air Forces uniform, undated (wartime, 1942-44)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "On December fifteenth, he flew from near Bedford toward Paris, in a single-engine Norseman like this one.",
+   "cap": "UC-64\nNORSEMAN",
+   "img": "B03",
+   "picture": "US Army Air Forces photograph, c.1944-45: a Noorduyn UC-64A Norseman (serial 44-70439, of the 3rd Air Commando Group, in the Pacific) on an airfield. It is the SAME TYPE of single-engine plane Miller boarded, NOT his plane; words must not claim it is his plane or the place he left from."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Three men were aboard. The day was cold and foggy. The plane never reached France.",
+   "cap": "ENGLISH\nCHANNEL",
+   "img": "B04",
+   "picture": "MODERN NASA satellite image (13 March 2014): low cloud and fog lying over the English Channel between England and France. Not a picture of 15 December 1944; no past year on this beat."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Neither plane nor men were ever found. Engine ice, stray bombs: only theories. His memorial reads: missing in action.",
+   "cap": "MISSING\nIN ACTION",
+   "amber": true,
+   "img": "B05",
+   "picture": "Photograph (2008) of Glenn Miller's memorial stone in Grove Street Cemetery, New Haven, Connecticut. Its carved text reads: \"IN MEMORY / Major A. Glenn Miller / 0505273 / U.S. Army Air Force - W.W. II / Born - Clarinda, Iowa - March 1, 1904 / Missing in Action - Europe, Dec. 15, 1944 / 1943 - 1944 / 418th A.A.F.T.T.C. Band - Yale University - New Haven, CT / I SUSTAIN THE WINGS\"."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Miller was one of the biggest stars in American music ('one of the biggest stars in American music'; History.com: 'the biggest star on the American pop-music scene in the years immediately preceding World War II'; classical-music.com: 'among the most successful bands of the 1930s/1940s big band era'). B01 is a 1942 publicity photo, consistent with that period.",
+   "sources": [
+    "https://www.history.com/this-day-in-history/december-15/legendary-bandleader-glenn-miller-disappears-over-the-english-channel",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die",
+    "https://en.wikipedia.org/wiki/Glenn_Miller"
+   ]
+  },
+  {
+   "claim": "He joined the Army in 1942 (commission notified 8 Sept 1942, reported 7 Oct 1942 as a captain, transferred to the Army Air Forces 25 Nov 1942); History.com: set aside his career 'in 1942 to serve his country as leader of the USAAF dance band' ('joined the Army in nineteen forty-two')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.history.com/this-day-in-history/december-15/legendary-bandleader-glenn-miller-disappears-over-the-english-channel",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+   ]
+  },
+  {
+   "claim": "By 1944 he led the Army Air Forces band in England (band to England mid-1944, broadcasts to the British public; promoted to Major August 1944) ('by forty-four led the Army Air Forces band in England'; cap 'MAJOR GLENN MILLER' over a wartime photo of him as a major)",
+   "sources": [
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.airandspaceforces.com/article/1113miller/"
+   ]
+  },
+  {
+   "claim": "On 15 December 1944 he boarded a Noorduyn UC-64A Norseman at Twinwood Farm near Bedford, England, about 1:55 pm, bound for Paris, to arrange the band's arrival there ('On December fifteenth, he flew from near Bedford toward Paris')",
+   "sources": [
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.npr.org/2024/12/13/nx-s1-5206680/glenn-miller-disappearance-unsolved-80-years-later"
+   ]
+  },
+  {
+   "claim": "The UC-64 Norseman is a single-engine utility plane; B03 shows a UC-64A of the same type, not Miller's aircraft ('a single-engine Norseman like this one'; cap 'UC-64 NORSEMAN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Noorduyn_Norseman",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die"
+   ]
+  },
+  {
+   "claim": "Three men were aboard: Miller, Lt Col Norman F. Baessell and the pilot, Flight Officer John R. S. Morgan",
+   "sources": [
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://en.wikipedia.org/wiki/Glenn_Miller"
+   ]
+  },
+  {
+   "claim": "The weather was cold and foggy (National WWII Museum: 'The weather was terrible, cold and foggy'; NPR: 'freezing temperatures and heavy cloud cover')",
+   "sources": [
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://www.npr.org/2024/12/13/nx-s1-5206680/glenn-miller-disappearance-unsolved-80-years-later",
+    "https://en.wikipedia.org/wiki/Glenn_Miller"
+   ]
+  },
+  {
+   "claim": "The plane never reached France / its destination (classical-music.com: 'never reached its destination'; NPR: 'neither crew nor passengers made it across the English Channel'); B04 cap 'ENGLISH CHANNEL' over a modern satellite image of the Channel, no year",
+   "sources": [
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die",
+    "https://www.npr.org/2024/12/13/nx-s1-5206680/glenn-miller-disappearance-unsolved-80-years-later",
+    "https://www.history.com/this-day-in-history/december-15/legendary-bandleader-glenn-miller-disappears-over-the-english-channel"
+   ]
+  },
+  {
+   "claim": "Neither the aircraft nor the three men were ever found (classical-music.com: 'neither the aircraft nor its occupants were ever located'; Wikipedia: 'Remains of the UC-64 and its passengers have never been found')",
+   "sources": [
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die",
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.history.com/this-day-in-history/december-15/legendary-bandleader-glenn-miller-disappears-over-the-english-channel",
+    "https://www.npr.org/2024/12/13/nx-s1-5206680/glenn-miller-disappearance-unsolved-80-years-later"
+   ]
+  },
+  {
+   "claim": "Theories, none proven: carburettor icing ('The Norseman had a carburetor that was known to freeze over'), and bombs jettisoned by RAF Lancasters returning from an aborted raid (2001 Channel 4 documentary; the National WWII Museum calls it debunked); the 1945 inquiry cited human error, mechanical failure and weather; no cause has been established ('Engine ice, stray bombs: only theories')",
+   "sources": [
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die",
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.historynet.com/pod1215/"
+   ]
+  },
+  {
+   "claim": "A retired English trawlerman reported snagging a wreck in his net in 1987; TIGHAR investigated it in 2019; it has never been confirmed as Miller's plane (caption only)",
+   "sources": [
+    "https://www.cbsnews.com/news/glenn-miller-mysterious-plane-disappearance-might-soon-be-solved/",
+    "https://www.foxnews.com/entertainment/glenn-millers-estate-responds-to-claims-of-bandleaders-doomed-plane-possibly-uncovered",
+    "https://en.wikipedia.org/wiki/Glenn_Miller"
+   ]
+  },
+  {
+   "claim": "His memorial stone in Grove Street Cemetery, New Haven, Connecticut, reads 'Missing in Action - Europe, Dec. 15, 1944' ('His memorial reads: missing in action'; cap 'MISSING IN ACTION'); it is a cenotaph, not a grave",
+   "sources": [
+    "https://www.hmdb.org/m.asp?m=49708",
+    "https://newenglandhistoricalsociety.com/why-glenn-miller-has-a-memorial-stone-in-a-new-haven-cemetery/",
+    "https://www.waymarking.com/waymarks/WM10BXX_Major_A_Glenn_Miller_New_Haven_CT"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: NPR (13 Dec 2024) '80 years later, Glenn Miller's sudden disappearance remains unsolved' ('There is no wreckage of Glenn Miller's plane, and no definitive answers'); his official status remains missing in action; searches for 2025-2026 news found no confirmed wreck or identification",
+   "sources": [
+    "https://www.npr.org/2024/12/13/nx-s1-5206680/glenn-miller-disappearance-unsolved-80-years-later",
+    "https://www.nhpr.org/2024-12-14/80-years-later-glenn-millers-sudden-disappearance-remains-unsolved",
+    "https://www.gpb.org/news/2024/12/14/80-years-later-glenn-millers-sudden-disappearance-remains-unsolved"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Glenn Miller Billboard.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGlenn_Miller_Billboard.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Glenn_Miller_Billboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1942",
+   "kind": "photograph (advertisement)",
+   "depicts": "Glenn Miller with trombone, Billboard advertisement, 16 May 1942",
+   "orig_size": "1592x1144"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Glen miller.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGlen_miller.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Glen_miller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "US Army photographer",
+   "date": "",
+   "kind": "photograph",
+   "depicts": "Major Glenn Miller in US Army Air Forces uniform (US Army photograph, undated)",
+   "orig_size": "588x659"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:UC-46A Norseman 3rd ACG c1945.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AUC-46A_Norseman_3rd_ACG_c1945.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/UC-46A_Norseman_3rd_ACG_c1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "USAF",
+   "date": "circa 1944-1945",
+   "kind": "photograph",
+   "depicts": "a USAAF Noorduyn UC-64A Norseman (44-70439, 3rd Air Commando Group), c.1944-45: same type as Miller's plane, not his plane",
+   "orig_size": "1788x1440"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Low clouds over the English Channel (13266234045).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALow_clouds_over_the_English_Channel_%2813266234045%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Low_clouds_over_the_English_Channel_%2813266234045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+   "date": "2014-03-19 10:04",
+   "kind": "satellite image (modern, 2014)",
+   "depicts": "low cloud and fog over the English Channel, 13 March 2014 (NASA)",
+   "orig_size": "1800x1400"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Noroton (talk)",
+   "date": "2008-04-15",
+   "kind": "photograph (modern, 2008)",
+   "depicts": "Glenn Miller memorial stone, Grove Street Cemetery, New Haven ('Missing in Action - Europe, Dec. 15, 1944')",
+   "orig_size": "2804x2995"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-11-30; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival2.md.",
+ "blind_checks": "11-30 blind fact-check: CLEAN (flight facts, 'cold and foggy', memorial 'Missing in Action', still unsolved). Blind image check: CLEAN (B02 shows a major's oak leaf; B03 type-not-plane stated in vo + caption)."
+}

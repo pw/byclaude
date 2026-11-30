@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdglennmiller",
+ "kicker": "GLENN MILLER'S LAST FLIGHT",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdglennmiller",
+   "img": "B01",
+   "vo": "Glenn Miller was one of the biggest stars in American music. Then he boarded a small plane that was never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "src": "pdglennmiller",
+   "img": "B02",
+   "vo": "He had joined the Army in nineteen forty-two, and by forty-four led the Army Air Forces band in England.",
+   "cap": "MAJOR\nGLENN MILLER"
+  },
+  {
+   "src": "pdglennmiller",
+   "img": "B03",
+   "vo": "On December fifteenth, he flew from near Bedford toward Paris, in a single-engine Norseman like this one.",
+   "cap": "UC-64\nNORSEMAN"
+  },
+  {
+   "src": "pdglennmiller",
+   "img": "B04",
+   "vo": "Three men were aboard. The day was cold and foggy. The plane never reached France.",
+   "cap": "ENGLISH\nCHANNEL"
+  },
+  {
+   "src": "pdglennmiller",
+   "img": "B05",
+   "vo": "Neither plane nor men were ever found. Engine ice, stray bombs: only theories. His memorial reads: missing in action.",
+   "cap": "MISSING\nIN ACTION",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdhudson",
+ "kicker": "HENRY HUDSON, CAST ADRIFT",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdhudson",
+   "img": "B01",
+   "vo": "His own crew put him in a small boat with his teenage son, and sailed away. Henry Hudson, June, sixteen eleven. A painter imagined the scene in eighteen eighty-one.",
+   "cap": "CAST ADRIFT\nWITH HIS SON",
+   "amber": true
+  },
+  {
+   "src": "pdhudson",
+   "img": "B02",
+   "vo": "Sick men and a few still loyal went with them, as their ship, the Discovery, pulled away.",
+   "cap": "SICK AND\nLOYAL MEN"
+  },
+  {
+   "src": "pdhudson",
+   "img": "B03",
+   "vo": "They had wintered locked in ice at the bottom of the bay now named for him, looking for a way to Asia.",
+   "cap": "HUDSON BAY"
+  },
+  {
+   "src": "pdhudson",
+   "img": "B04",
+   "vo": "Hudson, his son and the others in the boat were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "src": "pdhudson",
+   "img": "B05",
+   "vo": "Four centuries on, what became of that small boat has never been learned.",
+   "cap": "FATE\nUNKNOWN"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

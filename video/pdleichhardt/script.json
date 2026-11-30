@@ -1,0 +1,219 @@
+{
+ "title": "Leichhardt's Lost Expedition",
+ "subtitle": "Australia · 1848",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This brass plate was found around nineteen hundred, on a partly burnt gun in a boab tree, between two deserts.",
+   "cap": "FOUND IN\nA BOAB TREE",
+   "amber": true,
+   "img": "B01",
+   "picture": "Black-and-white PHOTOGRAPH (glass negative, South Australian Government Photographer, History Trust of South Australia, CC0) of the brass nameplate itself lying on white paper: 'LUDWIG.LEICHHARDT.1848'. The same plate now in the National Museum of Australia. Date the photo was taken is uncertain (catalogue 'circa 1905' conflicts with the plate's history): never state a year or decade for it."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "It bears the name of Ludwig Leichhardt, drawn here in eighteen forty-six. In eighteen forty-eight, he set out to cross Australia.",
+   "cap": "LEICHHARDT · 1846",
+   "img": "B02",
+   "picture": "PENCIL DRAWING of Leichhardt in profile by Isobel Fox, 28 May 1846 (State Library of New South Wales). Not a photograph."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He had crossed the north once, nearly five thousand kilometres, and come back a hero.",
+   "cap": "NEARLY\n5,000 KM",
+   "img": "B03",
+   "picture": "LITHOGRAPH 'Camp at Dried Beef Creek', from Christopher Pemberton Hodgson's book 'Reminiscences of Australia' (1846): tents in open eucalypt bush by a creek, smoke rising. NOT the 1848 expedition."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "This time, his party was never seen again. Searchers, like these men in eighteen sixty-nine, never found the party.",
+   "cap": "SEARCH · 1869",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 1869 (State Library of Western Australia): members of the Western Australian party sent to investigate the fate of Leichhardt's expedition: left to right Malcolm Hamersley, Tommy Windich (Aboriginal guide), John Forrest. Studio portrait."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The museum that holds the plate says he got at least two-thirds across. Where it ended has never been found.",
+   "cap": "TWO-THIRDS\nACROSS",
+   "amber": true,
+   "img": "B05",
+   "picture": "MODERN NASA photograph from the International Space Station (25 March 2013): red dune ridges and a white salt-lake channel in the Great Sandy Desert, north-western Australia. Not the exact find-spot; no past year on this beat."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The brass nameplate marked 'LUDWIG LEICHHARDT 1848' (15 cm x 2 cm) was discovered around 1900 by an Aboriginal man ('Jackie', working for drover Charles Harding; Wikipedia: 'an Aboriginal stockman'), attached to a partly burnt firearm in a boab (bottle tree) near Sturt Creek, between the Tanami and Great Sandy Deserts, just inside Western Australia from the NT border; the tree was inscribed 'L' ('found around nineteen hundred, on a partly burnt gun in a boab tree, between two deserts'; 'FOUND IN A BOAB TREE'; caption sentence)",
+   "sources": [
+    "https://www.nma.gov.au/explore/collection/highlights/leichhardt-nameplate",
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  },
+  {
+   "claim": "B01 shows that plate: inscription 'LUDWIG.LEICHHARDT.1848' matches the NMA object (builder's identification; NMA describes the plate as marked 'LUDWIG LEICHHARDT 1848'). No date is claimed for when the photograph was taken.",
+   "sources": [
+    "https://www.nma.gov.au/explore/collection/highlights/leichhardt-nameplate",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  },
+  {
+   "claim": "B02 is a pencil drawing of Leichhardt by Isobel Fox dated 28 May 1846 (State Library of NSW, DG P1/4) ('drawn here in eighteen forty-six', 'LEICHHARDT · 1846'); Leichhardt was a German-born (Prussian) explorer",
+   "sources": [
+    "https://archival.sl.nsw.gov.au/Details/archive/110056881",
+    "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/exploration/compass/leichhardt.html",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt",
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition"
+   ]
+  },
+  {
+   "claim": "In April 1848 Leichhardt set out from the Darling Downs (last seen 3 April 1848 at Allan Macpherson's Cogoon run) to cross the continent east to west to the Swan River settlement (Perth), with his companions, horses, mules and bullocks ('In eighteen forty-eight, he set out to cross Australia'; caption). Party size differs between sources (Wikipedia: Leichhardt + four Europeans + two Aboriginal guides; Lewis: seven companions; NMA: 'party of seven'), so no number is given.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt",
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://www.nma.gov.au/audio/ludwig-leichhardt-series/transcripts/he-nearly-made-it-leichhardts-grand-plan-of-1848"
+   ]
+  },
+  {
+   "claim": "His first expedition (1 Oct 1844 from the Darling Downs to Port Essington, arrived 17 Dec 1845) covered nearly 5,000 km (NMA 4,827 km; Wikipedia 'nearly 4,800 km'); long given up for dead, he returned to Sydney (25 March 1846) to a hero's welcome ('crossed the north once, nearly five thousand kilometres, and come back a hero'; 'NEARLY 5,000 KM'; caption)",
+   "sources": [
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  },
+  {
+   "claim": "The 1848 party was never seen again; the disappearance remains one of the great mysteries of Australian exploration ('This time, his party was never seen again')",
+   "sources": [
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://www.nma.gov.au/explore/collection/highlights/leichhardt-nameplate",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt",
+    "https://www.nma.gov.au/audio/ludwig-leichhardt-series/transcripts/he-nearly-made-it-leichhardts-grand-plan-of-1848"
+   ]
+  },
+  {
+   "claim": "B04: 1869 photograph (State Library of WA, 024261PD) of Malcolm Hamersley, Tommy Windich and John Forrest, members of the 1869 expedition searching for Leichhardt; Forrest led it, Hamersley was third in command and Windich one of two Aboriginal members; it found no sign of Leichhardt ('Searchers, like these men in eighteen sixty-nine, found nothing'; 'SEARCH · 1869'; caption)",
+   "sources": [
+    "https://catalogue.slwa.wa.gov.au/record=b5527087~S2",
+    "https://archive.org/stream/explorationsinau00forr/explorationsinau00forr_djvu.txt",
+    "https://en.wikipedia.org/wiki/John_Forrest",
+    "https://en.wikipedia.org/wiki/Tommy_Windich",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  },
+  {
+   "claim": "Search parties went out for decades ('Search parties went out for decades' in caption): NMA: 'In the years after the disappearance several attempts were mounted to try and find the expedition ... Well into the 20th century further attempts were made to find relics or explain the fate'; Lewis: 'quite a number of expeditions being mounted'",
+   "sources": [
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://www.nma.gov.au/audio/ludwig-leichhardt-series/transcripts/he-nearly-made-it-leichhardts-grand-plan-of-1848",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  },
+  {
+   "claim": "The National Museum of Australia acquired the plate from the Bristow-Smith family in 2006 and says it is the first relic with corroborated provenance; 'While the plate cannot tell us where Leichhardt died, it proves that he made it at least two-thirds of the way across the continent' ('The museum that holds the plate says he got at least two-thirds across. Where it ended has never been found'; caption). Attributed to the museum because some writers still question it.",
+   "sources": [
+    "https://www.nma.gov.au/explore/collection/highlights/leichhardt-nameplate",
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  },
+  {
+   "claim": "B05 is a modern NASA ISS photograph (25 March 2013) of the Great Sandy Desert, one of the two deserts the plate was found between; no year is stated on that beat",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:ISS-35_Great_Sandy_Desert_northwestern_Australia.jpg",
+    "https://www.nma.gov.au/explore/collection/highlights/leichhardt-nameplate"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: NMA Defining Moments page (updated Feb 2025) 'Their disappearance has been one of the enduring mysteries of Australian exploration'; Wikipedia: 'remains a mystery'; Sydney Hidden Gems (1 Sept 2026): 'his fate has never been conclusively established'; no find or official resolution reported 2024-2026",
+   "sources": [
+    "https://www.nma.gov.au/defining-moments/resources/leichhardt-expedition",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt",
+    "https://sydneyhiddengems.com/who-was-ludwig-leichhardt/",
+    "https://www.britannica.com/biography/Ludwig-Leichhardt"
+   ]
+  },
+  {
+   "claim": "Searchers never found the party; some trees marked 'L' are accepted as Leichhardt's (e.g. one found by A. C. Gregory in 1858), but no definite artefacts ('never found the party', caption 'none found the party'; added after blind fact-check 11-30)",
+   "sources": [
+    "https://web.archive.org/web/2024/https://www.nma.gov.au/explore/collection/highlights/leichhardt-nameplate",
+    "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Sign - Ludwig Leichhardt - 1848(GN11500).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASign_-_Ludwig_Leichhardt_-_1848%28GN11500%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sign_-_Ludwig_Leichhardt_-_1848%28GN11500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "State Government Photographer",
+   "date": "circa 1905date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q572790",
+   "kind": "photograph (glass negative)",
+   "depicts": "the brass nameplate 'LUDWIG.LEICHHARDT.1848' (identified as the NMA plate: inscription, pinhole over the C, engraved numbers per Hallam 2006); SA Government Photographer; catalogue 'circa 1905' conflicts with provenance, so no date stated",
+   "orig_size": "3264x2448"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Ludwig Leichhardt by Isobel Fox 1846 SL DG P1-4.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALudwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Isobel Fox",
+   "date": "1846",
+   "kind": "drawing (pencil)",
+   "depicts": "Ludwig Leichhardt, pencil, Isobel Fox, 28 May 1846 (State Library of NSW)",
+   "orig_size": "2103x2627"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:HODGSON(1846) CAMP AT DRIED BEEF CREEK.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHODGSON%281846%29_CAMP_AT_DRIED_BEEF_CREEK.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/HODGSON%281846%29_CAMP_AT_DRIED_BEEF_CREEK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "unknown",
+   "date": "1846date QS:P571,+1846-00-00T00:00:00Z/9",
+   "kind": "lithograph",
+   "depicts": "Camp at Dried Beef Creek, from C. P. Hodgson, Reminiscences of Australia (1846)",
+   "orig_size": "2083x1365"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Searchers for Ludwig Leichhardt, 1869.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASearchers_for_Ludwig_Leichhardt%2C_1869.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Searchers_for_Ludwig_Leichhardt%2C_1869.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1869",
+   "kind": "photograph",
+   "depicts": "John Forrest's 1869 Leichhardt search party: Malcolm Hamersley, Tommy Windich, John Forrest (SLWA)",
+   "orig_size": "567x760"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:ISS-35 Great Sandy Desert northwestern Australia.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AISS-35_Great_Sandy_Desert_northwestern_Australia.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/ISS-35_Great_Sandy_Desert_northwestern_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "NASA",
+   "date": "2013-03-25",
+   "kind": "photograph (modern, 2013)",
+   "depicts": "the Great Sandy Desert, north-western Australia, from the ISS (NASA)",
+   "orig_size": "4284x2844"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-11-30; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival2.md.",
+ "blind_checks": "11-30 blind fact-check: FIX: 'Searchers ... found nothing' overstated (trees marked 'L' accepted by the NMA as Leichhardt's, e.g. Gregory 1858) -> 'never found the party' in vo + caption.txt 'none found the party'. Blind image check: CLEAN (B01 plate photo matched to the NMA description independently; optional note: the B05 Lake Auld view is several hundred km SW of Sturt Creek; not applied, nothing claims it is the find-spot)."
+}

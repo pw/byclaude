@@ -1,0 +1,202 @@
+{
+ "title": "Henry Hudson, Cast Adrift",
+ "subtitle": "Hudson Bay and James Bay · June 1611",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "His own crew put him in a small boat with his teenage son, and sailed away. Henry Hudson, June, sixteen eleven. A painter imagined the scene in eighteen eighty-one.",
+   "cap": "CAST ADRIFT\nWITH HIS SON",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING: John Collier, \"The Last Voyage of Henry Hudson\", oil, 1881 (Tate). Detail: bearded Hudson seated in a small open boat among ice floes and icebergs, a boy (his son) at his knee holding his hand, a sailor slumped in the foreground. A painter's imagining 270 years later."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Sick men and a few still loyal went with them, as their ship, the Discovery, pulled away.",
+   "cap": "SICK AND\nLOYAL MEN",
+   "img": "B02",
+   "picture": "LITHOGRAPH (print), c.1840-1860, after a drawing by F. Davignon, published by Lewis & Brown, New York (Library of Congress): Hudson standing in a small boat crowded with men, on open sea; a sailing ship heading away on the right. An artist's imagining, not a record."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "They had wintered locked in ice at the bottom of the bay now named for him, looking for a way to Asia.",
+   "cap": "HUDSON BAY",
+   "img": "B03",
+   "picture": "MODERN photograph (2012): shore-fast sea ice on Hudson Bay near Churchill, Manitoba, flat white ice to the horizon under a blue sky. Not where the mutiny happened (that was in James Bay / southern Hudson Bay); no past year on this beat."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Hudson, his son and the others in the boat were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B04",
+   "picture": "MODERN photograph (2012), from a helicopter: newly formed sea ice breaking along the shore of Hudson Bay at Cape Churchill, dark water and land beyond, grey sky. No past year."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Four centuries on, what became of that small boat has never been learned.",
+   "cap": "FATE\nUNKNOWN",
+   "img": "B05",
+   "picture": "MODERN NASA photograph from the International Space Station (12 December 2019): the full Moon rising over a frozen Hudson Bay, the dark sky and Earth's curved horizon above white ice. No past year."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In June 1611 (22 June per HISTORY.com and National Geographic; night of 22/23 June, cast off at daybreak 23 June per the Dictionary of Canadian Biography) Hudson's own crew mutinied and put him into a small open boat (shallop) with his teenage son John and cast it adrift ('His own crew put him in a small boat with his teenage son', 'Henry Hudson, June, sixteen eleven', 'CAST ADRIFT WITH HIS SON'; 'sailed away': the mutineers cut the shallop loose and sailed off, DCB)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html",
+    "https://www.history.com/this-day-in-history/june-22/hudson-set-adrift-by-mutineers",
+    "https://www.nationalgeographic.com/history/article/henry-hudson-mutiny-fate"
+   ]
+  },
+  {
+   "claim": "B01 is John Collier's oil painting 'The Last Voyage of Henry Hudson', 1881 (Tate; exhibited 1881) ('A painter imagined the scene in eighteen eighty-one')",
+   "sources": [
+    "https://www.tate.org.uk/art/artworks/collier-the-last-voyage-of-henry-hudson-n01616",
+    "https://en.wikipedia.org/wiki/The_Last_Voyage_of_Henry_Hudson"
+   ]
+  },
+  {
+   "claim": "Those put in the boat with Hudson and his son were crewmen who were sick (scurvy) or loyal to him; one, Philip Staffe, went voluntarily; sources give six or seven others besides Hudson and John ('Sick men and a few still loyal went with them', 'SICK AND LOYAL MEN'; count deliberately not stated)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html",
+    "https://www.history.com/this-day-in-history/june-22/hudson-set-adrift-by-mutineers"
+   ]
+  },
+  {
+   "claim": "The ship was the Discovery, which sailed on without the boat and later returned to England ('their ship, the Discovery, pulled away')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "https://www.history.com/this-day-in-history/june-22/hudson-set-adrift-by-mutineers",
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html"
+   ]
+  },
+  {
+   "claim": "The voyage was a search for the Northwest Passage, a sea route west to Asia; the Discovery was trapped by ice and the crew wintered 1610-11 in James Bay, the southern end of Hudson Bay, the bay later named for Hudson ('They had wintered locked in the ice of the bay now named for him, looking for a way to Asia'; B03 cap 'HUDSON BAY' names the place in the modern photo, no year)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html",
+    "https://en.wikipedia.org/wiki/James_Bay",
+    "https://en.wikipedia.org/wiki/Hudson_Bay"
+   ]
+  },
+  {
+   "claim": "Hudson, his son and the others in the boat were never found / never seen again; their fate is unknown ('were never found', 'NEVER FOUND', 'what became of that small boat has never been learned', 'FATE UNKNOWN'; Wikipedia: 'their fate is unknown', 'never seen by Europeans again'; DCB: 'Nothing is known of the ultimate fate'; HISTORY: 'never seen again')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html",
+    "https://www.history.com/this-day-in-history/june-22/hudson-set-adrift-by-mutineers",
+    "https://www.nationalgeographic.com/history/article/henry-hudson-mutiny-fate"
+   ]
+  },
+  {
+   "claim": "Caption: only eight of the mutineers survived to reach England; in 1618 four (Pricket, Edward Wilson and two others) were tried before the Admiralty court and all four were acquitted; Wikipedia: 'no punishment was imposed'",
+   "sources": [
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html",
+    "https://en.wikipedia.org/wiki/Henry_Hudson"
+   ]
+  },
+  {
+   "claim": "Caption: historian Peter C. Mancall (Fatal Journey, 2009) suggests the castaways may have survived for a time, possibly with help from the local Cree (stated as a theory)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/henry-hudson-mutiny-fate",
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "https://today.usc.edu/was-henry-hudson-murdered-by-his-crew/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: National Geographic (published 7 July 2026, Rachel Hartigan): 'We don't know what happened to Hudson and his eight abandoned shipmates'; Wikipedia: 'their fate is unknown'; no confirmed find reported 2024-2026 ('Four centuries on' = 1611 to 2026, about 415 years)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/henry-hudson-mutiny-fate",
+    "https://en.wikipedia.org/wiki/Henry_Hudson",
+    "http://www.biographi.ca/en/bio/hudson_henry_1E.html"
+   ]
+  },
+  {
+   "claim": "The Discovery wintered 1610-11 in James Bay, the southern arm ('bottom') of Hudson Bay, near the Rupert River; James Bay is named for Thomas James ('at the bottom of the bay now named for him'; added after blind check 11-30)",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/henry-hudson",
+    "https://www.rmg.co.uk/stories/maritime-history/henry-hudson-north-west-passage-expedition-1610-11"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:John Collier - The Last Voyage of Henry Hudson - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AJohn_Collier_-_The_Last_Voyage_of_Henry_Hudson_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/John_Collier_-_The_Last_Voyage_of_Henry_Hudson_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "John Collier",
+   "date": "1881date QS:P571,+1881-00-00T00:00:00Z/9",
+   "kind": "painting",
+   "depicts": "John Collier, The Last Voyage of Henry Hudson, oil, 1881 (detail)",
+   "orig_size": "1894x2250"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Henry Hudson The celebrated and unfortunate navigator, abandoned by his crew in Hudson's Bay the 11th of June 1610 - - Drawn by F. Davignon ; Lith. of Lewis & Brown, 37 John St. N.Y. LCCN2003670428.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHenry_Hudson_The_celebrated_and_unfortunate_navigator%2C_abandoned_by_his_crew_in_Hudson%27s_Bay_the_11th_of_June_1610_-_-_Drawn_by_F._Davignon_%3B_Lith._of_Lewis_%26_Brown%2C_37_John_St._N.Y._LCCN2003670428.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Henry_Hudson_The_celebrated_and_unfortunate_navigator%2C_abandoned_by_his_crew_in_Hudson%27s_Bay_the_11th_of_June_1610_-_-_Drawn_by_F._Davignon_%3B_Lith._of_Lewis_%26_Brown%2C_37_John_St._N.Y._LCCN2003670428.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Lewis &amp; Brown, lithographer",
+   "date": "between 1840 and 1860date QS:P,+1850-00-00T00:00:00Z/7,P1319",
+   "kind": "lithograph",
+   "depicts": "Hudson and his men adrift, the ship sailing away; lithograph after F. Davignon, c.1840-60 (Library of Congress); printed title with its wrong date cropped off",
+   "orig_size": "6156x4920"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Hudson Bay shore-fast ice2.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHudson_Bay_shore-fast_ice2.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Hudson_Bay_shore-fast_ice2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "anonymous donor",
+   "date": "2012-11-17 12:29:14",
+   "kind": "photograph (modern, 2012)",
+   "depicts": "shore-fast ice on Hudson Bay, Churchill Wildlife Management Area",
+   "orig_size": "4000x3000"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Hudson Bay fast ice breaking.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHudson_Bay_fast_ice_breaking.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hudson_Bay_fast_ice_breaking.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "anonymous donor",
+   "date": "2012-11-13 13:31:54",
+   "kind": "photograph (modern, 2012)",
+   "depicts": "fast ice breaking on Hudson Bay at Cape Churchill, from a helicopter",
+   "orig_size": "4000x3000"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Frozen Moonrise.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFrozen_Moonrise.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Frozen_Moonrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Astronaut photograph ISS061-E-77729 was acquired on December 12, 2019, with a Nikon D5 digital camera using a 50 millime",
+   "date": "December 12, 2019",
+   "kind": "photograph (modern, 2019)",
+   "depicts": "full Moon rising over a frozen Hudson Bay, from the ISS (NASA ISS061-E-77729)",
+   "orig_size": "5568x3712"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-11-30; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival2.md.",
+ "blind_checks": "11-30 blind fact-check: FIX: B03 'wintered locked in the ice of the bay now named for him' read as Hudson Bay proper; they wintered in James Bay, its southern arm (named for Thomas James). Checker's replacement ('at the bay's far southern end' + cap 'TRAPPED IN THE ICE') BENT to the image seat's wording 'locked in ice at the bottom of the bay now named for him', cap 'HUDSON BAY' kept because the picture IS Hudson Bay (near Churchill) and the new line no longer says that picture is where they wintered. Blind image check: CLEAN (same B03 point offered as optional)."
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmallory",
+ "kicker": "MALLORY AND IRVINE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmallory",
+   "img": "B01",
+   "vo": "Two men were last seen on this ridge, about eight hundred feet from the top of the world. Mount Everest, June the eighth, nineteen twenty-four.",
+   "cap": "800 FEET\nFROM THE TOP",
+   "amber": true
+  },
+  {
+   "src": "pdmallory",
+   "img": "B02",
+   "vo": "One was George Mallory, circled here, on his third Everest expedition.",
+   "cap": "MALLORY · 1924"
+  },
+  {
+   "src": "pdmallory",
+   "img": "B03",
+   "vo": "The other was Sandy Irvine, an Oxford student, twenty-two years old.",
+   "cap": "SANDY IRVINE"
+  },
+  {
+   "src": "pdmallory",
+   "img": "B04",
+   "vo": "A teammate glimpsed them through the clouds, going strongly for the top. Neither came down.",
+   "cap": "NEITHER\nCAME DOWN",
+   "amber": true
+  },
+  {
+   "src": "pdmallory",
+   "img": "B05",
+   "vo": "Mallory was found in nineteen ninety-nine; a boot believed to be Irvine's, in twenty twenty-four. The camera they carried has never been found, nor proof they reached the top.",
+   "cap": "CAMERA\nNEVER FOUND"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

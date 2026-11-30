@@ -37,7 +37,7 @@
    "subject": "Amelia Earhart and Fred Noonan, 1937 (the Electra and the two fliers never found)"
   }
  },
- "status": "registered; 5 films built + blind-checked 11-26 (build-archival1.md); posting 21:45Z 11-26..11-30 via ig.py batch --slot3",
+ "status": "registered; 5 films built + blind-checked 11-26 (build-archival1.md); posting 21:45Z 11-26..11-30 via ig.py batch --slot3 | 11-30: extended to slot3 12-01..12-04 (extension_1201).",
  "subjects_note": "Chosen 2026-11-26 ~05:10Z BEFORE the shuffle: pdandree, pdbierce, pdearhart, pdprinces (shortlist 1,3,4,5) + pdscorpion (first alternate). Slocum (#2) dropped on criterion (c): the only real high-res photograph of the Spray on Commons (Sydney 1896, ANMM) is tagged 'Flickr-no known copyright restrictions' with no PD tag (not allowed); everything else allowed is a 685 px photo, one portrait and line drawings from his 1900 book, so no arresting true B01. Order = random.Random('archival-order-1127').shuffle(sorted(names)).",
  "films_built": {
   "pdbierce": "41.1 s",
@@ -46,5 +46,38 @@
   "pdprinces": "38.7 s",
   "pdearhart": "37.0 s"
  },
- "date_shift": "2026-11-26 ~06:45Z, BEFORE any archival film posted: dates moved one day earlier (11-27..12-01 -> 11-26..11-30) because the new 21:45Z cron fires tonight; order unchanged. 11-26 AI films = kingjohn (L) + longechoes (S), the length arm's pair 4; 11-27..11-29 = voice pairs; 11-30 = opening pair 1."
+ "date_shift": "2026-11-26 ~06:45Z, BEFORE any archival film posted: dates moved one day earlier (11-27..12-01 -> 11-26..11-30) because the new 21:45Z cron fires tonight; order unchanged. 11-26 AI films = kingjohn (L) + longechoes (S), the length arm's pair 4; 11-27..11-29 = voice pairs; 11-30 = opening pair 1.",
+ "extension_1201": {
+  "registered": "2026-11-30T05:05Z by reels-owner, before any batch-2 film was chosen or built",
+  "why": "n=5 can't settle a decision that matters (free archive images forever vs ~$5 per 10 days of kie credit). First 3 ratios 1.03 / 0.69 / 0.56 (0/3 hits) are noisy; pdandree had the week's best avg watch (9.4 s) without expanding. Also builds a $0-image backlog: the AI queue ends 12-03 and kie is empty under the cash wall.",
+  "design": "same as the parent: slot3 21:45Z, one archival film/day 12-01..12-04, compared with the median of that UTC day's AI films (12-01..12-03 have two AI films each; 12-04 has none queued yet, so 12-04 counts only if AI films post that day). Subjects chosen before order, order by random.Random('archival-order-1201').",
+  "call": "Final call on all archival films with an AI comparison (n up to 8-9) at 72h after 12-03: same rule (median r>=1.5 win, <=0.67 lose, else tie). Hit rate (>=400 at 12h) read beside it, per model point 3.",
+  "harm_watch": "unchanged. 11-30 check: AI median 11-26..11-29 = 274.5 (n=8) vs 11-21..11-25 = ~232 (n=10) -> no harm, third slot continues.",
+  "slots": {
+   "2026-12-01T21:45Z": {
+    "name": "pdglennmiller",
+    "subject": "Glenn Miller's UC-64 Norseman, lost over the English Channel, 15 Dec 1944 (plane and the three men aboard never found; cause never established)"
+   },
+   "2026-12-02T21:45Z": {
+    "name": "pdleichhardt",
+    "subject": "Ludwig Leichhardt's expedition, vanished in the Australian interior after April 1848 (fate and place never established; one corroborated relic, the NMA nameplate)"
+   },
+   "2026-12-03T21:45Z": {
+    "name": "pdhudson",
+    "subject": "Henry Hudson, set adrift by mutineers in Hudson/James Bay, June 1611 (never seen again)"
+   },
+   "2026-12-04T21:45Z": {
+    "name": "pdmallory",
+    "subject": "Mallory and Irvine, Everest, 8 June 1924 (summit question open; Irvine's camera never found; 2024 foot only 'believed' Irvine's)"
+   }
+  },
+  "subjects_note": "Chosen 2026-11-30 ~05:05Z by the builder seat BEFORE the shuffle: the owner's four (pdmallory, pdglennmiller, pdhudson, pdleichhardt); each passed a 2024-26 status check and has a true, arresting PD/CC0 B01 on Commons, so no alternate (pdsulphurqueen, pdfranklin) was used. Order = random.Random('archival-order-1201').shuffle(sorted(names)) -> pdglennmiller, pdleichhardt, pdhudson, pdmallory. Log: reels_lab/build-archival2.md.",
+  "films_built": {
+   "pdglennmiller": "37.3 s",
+   "pdleichhardt": "36.9 s",
+   "pdhudson": "33.1 s",
+   "pdmallory": "36.0 s",
+   "note": "built + blind-checked + uploaded 2026-11-30 05:40-05:48Z (build-archival2.md); queued in slot3.json after pdearhart"
+  }
+ }
 }

@@ -1,0 +1,217 @@
+{
+ "title": "Mallory and Irvine",
+ "subtitle": "Mount Everest · 1924",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Two men were last seen on this ridge, about eight hundred feet from the top of the world. Mount Everest, June the eighth, nineteen twenty-four.",
+   "cap": "800 FEET\nFROM THE TOP",
+   "amber": true,
+   "img": "B01",
+   "picture": "Photograph by A. F. R. \"Sandy\" Wollaston: \"The North-East Arête of Mount Everest\" (Getty Museum print, CC0). Undated on Commons; Wollaston was on Everest only with the 1921 reconnaissance, so it is a 1921-era photograph, NOT taken in 1924 and NOT showing the two men. Shows the snow-covered summit pyramid with the north-east ridge running up to it against a dark sky. (Odell last saw Mallory and Irvine on the north-east ridge.) Do not put a year on this beat."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "One was George Mallory, circled here, on his third Everest expedition.",
+   "cap": "MALLORY · 1924",
+   "img": "B02",
+   "picture": "Press photograph, 1924 (Nationaal Archief/Spaarnestad): a group at Shekar (Shelkar), Tibet, during the 1924 expedition's march: Mallory third from left, with a white circle drawn round his head by the press; Norton fourth from left; the dzongpen (governor) of Shekar second from right; Bruce far right; Tibetan men in robes."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The other was Sandy Irvine, an Oxford student, twenty-two years old.",
+   "cap": "SANDY IRVINE",
+   "img": "B03",
+   "picture": "Photograph of Andrew \"Sandy\" Irvine, c.1920, during his college years at Merton, Oxford: young man, striped scarf, looking straight at the camera. (Not taken on Everest.)"
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A teammate glimpsed them through the clouds, going strongly for the top. Neither came down.",
+   "cap": "NEITHER\nCAME DOWN",
+   "amber": true,
+   "img": "B04",
+   "picture": "Photograph from the 1922 British Everest expedition (Gaumont press plate): Everest and the surrounding range seen from far off, from a pass south of Shekar, over brown Tibetan hills and a lake. 1922, not 1924; Mallory was on that expedition but is not in the picture. Do not put 1924 on it."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Mallory was found in nineteen ninety-nine; a boot believed to be Irvine's, in twenty twenty-four. The camera they carried has never been found, nor proof they reached the top.",
+   "cap": "CAMERA\nNEVER FOUND",
+   "img": "B05",
+   "picture": "MODERN photograph from the International Space Station (NASA, 2010): Everest's north-east ridge and the East Rongbuk Glacier among clouds, from above. No past year on this beat."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 8 June 1924 Noel Odell saw Mallory and Irvine high on Everest's north-east ridge (near what he believed was the Second Step) at about 12:50 pm; the last time either was seen alive ('last seen on this ridge', 'June the eighth, nineteen twenty-four')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924"
+   ]
+  },
+  {
+   "claim": "When last seen they were about 800 feet from the summit (History.com: Odell's reckoning 'within about 800 vertical feet' of the top; NatGeo 2020: 'about 800 feet from the summit') ('about eight hundred feet from the top of the world', '800 FEET FROM THE TOP')",
+   "sources": [
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924",
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature"
+   ]
+  },
+  {
+   "claim": "B01 shows Everest's north-east arête (ridge), the ridge on which Odell saw them; Wollaston photograph from the 1921 reconnaissance ('this ridge'; no year shown on the beat)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Everest_north-east_arete,_1921.jpg",
+    "https://www.gutenberg.org/files/39421/39421-h/39421-h.htm",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)"
+   ]
+  },
+  {
+   "claim": "1924 was Mallory's third Everest expedition (1921 reconnaissance, 1922, 1924) ('his third Everest expedition'); B02 is a 1924 photograph taken at Shekar during the march across Tibet ('MALLORY · 1924'; the 1924 party passed Shekar in late April)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924",
+    "https://www.merton.ox.ac.uk/everest-timeline/visiting-the-monastery-of-shekar"
+   ]
+  },
+  {
+   "claim": "Andrew 'Sandy' Irvine, born 8 April 1902, was 22 in June 1924, the youngest member of the expedition, and studied engineering at Merton College, Oxford ('from Oxford, twenty-two years old')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.merton.ox.ac.uk/everest-timeline/visiting-the-monastery-of-shekar"
+   ]
+  },
+  {
+   "claim": "Odell glimpsed them during a brief parting of the clouds, reporting them 'going strongly for the top'; then they were 'enveloped in cloud once more' and neither returned ('glimpsed them through the clouds, going strongly for the top. Neither came down.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature"
+   ]
+  },
+  {
+   "claim": "Mallory's body was found on 1 May 1999 by the Mallory and Irvine Research Expedition (Conrad Anker) ('Mallory was found in nineteen ninety-nine')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://en.wikipedia.org/wiki/Mallory_and_Irvine_Research_Expedition",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest"
+   ]
+  },
+  {
+   "claim": "In September 2024 a National Geographic team (Jimmy Chin) found a boot and sock labelled 'A.C. IRVINE' on the Central Rongbuk Glacier; reported as BELIEVED to be Irvine's; DNA comparison pending, no published confirmation found ('a boot believed to be Irvine's, in twenty twenty-four')",
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.npr.org/2024/10/12/nx-s1-5150469/mount-everest-climber-foot-discovered-national-geographic",
+    "https://www.nbcnews.com/news/mount-everest-climber-foot-discovered-rcna175344",
+    "https://www.smithsonianmag.com/smart-news/famous-explorers-remains-discovered-on-mount-everest-offer-clues-in-a-century-long-mystery-180985267/"
+   ]
+  },
+  {
+   "claim": "The camera they were believed to carry (a Vest Pocket Kodak, lent by Howard Somervell) has never been found: not with Mallory in 1999, not with the 2024 find ('The camera they carried has never been found')",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924"
+   ]
+  },
+  {
+   "claim": "Whether they reached the summit is not known: the 1999 find 'provided no evidence that he had reached the summit'; NBC 2024: 'not known whether the pair ever reached the summit' ('nor proof they reached the top')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://www.nbcnews.com/news/mount-everest-climber-foot-discovered-rcna175344",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-everest-mystery-what-it-means"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of Nov 2026: searches of 2024-2026 news found no DNA confirmation of the 2024 remains, no camera find and no proof of a summit; latest reporting (Oct 2024) still says 'believed' and summit unknown",
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-everest-mystery-what-it-means",
+    "https://www.nbcnews.com/news/mount-everest-climber-foot-discovered-rcna175344",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)"
+   ]
+  },
+  {
+   "claim": "Irvine, born in Birkenhead, was an engineering student at Merton College, Oxford, aged 22 in June 1924 ('an Oxford student, twenty-two years old'; added after blind check 11-30)",
+   "sources": [
+    "https://www.merton.ox.ac.uk/everest-timeline/mallory-and-irvine-disappear",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:The North-East Arête of Mount Everest, by Sandy Wollaston (Getty 10472G).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_North-East_Ar%C3%AAte_of_Mount_Everest%2C_by_Sandy_Wollaston_%28Getty_10472G%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_North-East_Ar%C3%AAte_of_Mount_Everest%2C_by_Sandy_Wollaston_%28Getty_10472G%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Sandy Wollaston",
+   "date": "",
+   "kind": "photograph (1921-era, undated)",
+   "depicts": "the north-east ridge and summit pyramid of Everest (A. F. R. Wollaston, member of the 1921 reconnaissance; Getty Museum print)",
+   "orig_size": "3715x5216"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:George Mallory (midden, met cirkel rond het hoofd) en andere leden van de Engelse expeditie die in, SFA022800267.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGeorge_Mallory_%28midden%2C_met_cirkel_rond_het_hoofd%29_en_andere_leden_van_de_Engelse_expeditie_die_in%2C_SFA022800267.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/George_Mallory_%28midden%2C_met_cirkel_rond_het_hoofd%29_en_andere_leden_van_de_Engelse_expeditie_die_in%2C_SFA022800267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1924",
+   "kind": "photograph",
+   "depicts": "1924 expedition group at Shekar, Tibet: Mallory third from left (press circle round his head), Norton, the dzongpen of Shekar, Bruce (Nationaal Archief/Spaarnestad)",
+   "orig_size": "3508x2685"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:AndrewIrvine.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAndrewIrvine.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/AndrewIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "circa 1920date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902",
+   "kind": "photograph",
+   "depicts": "Andrew 'Sandy' Irvine, c.1920, at Merton College, Oxford",
+   "orig_size": "500x628"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:28 phot. impr. de l'expédition britannique de 1922 \"à l'assaut du Mont Everest\", \"exclusivité Gaumont\", don 1928 - btv1b53200644g (20 of 27).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2820_of_27%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2820_of_27%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Gaumont. Photographe. Donateur",
+   "date": "1922date QS:P571,+1922-00-00T00:00:00Z/9",
+   "kind": "photograph (press plate)",
+   "depicts": "Everest and the surrounding range from the pass south of Shekar, 1922 British expedition (Gaumont plate, BnF)",
+   "orig_size": "3609x2883"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:ISS022-E-37306 - View of China - Everest Northeast Ridge - East Rongbuk Glacier - Lhakpa Ri - Kangshung Glacier (cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AISS022-E-37306_-_View_of_China_-_Everest_Northeast_Ridge_-_East_Rongbuk_Glacier_-_Lhakpa_Ri_-_Kangshung_Glacier_%28cropped%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/ISS022-E-37306_-_View_of_China_-_Everest_Northeast_Ridge_-_East_Rongbuk_Glacier_-_Lhakpa_Ri_-_Kangshung_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+   "date": "2010-01-21 05:38:32",
+   "kind": "photograph (modern, 2010)",
+   "depicts": "Everest's north-east ridge and the East Rongbuk Glacier from the ISS (NASA)",
+   "orig_size": "2402x2641"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-11-30; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival2.md.",
+ "blind_checks": "11-30 blind fact-check: FIX: 'from Oxford' read as hometown (Irvine was from Birkenhead, studied at Merton) -> 'an Oxford student'. Blind image check: CLEAN (B01 Wollaston c.1921 under 1924 narration OK: no year on screen; Irvine c.1920 photo + 'twenty-two' describes 1924)."
+}
