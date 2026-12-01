@@ -1,6 +1,6 @@
 {
  "flordelamar": {
-  "status": "SCHEDULED via the Professional dashboard UI (no token needed) 2026-11-28 ~05:10Z; read with tools/abtest.py read / list",
+  "status": "DONE 2026-12-01: ZERO DELIVERY. Both versions published 11-30 15:45Z (publish_status complete), test publish_status LIVE, but at 12-01 04:55Z (13 h, 7 h past the 6 h window) the API shows plays/impressions/fan_impressions/3-s views/avg watch = 0 on BOTH (video_insights blue_reels_play_count 0, fb_reels_total_plays 0); the reel pages in Mac Chrome show 0 reactions/0 shares on the target reel (the 317K numbers on the page belong to the next preloaded reel, not ours). The slot was lost. flordelamar (motion) re-queued 12-04 01:45Z as a normal post.",
   "test_id": "1420410037830843",
   "start": "2026-11-30T15:45:00Z",
   "duration": "6 hours",
@@ -18,6 +18,7 @@
    "flordelamar": "1031661952528994"
   },
   "read": "per-version plays, 3-s views, avg_time_watched from GET /{page}/ab_tests; read at end (~21:45Z 11-30) and the published winner at 72h. Opening arm counts this as one paired comparison (motion vs still, same audience, same moment).",
-  "created": "2026-11-28"
+  "created": "2026-11-28",
+  "finding": "Native A/B tests scheduled from the Professional dashboard delivered nothing on this Page. Do not schedule another until the cause is known (candidates: tests only show to a follower slice and ours is tiny; scheduled tests need the creator Page type; titles; a silent review hold). Cost of finding: one slot."
  }
 }

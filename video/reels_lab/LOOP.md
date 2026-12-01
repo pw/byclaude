@@ -425,3 +425,19 @@ over-performs is a cheap signal for which ones to make as films.
   day, plus native A/B tests where possible. 1h snaps added (02:45/16:45/22:45Z) for the pre-registered watch-gate test
   (analysis/watch-gate-1h.json).
 - Voice pair 1: alexandertomb (male) 205 floor vs ghostblimp (female) 551 at ~8h (hit). n=1.
+
+## 2026-12-01: native A/B test = ZERO delivery; flordelamar re-queued; archival+voice batch registered
+- Test 1420410037830843 (flordelamar still vs motion, 11-30 15:45Z, 6 h): both versions published, but 13 h later EVERY metric
+  is 0 on both (plays, impressions, fan impressions, 3-s views, avg watch; reel pages show 0 reactions). The 'clean pair' route
+  is dead as run: no more native tests until the cause is known (follower-slice only? creator Page type? review hold?). Lost slot =
+  the price of the finding. Read path note: `abtest.py read` asks for a nonexistent field (test_insights/declared_winning_video);
+  `abtest.py list` works.
+- flordelamar (motion opening, female) RE-QUEUED for 12-04 01:45Z via the ig.py order list (out of ig_hold). Doubles as a test:
+  does a re-upload of our own zero-play film get normal reach (~200+ at 12h) or is it suppressed as a duplicate?
+- Voice arm so far (72h/latest): female ghostblimp 557, cityofglasgow 467, limatreasure 198* vs male alexandertomb 205,
+  cascajal 320*, anghiari 452* = medians 467 vs 320 (1.46x, n=3). Pair 4 lost (flordelamar), pair 5 = justjudges F vs
+  pekingfossils M (12-01). Main slots were empty after 12-03 15:45Z and kie is empty (cash wall), so pre-registered
+  `analysis/voice-archival-1204.json`: 7 ARCHIVAL films ($0 images), voices fixed by seed before subjects, 12-04 15:45Z ->
+  12-06 21:45Z (5 main + 2 slot3). Builder seat started 05:25Z, log build-archival3.md.
+- Remakes note (from the report, not new): remake-of-hit films 1735 / 729 / 633 vs page median 254, but 4th-5th tellings fell
+  to ~229: the subject carries a hit, and it wears out by the fourth telling.

@@ -1,0 +1,64 @@
+{
+ "registered": "2026-12-01T05:20Z",
+ "seed": "voice-archival-1204-<day>",
+ "arms": [
+  "voice",
+  "imagery"
+ ],
+ "why": "Main slots were empty after 12-03 15:45Z and kie.ai is empty under the 11-24 cash wall, so the only $0-image film is ARCHIVAL (public-domain images). Use those slots to finish the VOICE arm (female 467 vs male 320 median at n=3 each, 1.46x; pairs 4-5 were damaged when the native A/B test ate flordelamar) and to grow archival n past 5 so imagery can be called.",
+ "design": "7 archival films, voice assigned by seed BEFORE subjects are chosen: one female+one male per day, the third slot of a day by seeded coin. 12-04 15:45Z female pairs with pdmallory (male archival, slot3 12-04 21:45Z). Builder chooses 7 subjects first, orders them alphabetically then random.Random('order-voice-archival-1204').shuffle, maps in order onto slots. Same build shape as build-archival2.md (Commons PD images, band frame, LONG, stamp, blind fact + image checks).",
+ "read": "voice: paired ratio female/male per day at first snap >=14h + avg watch; pooled with voice-test-1127 pairs 1-3 (+ pair 5 justjudges F vs pekingfossils M). imagery: archival hit rate (12h >=400) vs AI films in the same days.",
+ "call": "usual rule: >=1.5x median at n>=5 each -> default; n>=8 each no lead -> tie. Harm: either voice <0.67x the other at n>=5 -> drop it.",
+ "spend": "images $0 (public domain), TTS only (cents).",
+ "films": [
+  {
+   "slot": "12-04 15:45Z",
+   "queue": "main",
+   "voice": "female",
+   "imagery": "archival",
+   "subject": null
+  },
+  {
+   "slot": "12-05 01:45Z",
+   "queue": "main",
+   "voice": "female",
+   "imagery": "archival",
+   "subject": null
+  },
+  {
+   "slot": "12-05 15:45Z",
+   "queue": "main",
+   "voice": "male",
+   "imagery": "archival",
+   "subject": null
+  },
+  {
+   "slot": "12-05 21:45Z",
+   "queue": "slot3",
+   "voice": "female",
+   "imagery": "archival",
+   "subject": null
+  },
+  {
+   "slot": "12-06 01:45Z",
+   "queue": "main",
+   "voice": "female",
+   "imagery": "archival",
+   "subject": null
+  },
+  {
+   "slot": "12-06 15:45Z",
+   "queue": "main",
+   "voice": "male",
+   "imagery": "archival",
+   "subject": null
+  },
+  {
+   "slot": "12-06 21:45Z",
+   "queue": "slot3",
+   "voice": "male",
+   "imagery": "archival",
+   "subject": null
+  }
+ ]
+}
