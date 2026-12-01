@@ -1,0 +1,224 @@
+{
+ "title": "Beethoven's Immortal Beloved",
+ "subtitle": "Teplitz · 6-7 July 1812",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Beethoven wrote a love letter ten pages long, and never once wrote her name. It was found hidden in his desk after he died, in eighteen twenty-seven.",
+   "cap": "HE NEVER\nNAMED HER",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING (not a photograph): Joseph Karl Stieler, Beethoven with the manuscript of the Missa solemnis, oil, 1820: Beethoven with red scarf, pen in hand."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Teplitz, July, eighteen twelve. In pencil, it begins: my angel, my all, my very self.",
+   "cap": "MY ANGEL,\nMY ALL",
+   "img": "B02",
+   "picture": "FACSIMILE (high-contrast reproduction) of the letter's first page, in Beethoven's hand, with a later library stamp 'Ex Bibl. Regia Berolin.' and an archival 'No 6': the opening words (verify): 'Mein Engel, mein alles, mein Ich' and the date line at top right."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It ends: ever thine, ever mine, ever us. It was probably never sent.",
+   "cap": "EVER THINE,\nEVER MINE",
+   "amber": true,
+   "img": "B03",
+   "picture": "FACSIMILE of the letter's last page: the closing lines 'ewig dein / ewig mein / ewig unß' (verify exact reading; 'ever thine, ever mine, ever ours')."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Scholars still argue over who she was. Many point to Antonie Brentano, a close friend in Vienna.",
+   "cap": "ANTONIE\nBRENTANO?",
+   "img": "B04",
+   "picture": "PAINTING: Joseph Karl Stieler, portrait of Antonie Brentano, 1808 (a turban, red shawl). One of the leading candidates (verify)."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Others, to Josephine Brunsvik, his former piano pupil. Two centuries on, no one has shown which woman he meant.",
+   "cap": "JOSEPHINE\nBRUNSVIK?",
+   "img": "B05",
+   "picture": "DRAWING (pencil miniature, c.1800, unsigned; Commons: Josephine Brunsvik): a young woman with dark curls and a ruff. Another leading candidate (verify the sitter identification; if Commons/sources doubt it, say 'a portrait said to be')."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Beethoven's letter to the 'Immortal Beloved' is a love letter that never names its addressee ('never once wrote her name', 'HE NEVER NAMED HER'; NatGeo: 'Beethoven did not name the recipient'; JSTOR Daily/Wikipedia: addressee unidentified)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery",
+    "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "https://daily.jstor.org/the-mystery-of-beethovens-immortal-beloved"
+   ]
+  },
+  {
+   "claim": "The letter is written in pencil on ten small pages ('ten pages long', 'In pencil')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "https://daily.jstor.org/the-mystery-of-beethovens-immortal-beloved",
+    "https://de.wikipedia.org/wiki/Brief_an_die_Unsterbliche_Geliebte"
+   ]
+  },
+  {
+   "claim": "It was found after Beethoven's death (26 March 1827) in his desk: NatGeo: his secretary Anton Schindler found it in Beethoven's desk; Classical Music: 'discovered posthumously in a hidden compartment of his desk'; The Collector: 'in a secret drawer' ('found hidden in his desk after he died, in eighteen twenty-seven'; finder not named in VO)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery",
+    "https://www.classical-music.com/articles/beethoven-immortal-beloved",
+    "https://thecollector.com/beethoven-immortal-beloved-mystery"
+   ]
+  },
+  {
+   "claim": "Written 6-7 July 1812 (dated Monday 6 July / Tuesday 7 July; year fixed by watermark and other evidence) in Teplitz ('Teplitz, July, eighteen twelve'; the B02 page shows the date line 'am 6ten Juli Morgends'; Commons file description: 'Brief ... vom 6./7. Juli 1812 aus Teplitz')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "https://de.wikipedia.org/wiki/Brief_an_die_Unsterbliche_Geliebte",
+    "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery",
+    "https://commons.wikimedia.org/wiki/File:An_die_Unsterbliche_Geliebte_01.png"
+   ]
+  },
+  {
+   "claim": "Opening words 'Mein Engel, mein alles, mein Ich' = 'My angel, my all, my very self' (NatGeo's translation; legible on the B02 facsimile) ('it begins: my angel, my all, my very self', 'MY ANGEL, MY ALL')",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery",
+    "https://de.wikipedia.org/wiki/Brief_an_die_Unsterbliche_Geliebte"
+   ]
+  },
+  {
+   "claim": "Closing lines 'ewig dein / ewig mein / ewig uns' = 'ever thine, ever mine, ever us' (Berliner Philharmoniker: 'Ever thine, Ever mine, Ever us'; Wikipedia: 'forever thine, forever mine, forever us'); legible on the B03 facsimile of the last page (the hand writes 'unß') ('It ends: ever thine, ever mine, ever us', 'EVER THINE, EVER MINE')",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Brief_an_die_Unsterbliche_Geliebte",
+    "https://berliner-philharmoniker.de/en/stories/the-immortal-beloved",
+    "https://en.wikipedia.org/wiki/Immortal_Beloved"
+   ]
+  },
+  {
+   "claim": "It was probably never sent (Wikipedia: no address, no envelope, 'probably never sent'; NatGeo: 'seemed to have never sent'; Classical Music: 'unsent letter') ('It was probably never sent': hedged because no one can prove it was not sent)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery",
+    "https://www.classical-music.com/articles/beethoven-immortal-beloved"
+   ]
+  },
+  {
+   "claim": "Scholars still disagree on who she was; Antonie Brentano (Maynard Solomon 1972/1977) is one of the two candidates most often named ('Scholars still argue over who she was. Many point to Antonie Brentano', 'ANTONIE BRENTANO?' with a question mark: a candidate, not an identification)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "https://en.wikipedia.org/wiki/Antonie_Brentano",
+    "https://www.classical-music.com/articles/beethoven-immortal-beloved",
+    "https://berliner-philharmoniker.de/en/stories/the-immortal-beloved"
+   ]
+  },
+  {
+   "claim": "Antonie Brentano lived in Vienna c.1809-1812 and was a close friend of Beethoven there (Wikipedia: 'a close family friend and a regular visitor to the Brentano home'; Berliner Philharmoniker: 'whom Beethoven met often in Vienna') ('a close friend in Vienna')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonie_Brentano",
+    "https://berliner-philharmoniker.de/en/stories/the-immortal-beloved"
+   ]
+  },
+  {
+   "claim": "Josephine Brunsvik is the other leading candidate (Wikipedia: several musicologists call her 'the most likely recipient'; Classical Music rates her highly; The Collector: most evidence points to her, circumstantial) and was Beethoven's former piano pupil (Wikipedia: Beethoven taught her piano from 1799; Berliner Philharmoniker: 'a former piano pupil') ('Others, to Josephine Brunsvik, his former piano pupil', 'JOSEPHINE BRUNSVIK?')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Josephine_Brunsvik",
+    "https://berliner-philharmoniker.de/en/stories/the-immortal-beloved",
+    "https://www.classical-music.com/articles/beethoven-immortal-beloved",
+    "https://thecollector.com/beethoven-immortal-beloved-mystery"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: National Geographic (7 Nov 2025): about 13 candidates proposed, none confirmed; Classical Music (21 May 2025): identity 'continues to elude definitive confirmation'; JSTOR Daily: 'remains unresolved'; German Wikipedia: still disputed ('Two centuries on, no one has shown which woman he meant': 1812 to 2026 = 214 years; 'Still unsolved')",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/beethoven-immortal-beloved-mystery",
+    "https://www.classical-music.com/articles/beethoven-immortal-beloved",
+    "https://daily.jstor.org/the-mystery-of-beethovens-immortal-beloved",
+    "https://de.wikipedia.org/wiki/Brief_an_die_Unsterbliche_Geliebte"
+   ]
+  },
+  {
+   "claim": "Caption: the original letter is held by the Berlin State Library (Staatsbibliothek zu Berlin, Mus. ep. autogr. Beethoven 127)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "https://de.wikipedia.org/wiki/Brief_an_die_Unsterbliche_Geliebte",
+    "https://daily.jstor.org/the-mystery-of-beethovens-immortal-beloved"
+   ]
+  },
+  {
+   "claim": "Caption: B01 and B04 are oil portraits by Joseph Karl Stieler (Beethoven with the Missa solemnis manuscript, 1820, Beethoven-Haus Bonn; Antonie Brentano, 1808); B05 is an unsigned pencil miniature of Josephine Brunsvik (Commons: c.1800; Wikipedia: 'before 1804'); B02/B03 are a facsimile of the letter ('two portraits by Joseph Karl Stieler, a pencil miniature and a facsimile of the letter, all public domain')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beethoven_(Stieler)",
+    "https://commons.wikimedia.org/wiki/File:Antonie_Brentano3.jpg",
+    "https://commons.wikimedia.org/wiki/File:Josephine_Brunsvik.jpg",
+    "https://en.wikipedia.org/wiki/Josephine_Brunsvik"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AJoseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Joseph Karl Stieler",
+   "date": "1820date QS:P571,+1820-00-00T00:00:00Z/9",
+   "depicts": "PAINTING (not a photograph): Joseph Karl Stieler, Beethoven with the manuscript of the Missa solemnis, oil, 1820: Beethoven with red scarf, pen in hand.",
+   "orig_size": "4330x5389"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:An die Unsterbliche Geliebte 01.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAn_die_Unsterbliche_Geliebte_01.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/An_die_Unsterbliche_Geliebte_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Ludwig van Beethoven (1770-1827)",
+   "date": "2011-11-25",
+   "depicts": "FACSIMILE (high-contrast reproduction) of the letter's first page, in Beethoven's hand, with a later library stamp 'Ex Bibl. Regia Berolin.' and an archival 'No 6': the opening words (verify): 'Mein Engel, mein alles, mein Ich' and the date line at top right.",
+   "orig_size": "2525x3516"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:An die Unsterbliche Geliebte 10.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAn_die_Unsterbliche_Geliebte_10.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/An_die_Unsterbliche_Geliebte_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Ludwig van Beethoven (1770-1827)",
+   "date": "2011-11-25",
+   "depicts": "FACSIMILE of the letter's last page: the closing lines 'ewig dein / ewig mein / ewig unß' (verify exact reading; 'ever thine, ever mine, ever ours').",
+   "orig_size": "2525x3516"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Antonie Brentano3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAntonie_Brentano3.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Antonie_Brentano3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Josef Karl Stieler (1781–1858)",
+   "date": "1808",
+   "depicts": "PAINTING: Joseph Karl Stieler, portrait of Antonie Brentano, 1808 (a turban, red shawl). One of the leading candidates (verify).",
+   "orig_size": "1506x2334"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Josephine Brunsvik.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AJosephine_Brunsvik.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Josephine_Brunsvik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "circa 1800date QS:P,+1800-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "DRAWING (pencil miniature, c.1800, unsigned; Commons: Josephine Brunsvik): a young woman with dark curls and a ruff. Another leading candidate (verify the sitter identification; if Commons/sources doubt it, say 'a portrait said to be').",
+   "orig_size": "1234x1600"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks: FACT CLEAN (10 pencil pages, Teplitz 6-7 July 1812, no name, probably never sent, found 1827, Berlin State Library; candidates only with '?'); IMAGE CLEAN."
+}

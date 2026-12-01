@@ -1,0 +1,220 @@
+{
+ "title": "The Man in the Iron Mask",
+ "subtitle": "Pignerol, Sainte-Marguerite and the Bastille · 1669-1703",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "For thirty-four years, France held a prisoner whose identity has never been proved. A Victorian magazine imagined him.",
+   "cap": "THE MAN IN\nTHE IRON MASK",
+   "amber": true,
+   "img": "B01",
+   "picture": "WOOD ENGRAVING (magazine illustration, NOT a photograph, NOT a portrait from life): 'The Man in the Iron Mask', Once a Week, 25 August 1860 (drawn by Charles Green, engraved by Joseph Swain's workshop): a man in a full black face mask playing a lute in a cell, a barred window behind, a table with a jug and fruit. A Victorian imagining, 150+ years after his death."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Orders named him Eustache Dauger, perhaps not his real name. In sixteen sixty-nine he was locked in the fortress of Pignerol.",
+   "cap": "PIGNEROL",
+   "img": "B02",
+   "picture": "ENGRAVING c.1650: the citadel of Pignerol (Pinerolo, now Italy), with its keep labelled 'Donjon' and the church 'S. Maurice'. (He was first held at Pignerol from 1669.) The picture predates his arrival."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In sixteen eighty-seven his jailer moved him to this island fort off Cannes. He stayed eleven years.",
+   "cap": "ISLAND FORT\nOFF CANNES",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (modern, 2013): the Fort-Royal on the island of Sainte-Marguerite, off Cannes, seen across the water. Never give it a past year."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The artist here gave him iron. The records say his mask was black velvet.",
+   "cap": "BLACK\nVELVET",
+   "amber": true,
+   "img": "B04",
+   "picture": "ENGRAVING c.1872-75 (Charles Laplante after a drawing by Alphonse de Neuville, from Guizot's Histoire de France): the masked prisoner at a barred window in his cell on Sainte-Marguerite, two guards behind him. A 19th-century imagining."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He died in the Bastille in seventeen oh three, under Louis the Fourteenth, painted here. Theories run from a valet to the king's own brother.",
+   "cap": "A VALET?\nTHE KING'S BROTHER?",
+   "img": "B05",
+   "picture": "PAINTING (not a photograph): Hyacinthe Rigaud and workshop, portrait of Louis XIV in coronation robes, c.1701-02. Louis XIV was king the whole time the prisoner was held."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "He was held from 1669 until his death in 1703, about 34 years, and his true identity has never been established ('For thirty-four years, France held a prisoner whose identity has never been proved'; Wikipedia: identity unresolved, 34 years of imprisonment; National Geographic: 'true identity remains a subject of speculation'; History.com, updated 28 May 2025: historians don't know who Eustache Dauger was or whether that was his real name)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+    "https://history.com/articles/who-was-the-man-in-the-iron-mask",
+    "https://en.wikipedia.org/wiki/%C3%8Ele_Sainte-Marguerite"
+   ]
+  },
+  {
+   "claim": "B01 is a wood engraving from the British (Victorian) magazine Once a Week, 25 August 1860, vol. 3 p. 246, illustrating an article on 'The Man in the Iron Mask' ('A Victorian magazine imagined him'; cap names the legend 'THE MAN IN THE IRON MASK', the popular name, corrected in B04)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3AThe_Man_in_the_Iron_Mask_-_Once_a_Week%2C_25_August_1860.png",
+    "https://en.wikipedia.org/wiki/Once_a_Week_(magazine)"
+   ]
+  },
+  {
+   "claim": "Louvois's letter of 19 July 1669 named the prisoner 'Eustache Dauger'; Louis XIV signed the lettre de cachet on 28 July; whether that was his real name is unknown ('Orders named him Eustache Dauger, perhaps not his real name')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://history.com/articles/who-was-the-man-in-the-iron-mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas"
+   ]
+  },
+  {
+   "claim": "He reached the fortress of Pignerol (Pinerolo, then French, 1631-1696) on 24 August 1669 and was held there until 1681 ('In sixteen sixty-nine he was locked in the fortress of Pignerol', cap 'PIGNEROL'; no year in the cap because the engraving predates his arrival)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+    "https://en.wikipedia.org/wiki/Pinerolo"
+   ]
+  },
+  {
+   "claim": "In 1687 his jailer Bénigne Dauvergne de Saint-Mars moved him (via Exilles, 1681-1687, not mentioned) to the Fort Royal on Île Sainte-Marguerite, about half a mile off Cannes, where he was held 1687-1698, eleven years ('In sixteen eighty-seven his jailer moved him to this island fort off Cannes. He stayed eleven years'; cap 'ISLAND FORT OFF CANNES'; B03 is a modern photo of that fort, no past year attached)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+    "https://en.wikipedia.org/wiki/%C3%8Ele_Sainte-Marguerite",
+    "https://en.wikipedia.org/wiki/Fort_Exilles"
+   ]
+  },
+  {
+   "claim": "B04 is an engraving by Charles Laplante after Alphonse de Neuville (Guizot, Histoire de France, 1872-75) showing the prisoner in his Sainte-Marguerite cell in an iron-looking mask ('The artist here gave him iron')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3AAlphonse_de_Neuville_-_Le_masque_de_fer.jpg",
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask"
+   ]
+  },
+  {
+   "claim": "Contemporary record (du Junca's Bastille register) describes the mask as black velvet; iron is a later legend spread by Voltaire and Dumas ('The records say his mask was black velvet', cap 'BLACK VELVET')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+    "https://history.com/articles/who-was-the-man-in-the-iron-mask"
+   ]
+  },
+  {
+   "claim": "He died in the Bastille on 19 November 1703 ('He died in the Bastille in seventeen oh three'); Louis XIV reigned 1643-1715, so the whole imprisonment fell in his reign ('under Louis the Fourteenth')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+    "https://en.wikipedia.org/wiki/Louis_XIV"
+   ]
+  },
+  {
+   "claim": "B05 is Hyacinthe Rigaud's portrait of Louis XIV, 1701 (Louvre) ('Louis the Fourteenth, painted here')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_Louis_XIV",
+    "https://en.wikipedia.org/wiki/Louis_XIV"
+   ]
+  },
+  {
+   "claim": "Theories (stated only as theories) include that he was a valet (Eustache Dauger is described as a valet; Paul Sonnino, 2016: valet of Cardinal Mazarin) and Voltaire's claim that he was an older illegitimate brother of Louis XIV (Dumas: identical twin, fiction) ('Theories run from a valet to the king's own brother'; cap 'A VALET? THE KING'S BROTHER?')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://history.com/articles/who-was-the-man-in-the-iron-mask",
+    "https://www.universityofcalifornia.edu/news/mystery-unmasked",
+    "https://en.wikipedia.org/wiki/List_of_candidates_for_the_Man_in_the_Iron_Mask"
+   ]
+  },
+  {
+   "claim": "Caption: buried under the name 'Marchioly' in the cemetery of Saint-Paul, Paris; more than fifty candidates have been proposed (caption says 'dozens')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://en.wikipedia.org/wiki/List_of_candidates_for_the_Man_in_the_Iron_Mask"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: History.com (updated 28 May 2025) says historians do not know who he was; Wikipedia: identity unresolved, latest proposal a 2024 book theory, no confirmed identification 2024-2026",
+   "sources": [
+    "https://history.com/articles/who-was-the-man-in-the-iron-mask",
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas"
+   ]
+  },
+  {
+   "claim": "Caption: Saint-Mars was governor of each prison in turn and guarded him throughout: Pignerol (1669-81), Exilles (1681-87), Sainte-Marguerite (1687-98), the Bastille (1698-1703); the black-velvet description is from du Junca, the Bastille's king's lieutenant, in his register",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask",
+    "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+    "https://en.wikipedia.org/wiki/Fort_Exilles"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:The Man in the Iron Mask - Once a Week, 25 August 1860.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_Man_in_the_Iron_Mask_-_Once_a_Week%2C_25_August_1860.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/The_Man_in_the_Iron_Mask_-_Once_a_Week%2C_25_August_1860.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Charles Green / Joseph Swain and workshop",
+   "date": "1860-08-25",
+   "depicts": "WOOD ENGRAVING (magazine illustration, NOT a photograph, NOT a portrait from life): 'The Man in the Iron Mask', Once a Week, 25 August 1860 (drawn by Charles Green, engraved by Joseph Swain's workshop): a man in a full black face mask playing a lute in a cell, a barred window behind, a table with a ",
+   "orig_size": "2041x1609"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Citadelle de Pignerol.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACitadelle_de_Pignerol.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Citadelle_de_Pignerol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "circa 1650date QS:P,+1650-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "ENGRAVING c.1650: the citadel of Pignerol (Pinerolo, now Italy), with its keep labelled 'Donjon' and the church 'S. Maurice'. (He was first held at Pignerol from 1669.) The picture predates his arrival.",
+   "orig_size": "900x770"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Fort-Royal (Sainte-Marguerite island) seen from East side.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFort-Royal_%28Sainte-Marguerite_island%29_seen_from_East_side.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Fort-Royal_%28Sainte-Marguerite_island%29_seen_from_East_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Tangopaso",
+   "date": "2013-04-12",
+   "depicts": "PHOTOGRAPH (modern, 2013): the Fort-Royal on the island of Sainte-Marguerite, off Cannes, seen across the water. Never give it a past year.",
+   "orig_size": "4416x3312"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Alphonse de Neuville - Le masque de fer.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAlphonse_de_Neuville_-_Le_masque_de_fer.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Alphonse_de_Neuville_-_Le_masque_de_fer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Charles Laplante / After Alphonse de Neuville",
+   "date": "between 1872 and 1875date QS:P,+1872-00-00T00:00:00Z/8,P1319",
+   "depicts": "ENGRAVING c.1872-75 (Charles Laplante after a drawing by Alphonse de Neuville, from Guizot's Histoire de France): the masked prisoner at a barred window in his cell on Sainte-Marguerite, two guards behind him. A 19th-century imagining.",
+   "orig_size": "711x1024"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Hyacinthe Rigaud - Louis XIV, roi de France (1638-1715) - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHyacinthe_Rigaud_-_Louis_XIV%2C_roi_de_France_%281638-1715%29_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Hyacinthe_Rigaud_-_Louis_XIV%2C_roi_de_France_%281638-1715%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Hyacinthe Rigaud and workshop",
+   "date": "between circa 1701 and circa 1702date QS:P,+1701-00-00T00:00",
+   "depicts": "PAINTING (not a photograph): Hyacinthe Rigaud and workshop, portrait of Louis XIV in coronation robes, c.1701-02. Louis XIV was king the whole time the prisoner was held.",
+   "orig_size": "3758x5250"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks: FACT CLEAN (dates 1669-1703, 'black velvet' per du Junca, Dauger name in orders); IMAGE CLEAN (Once a Week 1860 = Victorian magazine confirmed; Commons miscategorises the Pignerol engraving under Pignerolle in Anjou, description + source support Pignerol)."
+}

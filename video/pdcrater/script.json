@@ -1,0 +1,200 @@
+{
+ "title": "Judge Crater, Missing",
+ "subtitle": "New York · 6 August 1930",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "New York, August sixth, nineteen thirty. A state Supreme Court justice left a dinner on West Forty-fifth Street, and was never found.",
+   "cap": "MISSING JUDGE\nNEW YORK · 1930",
+   "amber": true,
+   "img": "B01",
+   "picture": "PRINTED POLICE CIRCULAR (NYPD Detective Division Circular No. 9, 8 September 1930): his photograph and 'HONORABLE JOSEPH FORCE CRATER, JUSTICE OF THE SUPREME COURT, STATE OF NEW YORK'."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He had been summering at Belgrade Lakes, Maine, and promised his wife he'd be back for her birthday.",
+   "cap": "BELGRADE LAKES\nMAINE",
+   "img": "B02",
+   "picture": "POSTCARD (colour, linen-texture, Tichnor Brothers, c.1930-45): 'Aerial view, Belgrade Lakes, Maine' (title cropped off): lakeside town, fields, woods. A postcard, not a photo of his house."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "That last day, he filled briefcases with papers from his chambers, and had over five thousand dollars cashed.",
+   "cap": "$5,150\nCASHED",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, c.1930 (Commons: 'Joseph Force Crater circa 1930'): head and shoulders. Small original enlarged; soft."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "That winter, a grand jury could not say whether he was alive or dead.",
+   "cap": "ALIVE\nOR DEAD?",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (Associated Press, 8 December 1930): Times Square at night, a long line of men waiting for food during the Depression, lit signs (Hotel Hermitage, Earl Carroll Vanities). Four months after he vanished; the words do not say this is the night he vanished."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He was declared legally dead in nineteen thirty-nine. Whether he left, or something happened to him, was never established.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "the SAME CIRCULAR, top: 'DETECTIVE DIVISION CIRCULAR No. 9 SEPTEMBER 8, 1930 / POLICE DEPARTMENT CITY OF NEW YORK / MISSING SINCE AUGUST 6, 1930' and the top of his photograph."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Joseph Force Crater, a justice of the New York State Supreme Court (appointed by Governor Franklin D. Roosevelt in April 1930), was last seen on 6 August 1930 in Manhattan after dining at Billy Haas's chophouse, 332 West 45th Street; accounts of his departure (taxi vs walking away) differ, so the film says only 'left a dinner on West Forty-fifth Street' ('New York, August sixth, nineteen thirty', 'A state Supreme Court justice', 'MISSING JUDGE NEW YORK · 1930'; B01 circular reads 'Justice of the Supreme Court, State of New York')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://www.history.com/this-day-in-history/august-6/joseph-force-crater-becomes-the-missingest-man-in-new-york",
+    "https://www.abajournal.com/magazine/article/august_6_1930_judge_joseph_crater_disappears",
+    "https://www.boweryboyshistory.com/2026/01/the-disappearance-of-judge-crater-a-notorious-crime-saga-in-1930s-new-york-city.html"
+   ]
+  },
+  {
+   "claim": "He was never found ('and was never found', 'NEVER FOUND'; NEHS: 'Crater would never be found'; ABA: 'was never seen again')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://newenglandhistoricalsociety.com/when-judge-crater-went-missing-all-eyes-turned-to-maine/",
+    "https://www.abajournal.com/magazine/article/august_6_1930_judge_joseph_crater_disappears",
+    "https://www.boweryboyshistory.com/2026/01/the-disappearance-of-judge-crater-a-notorious-crime-saga-in-1930s-new-york-city.html"
+   ]
+  },
+  {
+   "claim": "The Craters were long-time summer residents at a cabin in Belgrade / Belgrade Lakes, Maine; in summer 1930 he left Maine for New York (after a phone call) and promised his wife Stella he would be back by her birthday, 9 August ('He had been summering at Belgrade Lakes, Maine, and promised his wife he'd be back for her birthday'; B02 cap names the place, no year; B02 is a postcard of the area, not his cabin)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://newenglandhistoricalsociety.com/when-judge-crater-went-missing-all-eyes-turned-to-maine/",
+    "https://ebsco.com/research-starters/history/crater-disappearance"
+   ]
+  },
+  {
+   "claim": "On 6 August 1930 he filled briefcases/file folders with papers from his chambers (some reportedly destroyed; locked briefcases/portfolios moved to his Fifth Avenue apartment) and had checks totalling $5,150 cashed by his court attendant Joseph Mara (History.com rounds to $5,000) ('That last day, he filled briefcases with papers from his chambers, and had over five thousand dollars cashed', '$5,150 CASHED'). No reason is stated in the film.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://ebsco.com/research-starters/history/crater-disappearance",
+    "https://www.abajournal.com/magazine/article/august_6_1930_judge_joseph_crater_disappears",
+    "https://www.history.com/this-day-in-history/august-6/joseph-force-crater-becomes-the-missingest-man-in-new-york"
+   ]
+  },
+  {
+   "claim": "His disappearance was not made public until 3 September 1930, about four weeks later (caption; changed 12-01 from 'not reported to the police' on the blind fact seat's note: sources agree the news broke 3 Sept, not who told the police when)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://www.history.com/this-day-in-history/august-6/joseph-force-crater-becomes-the-missingest-man-in-new-york",
+    "https://newenglandhistoricalsociety.com/when-judge-crater-went-missing-all-eyes-turned-to-maine/"
+   ]
+  },
+  {
+   "claim": "A New York grand jury examined the case from October 1930 and was dismissed on 9 January 1931 without being able to determine whether he was alive or dead ('That winter, a grand jury could not say whether he was alive or dead', 'ALIVE OR DEAD?'). The 95-witness count (Wikipedia only) was dropped for want of a second source. B04 photo is Times Square, 8 Dec 1930, inside that span; the words call it only 'That winter' (the picture shows New York).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://ebsco.com/research-starters/history/crater-disappearance",
+    "https://www.nysun.com/article/arts-unsolved-mystery"
+   ]
+  },
+  {
+   "claim": "He was declared legally dead on 6 June 1939 ('declared legally dead in nineteen thirty-nine')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://ebsco.com/research-starters/history/crater-disappearance",
+    "https://www.history.com/this-day-in-history/august-6/joseph-force-crater-becomes-the-missingest-man-in-new-york"
+   ]
+  },
+  {
+   "claim": "Whether he left voluntarily or met with harm was never established (the grand jury could not determine it; no theory endorsed) ('Whether he left, or something happened to him, was never established')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://ebsco.com/research-starters/history/crater-disappearance",
+    "https://www.abajournal.com/magazine/article/august_6_1930_judge_joseph_crater_disappears"
+   ]
+  },
+  {
+   "claim": "Caption: the NYPD closed its file on the case in 1979; he has never been found",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://ebsco.com/research-starters/history/crater-disappearance",
+    "https://www.abajournal.com/magazine/article/august_6_1930_judge_joseph_crater_disappears"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Bowery Boys (30 January 2026): 'one of the city's greatest unsolved mysteries ... 96 years later, the mystery endures'; Wikipedia records no identification since the unconfirmed 2005 letter (police found no remains); no find reported 2024-2026",
+   "sources": [
+    "https://www.boweryboyshistory.com/2026/01/the-disappearance-of-judge-crater-a-notorious-crime-saga-in-1930s-new-york-city.html",
+    "https://en.wikipedia.org/wiki/Joseph_Force_Crater",
+    "https://www.abajournal.com/magazine/article/august_6_1930_judge_joseph_crater_disappears"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Missing poster for Joseph Force Crater.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMissing_poster_for_Joseph_Force_Crater.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Missing_poster_for_Joseph_Force_Crater.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1930-09-08",
+   "depicts": "PRINTED POLICE CIRCULAR (NYPD Detective Division Circular No. 9, 8 September 1930): his photograph and 'HONORABLE JOSEPH FORCE CRATER, JUSTICE OF THE SUPREME COURT, STATE OF NEW YORK'.",
+   "orig_size": "1024x786"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Aerial view, Belgrade Lakes, Maine (66137).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAerial_view%2C_Belgrade_Lakes%2C_Maine_%2866137%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Aerial_view%2C_Belgrade_Lakes%2C_Maine_%2866137%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Tichnor Brothers, Publisher",
+   "date": "between circa 1930 and circa 1945date QS:P,+1950-00-00T00:00",
+   "depicts": "POSTCARD (colour, linen-texture, Tichnor Brothers, c.1930-45): 'Aerial view, Belgrade Lakes, Maine' (title cropped off): lakeside town, fields, woods. A postcard, not a photo of his house.",
+   "orig_size": "3324x2133"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Joseph Forest Crater circa 1930.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AJoseph_Forest_Crater_circa_1930.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Joseph_Forest_Crater_circa_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "circa 1930date QS:P,+1930-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, c.1930 (Commons: 'Joseph Force Crater circa 1930'): head and shoulders. Small original enlarged; soft.",
+   "orig_size": "533x700"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:People lining up at Times Square.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APeople_lining_up_at_Times_Square.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/People_lining_up_at_Times_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Associated Press",
+   "date": "1930-12-08",
+   "depicts": "PHOTOGRAPH (Associated Press, 8 December 1930): Times Square at night, a long line of men waiting for food during the Depression, lit signs (Hotel Hermitage, Earl Carroll Vanities). Four months after he vanished; the words do not say this is the night he vanished.",
+   "orig_size": "3000x2359"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Missing poster for Joseph Force Crater.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMissing_poster_for_Joseph_Force_Crater.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Missing_poster_for_Joseph_Force_Crater.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1930-09-08",
+   "depicts": "the SAME CIRCULAR, top: 'DETECTIVE DIVISION CIRCULAR No. 9 SEPTEMBER 8, 1930 / POLICE DEPARTMENT CITY OF NEW YORK / MISSING SINCE AUGUST 6, 1930' and the top of his photograph.",
+   "orig_size": "1024x786"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks: FACT CLEAN + optional exactness applied to the caption: 'He was not reported to the police until September 3.' -> 'His disappearance was not made public until September 3.'; IMAGE CLEAN + optional applied: caption 'a 1930 news photograph of Times Square' -> 'a December 1930 news photograph of a Times Square breadline'."
+}

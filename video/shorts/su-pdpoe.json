@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdpoe",
+ "kicker": "EDGAR ALLAN POE'S DEATH",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdpoe",
+   "img": "B01",
+   "vo": "Edgar Allan Poe was found in someone else's clothes, at a Baltimore polling place. October third, eighteen forty-nine.",
+   "cap": "SOMEONE\nELSE'S CLOTHES",
+   "amber": true
+  },
+  {
+   "src": "pdpoe",
+   "img": "B02",
+   "vo": "That September, in Richmond, he sat for one of his last photographs. He left on the twenty-seventh. The next six days are unaccounted for.",
+   "cap": "SIX DAYS\nUNACCOUNTED"
+  },
+  {
+   "src": "pdpoe",
+   "img": "B03",
+   "vo": "Taken to a Baltimore hospital, he was never clear enough to explain what had happened. He died four days later.",
+   "cap": "NEVER\nEXPLAINED"
+  },
+  {
+   "src": "pdpoe",
+   "img": "B04",
+   "vo": "He was buried here. No autopsy was done, and no death certificate has ever been found.",
+   "cap": "NO DEATH\nCERTIFICATE",
+   "amber": true
+  },
+  {
+   "src": "pdpoe",
+   "img": "B05",
+   "vo": "Drink, illness, a voting-day scheme: each remains a theory. The cause has never been established.",
+   "cap": "CAUSE\nUNKNOWN"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

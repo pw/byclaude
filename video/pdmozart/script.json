@@ -1,0 +1,190 @@
+{
+ "title": "Mozart's Lost Grave",
+ "subtitle": "St. Marx Cemetery, Vienna · December 1791",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Mozart's exact grave has never been found. He died in Vienna in December, seventeen ninety-one. This painting, by his brother-in-law, was left unfinished.",
+   "cap": "GRAVE\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING (not a photograph): Joseph Lange's unfinished portrait of Mozart, oil, c.1782-83 (Mozarteum, Salzburg): detail of his face in profile, looking down."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "So was his Requiem, here in his own hand.",
+   "cap": "REQUIEM\n1791",
+   "img": "B02",
+   "picture": "MANUSCRIPT in Mozart's hand, 1791: a page of the working score of the Requiem, K. 626 (Austrian National Library). Under the staves: \"fac eas Domine de morte transire ad vitam\"; in the right margin \"quam olim da capo\"; the torn-away bottom-right corner was stolen in 1958 (Commons)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "A print from decades later imagines his hearse alone in a snowstorm, followed by a dog. A diary from that week records mild weather and mist.",
+   "cap": "A LATER\nLEGEND",
+   "img": "B03",
+   "picture": "LITHOGRAPH c.1860 (Joseph Heicke, 'Mozarts Begräbnis'): a hearse alone in a snowstorm, followed only by a dog. A 19th-century imagining; the storm and the lone dog are LEGEND (Vienna's weather that week is recorded as mild and misty)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He was buried here, at Saint Marx, in an ordinary unmarked grave, as was the custom.",
+   "cap": "ST. MARX\nVIENNA",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (modern, 2017, CC0): a path through St. Marx Cemetery, Vienna, in summer; benches; a memorial far down the path."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "His widow came looking years later. No one could say where he lay. This memorial marks a best guess.",
+   "cap": "A BEST\nGUESS",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2017, CC0): the Mozart memorial at St. Marx (a broken column and a mourning angel) behind a bed of red flowers. A later memorial at the spot believed in 1855 to be the grave; it does not mark a known grave."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Mozart's exact grave has never been found; later attempts to locate it all failed; its precise location is still not known ('Mozart's exact grave has never been found', 'GRAVE NEVER FOUND'). Still unresolved as of 2026: Wikipedia St. Marx Cemetery 'Later attempts to locate his grave all failed'; Spectator (Dec 2025) still describes him as buried in an unmarked grave at St Marx; no discovery reported 2024-2026",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Marx_Cemetery",
+    "https://unravelingmusicalmyths.blogspot.com/2018/12/introducing-new-series-mozart-files.html",
+    "https://www.visitingvienna.com/footsteps/mozarts-grave/",
+    "https://www.spectator.com.au/2025/12/the-joy-of-composers-graves/"
+   ]
+  },
+  {
+   "claim": "Mozart died in Vienna on 5 December 1791 ('He died in Vienna in December, seventeen ninety-one'); caption: aged 35 (born 27 January 1756)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart",
+    "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart/The-last-year"
+   ]
+  },
+  {
+   "claim": "B01 is the unfinished portrait of Mozart by Joseph Lange, an actor and amateur painter who was Mozart's brother-in-law (married to Aloysia Weber), c.1782-83, Mozarteum Salzburg ('This painting, by his brother-in-law, was left unfinished'; dating varies by source, so no year is spoken)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Lange",
+    "https://commons.wikimedia.org/wiki/Category:Unfinished_portrait_of_Mozart_by_Joseph_Lange",
+    "https://artsandculture.google.com/asset/wolfgang-amadé-mozart-unfinished-portrait-lange/4AHa_Use_gkePA"
+   ]
+  },
+  {
+   "claim": "The Requiem K. 626 was unfinished at Mozart's death on 5 December 1791; the working autograph, with Mozart's own drafts (incl. the Offertorium: Domine Jesu and Hostias), is held at the Austrian National Library; B02 is a page of it in his hand ending the Hostias ('quam olim da capo') ('So was his Requiem, here in his own hand., 'REQUIEM 1791'). NOT called his 'last notes': sources differ on whether the Hostias or the Lacrimosa was the last he wrote",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Requiem_(Mozart)",
+    "https://kv.mozarteum.at/en/work/offertorium-domine-jesu-7407",
+    "https://austria-forum.org/af/AustriaWiki/Requiem_%28Mozart%29?skin=raw"
+   ]
+  },
+  {
+   "claim": "B03 is Joseph Heicke's lithograph 'Mozarts Begräbnis', 1860 (Universitätsbibliothek Salzburg), about seventy years after the funeral ('A print from decades later imagines his hearse alone in a snowstorm, followed by a dog'; the dog is in the print and in the legend, not documented fact)",
+   "sources": [
+    "https://austria-forum.org/af/AustriaWiki/Joseph_Heicke",
+    "https://unravelingmusicalmyths.blogspot.com/2018/12/introducing-new-series-mozart-files.html"
+   ]
+  },
+  {
+   "claim": "The storm story is a later legend contrary to the records: Count Karl von Zinzendorf's diary for 6 December 1791 records 'mild weather and frequent mist'; the burial day is described as mild and misty ('A diary from that week records mild weather and mist', 'A LATER LEGEND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart",
+    "https://en.wikipedia.org/wiki/1791_in_music",
+    "https://unravelingmusicalmyths.blogspot.com/2018/12/introducing-new-series-mozart-files.html"
+   ]
+  },
+  {
+   "claim": "After a funeral service at St. Stephen's Cathedral, Mozart was buried (6 or 7 December 1791; Grove gives 7 December, so no day is spoken) at St. Marx cemetery, Vienna, in an ordinary ('common', i.e. non-aristocratic) unmarked grave according to the custom and regulations of the day; the pauper's-grave story is a myth ('He was buried here, at Saint Marx, in an ordinary unmarked grave, as was the custom'; 'ST. MARX VIENNA' names the place in a modern photo, no year)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Marx_Cemetery",
+    "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart",
+    "https://en.wikipedia.org/wiki/1791_in_music",
+    "https://www.visitingvienna.com/footsteps/mozarts-grave/"
+   ]
+  },
+  {
+   "claim": "His widow Constanze searched for the grave about 17 years after his death and could not locate it; the location was unknown until 1855 ('His widow came looking years later. No one could say where he lay')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Marx_Cemetery",
+    "https://www.wien.gv.at/en/leisure/sankt-marx-cemetery",
+    "https://freewalkingtoursalzburg.com/?p=6466"
+   ]
+  },
+  {
+   "claim": "The memorial stands at the spot presumed/believed in 1855 to be the grave: Gasser's 1859 monument stood there and was moved to the Central Cemetery (1891); the empty place was later given a slab, then a mourning genius (angel) and column; present appearance by sculptor Florian Josephu-Drouot, 1950; it is not known to be the exact spot ('This memorial marks a best guess', 'A BEST GUESS'; never said to mark his grave)",
+   "sources": [
+    "https://www.wien.gv.at/en/leisure/sankt-marx-cemetery",
+    "https://en.wikipedia.org/wiki/St._Marx_Cemetery",
+    "https://www.visitingvienna.com/footsteps/mozarts-grave/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Mozart (unfinished) by Lange 1782.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMozart_%28unfinished%29_by_Lange_1782.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Mozart_%28unfinished%29_by_Lange_1782.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Joseph Lange",
+   "date": "1782-1783",
+   "depicts": "PAINTING (not a photograph): Joseph Lange's unfinished portrait of Mozart, oil, c.1782-83 (Mozarteum, Salzburg): detail of his face in profile, looking down.",
+   "orig_size": "4180x5776"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Mozart K626 Arbeitspartitur last page.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMozart_K626_Arbeitspartitur_last_page.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Mozart_K626_Arbeitspartitur_last_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Wolfgang Amadeus Mozart (1756-1791)",
+   "date": "1791",
+   "depicts": "MANUSCRIPT in Mozart's hand, 1791: a page of the working score of the Requiem, K. 626 (Austrian National Library). Under the staves: \"fac eas Domine de morte transire ad vitam\"; in the right margin \"quam olim da capo\"; the torn-away bottom-right corner was stolen in 1958 (Commons).",
+   "orig_size": "1946x1505"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Joseph Heicke Mozarts Begräbnis G 0992 II.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AJoseph_Heicke_Mozarts_Begr%C3%A4bnis_G_0992_II.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Joseph_Heicke_Mozarts_Begr%C3%A4bnis_G_0992_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Joseph Heicke",
+   "date": "circa 1860date QS:P571,+1860-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "LITHOGRAPH c.1860 (Joseph Heicke, 'Mozarts Begräbnis'): a hearse alone in a snowstorm, followed only by a dog. A 19th-century imagining; the storm and the lone dog are LEGEND (Vienna's weather that week is recorded as mild and misty).",
+   "orig_size": "1000x787"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Wien 03 Sankt Marxer Friedhof h.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AWien_03_Sankt_Marxer_Friedhof_h.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Wien_03_Sankt_Marxer_Friedhof_h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gugerell",
+   "date": "2017-08-14 13:11:11",
+   "depicts": "PHOTOGRAPH (modern, 2017, CC0): a path through St. Marx Cemetery, Vienna, in summer; benches; a memorial far down the path.",
+   "orig_size": "3000x1688"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Wien 03 Sankt Marxer Friedhof i.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AWien_03_Sankt_Marxer_Friedhof_i.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Wien_03_Sankt_Marxer_Friedhof_i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gugerell",
+   "date": "2017-08-14 12:59:23",
+   "depicts": "PHOTOGRAPH (modern, 2017, CC0): the Mozart memorial at St. Marx (a broken column and a mourning angel) behind a bed of red flowers. A later memorial at the spot believed in 1855 to be the grave; it does not mark a known grave.",
+   "orig_size": "3000x1688"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks: FACT CLEAN (storm + dog = 19th-c legend vs Zinzendorf's 'mild weather and frequent mist'; common grave per custom; 1855 presumed spot); IMAGE CLEAN (B04/B05 CC0 Gugerell 2017)."
+}

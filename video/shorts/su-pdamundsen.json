@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdamundsen",
+ "kicker": "AMUNDSEN'S LAST FLIGHT",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdamundsen",
+   "img": "B01",
+   "vo": "The first explorer to reach the South Pole flew north to join the search for a crashed airship's crew, and never came back. This is Roald Amundsen.",
+   "cap": "NEVER\nCAME BACK",
+   "amber": true
+  },
+  {
+   "src": "pdamundsen",
+   "img": "B02",
+   "vo": "On June eighteenth, nineteen twenty-eight, a French flying boat, the Latham, left Tromsø with six aboard. Within hours, its radio fell silent.",
+   "cap": "18 JUNE\n1928"
+  },
+  {
+   "src": "pdamundsen",
+   "img": "B03",
+   "vo": "Ships searched the ice and open sea into September, this one among them.",
+   "cap": "SEARCHED\nTHE ICE"
+  },
+  {
+   "src": "pdamundsen",
+   "img": "B04",
+   "vo": "In France, where the plane was built, their six names are cut in stone.",
+   "cap": "SIX NAMES"
+  },
+  {
+   "src": "pdamundsen",
+   "img": "B05",
+   "vo": "Only a float and a fuel tank were ever found. The plane and the six men never were.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

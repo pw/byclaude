@@ -1,0 +1,201 @@
+{
+ "title": "Roald Amundsen and the Latham",
+ "subtitle": "Tromsø and the Barents Sea · June 1928",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The first explorer to reach the South Pole flew north to join the search for a crashed airship's crew, and never came back. This is Roald Amundsen.",
+   "cap": "NEVER\nCAME BACK",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, c.1920 (anonymous): Roald Amundsen in a fur parka, face lit, dark background."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "On June eighteenth, nineteen twenty-eight, a French flying boat, the Latham, left Tromsø with six aboard. Within hours, its radio fell silent.",
+   "cap": "18 JUNE\n1928",
+   "img": "B02",
+   "picture": "PHOTOGRAPH by Anders Beer Wilse, 18 June 1928: the French flying boat Latham 47 moored at Tromsø shortly before it took off with Amundsen aboard (Commons). Small original, enlarged; soft."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Ships searched the ice and open sea into September, this one among them.",
+   "cap": "SEARCHED\nTHE ICE",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (period hand-tinted lantern slide, greenish) by Harald Havstad, July-September 1928: the ship Veslekari in pack ice during the 1928 search for Amundsen and the Latham 47 crew (Veslekari expedition; verify)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In France, where the plane was built, their six names are cut in stone.",
+   "cap": "SIX NAMES",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (glass negative, Agence Rol, 1934): the memorial to the Latham 47 at Caudebec-en-Caux, France: a white stone wall with a carved flying boat and the crew's names (Guilbaud, Amundsen, Cavelier de Cuverville, Dietrichson, Brazy, Valette). Caudebec is where the Latham was built (verify)."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Only a float and a fuel tank were ever found. The plane and the six men never were.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH by Harald Havstad, 1928 (same search expedition): drift ice and open water in the Arctic."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Roald Amundsen led the first party to reach the South Pole, 14 December 1911 ('The first explorer to reach the South Pole'; he and his four companions arrived together, so 'first explorer' holds for him as leader)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://www.britannica.com/biography/Roald-Amundsen",
+    "https://snl.no/Roald_Amundsen"
+   ]
+  },
+  {
+   "claim": "On 18 June 1928 Amundsen flew north from Tromsø aboard the Latham 47 to join the search for the crew of Umberto Nobile's airship Italia, which had crashed on the pack ice north of Spitsbergen (Svalbard) on 25 May 1928; he never returned ('flew north to join the search for a crashed airship's crew, and never came back', 'Roald Amundsen, June, nineteen twenty-eight', 'NEVER CAME BACK')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://en.wikipedia.org/wiki/Latham_47",
+    "https://svalbardmuseum.no/en/amundsens-and-nobiles-airship-voyages",
+    "https://snl.no/Roald_Amundsen"
+   ]
+  },
+  {
+   "claim": "B01 is a photograph of Amundsen in furs, c.1920 (no year spoken or captioned over it; the year in the VO is the event year, 1928)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Amundsen_in_fur_skins.jpg",
+    "https://en.wikipedia.org/wiki/Roald_Amundsen"
+   ]
+  },
+  {
+   "claim": "The Latham 47 (prototype 47.02) was a French Navy flying boat built by Société Latham; it left Tromsø on the afternoon of 18 June 1928 (about 4 p.m.) with six aboard: Amundsen, Leif Dietrichson, René Guilbaud, Albert Cavelier de Cuverville, Émile Valette and Gilbert Brazy ('A French flying boat, the Latham, left Tromsø that afternoon with six aboard'; B02 cap '18 JUNE 1928' = the date Wilse photographed it at Tromsø)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Latham_47",
+    "https://snl.no/Roald_Amundsen",
+    "https://amundsen.mia.no/en/resource/latham-expedition-personnel/",
+    "https://www.cambridge.org/core/journals/polar-record/article/abs/deaths-of-roald-amundsen-and-the-crew-of-the-latham-47/4BCCFDBCC7B30A4BC9F666CD27436139",
+    "https://commons.wikimedia.org/wiki/File:Latham_47_Roald_Amundsen_1928.jpg"
+   ]
+  },
+  {
+   "claim": "The last radio contact came roughly two to three hours after take-off (SNL: last message about three hours after take-off; Coolantarctica: last message about 6 p.m. after a ~4 p.m. take-off) ('Within hours, its radio fell silent'; no exact time stated)",
+   "sources": [
+    "https://snl.no/Roald_Amundsen",
+    "https://coolantarctica.com/Antarctica%20fact%20file/History/biography/amundsen-roald-last-years.php",
+    "https://aviation-safety.net/wikibase/34262"
+   ]
+  },
+  {
+   "claim": "Ships searched for the Latham through the summer; the Norwegian government called off the search in September 1928; the sealer Veslekari (with Tryggve Gran aboard) took part in the search for Amundsen off Bjørnøya ('Ships searched the ice and open sea into September, this one among them'; B03 is Havstad's 1928 photograph of Veslekari in pack ice on that expedition)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://www.cambridge.org/core/journals/polar-record/article/abs/arctic-ship-veslekari/E834F66FCD2DB0966371B92532B5C040",
+    "https://svalbardmuseum.no/en/amundsens-and-nobiles-airship-voyages"
+   ]
+  },
+  {
+   "claim": "Société Latham was based at Caudebec-en-Caux, where the Latham 47.02 was built/modified at the factory and from which it left on 14 June 1928; a memorial to the Latham 47 crew (architect Léon Rey, sculptor Robert Delandre, 1931) stands at Caudebec-en-Caux with the six names and a carved flying boat ('In France, where the plane was built, their six names are cut in stone', 'SIX NAMES'; B04 is a 1934 photograph of it)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caudebec-en-Caux",
+    "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Latham",
+    "https://amundsen.mia.no/en/resource/1928-latham-expedition-latham-47-02/",
+    "https://gallica.bnf.fr/ark:/12148/btv1b53293559k"
+   ]
+  },
+  {
+   "claim": "Only a float (the port wing float, found off the coast of Troms on 31 August 1928) and a fuel tank (found by the fishing boat Leif on Haltenbanken, 13 October 1928) were ever found; the plane and the six men were never found ('Only a float and a fuel tank were ever found. The plane and the six men never were.', 'NEVER FOUND'; SNL: 'En flottør og en drivstofftank er det eneste som noen gang ble funnet')",
+   "sources": [
+    "https://snl.no/Roald_Amundsen",
+    "https://en.wikipedia.org/wiki/Latham_47",
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://amundsen.mia.no/en/resource/1928-latham-expedition-wreckage-fuel-tank-found-in-1928/"
+   ]
+  },
+  {
+   "claim": "Caption: in 2004 and August 2009 seabed searches near Bear Island (Royal Norwegian Navy Hugin AUV; Rob McCallum's team in 2009) found nothing identifiable from the Latham",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://www.nationalgeographic.com/adventure/article/the-amundsen-mystery-remains",
+    "https://www.dawn.com/news/486808"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: no find of the aircraft or crew reported 2024-2026 (web searches 2026-12-01); SNL and Wikipedia: never found; National Geographic 2009: 'we cannot say where it is'",
+   "sources": [
+    "https://snl.no/Roald_Amundsen",
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://www.nationalgeographic.com/adventure/article/the-amundsen-mystery-remains"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Amundsen in fur skins.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAmundsen_in_fur_skins.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Amundsen_in_fur_skins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "AnonymousUnknown author",
+   "date": "circa 1920 .mw-parser-output .messagebox{margin:4px 0;width:",
+   "depicts": "PHOTOGRAPH, c.1920 (anonymous): Roald Amundsen in a fur parka, face lit, dark background.",
+   "orig_size": "2604x3503"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Latham 47 Roald Amundsen 1928.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALatham_47_Roald_Amundsen_1928.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Latham_47_Roald_Amundsen_1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Anders Beer Wilse",
+   "date": "1928-06-18",
+   "depicts": "PHOTOGRAPH by Anders Beer Wilse, 18 June 1928: the French flying boat Latham 47 moored at Tromsø shortly before it took off with Amundsen aboard (Commons). Small original, enlarged; soft.",
+   "orig_size": "640x425"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:\"Veslekari-ekspedisjonen\", 1928. \"Veslekari\" i skruis - no-nb digifoto 20160121 00009 bldsa veslekari p11.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A%22Veslekari-ekspedisjonen%22%2C_1928._%22Veslekari%22_i_skruis_-_no-nb_digifoto_20160121_00009_bldsa_veslekari_p11.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%22Veslekari-ekspedisjonen%22%2C_1928._%22Veslekari%22_i_skruis_-_no-nb_digifoto_20160121_00009_bldsa_veslekari_p11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Harald Havstad",
+   "date": "between July 1928 and September 1928date QS:P,+1928-00-00T00",
+   "depicts": "PHOTOGRAPH (period hand-tinted lantern slide, greenish) by Harald Havstad, July-September 1928: the ship Veslekari in pack ice during the 1928 search for Amundsen and the Latham 47 crew (Veslekari expedition; verify).",
+   "orig_size": "5756x4147"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Caudebec(-en-Caux), monument Latham 47 Guilbaud-Amundsen - btv1b53293559k.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACaudebec%28-en-Caux%29%2C_monument_Latham_47_Guilbaud-Amundsen_-_btv1b53293559k.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Caudebec%28-en-Caux%29%2C_monument_Latham_47_Guilbaud-Amundsen_-_btv1b53293559k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Agence Rol. Agence photographique (commanditaire)",
+   "date": "1934date QS:P571,+1934-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH (glass negative, Agence Rol, 1934): the memorial to the Latham 47 at Caudebec-en-Caux, France: a white stone wall with a carved flying boat and the crew's names (Guilbaud, Amundsen, Cavelier de Cuverville, Dietrichson, Brazy, Valette). Caudebec is where the Latham was built (verify).",
+   "orig_size": "8588x6127"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:\"Veslekari-ekspedisjonen\", 1928. Landskap med is - no-nb digifoto 20160121 00055 bldsa veslekari n06 a.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A%22Veslekari-ekspedisjonen%22%2C_1928._Landskap_med_is_-_no-nb_digifoto_20160121_00055_bldsa_veslekari_n06_a.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%22Veslekari-ekspedisjonen%22%2C_1928._Landskap_med_is_-_no-nb_digifoto_20160121_00055_bldsa_veslekari_n06_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Harald Havstad",
+   "date": "between July 1928 and September 1928date QS:P,+1928-00-00T00",
+   "depicts": "PHOTOGRAPH by Harald Havstad, 1928 (same search expedition): drift ice and open water in the Arctic.",
+   "orig_size": "6485x3935"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks: FACT CLEAN (18 June 1928, six aboard, float 31 Aug + fuel tank 13 Oct 1928, 2009 search found nothing); IMAGE FIX applied: B01 portrait is c.1920 (date disputed), so the date came off it: 'Roald Amundsen, June, nineteen twenty-eight.' -> 'This is Roald Amundsen.'; builder moved the date into B02 so 'that afternoon' kept a referent: 'A French flying boat, the Latham, left Tromsø that afternoon with six aboard.' -> 'On June eighteenth, nineteen twenty-eight, a French flying boat, the Latham, left Tromsø with six aboard.' (B02 cap 18 JUNE 1928 is the Wilse photo's date)."
+}

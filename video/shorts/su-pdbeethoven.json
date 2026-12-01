@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdbeethoven",
+ "kicker": "THE IMMORTAL BELOVED",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdbeethoven",
+   "img": "B01",
+   "vo": "Beethoven wrote a love letter ten pages long, and never once wrote her name. It was found hidden in his desk after he died, in eighteen twenty-seven.",
+   "cap": "HE NEVER\nNAMED HER",
+   "amber": true
+  },
+  {
+   "src": "pdbeethoven",
+   "img": "B02",
+   "vo": "Teplitz, July, eighteen twelve. In pencil, it begins: my angel, my all, my very self.",
+   "cap": "MY ANGEL,\nMY ALL"
+  },
+  {
+   "src": "pdbeethoven",
+   "img": "B03",
+   "vo": "It ends: ever thine, ever mine, ever us. It was probably never sent.",
+   "cap": "EVER THINE,\nEVER MINE",
+   "amber": true
+  },
+  {
+   "src": "pdbeethoven",
+   "img": "B04",
+   "vo": "Scholars still argue over who she was. Many point to Antonie Brentano, a close friend in Vienna.",
+   "cap": "ANTONIE\nBRENTANO?"
+  },
+  {
+   "src": "pdbeethoven",
+   "img": "B05",
+   "vo": "Others, to Josephine Brunsvik, his former piano pupil. Two centuries on, no one has shown which woman he meant.",
+   "cap": "JOSEPHINE\nBRUNSVIK?"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdironmask",
+ "kicker": "THE MAN IN THE IRON MASK",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdironmask",
+   "img": "B01",
+   "vo": "For thirty-four years, France held a prisoner whose identity has never been proved. A Victorian magazine imagined him.",
+   "cap": "THE MAN IN\nTHE IRON MASK",
+   "amber": true
+  },
+  {
+   "src": "pdironmask",
+   "img": "B02",
+   "vo": "Orders named him Eustache Dauger, perhaps not his real name. In sixteen sixty-nine he was locked in the fortress of Pignerol.",
+   "cap": "PIGNEROL"
+  },
+  {
+   "src": "pdironmask",
+   "img": "B03",
+   "vo": "In sixteen eighty-seven his jailer moved him to this island fort off Cannes. He stayed eleven years.",
+   "cap": "ISLAND FORT\nOFF CANNES"
+  },
+  {
+   "src": "pdironmask",
+   "img": "B04",
+   "vo": "The artist here gave him iron. The records say his mask was black velvet.",
+   "cap": "BLACK\nVELVET",
+   "amber": true
+  },
+  {
+   "src": "pdironmask",
+   "img": "B05",
+   "vo": "He died in the Bastille in seventeen oh three, under Louis the Fourteenth, painted here. Theories run from a valet to the king's own brother.",
+   "cap": "A VALET?\nTHE KING'S BROTHER?"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

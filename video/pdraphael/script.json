@@ -1,0 +1,212 @@
+{
+ "title": "Raphael's Lost Portrait",
+ "subtitle": "Kraków · missing since January 1945",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This young man has not been seen since nineteen forty-five. Raphael painted him around fifteen thirteen. This is a photograph, taken before he was lost.",
+   "cap": "UNSEEN\nSINCE 1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH OF THE PAINTING (archival, black-and-white, made BEFORE the painting was lost; exact date of the photograph unknown: never state a year for the photo): detail of the sitter's face, beret and long hair. The painting itself is Raphael's oil on panel, c.1513-14. Source: Polish Ministry of Culture 1950 catalogue of wartime losses."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He belonged to the Czartoryski family for over a century, and hung in their museum in Kraków. When war reached Poland in nineteen thirty-nine, they hid him away.",
+   "cap": "HIDDEN\n1939",
+   "img": "B02",
+   "picture": "PHOTOGRAPH OF THE PAINTING (same archival set): the upper half of the whole painting: the young man in a beret and fur-lined coat, a window at right with a small landscape."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The German occupiers found him, and took him.",
+   "cap": "FOUND\nAND TAKEN",
+   "img": "B03",
+   "picture": "PHOTOGRAPH OF THE PAINTING (same archival set): detail of the hands, white sleeves and the fur-lined coat."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In their wartime catalogue of seized art, he is simply number one forty-one.",
+   "cap": "NUMBER\n141",
+   "img": "B04",
+   "picture": "PRINTED CATALOGUE PAGE (German, wartime; Commons dates it only 'WW2'; titled 'Sichergestellte Kunstwerke im Generalgouvernement' per Commons): entry 141 in Fraktur type: \"Rafael Santi (1483-1520) / Bildnis eines jungen Mannes ... Öl auf Holz, 75 x 59 cm / Aus dem Czartoryski-Museum, Krakau.\" Verify the catalogue's year before stating any; you may simply call it a German wartime catalogue of 'secured' art."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "His trail ends in January nineteen forty-five. He has never been found. His empty frame still waits for him.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH OF THE PAINTING (same archival set): detail of the window in the painting's upper right: a small landscape with towers and trees (the catalogue says it shows the tomb of Caecilia Metella on the Via Appia; verify or leave out)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The painting has not been seen since 1945 and has never been recovered ('This young man has not been seen since nineteen forty-five', 'UNSEEN SINCE 1945', 'He has never been found', 'NEVER FOUND'; Wikipedia: whereabouts 'unknown since 1945'; MMWF: 'has not been seen since 1945'; DailyArt (6 Apr 2026): 'It is currently missing; in fact, it has been missing since 1945')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "Raphael painted it, probably 1513-14, oil on panel ('Raphael painted him around fifteen thirteen'; caption 'painted around 1513-14'); attribution is the traditional and catalogue one (MMWF, Wikipedia); some scholars dispute details of authorship/sitter",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man"
+   ]
+  },
+  {
+   "claim": "The images are black-and-white photographs of the painting made before it was lost (picture list: 1950 Polish Ministry of Culture catalogue of wartime losses; photo date unknown, so no year stated) ('This is a photograph, taken before he was lost'); DailyArt: 'The only photos of the painting are in black and white'; History of Art: 'The best-known pre-war photograph is monochrome'",
+   "sources": [
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://commons.wikimedia.org/wiki/File:Raphael_missing.jpg"
+   ]
+  },
+  {
+   "claim": "It belonged to the Czartoryski family for over a century: brought to Poland by Prince Adam Jerzy Czartoryski c.1798-1801 (acquired from the Giustiniani collection per MMWF) and kept in the family collection / Czartoryski Museum in Kraków until 1939 (about 140 years) ('He belonged to the Czartoryski family for over a century, and hung in their museum in Kraków'; the family's Czartoryski Museum in Kraków held it until 1939, Wikipedia: Prince Augustyn Józef Czartoryski 'rescued the painting from the Czartoryski Museum')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man"
+   ]
+  },
+  {
+   "claim": "When Germany invaded Poland in 1939 the painting was taken from the Czartoryski Museum and hidden by the family (Prince Augustyn Józef Czartoryski), with the Leonardo and the Rembrandt, at the family property in Sieniawa ('When war reached Poland in nineteen thirty-nine, they hid him away', 'HIDDEN 1939'); exact later route differs between sources, so no place is named in the film",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man"
+   ]
+  },
+  {
+   "claim": "German occupation authorities found and seized it (Wikipedia: the Gestapo discovered the collection; MMWF: 'seized by the Gestapo' and passed to Kajetan Mühlmann; History of Art: 'seized after German occupation') ('German occupiers found him, and took him', 'FOUND AND TAKEN'; no place or person named because sources differ on where it was found)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://www.mmwf.org/post/raphael-s-lost-portrait"
+   ]
+  },
+  {
+   "claim": "It was entered as number 141 in the German catalogue 'Sichergestellte Kunstwerke im Generalgouvernement' (the B04 page itself: '141 Rafael Santi ... Bildnis eines jungen Mannes ... Aus dem Czartoryski-Museum, Krakau'); 'their wartime catalogue of seized art', 'NUMBER 141'. Year (1940 per History of Art and przystanekhistoria.pl) deliberately NOT stated because Commons dates the page only 'WW2'",
+   "sources": [
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://przystanekhistoria.pl/pa2/teksty/125365,Kajetan-Mhlmann-profesjonalista-i-organizator-rabunku-dobr-kultury.pdf",
+    "https://openaccess.library.uitm.edu.my/Record/doaj-2a3abd3df0b342e98ea199d653f20456"
+   ]
+  },
+  {
+   "claim": "Its trail ends in January 1945 (Wikipedia: brought back to Kraków / Wawel in January 1945, where it was last seen; MMWF: the collection reached Morawa in Lower Silesia on 20 January 1945 and the Raphael was not on either later transport; History of Art: disappeared while still in Lower Silesia, early 1945) ('His trail ends in January nineteen forty-five'; no place named because sources differ)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "The painting's empty original frame is displayed in Kraków (Wikipedia: hangs in the National Museum in Kraków; DailyArt: 'On the wall of the Princes Czartoryski Museum, there is one empty frame. It is the original frame'; the Czartoryski Museum is a branch of the National Museum in Kraków) ('His empty frame still waits for him'; Kraków is named in B02)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "Caption: widely considered the most important painting/work of art still missing since the Second World War",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  },
+  {
+   "claim": "Caption: the sitter has long been thought by many to be Raphael himself; this is disputed (stated as a theory)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://albert.rct.uk/collections/raphael-collection/portraits/a-portrait-of-a-young-man-once-thought-to-be-a-self-portrait-of-raphael-7"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: DailyArt (6 April 2026): 'It is currently missing'; MMWF (post of 15 May 2025): 'remains lost since World War II', still on its WWII Most Wanted list with a reward; REHS (March 2024) 'Still Missing'; the 2012 'found in a bank vault' report was a hoax (Wikipedia); no recovery reported 2024-2026",
+   "sources": [
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.mmwf.org/post/raphael-s-lost-portrait",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://rehs.com/eng/2024/03/still-missing-raphaels-self-portrait/",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Raphael-Young man-2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaphael-Young_man-2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Raphael-Young_man-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (archival, black-and-white, made BEFORE the painting was lost; exact date of the photograph unknown: never state a year for the photo): detail of the sitter's face, beret and long hair. The painting itself is Raphael's oil on panel, c.1513-14. Source: Polish Ministry of Cu",
+   "orig_size": "2097x2749"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Raphael-Young man-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaphael-Young_man-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Raphael-Young_man-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (same archival set): the upper half of the whole painting: the young man in a beret and fur-lined coat, a window at right with a small landscape.",
+   "orig_size": "1954x2419"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Raphael-Young man-3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaphael-Young_man-3.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Raphael-Young_man-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (same archival set): detail of the hands, white sleeves and the fur-lined coat.",
+   "orig_size": "2644x2045"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Portrait of a Young Man (Czartoryski Museum) nazi list.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_a_Young_Man_%28Czartoryski_Museum%29_nazi_list.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Portrait_of_a_Young_Man_%28Czartoryski_Museum%29_nazi_list.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "AnonymousUnknown author",
+   "date": "WW2",
+   "depicts": "PRINTED CATALOGUE PAGE (German, wartime; Commons dates it only 'WW2'; titled 'Sichergestellte Kunstwerke im Generalgouvernement' per Commons): entry 141 in Fraktur type: \"Rafael Santi (1483-1520) / Bildnis eines jungen Mannes ... Öl auf Holz, 75 x 59 cm / Aus dem Czartoryski-Museum, Krakau.\" Verify ",
+   "orig_size": "1417x1818"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Raphael-Young man-4.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaphael-Young_man-4.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Raphael-Young_man-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (same archival set): detail of the window in the painting's upper right: a small landscape with towers and trees (the catalogue says it shows the tomb of Caecilia Metella on the Via Appia; verify or leave out).",
+   "orig_size": "1554x2681"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks (fresh Opus seats, no builder notes): FACT CLEAN (number 141 confirmed via Nuremberg doc PS-1709; hid 1939/seized; trail ends Jan 1945; empty frame in Krakow); IMAGE CLEAN (all five PD; B04 catalogue entry 141 matches)."
+}

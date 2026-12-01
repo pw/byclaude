@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdcrater",
+ "kicker": "JUDGE CRATER, MISSING",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdcrater",
+   "img": "B01",
+   "vo": "New York, August sixth, nineteen thirty. A state Supreme Court justice left a dinner on West Forty-fifth Street, and was never found.",
+   "cap": "MISSING JUDGE\nNEW YORK · 1930",
+   "amber": true
+  },
+  {
+   "src": "pdcrater",
+   "img": "B02",
+   "vo": "He had been summering at Belgrade Lakes, Maine, and promised his wife he'd be back for her birthday.",
+   "cap": "BELGRADE LAKES\nMAINE"
+  },
+  {
+   "src": "pdcrater",
+   "img": "B03",
+   "vo": "That last day, he filled briefcases with papers from his chambers, and had over five thousand dollars cashed.",
+   "cap": "$5,150\nCASHED"
+  },
+  {
+   "src": "pdcrater",
+   "img": "B04",
+   "vo": "That winter, a grand jury could not say whether he was alive or dead.",
+   "cap": "ALIVE\nOR DEAD?"
+  },
+  {
+   "src": "pdcrater",
+   "img": "B05",
+   "vo": "He was declared legally dead in nineteen thirty-nine. Whether he left, or something happened to him, was never established.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

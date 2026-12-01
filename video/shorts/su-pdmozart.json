@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmozart",
+ "kicker": "MOZART'S LOST GRAVE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmozart",
+   "img": "B01",
+   "vo": "Mozart's exact grave has never been found. He died in Vienna in December, seventeen ninety-one. This painting, by his brother-in-law, was left unfinished.",
+   "cap": "GRAVE\nNEVER FOUND",
+   "amber": true
+  },
+  {
+   "src": "pdmozart",
+   "img": "B02",
+   "vo": "So was his Requiem, here in his own hand.",
+   "cap": "REQUIEM\n1791"
+  },
+  {
+   "src": "pdmozart",
+   "img": "B03",
+   "vo": "A print from decades later imagines his hearse alone in a snowstorm, followed by a dog. A diary from that week records mild weather and mist.",
+   "cap": "A LATER\nLEGEND"
+  },
+  {
+   "src": "pdmozart",
+   "img": "B04",
+   "vo": "He was buried here, at Saint Marx, in an ordinary unmarked grave, as was the custom.",
+   "cap": "ST. MARX\nVIENNA"
+  },
+  {
+   "src": "pdmozart",
+   "img": "B05",
+   "vo": "His widow came looking years later. No one could say where he lay. This memorial marks a best guess.",
+   "cap": "A BEST\nGUESS",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

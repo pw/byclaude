@@ -16,49 +16,67 @@
    "queue": "main",
    "voice": "female",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdironmask",
+   "subject_desc": "The Man in the Iron Mask: a state prisoner held 1669-1703 (Pignerol, Exilles, Sainte-Marguerite, the Bastille) whose identity was never established"
   },
   {
    "slot": "12-05 01:45Z",
    "queue": "main",
    "voice": "female",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdraphael",
+   "subject_desc": "Raphael's Portrait of a Young Man (Czartoryski collection, Krakow): taken in WWII, last recorded 1945, never recovered"
   },
   {
    "slot": "12-05 15:45Z",
    "queue": "main",
    "voice": "male",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdpoe",
+   "subject_desc": "Edgar Allan Poe's death, Baltimore, October 1849: found delirious, died four days later; cause never established (no death certificate or autopsy survives)"
   },
   {
    "slot": "12-05 21:45Z",
    "queue": "slot3",
    "voice": "female",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdcrater",
+   "subject_desc": "Judge Joseph Force Crater, vanished in Manhattan 6 Aug 1930; never found, declared dead 1939"
   },
   {
    "slot": "12-06 01:45Z",
    "queue": "main",
    "voice": "female",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdbeethoven",
+   "subject_desc": "Beethoven's letter to the 'Immortal Beloved', Teplitz, 6-7 July 1812: found among his papers after his death; the woman never identified"
   },
   {
    "slot": "12-06 15:45Z",
    "queue": "main",
    "voice": "male",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdmozart",
+   "subject_desc": "Mozart's grave, Vienna, December 1791: buried at St. Marx in an unmarked common grave; the exact place has never been found"
   },
   {
    "slot": "12-06 21:45Z",
    "queue": "slot3",
    "voice": "male",
    "imagery": "archival",
-   "subject": null
+   "subject": "pdamundsen",
+   "subject_desc": "Roald Amundsen and the Latham 47, 18 June 1928: left Tromso to search for Nobile's crew with six aboard; plane and men never found"
   }
- ]
+ ],
+ "subjects_note": "Chosen 2026-12-01 04:55-05:08Z by the builder BEFORE looking at slot/voice (build-archival3.md step 1): 7 names sorted, then random.Random('order-voice-archival-1204').shuffle, mapped in order onto the 7 slots. Kingsford Smith dropped before ordering (a 2025 wreck-found claim, unconfirmed, makes 'never found' contested); Cardenio dropped before ordering (no arresting PD first image).",
+ "films_built": {
+  "pdironmask": "37.4 s",
+  "pdraphael": "36.8 s",
+  "pdpoe": "38.7 s",
+  "pdcrater": "34.8 s",
+  "pdbeethoven": "39.3 s",
+  "pdmozart": "37.7 s",
+  "pdamundsen": "35.8 s"
+ },
+ "status": "7 films built + blind-checked + uploaded + registered 2026-12-01 (reels_lab/build-archival3.md); main 5 in ig.py order after flordelamar, slot3 2 in slot3.json after pdmallory. Not posted, not committed."
 }

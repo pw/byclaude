@@ -1,0 +1,201 @@
+{
+ "title": "The Death of Edgar Allan Poe",
+ "subtitle": "Baltimore · October 1849",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Edgar Allan Poe was found in someone else's clothes, at a Baltimore polling place. October third, eighteen forty-nine.",
+   "cap": "SOMEONE\nELSE'S CLOTHES",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (daguerreotype), the 'Annie' daguerreotype of Poe, late May to early June 1849 (probably Lowell, Massachusetts; unknown maker; J. Paul Getty Museum scan via Google Art Project): his face, inside the oval mat. About four months before his death."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "That September, in Richmond, he sat for one of his last photographs. He left on the twenty-seventh. The next six days are unaccounted for.",
+   "cap": "SIX DAYS\nUNACCOUNTED",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (daguerreotype) by William Abbott Pratt, Richmond, Virginia, September 1849, in its gilt case: Poe seated, half-length. Commons: the two daguerreotypes Pratt made at this sitting are the last made of Poe before his death (verify)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Taken to a Baltimore hospital, he was never clear enough to explain what had happened. He died four days later.",
+   "cap": "NEVER\nEXPLAINED",
+   "img": "B03",
+   "picture": "LITHOGRAPH dated 1850 (Edward Sachse): view of Baltimore from above, the Washington Monument at centre, the Mount Vernon-Belvedere neighbourhood. Baltimore a year after his death: do NOT cap it 1849; say Baltimore, or make any year clearly about the event."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He was buried here. No autopsy was done, and no death certificate has ever been found.",
+   "cap": "NO DEATH\nCERTIFICATE",
+   "amber": true,
+   "img": "B04",
+   "picture": "PHOTOGRAPH (modern, undated): the memorial stone at his ORIGINAL burial place, Westminster burying ground, Baltimore; carved: 'Original burial place of Edgar Allan Poe from October 9, 1849 until November 17, 1875'."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Drink, illness, a voting-day scheme: each remains a theory. The cause has never been established.",
+   "cap": "CAUSE\nUNKNOWN",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2010): his monument at Westminster Hall and Burying Ground, Baltimore: a bronze medallion portrait, 'EDGAR ALLAN POE' carved on the base. (Monument dedicated 1875; never give the photo a past year.)"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 3 October 1849 Poe was found in Baltimore at Ryan's tavern (also called Gunner's Hall), a tavern used as a polling place (eapoe: 'Ryan's 4th Ward Polls'), wearing clothes not his own (NatGeo: 'sported someone else's clothing'; PBS: 'in someone else's clothing, as it turned out'; eapoe: his black wool suit replaced with cheap gabardine and a palm-leaf hat) ('found in someone else's clothes, at a Baltimore polling place. October third, eighteen forty-nine'; cap 'SOMEONE ELSE'S CLOTHES')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe",
+    "https://www.eapoe.org/geninfo/poedeath.htm",
+    "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery",
+    "https://www.pbs.org/newshour/health/edgar-allan-poes-greatest-mystery-was-his-death"
+   ]
+  },
+  {
+   "claim": "B01 is the 'Annie' daguerreotype, made late May to early June 1849 in Lowell, Massachusetts, by an unknown photographer (J. Paul Getty Museum 84.XT.957; Getty: 'just four months prior to his death'). VO does not date or describe this picture; the hook line is about 3 Oct 1849 and does not claim the picture shows that moment.",
+   "sources": [
+    "https://www.getty.edu/education/teachers/classroom_resources/curricula/portraits/portraits_ib_poe.html",
+    "https://poestories.com/gallery/portraits-of-poe/annie-daguerreotype-1849",
+    "https://www.themorgan.org/literary-historical/348165"
+   ]
+  },
+  {
+   "claim": "In mid-September 1849 in Richmond, William Abbott Pratt made daguerreotypes of Poe, about three weeks before his death; the Pratt sitting is generally treated as Poe's last portrait sitting ('Weeks earlier, in Richmond, he sat for one of his last photographs'; 'one of' because Pratt made two plates and sources differ slightly on which is last)",
+   "sources": [
+    "https://exhibitions.library.columbia.edu/exhibits/show/jewels/themes/literature/201",
+    "https://poestories.com/gallery/portraits-of-poe/pratt-daguerreotype-1849",
+    "https://eapoe.org/GENINFO/poepictd.htm",
+    "https://www.masterworks.com/academy/artists/william-abbott-pratt"
+   ]
+  },
+  {
+   "claim": "Poe left Richmond on 27 September 1849; his whereabouts over the following days, until he was found on 3 October (six days), are uncertain (HISTORY: 'remain uncertain'; NatGeo, Amy Branam Armiento: 'We don't know why he was in Baltimore') ('He left on September twenty-seventh. The next six days are unaccounted for'; cap 'SIX DAYS UNACCOUNTED')",
+   "sources": [
+    "https://www.history.com/articles/how-did-edgar-allan-poe-die",
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe",
+    "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery"
+   ]
+  },
+  {
+   "claim": "He was taken to Washington College Hospital in Baltimore, was never coherent long enough to explain how he came to be in that condition (eapoe: Moran's questioning produced answers 'incoherent and unsatisfactory'), and died there early on 7 October 1849, four days after he was found ('Taken to a Baltimore hospital, he was never clear enough to explain what had happened. He died four days later'; cap 'NEVER EXPLAINED'). B03 is an 1850 view of Baltimore; no year is given on that beat.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe",
+    "https://www.eapoe.org/geninfo/poedeath.htm",
+    "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery",
+    "https://www.pbs.org/newshour/health/edgar-allan-poes-greatest-mystery-was-his-death"
+   ]
+  },
+  {
+   "claim": "B04 shows the marker at his original burial place in Westminster burying ground, Baltimore, where he lay until his remains were moved to the monument in 1875 ('He was buried here'). No date is said in VO (sources give the funeral as 8 October; the stone itself is carved October 9).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Westminster_Hall_and_Burying_Ground",
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe"
+   ]
+  },
+  {
+   "claim": "No autopsy was performed and no death certificate is known to survive or to have been filed; Poe's medical records and death certificate are lost, if they ever existed ('No autopsy was done, and no death certificate has ever been found'; cap 'NO DEATH CERTIFICATE')",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery",
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe",
+    "https://www.eapoe.org/geninfo/poedeath.htm",
+    "https://www.pbs.org/newshour/health/edgar-allan-poes-greatest-mystery-was-his-death",
+    "https://www.history.com/articles/how-did-edgar-allan-poe-die"
+   ]
+  },
+  {
+   "claim": "The cause of death has never been established; theories include alcohol, illnesses (tuberculosis, rabies, cholera, brain tumour and others) and 'cooping', an election-day voting-fraud scheme; none proven ('Drink, illness, a voting-day scheme: each remains a theory. The cause has never been established'; cap 'CAUSE UNKNOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe",
+    "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery",
+    "https://www.pbs.org/newshour/health/edgar-allan-poes-greatest-mystery-was-his-death",
+    "https://www.history.com/articles/how-did-edgar-allan-poe-die"
+   ]
+  },
+  {
+   "claim": "B05: the Poe monument at Westminster Hall and Burying Ground, with a medallion portrait, dedicated 17 November 1875 (caption: 'His grave in Baltimore has had a monument since 1875')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Westminster_Hall_and_Burying_Ground",
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Open Culture (24 Oct 2025): 'we will likely never know for certain what killed Edgar Allan Poe'; NatGeo (Armiento): 'We just cannot know'; Wikipedia: cause undetermined; no new finding reported 2024-2026",
+   "sources": [
+    "https://www.openculture.com/2025/10/the-mystery-of-edgar-allan-poes-death-19-theories.html",
+    "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery",
+    "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Unknown maker, American - Edgar Allan Poe - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AUnknown_maker%2C_American_-_Edgar_Allan_Poe_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Unknown_maker%2C_American_-_Edgar_Allan_Poe_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown maker, American  – daguerreotypist Details on Google Art Project",
+   "date": "late May - early June 1849",
+   "depicts": "PHOTOGRAPH (daguerreotype), the 'Annie' daguerreotype of Poe, late May to early June 1849 (probably Lowell, Massachusetts; unknown maker; J. Paul Getty Museum scan via Google Art Project): his face, inside the oval mat. About four months before his death.",
+   "orig_size": "3351x4173"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Edgar Allan Poe by Pratt, 1849.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEdgar_Allan_Poe_by_Pratt%2C_1849.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Edgar_Allan_Poe_by_Pratt%2C_1849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "William Abbott Pratt",
+   "date": "1849-09",
+   "depicts": "PHOTOGRAPH (daguerreotype) by William Abbott Pratt, Richmond, Virginia, September 1849, in its gilt case: Poe seated, half-length. Commons: the two daguerreotypes Pratt made at this sitting are the last made of Poe before his death (verify).",
+   "orig_size": "926x1200"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Baltimore (NYPL Hades-118742-54867).tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABaltimore_%28NYPL_Hades-118742-54867%29.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Baltimore_%28NYPL_Hades-118742-54867%29.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Edward Sachse",
+   "date": "1850",
+   "depicts": "LITHOGRAPH dated 1850 (Edward Sachse): view of Baltimore from above, the Washington Monument at centre, the Mount Vernon-Belvedere neighbourhood. Baltimore a year after his death: do NOT cap it 1849; say Baltimore, or make any year clearly about the event.",
+   "orig_size": "5251x3976"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Edgar allan poes grave.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEdgar_allan_poes_grave.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Edgar_allan_poes_grave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "KRichter",
+   "date": "",
+   "depicts": "PHOTOGRAPH (modern, undated): the memorial stone at his ORIGINAL burial place, Westminster burying ground, Baltimore; carved: 'Original burial place of Edgar Allan Poe from October 9, 1849 until November 17, 1875'.",
+   "orig_size": "960x1280"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:EdgarAllanPoeGrave.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEdgarAllanPoeGrave.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/EdgarAllanPoeGrave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "AndrewHorne (talk)",
+   "date": "2010-07-03 02:23",
+   "depicts": "PHOTOGRAPH (modern, 2010): his monument at Westminster Hall and Burying Ground, Baltimore: a bronze medallion portrait, 'EDGAR ALLAN POE' carved on the base. (Monument dedicated 1875; never give the photo a past year.)",
+   "orig_size": "2848x4288"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-01; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival3.md.",
+ "blind_checks": "2026-12-01 blind checks: FACT CLEAN + optional exactness applied: B02 'Weeks earlier, in Richmond ... He left on September twenty-seventh.' -> 'That September, in Richmond ... He left on the twenty-seventh.' (Pratt sitting 17-27 Sept, 6-16 days before 3 Oct). IMAGE CLEAN; its optional B01 rewording ('Months after this photograph, ...') NOT applied: the hook stays, the line carries its own date (October 1849) and the caption names the 1849 photograph."
+}
