@@ -441,3 +441,9 @@ over-performs is a cheap signal for which ones to make as films.
   12-06 21:45Z (5 main + 2 slot3). Builder seat started 05:25Z, log build-archival3.md.
 - Remakes note (from the report, not new): remake-of-hit films 1735 / 729 / 633 vs page median 254, but 4th-5th tellings fell
   to ~229: the subject carries a hit, and it wears out by the fourth telling.
+
+## 2026-12-02: `title` arm opened (reels never carried a title)
+- video_reels finish takes `title` (draft probe, deleted). ig.py reads `titles_unsolved.json`; pre-registered `analysis/title-1202.json`
+  (6 titled / 7 untitled, within-day flips over 12-02..12-06, flordelamar excluded). Read ~12-07; tie => keep titles on.
+- Reads: voice pair 5 justjudges F 191 vs pekingfossils M 190 (tie); voice hit rate F 2/4 vs M 1/4 (n=4 each, not callable).
+  Archival: pdglennmiller 527 at ~7h vs same-day AI ~190 = first archival expansion. Opening motion so far 190 / 72 (young) vs still 202 / 191.
