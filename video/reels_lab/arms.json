@@ -242,7 +242,7 @@
    "kind": "person",
    "origin": "fresh",
    "frame": "band",
-   "excluded": "single-video non-distribution: 3 plays in 22h while same-week films got 230-460 and page views were normal (580/664/day); violent-crime content (3 teens killed) — likely a per-video distribution limit, cause unverified"
+   "excluded": "single-video non-distribution: 3 plays in 22h while same-week films got 230-460 and page views were normal (580/664/day); violent-crime content (3 teens killed) \u2014 likely a per-video distribution limit, cause unverified"
   },
   "shugborough": {
    "end": "stamp",
@@ -997,7 +997,8 @@
    "hook": "place",
    "voice": "male",
    "test": "opening-1130",
-   "opening": "still"
+   "opening": "still",
+   "title": "yes"
   },
   "alarictomb": {
    "end": "stamp",
@@ -1010,7 +1011,8 @@
    "hook": "place",
    "voice": "male",
    "test": "opening-1130",
-   "opening": "motion"
+   "opening": "motion",
+   "title": "none"
   },
   "arkaiggold": {
    "end": "stamp",
@@ -1023,7 +1025,8 @@
    "hook": "place",
    "voice": "male",
    "test": "opening-1130",
-   "opening": "still"
+   "opening": "still",
+   "title": "yes"
   },
   "pdbierce": {
    "end": "stamp",
@@ -1116,7 +1119,8 @@
    "voice": "male",
    "imagery": "archival",
    "test": "archival-1127",
-   "ext": "extension_1201"
+   "ext": "extension_1201",
+   "title": "none"
   },
   "pdhudson": {
    "end": "stamp",
@@ -1130,7 +1134,8 @@
    "voice": "male",
    "imagery": "archival",
    "test": "archival-1127",
-   "ext": "extension_1201"
+   "ext": "extension_1201",
+   "title": "yes"
   },
   "pdmallory": {
    "end": "stamp",
@@ -1144,7 +1149,8 @@
    "voice": "male",
    "imagery": "archival",
    "test": "archival-1127",
-   "ext": "extension_1201"
+   "ext": "extension_1201",
+   "title": "none"
   },
   "pdironmask": {
    "end": "stamp",
@@ -1157,7 +1163,8 @@
    "hook": "detail",
    "voice": "female",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "yes"
   },
   "pdraphael": {
    "end": "stamp",
@@ -1170,7 +1177,8 @@
    "hook": "detail",
    "voice": "female",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "yes"
   },
   "pdpoe": {
    "end": "stamp",
@@ -1183,7 +1191,8 @@
    "hook": "detail",
    "voice": "male",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "none"
   },
   "pdcrater": {
    "end": "stamp",
@@ -1196,7 +1205,8 @@
    "hook": "place",
    "voice": "female",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "none"
   },
   "pdbeethoven": {
    "end": "stamp",
@@ -1209,7 +1219,8 @@
    "hook": "detail",
    "voice": "female",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "yes"
   },
   "pdmozart": {
    "end": "stamp",
@@ -1222,7 +1233,8 @@
    "hook": "detail",
    "voice": "male",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "none"
   },
   "pdamundsen": {
    "end": "stamp",
@@ -1235,7 +1247,8 @@
    "hook": "detail",
    "voice": "male",
    "imagery": "archival",
-   "test": "voice-archival-1204"
+   "test": "voice-archival-1204",
+   "title": "none"
   }
  },
  "byclaude": {

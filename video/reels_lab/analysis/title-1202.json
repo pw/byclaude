@@ -1,0 +1,33 @@
+{
+ "name": "title-1202",
+ "registered": "2026-12-02T05:2xZ (reels-owner), before any titled film posted",
+ "why": "Facebook's A/B tool requires a title and the dashboard warns 'Improve your reel's distribution with a title'; none of our ~130 reels had one (ig.py sent only description). Probe 12-02: video_reels finish accepts `title` (DRAFT read back, deleted). $0, reversible.",
+ "design": "Within-day randomization over the 13 queued films 12-02..12-06 (flordelamar excluded: it is the duplicate-reupload reach test). Days with 2 films: 1 titled; 3 films: k in {1,2} by coin. Seed 'title-arm-2026-12-02'. Crossed with the opening / archival / voice tags (independent flips).",
+ "assignment": {
+  "mahoganyship": "yes",
+  "pdleichhardt": "none",
+  "alarictomb": "none",
+  "arkaiggold": "yes",
+  "pdhudson": "yes",
+  "pdironmask": "yes",
+  "pdmallory": "none",
+  "pdraphael": "yes",
+  "pdpoe": "none",
+  "pdcrater": "none",
+  "pdbeethoven": "yes",
+  "pdmozart": "none",
+  "pdamundsen": "none"
+ },
+ "titles": {
+  "mahoganyship": "The Mahogany Ship: reported 30 times, never found",
+  "arkaiggold": "Six caskets of Jacobite gold, hidden near Loch Arkaig",
+  "pdhudson": "His own crew cast him adrift. He was never found.",
+  "pdironmask": "Who was the man in the mask?",
+  "pdraphael": "The Raphael that vanished in 1945",
+  "pdbeethoven": "Beethoven's love letter to a woman he never named"
+ },
+ "titles_rule": "Each title restates a fact already in the film's blind-checked caption; no new claims.",
+ "read": "First snap >=12h: hit = >=400 plays; plus within-day log ratio titled vs untitled mean. Read ~12-07.",
+ "call": "WIN if titled hit rate >= untitled + 2 hits AND mean within-day ratio >= 1.3 -> title every film. LOSE if titled ratio <= 0.77. Else tie -> keep titles on (platform asks for them, costs nothing) and stop reading it.",
+ "power": "n=6 vs 7 at a ~20% hit base rate cannot detect anything short of a large effect; this is a cheap screen, not a verdict."
+}
