@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdsantamaria",
+ "kicker": "THE LOST SANTA MARÍA",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdsantamaria",
+   "img": "B01",
+   "vo": "Columbus's flagship has never been found. The Santa María ran aground off present-day Haiti on Christmas Eve, fourteen ninety-two. A painter imagined her.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "src": "pdsantamaria",
+   "img": "B02",
+   "vo": "This portrait is only said to be Columbus. He was asleep; the helmsman had handed the tiller to a ship's boy.",
+   "cap": "SAID TO BE\nCOLUMBUS"
+  },
+  {
+   "src": "pdsantamaria",
+   "img": "B03",
+   "vo": "Her timbers built a fort, La Navidad, marked on this sketch, possibly drawn by Columbus.",
+   "cap": "LA NAVIDAD"
+  },
+  {
+   "src": "pdsantamaria",
+   "img": "B04",
+   "vo": "A wreck off this coast, claimed as hers in twenty fourteen, was rejected by UNESCO's experts: too far out, centuries too young.",
+   "cap": "CLAIM\nREJECTED",
+   "amber": true
+  },
+  {
+   "src": "pdsantamaria",
+   "img": "B05",
+   "vo": "Somewhere along this coast, what is left of her is still lost.",
+   "cap": "CAP-HAÏTIEN"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

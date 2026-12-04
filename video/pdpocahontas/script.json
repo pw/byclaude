@@ -1,0 +1,210 @@
+{
+ "title": "Pocahontas, a Lost Grave",
+ "subtitle": "Gravesend, England · March 1617",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "She was buried in an English church, and her grave has been lost for three centuries. Matoaka, called Pocahontas. Engraved in London, sixteen sixteen.",
+   "cap": "POCAHONTAS\nLONDON · 1616",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1616, Simon van de Passe: her face and shoulders in a tall English hat with a feather, a wide lace ruff, framed by an oval Latin inscription naming her \"Matoaka, also Rebecca, daughter of Powhatan\". The only portrait made in her lifetime, engraved in England the year before she died; the lettering is cut at the frame's edges."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "At about twenty-one, she fell gravely ill on the ship home to Virginia, and was buried at Gravesend in March, sixteen seventeen.",
+   "cap": "GRAVESEND\nON THE THAMES",
+   "img": "B02",
+   "picture": "OIL PAINTING, about 1725, L. de Man: sailing yachts and ships in a stiff breeze on the Thames off Gravesend, a town and a fort on the low shore behind. About a hundred years after her death; it shows the river at Gravesend, not her ship and not the church — never point to a building in it as St George's."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In seventeen twenty-seven her church, Saint George's, burned and was rebuilt. Her exact resting place was lost.",
+   "cap": "REBUILT\nAFTER THE FIRE",
+   "img": "B03",
+   "picture": "ENGRAVING, 1752, published by John Boydell: a view of Gravesend from the river, the waterfront houses and a church spire, a big sailing ship in the foreground. Made after the 1727 fire; any church shown is the rebuilt one, not the church she was buried in."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A twentieth-century statue in its churchyard imagines her. It is a memorial, not her grave.",
+   "cap": "A MEMORIAL,\nNOT A GRAVE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (modern, 2009) of a bronze statue in St George's churchyard, Gravesend: Pocahontas in fringed buckskin, arms held out, face lifted. The statue is a 20th-century artist's imagining (a copy of the 1922 Jamestown statue, set up at Gravesend in 1958), not a likeness and not her grave marker; she is not buried under it. Never give it a 17th-century date."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A search in nineteen twenty-three found nothing conclusive. Where she lies is still not known.",
+   "cap": "RESTING PLACE\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2014): the riverside walk at Gravesend, a bare tree, railings and benches, the wide Thames beyond with the far bank. The river now; never give it a past year."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Pocahontas was buried in the chancel of St George's church, Gravesend, England; the burial register entry is dated 21 March 1617 ('Rebecca Wrolfe ... buried in ye chancell') ('She was buried in an English church', 'buried at Gravesend in March, sixteen seventeen'; some sources write 1616 Old Style, we say 1617)",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
+    "https://stgeorgesgravesend.org/?p=160",
+    "https://en.wikipedia.org/wiki/Pocahontas",
+    "https://www.americanindianmagazine.org/story/marking-400th-anniversary-pocahontas-death"
+   ]
+  },
+  {
+   "claim": "The old church burned in 1727 and the exact place of her grave has been lost since ('her grave has been lost for three centuries' = 1727 to 2026, about 299 years; 'Her exact resting place was lost'; Wikipedia's church article dates the loss to the 1731 rebuild, also about three centuries)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pocahontas",
+    "https://www.americanindianmagazine.org/story/marking-400th-anniversary-pocahontas-death",
+    "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2017/04/03/400th-anniversary-pocahontas-death/",
+    "https://stgeorgesgravesend.org/?p=160",
+    "https://www.kentonline.co.uk/gravesend/news/the-real-story-of-the-woman-who-inspired-disney-princess-263088/",
+    "https://en.wikipedia.org/wiki/St_George%27s_Church,_Gravesend"
+   ]
+  },
+  {
+   "claim": "Her names: Matoaka (a personal name she revealed at her baptism as Rebecca); Pocahontas was the name she was widely called by ('Matoaka, called Pocahontas'); the B01 engraving's inscription reads 'MATOAKA ALS REBECCA'",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
+    "https://en.wikipedia.org/wiki/Pocahontas"
+   ]
+  },
+  {
+   "claim": "B01 is Simon van de Passe's engraving of her, made in London in 1616 during her visit to England, the only portrait made in her lifetime ('Engraved in London, sixteen sixteen', cap 'POCAHONTAS / LONDON · 1616')",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
+    "https://www.britishmuseum.org/collection/object/P_1863-0509-625",
+    "https://www.rct.uk/collection/680619/pocahontas",
+    "https://en.wikipedia.org/wiki/Pocahontas"
+   ]
+  },
+  {
+   "claim": "She was about 21 when she died (Encyclopedia Virginia 'about twenty-one'; Wikipedia 'approximately 21'; the 1616 engraving gives her age as 21; NMAI says about 22) ('At about twenty-one')",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
+    "https://en.wikipedia.org/wiki/Pocahontas",
+    "https://www.americanindianmagazine.org/story/marking-400th-anniversary-pocahontas-death"
+   ]
+  },
+  {
+   "claim": "In March 1617 she was aboard the ship returning to Virginia, her home, when she fell gravely ill; she was taken ashore at Gravesend on the Thames, where she died ('she fell gravely ill on the ship home to Virginia'; cap 'GRAVESEND / ON THE THAMES' names the place in the c.1725 painting, no date)",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
+    "https://en.wikipedia.org/wiki/Pocahontas",
+    "https://www.americanindianmagazine.org/story/marking-400th-anniversary-pocahontas-death"
+   ]
+  },
+  {
+   "claim": "The church was rebuilt after the fire (present church of 1731-33) ('burned and was rebuilt'; cap 'REBUILT / AFTER THE FIRE' is true of the 1752 print, which shows the town after the fire)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_George%27s_Church,_Gravesend",
+    "https://historicengland.org.uk/listing/the-list/list-entry/1089034",
+    "https://www.kentonline.co.uk/gravesend/news/the-real-story-of-the-woman-who-inspired-disney-princess-263088/"
+   ]
+  },
+  {
+   "claim": "The bronze statue in the churchyard is a 20th-century work: a cast of William Ordway Partridge's Jamestown statue, given by the Governor of Virginia and set up in 1957/58 (sources differ on the year, so no year is said); it is a memorial, not her grave marker ('A twentieth-century statue in its churchyard imagines her. It is a memorial, not her grave.')",
+   "sources": [
+    "https://heritage.kent.gov.uk/Monument/MKE27599",
+    "https://stgeorgesgravesend.org/?p=160",
+    "https://www.kentonline.co.uk/gravesend/news/the-real-story-of-the-woman-who-inspired-disney-princess-263088/",
+    "https://en.wikipedia.org/wiki/Pocahontas"
+   ]
+  },
+  {
+   "claim": "In 1923 permission was given to search for her remains at Gravesend; nothing conclusive was found ('A search in nineteen twenty-three found nothing conclusive')",
+   "sources": [
+    "https://stgeorgesgravesend.org/?p=160",
+    "https://www.kentonline.co.uk/gravesend/news/the-real-story-of-the-woman-who-inspired-disney-princess-263088/",
+    "https://archive.spectator.co.uk/article/10th-february-1923/28/an-attempt-to-discover-the-exact-whereabouts-of-pr"
+   ]
+  },
+  {
+   "claim": "The location of her grave remains unknown ('Where she lies is still not known'; St George's: 'Despite extensive searches the location of the grave remains unknown'; NMAI: buried 'at an unknown location on the grounds'); no find reported 2024-2026",
+   "sources": [
+    "https://stgeorgesgravesend.org/?p=160",
+    "https://www.americanindianmagazine.org/story/marking-400th-anniversary-pocahontas-death",
+    "https://www.kentonline.co.uk/gravesend/news/the-real-story-of-the-woman-who-inspired-disney-princess-263088/",
+    "https://en.wikipedia.org/wiki/Pocahontas"
+   ]
+  },
+  {
+   "claim": "Caption: her cause of death is not known (suggestions include dysentery, pneumonia, tuberculosis; stated only as unknown)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pocahontas",
+    "https://encyclopediavirginia.org/entries/pocahontas-d-1617/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Pocahontas by Simon van de Passe (1616).png",
+   "url": "https://commons.wikimedia.org/wiki/File%3APocahontas_by_Simon_van_de_Passe_%281616%29.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Pocahontas_by_Simon_van_de_Passe_%281616%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Simon van de Passe",
+   "date": "1616date QS:P571,+1616-00-00T00:00:00Z/9",
+   "depicts": "ENGRAVING, 1616, Simon van de Passe: her face and shoulders in a tall English hat with a feather, a wide lace ruff, framed by an oval Latin inscription naming her \"Matoaka, also Rebecca, daughter of Powhatan\". The only portrait made in her lifetime, engraved in England the year before she died; the ",
+   "orig_size": "4885x7101"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:An Admiralty Yacht in crowded waters in a stiff breeze off Gravesend, by L De Man.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAn_Admiralty_Yacht_in_crowded_waters_in_a_stiff_breeze_off_Gravesend%2C_by_L_De_Man.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/An_Admiralty_Yacht_in_crowded_waters_in_a_stiff_breeze_off_Gravesend%2C_by_L_De_Man.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "L. de Man",
+   "date": "circa 1725date QS:P571,+1725-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "OIL PAINTING, about 1725, L. de Man: sailing yachts and ships in a stiff breeze on the Thames off Gravesend, a town and a fort on the low shore behind. About a hundred years after her death; it shows the river at Gravesend, not her ship and not the church — never point to a building in it as St Geor",
+   "orig_size": "1829x1338"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:A view of Gravesend.-London - btv1b53010521p.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AA_view_of_Gravesend.-London_-_btv1b53010521p.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/A_view_of_Gravesend.-London_-_btv1b53010521p.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Boydell, John (1719-1804). Directeur de publication",
+   "date": "1752date QS:P571,+1752-00-00T00:00:00Z/9",
+   "depicts": "ENGRAVING, 1752, published by John Boydell: a view of Gravesend from the river, the waterfront houses and a church spire, a big sailing ship in the foreground. Made after the 1727 fire; any church shown is the rebuilt one, not the church she was buried in.",
+   "orig_size": "5284x3356"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:POCAHONTAS 02.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APOCAHONTAS_02.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/POCAHONTAS_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Matt statter",
+   "date": "2009-04-10",
+   "depicts": "PHOTOGRAPH (modern, 2009) of a bronze statue in St George's churchyard, Gravesend: Pocahontas in fringed buckskin, arms held out, face lifted. The statue is a 20th-century artist's imagining (a copy of the 1922 Jamestown statue, set up at Gravesend in 1958), not a likeness and not her grave marker; ",
+   "orig_size": "2448x3265"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Gravesend, riverside walk.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGravesend%2C_riverside_walk.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gravesend%2C_riverside_walk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Poliphilo",
+   "date": "2014-03-21",
+   "depicts": "PHOTOGRAPH (modern, 2014): the riverside walk at Gravesend, a bare tree, railings and benches, the wide Thames beyond with the far bank. The river now; never give it a past year.",
+   "orig_size": "2048x1536"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT CLEAN (burial 21 March 1617, church burned 1727, 1923 search inconclusive, statue 1958 memorial; register judged respectful). IMAGE CLEAN; optional B03 cap 'GRAVESEND / 1752' NOT applied (the 1752 print postdates the rebuilding, so 'REBUILT AFTER THE FIRE' is consistent with what is shown and with the VO); noted: the statue photo also carries Not-free-US-FOP, sculptor W. O. Partridge d. 1930, 1922 original, risk judged low."
+}

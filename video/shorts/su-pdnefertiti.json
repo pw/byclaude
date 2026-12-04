@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdnefertiti",
+ "kicker": "NEFERTITI'S LOST TOMB",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdnefertiti",
+   "img": "B01",
+   "vo": "One of the most famous faces of ancient Egypt. Her tomb has never been found. This bust of Queen Nefertiti is more than three thousand three hundred years old.",
+   "cap": "HER TOMB\nNEVER FOUND",
+   "amber": true
+  },
+  {
+   "src": "pdnefertiti",
+   "img": "B02",
+   "vo": "She was queen to the pharaoh Akhenaten. Here they sit with three of their daughters under the Aten, the sun disc.",
+   "cap": "QUEEN TO\nAKHENATEN"
+  },
+  {
+   "src": "pdnefertiti",
+   "img": "B03",
+   "vo": "When and how she died is not known.",
+   "cap": "DATE OF DEATH\nUNKNOWN"
+  },
+  {
+   "src": "pdnefertiti",
+   "img": "B04",
+   "vo": "Many kings of her era were buried in this valley, near Thebes. Her mummy has never been identified.",
+   "cap": "MUMMY NEVER\nIDENTIFIED",
+   "amber": true
+  },
+  {
+   "src": "pdnefertiti",
+   "img": "B05",
+   "vo": "Some think a hidden doorway in Tutankhamun's burial chamber leads to her tomb. Years of scans have disagreed.",
+   "cap": "TUTANKHAMUN'S\nBURIAL CHAMBER"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,49 @@
+{
+ "out": "short-su-pdhvalsey",
+ "kicker": "HVALSEY: THE LAST RECORD",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdhvalsey",
+   "img": "B01",
+   "vo": "This stone church in Greenland still stands. The Norse who built it disappeared, and why has never been settled.",
+   "cap": "STILL\nSTANDING",
+   "amber": true
+  },
+  {
+   "src": "pdhvalsey",
+   "img": "B02",
+   "vo": "In September, fourteen oh-eight, a couple was married here, at Hvalsey. It is the last written record from Norse Greenland.",
+   "cap": "WEDDING HERE\nSEPT 1408"
+  },
+  {
+   "src": "pdhvalsey",
+   "img": "B03",
+   "vo": "Then the records stop. More than a century and a half later, a teacher in Iceland mapped Greenland from old writings.",
+   "cap": "THE RECORDS\nSTOP",
+   "amber": true
+  },
+  {
+   "src": "pdhvalsey",
+   "img": "B04",
+   "vo": "A missionary came looking for them in seventeen twenty-one, and found only ruins, like these, photographed in eighteen eighty-eight.",
+   "cap": "ONLY RUINS\n1888"
+  },
+  {
+   "src": "pdhvalsey",
+   "img": "B05",
+   "vo": "Colder years, lost trade, a quiet leaving by sea: each has been argued. None has been settled.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

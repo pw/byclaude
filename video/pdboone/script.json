@@ -1,0 +1,221 @@
+{
+ "title": "Daniel Boone's Two Graves",
+ "subtitle": "Missouri and Kentucky · 1820 / 1845",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Daniel Boone has a grave in Kentucky and one in Missouri, and both claim him. He was painted in Missouri in eighteen twenty, months before he died.",
+   "cap": "TWO GRAVES",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1820, Chester Harding (National Portrait Gallery, Washington): Daniel Boone in old age, head and shoulders, white hair, blue eyes, dark coat, white collar, dark background; fine cracks in the old paint. Harding painted Boone in Missouri in June 1820, months before he died; this canvas is Harding's 1820 portrait from that sitting — do not call this particular canvas \"the only portrait from life\" (that is Harding's unfinished oil sketch, not this one)."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The man who blazed the road into Kentucky had made Missouri his home.",
+   "cap": "BOONE · 1820",
+   "img": "B02",
+   "picture": "STIPPLE ENGRAVING, hand-coloured, 1820, James Otto Lewis after Chester Harding (Missouri History Museum): Boone standing by a tree, leaning on his long rifle, hat in hand, belted hunting coat (upper body shown). Period hand-colouring, not a modern colourisation. A print made from Harding's painting, not drawn from life by Lewis."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He died that September in St. Charles County, and was buried beside his wife, Rebecca, near Marthasville.",
+   "cap": "ST. CHARLES\nCOUNTY",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, published 1916 (photo date unknown), from Carlyle Channing Davis, \"Olden Times in Colorado\": a two-storey stone house with a frame wing and tall chimneys near St. Charles, Missouri, a man and a wagon in front. The book's caption calls it \"House Near St. Charles, in Which Boone Died\". It is NOT the grave and NOT the Marthasville burial ground; do not give it a year earlier than \"by 1916\"."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen forty-five, their remains, or what were taken for them, were reburied in Frankfort, Kentucky.",
+   "cap": "REBURIED IN\nKENTUCKY",
+   "img": "B04",
+   "picture": "ENGRAVING, 1897, Rudolf Cronau, in Die Gartenlaube (Leipzig): the stone monument over the Boone grave in Frankfort Cemetery, Kentucky, with carved relief panels, among bare trees and bushes. Shows the Frankfort monument, not the Missouri grave."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In Missouri, some say the wrong grave was opened, and Boone never left. Neither side has ever proved its case.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2003), Commons user Kaplansa: the Boone monument at Frankfort Cemetery, Kentucky — white stone pillar with a carved relief panel, iron railing, tall trees. Modern photo: never give it a past year."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Daniel Boone has a grave site in Kentucky (Frankfort Cemetery) and one in Missouri (the old Bryan farm burial ground near Marthasville), and both claim his remains ('has a grave in Kentucky and one in Missouri, and both claim him', 'TWO GRAVES'; Wikipedia: 'Both the Frankfort Cemetery in Kentucky and the Old Bryan Farm graveyard in Missouri claim to have Boone's remains')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://www.atlasobscura.com/places/grave-of-daniel-boone",
+    "https://ket.org/where-is-daniel-boone-buried/",
+    "https://www.wave3.com/story/1368766/controversy-surrounds-daniel-boones-ky-gravesite/"
+   ]
+  },
+  {
+   "claim": "Chester Harding painted Boone in Missouri in June 1820, a few months before Boone's death on 26 September 1820; B01 is Harding's 1820 oil portrait (National Portrait Gallery NPG.2015.102) ('He was painted in Missouri in eighteen twenty, months before he died'; deliberately NOT 'the only portrait from life', which is the unfinished sketch at the Massachusetts Historical Society)",
+   "sources": [
+    "https://www.si.edu/object/npg_NPG.2015.102",
+    "https://www.masshist.org/beehiveblog/2022/11/the-backwoodsman-and-the-artist",
+    "https://filsonhistorical.org/wp-content/uploads/publicationpdfs/70-4-3_Chester-Harding-James-Otto-Lewis-and-Col.-Daniel-Boon-A-Search-for-the-True-Image-of-Americas-First-Frontier-Hero_Belue-Ted-Franklin.pdf",
+    "https://en.wikipedia.org/wiki/Daniel_Boone"
+   ]
+  },
+  {
+   "claim": "B02 is James Otto Lewis's hand-coloured stipple engraving after Harding's painting, issued in 1820 (October 1820 per Belue) ('BOONE · 1820': the print shows Boone and dates from 1820)",
+   "sources": [
+    "https://filsonhistorical.org/wp-content/uploads/publicationpdfs/70-4-3_Chester-Harding-James-Otto-Lewis-and-Col.-Daniel-Boon-A-Search-for-the-True-Image-of-Americas-First-Frontier-Hero_Belue-Ted-Franklin.pdf",
+    "https://collections.americanrevolutioninstitute.org/record/7366",
+    "https://commons.wikimedia.org/wiki/File:Boone_by_Lewis.jpg"
+   ]
+  },
+  {
+   "claim": "Boone led the party that blazed the Wilderness Road into Kentucky (1775) and moved to Missouri in 1799, living there the rest of his life, about two decades ('The man who blazed the road into Kentucky had made Missouri his home')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://history.ky.gov/markers/daniel-boones-grave",
+    "https://www.history.com/this-day-in-history/september-26/the-famous-frontiersman-daniel-boone-dies-in-missouri"
+   ]
+  },
+  {
+   "claim": "Boone died on 26 September 1820 in St. Charles County, Missouri (Defiance / Femme Osage Creek, at his son Nathan Boone's stone house by the usual account; the 1916 book captions the B03 house 'House Near St. Charles, in Which Boone Died') ('He died that September in St. Charles County', cap 'ST. CHARLES COUNTY'; whose house deliberately not said in VO)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://www.nps.gov/parkhistory/online_books/founders/sitee12.htm",
+    "https://commons.wikimedia.org/wiki/File:Olden_Times_in_Colorado_-_Early_Home_of_Daniel_Boone,_Near_St._Charles,_Mo.jpg"
+   ]
+  },
+  {
+   "claim": "He was buried beside his wife Rebecca (died 1813) in a burial ground on Tuque Creek near Marthasville, Warren County, Missouri ('was buried beside his wife, Rebecca, near Marthasville')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://www.hmdb.org/m.asp?m=61573"
+   ]
+  },
+  {
+   "claim": "In 1845 the Boones' remains were disinterred in Missouri and reburied at Frankfort Cemetery, Kentucky (state marker: reinterred 1845); whether the right remains were taken is disputed ('their remains, or what were taken for them, were reburied in Frankfort, Kentucky', 'REBURIED IN KENTUCKY'; B04 and B05 show the Frankfort grave monument, no year given on either cap)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://history.ky.gov/markers/daniel-boones-grave",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://ket.org/where-is-daniel-boone-buried/"
+   ]
+  },
+  {
+   "claim": "In Missouri it is said that the wrong grave was opened (his marker was over the wrong grave, or he lay at Rebecca's feet / the plot beside her was occupied) and that Boone never left Missouri; this is a claim, not established ('some say the wrong grave was opened, and Boone never left')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://ket.org/where-is-daniel-boone-buried/",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://www.wave3.com/story/1368766/controversy-surrounds-daniel-boones-ky-gravesite/"
+   ]
+  },
+  {
+   "claim": "Neither side has proved its case: forensic study of the skull cast was inconclusive, a DNA comparison has never been done, and both sites still claim the remains ('Neither side has ever proved its case', 'NEVER SETTLED')",
+   "sources": [
+    "https://ket.org/where-is-daniel-boone-buried/",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://www.wave3.com/story/1368766/controversy-surrounds-daniel-boones-ky-gravesite/"
+   ]
+  },
+  {
+   "claim": "Caption: a plaster cast of the skull, made before the 1845 reburial, was examined by a forensic anthropologist in 1983; a later expert judged the cast not good enough for firm conclusions; results described as inconclusive (stated only as 'gave no firm answer'; no description of the remains)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://ket.org/where-is-daniel-boone-buried/",
+    "https://theclio.com/entry/24406"
+   ]
+  },
+  {
+   "claim": "Caption: images = Harding's 1820 oil portrait (NPG), Lewis's hand-coloured 1820 print after Harding, a photograph of the house published in 1916 (Davis, Olden Times in Colorado), an 1897 engraving of the Frankfort grave monument (Die Gartenlaube, caption 'Das Grabmal Daniel Boones auf dem Friedhofe zu Frankfort'), and a modern photograph of the monument; all public domain per Commons",
+   "sources": [
+    "https://www.si.edu/object/npg_NPG.2015.102",
+    "https://commons.wikimedia.org/wiki/File:Olden_Times_in_Colorado_-_Early_Home_of_Daniel_Boone,_Near_St._Charles,_Mo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1897)_b_799.jpg",
+    "https://commons.wikimedia.org/wiki/File:Boone_by_Lewis.jpg"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Wikipedia (current) 'Both the Frankfort Cemetery in Kentucky and the Old Bryan Farm graveyard in Missouri claim to have Boone's remains'; HISTORY.com (updated 24 July 2025) reports the charges and the unusable skull cast without resolution; no DNA test or settlement reported 2024-2026",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "https://www.history.com/articles/8-things-you-might-not-know-about-daniel-boone",
+    "https://ket.org/where-is-daniel-boone-buried/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Chester Harding - Daniel Boone - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AChester_Harding_-_Daniel_Boone_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chester_Harding_-_Daniel_Boone_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Chester Harding",
+   "date": "1820date QS:P571,+1820-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING, 1820, Chester Harding (National Portrait Gallery, Washington): Daniel Boone in old age, head and shoulders, white hair, blue eyes, dark coat, white collar, dark background; fine cracks in the old paint. Harding painted Boone in Missouri in June 1820, months before he died; this canvas ",
+   "orig_size": "4451x5502"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:\"Col. Daniel Boon (sic).\" (Daniel Boone).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A%22Col._Daniel_Boon_%28sic%29.%22_%28Daniel_Boone%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%22Col._Daniel_Boon_%28sic%29.%22_%28Daniel_Boone%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Chester Harding",
+   "date": "1820",
+   "depicts": "STIPPLE ENGRAVING, hand-coloured, 1820, James Otto Lewis after Chester Harding (Missouri History Museum): Boone standing by a tree, leaning on his long rifle, hat in hand, belted hunting coat (upper body shown). Period hand-colouring, not a modern colourisation. A print made from Harding's painting,",
+   "orig_size": "5716x8192"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Olden Times in Colorado - Early Home of Daniel Boone, Near St. Charles, Mo.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AOlden_Times_in_Colorado_-_Early_Home_of_Daniel_Boone%2C_Near_St._Charles%2C_Mo.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Olden_Times_in_Colorado_-_Early_Home_of_Daniel_Boone%2C_Near_St._Charles%2C_Mo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Carlyle Channing Davis",
+   "date": "1916",
+   "depicts": "PHOTOGRAPH, published 1916 (photo date unknown), from Carlyle Channing Davis, \"Olden Times in Colorado\": a two-storey stone house with a frame wing and tall chimneys near St. Charles, Missouri, a man and a wagon in front. The book's caption calls it \"House Near St. Charles, in Which Boone Died\". It ",
+   "orig_size": "1931x3200"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Die Gartenlaube (1897) b 799.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADie_Gartenlaube_%281897%29_b_799.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Die_Gartenlaube_%281897%29_b_799.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "various",
+   "date": "",
+   "depicts": "ENGRAVING, 1897, Rudolf Cronau, in Die Gartenlaube (Leipzig): the stone monument over the Boone grave in Frankfort Cemetery, Kentucky, with carved relief panels, among bare trees and bushes. Shows the Frankfort monument, not the Missouri grave.",
+   "orig_size": "1233x1143"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Frankfort Cemetery.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFrankfort_Cemetery.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Frankfort_Cemetery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Kaplansa",
+   "date": "8/25/03",
+   "depicts": "PHOTOGRAPH (modern, 2003), Commons user Kaplansa: the Boone monument at Frankfort Cemetery, Kentucky — white stone pillar with a carved relief panel, iron railing, tall trees. Modern photo: never give it a past year.",
+   "orig_size": "2240x1500"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT CLEAN (Harding June 1820, d. 26 Sept 1820, 1845 reburial hedged, 1983 skull cast 'no firm answer'). IMAGE CLEAN. No change."
+}

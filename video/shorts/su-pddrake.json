@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pddrake",
+ "kicker": "FRANCIS DRAKE'S COFFIN",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pddrake",
+   "img": "B01",
+   "vo": "Sir Francis Drake was buried at sea, in a coffin said to be made of lead. It has never been found.",
+   "cap": "COFFIN\nNEVER FOUND",
+   "amber": true
+  },
+  {
+   "src": "pddrake",
+   "img": "B02",
+   "vo": "The first Englishman to sail around the world, he was celebrated in prints like this one.",
+   "cap": "FIRST ENGLISHMAN\nROUND THE WORLD"
+  },
+  {
+   "src": "pddrake",
+   "img": "B03",
+   "vo": "In January fifteen ninety-six, on his last voyage, he died of dysentery off Portobelo, Panama. A painter imagined his burial centuries later.",
+   "cap": "BURIED\nAT SEA"
+  },
+  {
+   "src": "pddrake",
+   "img": "B04",
+   "vo": "This later chart of the bay marks its forts, but not where he lies.",
+   "cap": "SPOT\nUNKNOWN"
+  },
+  {
+   "src": "pddrake",
+   "img": "B05",
+   "vo": "Divers have searched many times. In twenty eleven they found wrecks thought to be two of his ships. Not the coffin.",
+   "cap": "TWO WRECKS,\nNO COFFIN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

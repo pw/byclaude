@@ -1,0 +1,47 @@
+{
+ "out": "short-su-pdbutch",
+ "kicker": "BUTCH CASSIDY & SUNDANCE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdbutch",
+   "img": "B01",
+   "vo": "No one has ever proved where this man died. Butch Cassidy, in a Wyoming prison over a stolen horse, eighteen ninety-four.",
+   "cap": "WHERE HE DIED\nNEVER PROVED",
+   "amber": true
+  },
+  {
+   "src": "pdbutch",
+   "img": "B02",
+   "vo": "Fort Worth, nineteen hundred: Sundance seated left, Butch right. They robbed trains and banks.",
+   "cap": "TRAIN AND BANK\nROBBERS"
+  },
+  {
+   "src": "pdbutch",
+   "img": "B03",
+   "vo": "Sundance posed in New York with Etta Place. In nineteen oh-one, the three sailed for Argentina.",
+   "cap": "BOUND FOR\nARGENTINA"
+  },
+  {
+   "src": "pdbutch",
+   "img": "B04",
+   "vo": "In November, nineteen oh-eight, two American bandits died at San Vicente, a village in southern Bolivia.",
+   "cap": "TUPIZA,\nSOUTHERN BOLIVIA"
+  },
+  {
+   "src": "pdbutch",
+   "img": "B05",
+   "vo": "Both were buried unnamed. A dig there in nineteen ninety-one matched neither man. Whether they were Butch and Sundance has never been confirmed.",
+   "cap": "NEVER\nCONFIRMED"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdfitzgerald",
+ "kicker": "THE EDMUND FITZGERALD",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdfitzgerald",
+   "img": "B01",
+   "vo": "Lake Superior, November tenth, nineteen seventy-five. In a storm, the ore carrier Edmund Fitzgerald disappeared from radar.",
+   "cap": "GONE FROM\nRADAR",
+   "amber": true
+  },
+  {
+   "src": "pdfitzgerald",
+   "img": "B02",
+   "vo": "Once the largest ship on the Great Lakes, she had left Superior, Wisconsin, the day before, bound for Detroit.",
+   "cap": "ONCE LARGEST\nON THE LAKES"
+  },
+  {
+   "src": "pdfitzgerald",
+   "img": "B03",
+   "vo": "Her last radio message, to a ship following her: we are holding our own.",
+   "cap": "A LATER STORM\nON SUPERIOR"
+  },
+  {
+   "src": "pdfitzgerald",
+   "img": "B04",
+   "vo": "All twenty-nine men aboard were lost, about seventeen miles from Whitefish Point.",
+   "cap": "29 MEN\nLOST"
+  },
+  {
+   "src": "pdfitzgerald",
+   "img": "B05",
+   "vo": "The Coast Guard's Marine Board wrote that the proximate cause of the loss cannot be determined. Half a century on, the cause has never been settled.",
+   "cap": "CANNOT BE\nDETERMINED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

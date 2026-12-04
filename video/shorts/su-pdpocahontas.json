@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdpocahontas",
+ "kicker": "POCAHONTAS, A LOST GRAVE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdpocahontas",
+   "img": "B01",
+   "vo": "She was buried in an English church, and her grave has been lost for three centuries. Matoaka, called Pocahontas. Engraved in London, sixteen sixteen.",
+   "cap": "POCAHONTAS\nLONDON · 1616",
+   "amber": true
+  },
+  {
+   "src": "pdpocahontas",
+   "img": "B02",
+   "vo": "At about twenty-one, she fell gravely ill on the ship home to Virginia, and was buried at Gravesend in March, sixteen seventeen.",
+   "cap": "GRAVESEND\nON THE THAMES"
+  },
+  {
+   "src": "pdpocahontas",
+   "img": "B03",
+   "vo": "In seventeen twenty-seven her church, Saint George's, burned and was rebuilt. Her exact resting place was lost.",
+   "cap": "REBUILT\nAFTER THE FIRE"
+  },
+  {
+   "src": "pdpocahontas",
+   "img": "B04",
+   "vo": "A twentieth-century statue in its churchyard imagines her. It is a memorial, not her grave.",
+   "cap": "A MEMORIAL,\nNOT A GRAVE"
+  },
+  {
+   "src": "pdpocahontas",
+   "img": "B05",
+   "vo": "A search in nineteen twenty-three found nothing conclusive. Where she lies is still not known.",
+   "cap": "RESTING PLACE\nUNKNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

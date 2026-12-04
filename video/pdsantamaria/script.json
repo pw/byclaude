@@ -1,0 +1,222 @@
+{
+ "title": "The Lost Santa María",
+ "subtitle": "Off the north coast of Hispaniola (today Haiti) · Christmas Eve 1492",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Columbus's flagship has never been found. The Santa María ran aground off present-day Haiti on Christmas Eve, fourteen ninety-two. A painter imagined her.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, painted by 1939 (undated), Michael Zeno Diemer: a big carrack under red-brown sails ploughing through a green sea toward the viewer, cloudy sky. A later imagining of the Santa María at sea; no picture of the real ship was ever made, so never call it \"the ship\" as if seen, and it does not show the wreck."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "This portrait is only said to be Columbus. He was asleep; the helmsman had handed the tiller to a ship's boy.",
+   "cap": "SAID TO BE\nCOLUMBUS",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1519, Sebastiano del Piombo (Metropolitan Museum of Art): a man in a black hat and dark cloak, a Latin inscription across the top naming Columbus. Painted 13 years after Columbus died and only \"said to be\" him; no portrait of him from life survives. Never present it as a true likeness."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Her timbers built a fort, La Navidad, marked on this sketch, possibly drawn by Columbus.",
+   "cap": "LA NAVIDAD",
+   "img": "B03",
+   "picture": "MANUSCRIPT SKETCH MAP, c.1493, anonymous, possibly Columbus or one of his crew: a pen outline of the north-west coast of Hispaniola on stained paper, labelled \"la spañola\", \"monte cristi\", \"san nicolas\" and, on the coast, \"nativida\" (La Navidad). Small original, enlarged about 3x. Authorship is not certain: say \"possibly drawn by Columbus\", never \"drawn by Columbus\"."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A wreck off this coast, claimed as hers in twenty fourteen, was rejected by UNESCO's experts: too far out, centuries too young.",
+   "cap": "CLAIM\nREJECTED",
+   "amber": true,
+   "img": "B04",
+   "picture": "MANUSCRIPT CHART, 1684, P. Cornuau (Bibliothèque nationale de France): the approaches to Cap-Français (today Cap-Haïtien) drawn in ink and wash, long bands of reefs, a compass rose, the \"Grande Passe\" channel and small sailing ships threading through. Drawn almost 200 years after the wreck; it shows the reefs of that coast, but it does not mark the Santa María and is not a map of her wreck site."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Somewhere along this coast, what is left of her is still lost.",
+   "cap": "CAP-HAÏTIEN",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, published 1907 (from J. N. Léger, \"Haiti, her history and her detractors\"), photographer unknown: the town of Cap-Haïtien along the shore seen across the water, wooded hills behind. The nearest town to where the ship was lost, about 1907; not the wreck site itself and not \"today\"."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Columbus's flagship, the Santa María, ran aground on the north coast of Hispaniola (Wikipedia: 'near modern-day Cap-Haïtien'; position fixes in the Diario put it 'a few kilometers east of Cap-Haïtien', site not pinned) on the night of 24-25 December 1492 (Wikipedia: 'on the night of 24–25 December 1492'; History.com: 'early morning hours of Christmas Day'; journal entry dated 25 Dec: 'Last night...'). ('The Santa María ran aground off present-day Haiti on Christmas Eve, fourteen ninety-two'; 'Christmas Eve' = the night of 24 Dec into 25 Dec, no clock time stated; reef vs sandbar deliberately not named because sources differ)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa",
+    "https://www.history.com/articles/christopher-columbus-ships",
+    "https://sites.miamioh.edu/empire/files/2026/01/1492-Journal-of-Columbuss-first-voyage-to-the-Americas.pdf"
+   ]
+  },
+  {
+   "claim": "The wreck of the Santa María has never been found / confirmed; no accepted identification as of 2026 ('Columbus's flagship has never been found', 'NEVER FOUND', 'what is left of her is still lost'; History.com: 'not one of those ships has been found'; Wikipedia gives no confirmed location; UNESCO 2014 recommended continuing the search). 'what is left of her' allows that timbers were salvaged ashore and that one anchor attributed to her is in the Musée du Panthéon National Haïtien.",
+   "sources": [
+    "https://www.history.com/articles/christopher-columbus-ships",
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa",
+    "https://news.un.org/en/story/2014/10/480402-wreckage-found-near-haiti-too-recent-be-columbuss-santa-maria-un",
+    "https://www.nationalgeographic.com/history/article/columbus-ninapinta-santa-maria-shipwreck-archaeology"
+   ]
+  },
+  {
+   "claim": "B01 is Michael Zeno Diemer (1867-1939), 'The Santa Maria at sea', oil, painted by 1939: a later artist's imagining, not a record ('A painter imagined her'). No contemporary picture of the ship exists; her appearance is reconstructed (Wikipedia: 'a small commercial nau or carrack', no surviving plans).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Michael_Zeno_Diemer_-_The_Santa_Maria_at_sea.jpg",
+    "https://en.wikipedia.org/wiki/Michael_Zeno_Diemer",
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa"
+   ]
+  },
+  {
+   "claim": "B02 is Sebastiano del Piombo, 'Portrait of a Man, Said to be Christopher Columbus', 1519 (Metropolitan Museum of Art), painted after Columbus's death in 1506; no authenticated portrait of Columbus from life survives ('This portrait is only said to be Columbus', 'SAID TO BE COLUMBUS')",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/437645",
+    "https://www.worldhistory.org/image/15720/portrait-of-a-man-said-to-be-christopher-columbus/"
+   ]
+  },
+  {
+   "claim": "That night the man steering left the helm to a ship's boy / apprentice, a practice Columbus had forbidden on the voyage (journal, 25 Dec: 'the man at the helm left his place to a ship's boy and went off to sleep'; History.com: 'left a cabin boy at the tiller'; Wikipedia: 'An apprentice, typically a boy or young man, likely was at the helm') ('That night, a ship's boy was left at the tiller'; 'ship's boy' = the journal's term)",
+   "sources": [
+    "https://sites.miamioh.edu/empire/files/2026/01/1492-Journal-of-Columbuss-first-voyage-to-the-Americas.pdf",
+    "https://www.history.com/articles/christopher-columbus-ships",
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa"
+   ]
+  },
+  {
+   "claim": "The ship could not be refloated; her timbers were used to build a fort ashore which Columbus named La Navidad (Christmas/Nativity) ('Her timbers built a fort, La Navidad', 'LA NAVIDAD'; Wikipedia Santa María: 'The timbers were later used to build a fort'; Wikipedia La Navidad: built from the remains of the wrecked Santa María)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa",
+    "https://en.wikipedia.org/wiki/La_Navidad",
+    "https://www.history.com/articles/christopher-columbus-ships"
+   ]
+  },
+  {
+   "claim": "B03 is the sketch of the north-west coast of Hispaniola, c.1493, anonymous, 'possibly made by Christopher Columbus or someone from his crew' (Commons); held in the Casa de Alba archive and shown in its 2024 'Cartas de Colón' exhibition as the first drawing of that coast; it carries the label 'nativida' ('marked on this sketch, possibly drawn by Columbus')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:La_Espa%C3%B1ola_1493.jpg",
+    "https://elespanol.com/historia/20240919/cristobal-colon-desconocido-sale-luz-gracias-cartas-escribio-barbaridad/887161465_0.amp.html",
+    "https://es.wikipedia.org/wiki/Crist%C3%B3bal_Col%C3%B3n"
+   ]
+  },
+  {
+   "claim": "In May 2014 an underwater explorer claimed a wreck near a reef off northern Haiti (Coque Vieille reef, Cap-Haïtien area) was the Santa María; in October 2014 a UNESCO expert mission concluded it was not: the wreck lay too far from shore compared with the contemporary accounts, and its bronze/copper fastenings point to late-17th or 18th-century shipbuilding ('A wreck off this coast, claimed as hers in twenty fourteen, was rejected by UNESCO's experts: too far out, centuries too young', 'CLAIM REJECTED'; claimant deliberately not named; History.com notes one archaeologist still disputes UNESCO's view, so 'rejected by UNESCO's experts', not 'disproved')",
+   "sources": [
+    "https://news.un.org/en/story/2014/10/480402-wreckage-found-near-haiti-too-recent-be-columbuss-santa-maria-un",
+    "https://www.cbc.ca/news/science/shipwreck-isn-t-christopher-columbus-s-santa-maria-unesco-says-1.2789173",
+    "https://www.smithsonianmag.com/smart-news/shipwreck-probably-not-santa-maria-180952974/",
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa",
+    "https://www.history.com/articles/christopher-columbus-ships"
+   ]
+  },
+  {
+   "claim": "B04 is P. Cornuau's 1684 manuscript 'Plan du Cap et de son entrée' (BnF), the approaches to Cap-Français, today Cap-Haïtien, i.e. the reef-lined north coast where the 2014 wreck lies ('off this coast'); the chart does not mark the Santa María and the words do not say it does",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Plan_du_Cap_et_de_son_entr%C3%A9e_-_Lev%C3%A9_par_P._Cornuau_-_btv1b5972714n.jpg",
+    "https://gallica.bnf.fr/ark:/12148/btv1b5972714n"
+   ]
+  },
+  {
+   "claim": "B05 is a photograph of Cap-Haïtien published in 1907 in J. N. Léger, 'Haiti, her history and her detractors' ('Cap-Haïtien, over a century ago', 'CAP-HAÏTIEN'; no year on the cap). Cap-Haïtien is on the same stretch of north coast as the grounding, which Wikipedia places a few km east of the city ('Somewhere along this coast')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cap-Haitien_-_Haiti,_her_history_and_her_detractors.jpg",
+    "https://en.wikisource.org/wiki/Page:Haiti-_Her_History_and_Her_Detractors.djvu/127",
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa"
+   ]
+  },
+  {
+   "claim": "Caption: on hearing the news, the local Taíno cacique Guacanagarí sent his people with large canoes to help unload the ship, and the goods were brought ashore (journal, 25 Dec)",
+   "sources": [
+    "https://sites.miamioh.edu/empire/files/2026/01/1492-Journal-of-Columbuss-first-voyage-to-the-Americas.pdf",
+    "https://en.wikipedia.org/wiki/Guacanagar%C3%ADx",
+    "https://www.americanheritage.com/columbus-la-navidad"
+   ]
+  },
+  {
+   "claim": "Caption: La Navidad's exact site is not settled; archaeologists of the Florida Museum (Kathleen Deagan) identify En Bas Saline, near Limonade Bord de Mer, as its most likely site; Wikipedia: no conclusive evidence pins its exact location",
+   "sources": [
+    "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/",
+    "https://en.wikipedia.org/wiki/La_Navidad",
+    "https://research.ufl.edu/publications/explore/v09n3/story1.html"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: no confirmed find reported 2024-2026; History.com: 'not one of those ships has been found'; UNESCO 2014 rejection stands; Wikipedia gives no accepted wreck site",
+   "sources": [
+    "https://www.history.com/articles/christopher-columbus-ships",
+    "https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa",
+    "https://news.un.org/en/story/2014/10/480402-wreckage-found-near-haiti-too-recent-be-columbuss-santa-maria-un"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Michael Zeno Diemer - The Santa Maria at sea.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMichael_Zeno_Diemer_-_The_Santa_Maria_at_sea.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Michael_Zeno_Diemer_-_The_Santa_Maria_at_sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Michael Zeno Diemer",
+   "date": "by 1939date QS:P571,+1939-00-00T00:00:00Z/7,P1326,+1939-00-0",
+   "depicts": "OIL PAINTING, painted by 1939 (undated), Michael Zeno Diemer: a big carrack under red-brown sails ploughing through a green sea toward the viewer, cloudy sky. A later imagining of the Santa María at sea; no picture of the real ship was ever made, so never call it \"the ship\" as if seen, and it does n",
+   "orig_size": "4224x2840"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Portrait of a Man, Said to be Christopher Columbus (born about 1446, died 1506) MET DT369.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_a_Man%2C_Said_to_be_Christopher_Columbus_%28born_about_1446%2C_died_1506%29_MET_DT369.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus_%28born_about_1446%2C_died_1506%29_MET_DT369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Sebastiano del Piombo",
+   "date": "1519date QS:P571,+1519-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING, 1519, Sebastiano del Piombo (Metropolitan Museum of Art): a man in a black hat and dark cloak, a Latin inscription across the top naming Columbus. Painted 13 years after Columbus died and only \"said to be\" him; no portrait of him from life survives. Never present it as a true likeness.",
+   "orig_size": "3064x3714"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:La Española 1493.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALa_Espa%C3%B1ola_1493.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/La_Espa%C3%B1ola_1493.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Anonymous, possibly Christopher Columbus or some other participant in his first trip to the Indies.",
+   "date": "circa 1493date QS:P,+1493-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "MANUSCRIPT SKETCH MAP, c.1493, anonymous, possibly Columbus or one of his crew: a pen outline of the north-west coast of Hispaniola on stained paper, labelled \"la spañola\", \"monte cristi\", \"san nicolas\" and, on the coast, \"nativida\" (La Navidad). Small original, enlarged about 3x. Authorship is not ",
+   "orig_size": "563x355"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Plan du Cap et de son entrée - Levé par P. Cornuau - btv1b5972714n.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APlan_du_Cap_et_de_son_entr%C3%A9e_-_Lev%C3%A9_par_P._Cornuau_-_btv1b5972714n.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Plan_du_Cap_et_de_son_entr%C3%A9e_-_Lev%C3%A9_par_P._Cornuau_-_btv1b5972714n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Cornuau, Paul. Cartographe",
+   "date": "1684date QS:P571,+1684-00-00T00:00:00Z/9",
+   "depicts": "MANUSCRIPT CHART, 1684, P. Cornuau (Bibliothèque nationale de France): the approaches to Cap-Français (today Cap-Haïtien) drawn in ink and wash, long bands of reefs, a compass rose, the \"Grande Passe\" channel and small sailing ships threading through. Drawn almost 200 years after the wreck; it shows",
+   "orig_size": "12198x10819"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Cap-Haitien - Haiti, her history and her detractors.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACap-Haitien_-_Haiti%2C_her_history_and_her_detractors.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Cap-Haitien_-_Haiti%2C_her_history_and_her_detractors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1907",
+   "depicts": "PHOTOGRAPH, published 1907 (from J. N. Léger, \"Haiti, her history and her detractors\"), photographer unknown: the town of Cap-Haïtien along the shore seen across the water, wooded hills behind. The nearest town to where the ship was lost, about 1907; not the wreck site itself and not \"today\".",
+   "orig_size": "2973x1418"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT FIX applied: B02 'That night, a ship's boy was left at the tiller.' (over 'SAID TO BE COLUMBUS' it read as if Columbus left the boy at the tiller; he was asleep and the helmsman handed it over against his order) -> 'He was asleep; the helmsman had handed the tiller to a ship's boy.' (the seat's second wording). IMAGE CLEAN."
+}

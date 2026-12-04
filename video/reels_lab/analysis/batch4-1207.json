@@ -1,0 +1,181 @@
+{
+ "name": "batch4-1207",
+ "registered": "2026-12-03T05:0xZ by reels-owner, before any batch-4 subject was chosen or built",
+ "why": "Queue (archival batch 3) runs dry after 12-06 21:45Z. archival-1127 interim read 12-03: median r 0.76 (n=7; 0.90 excluding the non-distributed pdleichhardt), hit rate 1/6 vs same-day AI 3/12 -> TIE so far; a tie means archival is the free-image option while kie is empty under the cash wall. So batch 4 = archival, and every slot carries two independent coin flips so the voice and title arms keep gaining n (both are read on hit rate, which needs n).",
+ "design": "9 archival films, slots 12-07..12-09 (01:45Z, 15:45Z, slot3 21:45Z). Subjects chosen by the builder BEFORE ordering; order = random.Random('order-batch4-1207').shuffle(sorted(names)); film i takes slot i and that slot's pre-drawn voice + title below (within each day: at least one F and one M, at least one titled and one untitled). Voice female = 'Ara', male = 'onyx'->Atlas. Titles restate a fact in the blind-checked caption only.",
+ "slot_flags": {
+  "2026-12-07T01:45Z": {
+   "voice": "male",
+   "title": "none"
+  },
+  "2026-12-07T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-07T21:45Z(slot3)": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-08T01:45Z": {
+   "voice": "female",
+   "title": "none"
+  },
+  "2026-12-08T15:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-08T21:45Z(slot3)": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-09T01:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-09T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-09T21:45Z(slot3)": {
+   "voice": "female",
+   "title": "none"
+  }
+ },
+ "read": "Pooled with title-1202 and voice-archival-1204 at their read dates: hit = >=400 plays at the first snap >=12h; within-day log ratio. Batch-4 films first readable ~12-08..12-10.",
+ "class_rule": "old object / sea / empty place / long-dead famous person; no modern true crime; nothing about a living identifiable person beyond the public record; never filmed on Still Unsolved or By Claude; genuinely unsolved (2024-26 status check); a TRUE public-domain/CC0 first image that reads at 270 px.",
+ "subjects": {
+  "pdbutch": "Butch Cassidy and the Sundance Kid: who died at San Vicente, Bolivia, in 1908 was never confirmed",
+  "pdfranklin": "Sir John Franklin's lost 1845 expedition: ships found 2014/2016, his grave never found",
+  "pdsantamaria": "Columbus's flagship Santa Maria, aground off Haiti Christmas Eve 1492, never found",
+  "pdfitzgerald": "SS Edmund Fitzgerald, lost on Lake Superior 10 Nov 1975: cause never determined",
+  "pdhvalsey": "Norse Greenland: last record a wedding at Hvalsey church 1408, then silence; why they vanished is debated",
+  "pddrake": "Sir Francis Drake's lead coffin, buried at sea off Portobelo 1596, never found",
+  "pdboone": "Daniel Boone's two graves (Missouri vs Frankfort): which holds him never settled",
+  "pdnefertiti": "Nefertiti's mummy and tomb never identified",
+  "pdpocahontas": "Pocahontas, buried at Gravesend 1617: the grave has been lost since the church burned in 1727"
+ },
+ "subjects_note": "Chosen 2026-12-03 04:53-05:03Z BEFORE ordering (builder seat, build-archival4.md); dropped before ordering: Agatha Christie 1926, Slocum, Leonardo bones, Alcatraz 1962, Rembrandt grave, Attila grave; first alternate Book of Kells cover.",
+ "order": [
+  "pdfranklin",
+  "pddrake",
+  "pdnefertiti",
+  "pdbutch",
+  "pdhvalsey",
+  "pdpocahontas",
+  "pdsantamaria",
+  "pdboone",
+  "pdfitzgerald"
+ ],
+ "slots": {
+  "2026-12-07T01:45Z": {
+   "name": "pdfranklin",
+   "voice": "male",
+   "title": "none"
+  },
+  "2026-12-07T15:45Z": {
+   "name": "pddrake",
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-07T21:45Z(slot3)": {
+   "name": "pdnefertiti",
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-08T01:45Z": {
+   "name": "pdbutch",
+   "voice": "female",
+   "title": "none"
+  },
+  "2026-12-08T15:45Z": {
+   "name": "pdhvalsey",
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-08T21:45Z(slot3)": {
+   "name": "pdpocahontas",
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-09T01:45Z": {
+   "name": "pdsantamaria",
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-09T15:45Z": {
+   "name": "pdboone",
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-09T21:45Z(slot3)": {
+   "name": "pdfitzgerald",
+   "voice": "female",
+   "title": "none"
+  }
+ },
+ "titles": {
+  "pddrake": "Francis Drake was buried at sea. The coffin was never found.",
+  "pdnefertiti": "Nefertiti's tomb has never been found",
+  "pdhvalsey": "The last record of Norse Greenland: a wedding in 1408",
+  "pdpocahontas": "Pocahontas's grave at Gravesend has been lost since 1727",
+  "pdsantamaria": "The Santa María: aground on Christmas Eve 1492, never found",
+  "pdboone": "Two burial grounds still claim Daniel Boone"
+ },
+ "films_built": {
+  "pdfranklin": {
+   "length_s": 42.9,
+   "voice": "onyx",
+   "kicker": "THE FRANKLIN EXPEDITION",
+   "vo_words": 98
+  },
+  "pddrake": {
+   "length_s": 34.8,
+   "voice": "Ara",
+   "kicker": "FRANCIS DRAKE'S COFFIN",
+   "vo_words": 96
+  },
+  "pdnefertiti": {
+   "length_s": 34.5,
+   "voice": "Ara",
+   "kicker": "NEFERTITI'S LOST TOMB",
+   "vo_words": 96
+  },
+  "pdbutch": {
+   "length_s": 39.0,
+   "voice": "Ara",
+   "kicker": "BUTCH CASSIDY & SUNDANCE",
+   "vo_words": 92
+  },
+  "pdhvalsey": {
+   "length_s": 39.3,
+   "voice": "onyx",
+   "kicker": "HVALSEY: THE LAST RECORD",
+   "vo_words": 98
+  },
+  "pdpocahontas": {
+   "length_s": 39.9,
+   "voice": "Ara",
+   "kicker": "POCAHONTAS, A LOST GRAVE",
+   "vo_words": 95
+  },
+  "pdsantamaria": {
+   "length_s": 39.0,
+   "voice": "onyx",
+   "kicker": "THE LOST SANTA MARÍA",
+   "vo_words": 95
+  },
+  "pdboone": {
+   "length_s": 35.8,
+   "voice": "Ara",
+   "kicker": "DANIEL BOONE'S GRAVE",
+   "vo_words": 95
+  },
+  "pdfitzgerald": {
+   "length_s": 36.1,
+   "voice": "Ara",
+   "kicker": "THE EDMUND FITZGERALD",
+   "vo_words": 90
+  }
+ },
+ "films_built_note": "Built + blind-checked + uploaded (sha256 match) 2026-12-03 by the builder seat; detail in reels_lab/build-archival4.md."
+}

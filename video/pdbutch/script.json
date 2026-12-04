@@ -1,0 +1,232 @@
+{
+ "title": "Butch Cassidy and the Sundance Kid",
+ "subtitle": "San Vicente, Bolivia · November 1908",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "No one has ever proved where this man died. Butch Cassidy, in a Wyoming prison over a stolen horse, eighteen ninety-four.",
+   "cap": "WHERE HE DIED\nNEVER PROVED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 1894, unknown photographer (Wyoming Territorial Prison, Laramie): Robert LeRoy Parker, later called Butch Cassidy, head and shoulders, prison portrait, looking straight at the camera, dark jacket, white shirt. It is from his 1894 prison term (for horse theft), years before South America; do not call it a wanted poster."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Fort Worth, nineteen hundred: Sundance seated left, Butch right. They robbed trains and banks.",
+   "cap": "TRAIN AND BANK\nROBBERS",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 1900, studio of John Swartz, Fort Worth, Texas: the \"Fort Worth Five\", five men in bowler hats and suits. Seated front, left to right: Harry Longabaugh (the Sundance Kid), Ben Kilpatrick, Butch Cassidy (right). Standing: Will Carver (left) and Harvey Logan, \"Kid Curry\" (right). Do not name the standing men wrongly; Butch is the seated man on the RIGHT, Sundance the seated man on the LEFT."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Sundance posed in New York with Etta Place. In nineteen oh-one, the three sailed for Argentina.",
+   "cap": "BOUND FOR\nARGENTINA",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, early 1901 (Library of Congress dates the copy January 1901; another LoC print of it is catalogued 1900), De Young studio, New York: Harry Longabaugh (the Sundance Kid) and Etta Place standing side by side, upper bodies, studio backdrop. Taken in New York shortly before they sailed for South America; say \"1901\" or \"before they sailed\", not a day."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In November, nineteen oh-eight, two American bandits died at San Vicente, a village in southern Bolivia.",
+   "cap": "TUPIZA,\nSOUTHERN BOLIVIA",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (modern, 2009), by Commons user Xxunil: Tupiza in southern Bolivia (Potosí department) from the Cerro de la Cruz — red rock ridges, a dry river valley, the town below. Modern photo: never give it a past year. It is Tupiza, NOT San Vicente (San Vicente is a mining village in the same region); call it \"southern Bolivia\" or \"the country around Tupiza\", never \"where they died\"."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Both were buried unnamed. A dig there in nineteen ninety-one matched neither man. Whether they were Butch and Sundance has never been confirmed.",
+   "cap": "NEVER\nCONFIRMED",
+   "img": "B05",
+   "picture": "PHOTOGRAPH on a carte-de-visite card, 1901, De Young studio, New York; from the records of Pinkerton's National Detective Agency (Library of Congress): the Sundance Kid alone, head and shoulders on a cream card — the detectives' file copy, his figure cut from the studio portrait with Etta Place. It is the agency's file picture, not a wanted poster and not a picture from Bolivia."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "No one has proved where Butch Cassidy died: the two men who died at San Vicente were never positively identified as Cassidy and Longabaugh, and there is no definitive proof of his fate ('No one has ever proved where this man died', 'WHERE HE DIED NEVER PROVED'; History.com: 'neither Pero nor anyone else ever positively identified the two dead men as Butch Cassidy and the Sundance Kid'; WyoHistory: 'no definitive proof that he returned from South America')",
+   "sources": [
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid",
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://www.wyohistory.org/encyclopedia/butch-cassidy-wyoming"
+   ]
+  },
+  {
+   "claim": "B01 is Butch Cassidy's Wyoming prison portrait from 1894: he entered the Wyoming State Penitentiary in Laramie in July 1894 under a two-year sentence over a stolen horse (Wikipedia: horse theft; WyoHistory: 'receiving a stolen horse'; caption 'Butch Cassidy in prison, ca. 1894'), served about 18 months and was pardoned in January 1896 ('in a Wyoming prison over a stolen horse, eighteen ninety-four'; 'over a stolen horse' chosen to cover both the horse-theft and receiving-a-stolen-horse wording)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://www.wyohistory.org/encyclopedia/butch-cassidy-wyoming",
+    "https://wyoparks.wyo.gov/index.php/cat-list-sphst/96-historic-sites/wyoming-territorial-prison-state-historic-site/1022-convicts-stories-wyoming-territorial-prison",
+    "https://cowboystatedaily.com/2026/02/15/wyoming-history-the-prison-that-launched-butch-cassidys-outlaw-legend/"
+   ]
+  },
+  {
+   "claim": "B02 is the 'Fort Worth Five' portrait taken by John Swartz in Fort Worth, Texas, in late 1900 (most sources 21 November 1900; one marker says 1901): seated front, Harry Longabaugh (Sundance) at left, Ben Kilpatrick centre, Butch Cassidy at right; standing, Will Carver and Harvey Logan ('Fort Worth, nineteen hundred: Sundance seated left, Butch right')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Swartz",
+    "https://pinkerton.com/our-insights/blog/the-fort-worth-five-the-iconic-photo-that-ended-the-wild-wests-most-notorious-gang",
+    "https://texashighways.com/culture/history/what-happened-to-the-wild-bunch-the-most-notorious-train-robbers-in-the-old-west/",
+    "https://npg.si.edu/exhibit/frontier/pop-ups/04-14.html"
+   ]
+  },
+  {
+   "claim": "Cassidy and Longabaugh were outlaws of the Wild Bunch, which robbed trains and banks (e.g. Montpelier, Idaho bank 1896; Wilcox, Wyoming Union Pacific train 1899; Great Northern train near Wagner, Montana 1901); Cassidy's direct role in some robberies is uncertain, so the line speaks of the pair together ('They robbed trains and banks', 'TRAIN AND BANK ROBBERS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://en.wikipedia.org/wiki/Sundance_Kid",
+    "https://texashighways.com/culture/history/what-happened-to-the-wild-bunch-the-most-notorious-train-robbers-in-the-old-west/",
+    "https://www.wyohistory.org/encyclopedia/butch-cassidy-wyoming"
+   ]
+  },
+  {
+   "claim": "B03 is the De Young studio photograph of Harry Longabaugh and Etta Place, New York, 1901 (LoC: 'An original 1901 photograph, by DeYoung Studio, in New York', 'taken just before their departure for Argentina'; National Cowboy Museum dates the sitting February 1901) ('Sundance posed in New York with Etta Place', 'BOUND FOR ARGENTINA')",
+   "sources": [
+    "https://www.loc.gov/loc/lcib/0006/pink.html",
+    "https://images.nationalcowboymuseum.org/islandora/object/ncm%3A183630",
+    "https://en.wikipedia.org/wiki/Sundance_Kid"
+   ]
+  },
+  {
+   "claim": "In February 1901 Cassidy, Longabaugh and Etta Place sailed from New York (British steamer Herminius, 20 February 1901) for Buenos Aires, Argentina ('In nineteen oh-one, the three sailed for Argentina'); they then ranched at Cholila, Chubut, until 1905 (caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://historytogo.utah.gov/etta-place",
+    "https://www.wyohistory.org/encyclopedia/butch-cassidy-wyoming"
+   ]
+  },
+  {
+   "claim": "Caption, Etta Place: little is known of her; her origin and real name are uncertain (Ethel Bishop and others proposed as theories only); she was last reliably traced around 1907 and her fate is unknown ('Little is known of Etta Place, and what became of her is unknown')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Etta_Place",
+    "https://historytogo.utah.gov/etta-place"
+   ]
+  },
+  {
+   "claim": "In November 1908 (deaths dated 6-7 November) two American bandits, suspected in the 3 November robbery of a mining company's payroll courier, died at San Vicente, a village in Sud Chichas province, Potosí department, southern Bolivia ('In November, nineteen oh-eight, two American bandits died at San Vicente, a village in southern Bolivia'; death stated once, passive, no manner)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://en.wikipedia.org/wiki/Sundance_Kid",
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid",
+    "https://en.wikipedia.org/wiki/San_Vicente_Canton,_Bolivia"
+   ]
+  },
+  {
+   "claim": "The two men were buried in the San Vicente cemetery; Bolivian authorities did not know their real names and could not positively identify them ('Both were buried unnamed'; History.com: 'their reported burial in an unmarked grave in a San Vicente cemetery')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://en.wikipedia.org/wiki/Sundance_Kid",
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid"
+   ]
+  },
+  {
+   "claim": "A 1991 exhumation at San Vicente led by forensic anthropologist Clyde Snow found no remains whose DNA matched living relatives of Cassidy or Longabaugh; the skeleton found was likely that of a German miner, Gustav Zimmer ('A dig there in nineteen ninety-one matched neither man'; caption: 'most likely a German miner'; not stated as proof either way)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid",
+    "https://en.wikipedia.org/wiki/San_Vicente_Canton,_Bolivia",
+    "https://www.deseret.com/1992/1/16/18962543/has-scientist-found-remains-of-butch-cassidy-and-sundance-kid"
+   ]
+  },
+  {
+   "claim": "Whether the two men who died at San Vicente were Butch Cassidy and the Sundance Kid has never been confirmed ('has never been confirmed', 'NEVER CONFIRMED')",
+   "sources": [
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid",
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://en.wikipedia.org/wiki/Sundance_Kid"
+   ]
+  },
+  {
+   "claim": "Caption: Pinkerton detectives pursued the pair; Pinkerton's got a copy of the Fort Worth photograph and cropped the De Young portrait for their files and wanted posters (B05 is the agency's file copy)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://www.loc.gov/loc/lcib/0006/pink.html",
+    "https://pinkerton.com/our-insights/blog/the-fort-worth-five-the-iconic-photo-that-ended-the-wild-wests-most-notorious-gang"
+   ]
+  },
+  {
+   "claim": "Caption: stories that Cassidy returned to the United States persist (his sister Lula Parker Betenson, Josie Bassett and others) but are unproven ('Stories that Butch came home persist, but none has been proven')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://www.wyohistory.org/encyclopedia/butch-cassidy-wyoming",
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: History.com (updated 28 May 2025) says no one ever positively identified the two dead men; Wikipedia presents the San Vicente identification as unverified and DNA tests so far as not confirming it; a November 2025 article says the two men were never conclusively identified; no identification reported 2024-2026",
+   "sources": [
+    "https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid",
+    "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "https://www.alabamagazette.com/story/2025/11/01/history/on-november-7-1908-the-reported-death-of-butch-cassidy-and-the-sundance-kid-in-san-vicente-bolivia/8855.html"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Butch Cassidy mugshot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AButch_Cassidy_mugshot.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Butch_Cassidy_mugshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1894",
+   "depicts": "PHOTOGRAPH, 1894, unknown photographer (Wyoming Territorial Prison, Laramie): Robert LeRoy Parker, later called Butch Cassidy, head and shoulders, prison portrait, looking straight at the camera, dark jacket, white shirt. It is from his 1894 prison term (for horse theft), years before South America;",
+   "orig_size": "1354x1988"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Butch Cassidy - and the Wild-Bunch.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AButch_Cassidy_-_and_the_Wild-Bunch.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Butch_Cassidy_-_and_the_Wild-Bunch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "circa 1900date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, 1900, studio of John Swartz, Fort Worth, Texas: the \"Fort Worth Five\", five men in bowler hats and suits. Seated front, left to right: Harry Longabaugh (the Sundance Kid), Ben Kilpatrick, Butch Cassidy (right). Standing: Will Carver (left) and Harvey Logan, \"Kid Curry\" (right). Do not na",
+   "orig_size": "1500x1269"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Sundance Kid and Etta Place cph.3c32506.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASundance_Kid_and_Etta_Place_cph.3c32506.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sundance_Kid_and_Etta_Place_cph.3c32506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "DeYoung Photography Studio",
+   "date": "1901-01",
+   "depicts": "PHOTOGRAPH, early 1901 (Library of Congress dates the copy January 1901; another LoC print of it is catalogued 1900), De Young studio, New York: Harry Longabaugh (the Sundance Kid) and Etta Place standing side by side, upper bodies, studio backdrop. Taken in New York shortly before they sailed for S",
+   "orig_size": "3189x4529"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Tupiza.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATupiza.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tupiza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Xxunil",
+   "date": "2009-04-30",
+   "depicts": "PHOTOGRAPH (modern, 2009), by Commons user Xxunil: Tupiza in southern Bolivia (Potosí department) from the Cerro de la Cruz — red rock ridges, a dry river valley, the town below. Modern photo: never give it a past year. It is Tupiza, NOT San Vicente (San Vicente is a mining village in the same regio",
+   "orig_size": "18440x3212"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Harry Longabaugh, alias Sundance Kid, three-quarter length portrait LCCN2006680235.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHarry_Longabaugh%2C_alias_Sundance_Kid%2C_three-quarter_length_portrait_LCCN2006680235.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Harry_Longabaugh%2C_alias_Sundance_Kid%2C_three-quarter_length_portrait_LCCN2006680235.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "date": "1901",
+   "depicts": "PHOTOGRAPH on a carte-de-visite card, 1901, De Young studio, New York; from the records of Pinkerton's National Detective Agency (Library of Congress): the Sundance Kid alone, head and shoulders on a cream card — the detectives' file copy, his figure cut from the studio portrait with Etta Place. It ",
+   "orig_size": "2128x3346"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT CLEAN. IMAGE FIX applied: B04 cap 'SOUTHERN\\nBOLIVIA' -> 'TUPIZA,\\nSOUTHERN BOLIVIA' (the 2009 photo is Tupiza, not San Vicente, under narration about San Vicente) + optional caption 'a modern photograph of southern Bolivia' -> 'a modern photograph of Tupiza in southern Bolivia'."
+}

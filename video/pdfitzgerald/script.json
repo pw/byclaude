@@ -1,0 +1,209 @@
+{
+ "title": "The Edmund Fitzgerald",
+ "subtitle": "Lake Superior · 10 November 1975",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Lake Superior, November tenth, nineteen seventy-five. In a storm, the ore carrier Edmund Fitzgerald disappeared from radar.",
+   "cap": "GONE FROM\nRADAR",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, undated (before 1975), US Army Corps of Engineers: the Edmund Fitzgerald underway, broadside on, the long dark hull with EDMUND FITZGERALD on the bow below the white pilothouse, the stern funnel far behind. Date unknown: never give it a year or say it shows her last voyage."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Once the largest ship on the Great Lakes, she had left Superior, Wisconsin, the day before, bound for Detroit.",
+   "cap": "ONCE LARGEST\nON THE LAKES",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, undated (before 1975), US Coast Guard: the ship from high above, \"upbound and in ballast\" (running empty), the row of hatch covers down the long deck, the pilothouse and the name on the bow, a wake curling off the hull. Undated; not her last voyage (she sank loaded with taconite, not in ballast)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Her last radio message, to a ship following her: we are holding our own.",
+   "cap": "A LATER STORM\nON SUPERIOR",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (modern, 24 October 2017), National Park Service: Lake Superior in a storm at Miners Castle, Pictured Rocks: grey-green breaking waves, white water against a sandstone point with autumn trees, rain haze. A different storm in a different year and place on the same lake; never call it the 1975 storm or the place where she sank."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "All twenty-nine men aboard were lost, about seventeen miles from Whitefish Point.",
+   "cap": "29 MEN\nLOST",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (modern, 2014), Courtney Celley, US Fish and Wildlife Service: the shore at Whitefish Point, Lake Superior: a sand bank with beach grass, grey-green water with breaking waves under an overcast sky, a ship faint on the horizon. Modern photo: never give it a past year; it is the shore near where she was lost, not the wreck site. (Swapped in 2026-12-03 after the image check: the earlier 1975 debris photo's government licence could not be traced.)"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The Coast Guard's Marine Board wrote that the proximate cause of the loss cannot be determined. Half a century on, the cause has never been settled.",
+   "cap": "CANNOT BE\nDETERMINED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 28 June 1977 (print, digitised 2011 by Gary Todd), Soo Locks: the Fitzgerald's lifeboat No. 2, recovered after the sinking, red and white hull torn open and twisted, the stencilled words EDMUND FITZGERALD NO. 2 and \"50 PERSONS\" on its side. The lifeboat was found empty; say nothing about anyone having used it."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The SS Edmund Fitzgerald, a Great Lakes ore carrier (iron-ore freighter), sank in a storm on Lake Superior on 10 November 1975; the trailing Arthur M. Anderson lost her radar 'pip' at about 7:15 p.m. and it did not reappear ('Lake Superior, November tenth, nineteen seventy-five. In a storm, the ore carrier Edmund Fitzgerald disappeared from radar', cap 'GONE FROM RADAR'; caption 'On the evening of November 10, 1975 ... disappeared from radar in a storm on Lake Superior'). B01 picture is undated: no year on its cap.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior",
+    "https://shipwreckmuseum.com/the-fateful-journey/",
+    "https://www.vos.noaa.gov/MWL/dec_10/shipwreck.shtml"
+   ]
+  },
+  {
+   "claim": "When launched in June 1958 she was the largest ship on the Great Lakes ('Once the largest ship on the Great Lakes', cap 'ONCE LARGEST ON THE LAKES'; History.com: 'the largest carrier on the Great Lakes when launched in 1958'; Wikipedia: largest ship on North America's Great Lakes at launch)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior"
+   ]
+  },
+  {
+   "claim": "She left Superior, Wisconsin, on the afternoon of 9 November 1975 (about 2:15-2:30 p.m.) with about 26,116 long tons of taconite iron-ore pellets, bound for Detroit (a steel mill on Zug Island near Detroit) ('she had left Superior, Wisconsin, the day before, bound for Detroit'; caption 'with a cargo of taconite iron ore'). The B02 photo is undated and shows her in ballast; the VO does not say the photo shows this voyage or its cargo.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior",
+    "https://shipwreckmuseum.com/the-fateful-journey/"
+   ]
+  },
+  {
+   "claim": "Her last recorded radio words, at about 7:10 p.m. to the Arthur M. Anderson, which was trailing about 10 miles behind her, were 'We are holding our own' ('Her last radio message, to a ship following her: we are holding our own'; speaker deliberately not named)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior",
+    "https://shipwreckmuseum.com/the-fateful-journey/",
+    "https://www.nationalgeographic.com/history/article/edmund-fitzgerald-shipwreck",
+    "https://thecoldfile.com/articles/1975-edmund-fitzgerald/"
+   ]
+  },
+  {
+   "claim": "B03 cap 'LAKE SUPERIOR' names the place in the modern NPS photo (Miners Castle, Pictured Rocks, Lake Superior, 24 Oct 2017); no year and no claim it is the 1975 storm or where she sank",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3ANovember_Storm_at_Miners_Castle_%281391a0ff-5ac3-4e50-9b41-14a622b853b0%29.JPG",
+    "https://www.nps.gov/piro/index.htm"
+   ]
+  },
+  {
+   "claim": "All 29 men aboard were lost; no survivors ('All twenty-nine men aboard were lost', cap '29 MEN LOST'; caption 'All 29 men aboard were lost')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior",
+    "https://www.vos.noaa.gov/MWL/dec_10/shipwreck.shtml",
+    "https://shipwreckmuseum.com/the-fateful-journey/"
+   ]
+  },
+  {
+   "claim": "The search found her two lifeboats and other debris but no survivors; recovered debris was examined by the Coast Guard inquiry (the Marine Board of Investigation, chaired by Rear Admiral W. W. Barrow, convened 18 Nov 1975) ('Investigators went through what the search brought back' over the 1975 USCG photo of Barrow and Jacobson reviewing debris, names not used; caption 'The search found her lifeboats and debris, but no survivors'). B05 lifeboat No. 2 was recovered and is displayed at the Valley Camp museum ship, Sault Ste. Marie.",
+   "sources": [
+    "https://shipwreckmuseum.com/the-fateful-journey/",
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior",
+    "https://www.vos.noaa.gov/MWL/dec_10/shipwreck.shtml",
+    "https://lib.bgsu.edu/finding_aids/items/show/738",
+    "https://us-data.org/mi/glm/report/uscg/edmund-fitzgerald-1977/uscg-report-pp105.txt"
+   ]
+  },
+  {
+   "claim": "The US Coast Guard Marine Board of Investigation (report 1977), Conclusion 2, verbatim: 'the proximate cause of the loss of the SS EDMUND FITZGERALD cannot be determined' (it then named a 'most probable cause': flooding of the cargo hold; not stated in the film) ('The Coast Guard's Marine Board wrote that the proximate cause of the loss cannot be determined', cap 'CANNOT BE DETERMINED'; caption quotes it)",
+   "sources": [
+    "https://us-data.org/mi/glm/report/uscg/edmund-fitzgerald-1977/uscg-report-pp89.txt",
+    "https://www.yahoo.com/news/articles/caused-edmund-fitzgerald-sink-50-110151228.html"
+   ]
+  },
+  {
+   "claim": "The cause has never been settled: the Coast Guard, the NTSB (1978, with a dissent), the Lake Carriers' Association and independent experts gave differing explanations; History.com: 'The sinking's precise cause has never been established'; Detroit Free Press (2 Nov 2025): the cause 'remains a point of debate and mystery a half-century later' ('Half a century on, the cause has never been settled'; caption 'investigators and others have offered competing explanations since, and none has been confirmed'; no theory named, no blame)",
+   "sources": [
+    "https://www.history.com/articles/edmund-fitzgerald-sinking-lake-superior",
+    "https://www.yahoo.com/news/articles/caused-edmund-fitzgerald-sink-50-110151228.html",
+    "https://thecoldfile.com/articles/1975-edmund-fitzgerald/",
+    "https://www.mprnews.org/story/2026/11/10/more-than-half-a-century-later-edmund-fitzgeralds-final-moments-remain-a-mystery"
+   ]
+  },
+  {
+   "claim": "Caption: she went down about 17 miles (north-northwest) from Whitefish Point, Michigan (location only; the wreck is not described or pictured)",
+   "sources": [
+    "https://www.mprnews.org/story/2026/11/10/more-than-half-a-century-later-edmund-fitzgeralds-final-moments-remain-a-mystery",
+    "https://shipwreckmuseum.com/the-fateful-journey/",
+    "https://www.nationalgeographic.com/history/article/edmund-fitzgerald-shipwreck"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of Dec 2026: MPR News, 10 Nov 2026, 'More than half a century later, Edmund Fitzgerald's final moments remain a mystery' (quotes historian John U. Bacon: the exact cause 'will likely remain a mystery'; no new finding); National Geographic, 10 Nov 2025: 'What exactly happened ... will probably never be known'",
+   "sources": [
+    "https://www.mprnews.org/story/2026/11/10/more-than-half-a-century-later-edmund-fitzgeralds-final-moments-remain-a-mystery",
+    "https://www.nationalgeographic.com/history/article/edmund-fitzgerald-shipwreck",
+    "https://www.yahoo.com/news/articles/caused-edmund-fitzgerald-sink-50-110151228.html"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Edmund Fitzgerald-USACE.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEdmund_Fitzgerald-USACE.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Edmund_Fitzgerald-USACE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "Unknown date",
+   "depicts": "PHOTOGRAPH, undated (before 1975), US Army Corps of Engineers: the Edmund Fitzgerald underway, broadside on, the long dark hull with EDMUND FITZGERALD on the bow below the white pilothouse, the stern funnel far behind. Date unknown: never give it a year or say it shows her last voyage.",
+   "orig_size": "2677x1894"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:SS Edmund Fitzgerald Upbound & In Ballast - Coast Guard.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASS_Edmund_Fitzgerald_Upbound_%26_In_Ballast_-_Coast_Guard.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/SS_Edmund_Fitzgerald_Upbound_%26_In_Ballast_-_Coast_Guard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown government employee",
+   "date": "Unknown date",
+   "depicts": "PHOTOGRAPH, undated (before 1975), US Coast Guard: the ship from high above, \"upbound and in ballast\" (running empty), the row of hatch covers down the long deck, the pilothouse and the name on the bow, a wake curling off the hull. Undated; not her last voyage (she sank loaded with taconite, not in ",
+   "orig_size": "2855x4468"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:November Storm at Miners Castle (1391a0ff-5ac3-4e50-9b41-14a622b853b0).JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3ANovember_Storm_at_Miners_Castle_%281391a0ff-5ac3-4e50-9b41-14a622b853b0%29.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/November_Storm_at_Miners_Castle_%281391a0ff-5ac3-4e50-9b41-14a622b853b0%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "NPS",
+   "date": "Taken on 24 October 2017",
+   "depicts": "PHOTOGRAPH (modern, 24 October 2017), National Park Service: Lake Superior in a storm at Miners Castle, Pictured Rocks: grey-green breaking waves, white water against a sandstone point with autumn trees, rain haze. A different storm in a different year and place on the same lake; never call it the 1",
+   "orig_size": "4608x3456"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Lake Superior - Whitefish Point (15437961566).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALake_Superior_-_Whitefish_Point_%2815437961566%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lake_Superior_-_Whitefish_Point_%2815437961566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "USFWSmidwest",
+   "date": "2014-10-03 11:10",
+   "depicts": "PHOTOGRAPH (modern, 2014), Courtney Celley, US Fish and Wildlife Service: the shore at Whitefish Point, Lake Superior: a sand bank with beach grass, grey-green water with breaking waves under an overcast sky, a ship faint on the horizon. Modern photo: never give it a past year; it is the shore near ",
+   "orig_size": "5184x3456"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:EDMUND FITZGERALD Lifeboat Displayed on VALLEY CAMP (Museum).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEDMUND_FITZGERALD_Lifeboat_Displayed_on_VALLEY_CAMP_%28Museum%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/EDMUND_FITZGERALD_Lifeboat_Displayed_on_VALLEY_CAMP_%28Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd",
+   "date": "2011-07-05 07:09:21",
+   "depicts": "PHOTOGRAPH, 28 June 1977 (print, digitised 2011 by Gary Todd), Soo Locks: the Fitzgerald's lifeboat No. 2, recovered after the sinking, red and white hull torn open and twisted, the stencilled words EDMUND FITZGERALD NO. 2 and \"50 PERSONS\" on its side. The lifeboat was found empty; say nothing about",
+   "orig_size": "4752x3168"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT CLEAN (owner standards met: no crew named/judged, cause only the Marine Board's 'cannot be determined', no song reference; radio words checked not lyrics). IMAGE FIX: B04 1975 debris-review photo's PD-USGov claim has no traceable government source (obituary page; looks like a wire photo) -> SWAPPED for 'Lake Superior - Whitefish Point (15437961566).jpg' (USFWS 2014, PD); B04 VO 'All twenty-nine men aboard were lost. Investigators went through what the search brought back.' -> 'All twenty-nine men aboard were lost, about seventeen miles from Whitefish Point.'; caption image sentence updated. Re-check seat on the new B04. Re-check seat: B04 CLEAN ('about 17 miles' = Marine Board 'approximately 17 miles northwest of Whitefish Point'; PD-USGov-FWS holds), modern freighter on the horizon cropped out (optional, applied); FIX applied: B03 cap 'LAKE\\nSUPERIOR' -> 'A LATER STORM\\nON SUPERIOR' (the 2017 storm photo sat under her last radio words with nothing on screen saying it is later)."
+}

@@ -1,0 +1,215 @@
+{
+ "title": "The Lost Coffin of Francis Drake",
+ "subtitle": "Off Portobelo, Panama · January 1596",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Sir Francis Drake was buried at sea, in a coffin said to be made of lead. It has never been found.",
+   "cap": "COFFIN\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1591, Marcus Gheeraerts the Younger (Royal Museums Greenwich): Drake's face, head and shoulders, white lace ruff, dark coat, against a brown background. A portrait made in his lifetime, five years before his death; crop of a three-quarter-length painting."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The first Englishman to sail around the world, he was celebrated in prints like this one.",
+   "cap": "FIRST ENGLISHMAN\nROUND THE WORLD",
+   "img": "B02",
+   "picture": "ENGRAVING, plate c.1583 (this impression a later state, printed from the original plate in the 18th century), attributed to Jodocus Hondius: Drake half-length in a slashed doublet, a globe hanging at left, his coat of arms at right. Made in his lifetime to celebrate his voyage round the world (1577-80); it does not show his last voyage."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In January fifteen ninety-six, on his last voyage, he died of dysentery off Portobelo, Panama. A painter imagined his burial centuries later.",
+   "cap": "BURIED\nAT SEA",
+   "img": "B03",
+   "picture": "OIL PAINTING, undated (painter Thomas Davidson, d. 1919), \"Burial of Admiral Drake\": crew on a ship's deck lowering a body wrapped in the cross of St George, drummers and trumpeters, another ship firing a salute. A later imagining, painted about 300 years after the event, not the real moment; nothing in it is evidence of the coffin or the spot."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "This later chart of the bay marks its forts, but not where he lies.",
+   "cap": "SPOT\nUNKNOWN",
+   "img": "B04",
+   "picture": "MANUSCRIPT CHART, c.1740, J. C. Morris (Royal Museums Greenwich): pen-and-ink outline of Portobelo bay with a small ship drawn in the water and forts labelled \"Glory Castle\" and \"St Jeronimo\". Drawn about 140 years after Drake; the ship drawn is not Drake's ship and the chart does not mark his grave."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Divers have searched many times. In twenty eleven they found wrecks thought to be two of his ships. Not the coffin.",
+   "cap": "TWO WRECKS,\nNO COFFIN",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 27 March 1889, André Salles (Bibliothèque nationale de France): the bay of Portobelo seen from a wooded hill, the town's roofs at the water's edge, hills beyond. Shown as a positive made from the glass negative. The place in 1889, not in 1596 and not now."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Drake was buried at sea off Portobelo, Panama, reportedly in a lead (lead-lined) coffin; the coffin has never been found ('buried at sea, in a coffin said to be made of lead. It has never been found', 'COFFIN NEVER FOUND'; RMG: 'Numerous dives have been attempted to locate the lead coffin, but his body remains lost at sea'; History Hit: 'remains lost at sea'; lead is stated as 'said to be' because it comes from accounts, not a recovered object)",
+   "sources": [
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://www.historyhit.com/facts-about-sir-francis-drake/",
+    "https://en.wikipedia.org/wiki/Francis_Drake",
+    "https://en.wikipedia.org/wiki/Drake%27s_Assault_on_Panama",
+    "https://en.wikipedia.org/wiki/Portobelo"
+   ]
+  },
+  {
+   "claim": "B01 is the 1591 oil portrait of Drake attributed to Marcus Gheeraerts the Younger (Royal Museums Greenwich BHC2662), painted in his lifetime; the VO makes no claim about it beyond showing him",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-14136",
+    "https://artuk.org/discover/artworks/sir-francis-drake-15401596-174654",
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts"
+   ]
+  },
+  {
+   "claim": "Drake was the first Englishman to circumnavigate the globe, 1577-1580 ('the first Englishman to sail around the world', 'FIRST ENGLISHMAN ROUND THE WORLD')",
+   "sources": [
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://en.wikipedia.org/wiki/Francis_Drake",
+    "https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation"
+   ]
+  },
+  {
+   "claim": "B02 is an engraved portrait (plate c.1583, attributed to Jodocus Hondius) made in Drake's lifetime to celebrate the circumnavigation ('he was celebrated in prints like this one'); the VO makes no claim that it shows the last voyage",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jodocus_Hondius",
+    "https://en.wikipedia.org/wiki/Francis_Drake"
+   ]
+  },
+  {
+   "claim": "On his last voyage (1595-96, to the Spanish Caribbean) Drake died of dysentery aboard his ship (the Defiance) off Portobelo, Panama, on 28 January 1596 ('In January fifteen ninety-six, on his last voyage, he died of dysentery off Portobelo, Panama'; month only in the VO because some sources give the night of 28-29 or 27 January)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francis_Drake",
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://www.historyhit.com/facts-about-sir-francis-drake/",
+    "https://en.wikipedia.org/wiki/Drake%27s_Assault_on_Panama"
+   ]
+  },
+  {
+   "claim": "He was buried at sea ('BURIED AT SEA', 'his burial')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francis_Drake",
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://www.historyhit.com/facts-about-sir-francis-drake/",
+    "https://en.wikipedia.org/wiki/Portobelo"
+   ]
+  },
+  {
+   "claim": "B03 is 'Burial of Admiral Drake' by Thomas Davidson (1842-1919), a painter's imagining made centuries after 1596 ('A painter imagined his burial, centuries later')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Davidson_(painter)",
+    "https://commons.wikimedia.org/wiki/File:Thomas_Davidson_Burial_of_Admiral_Drake.jpg"
+   ]
+  },
+  {
+   "claim": "B04 is a later manuscript chart of Portobelo bay (c.1740, J. C. Morris, Royal Museums Greenwich) labelling forts ('Glory Castle', 'St Jeronimo') and marking no grave; the coffin is only 'assumed' to lie off Buenaventura Island near Porto Bello, so the spot is unknown ('This later chart of the bay marks its forts, but not where he lies', 'SPOT UNKNOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Drake%27s_Assault_on_Panama",
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://en.wikipedia.org/wiki/Francis_Drake"
+   ]
+  },
+  {
+   "claim": "Divers have searched for the coffin many times ('Divers have searched many times'; RMG: 'Numerous dives have been attempted'; Wikipedia: 'divers continue to search the seabed for the coffin')",
+   "sources": [
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://en.wikipedia.org/wiki/Francis_Drake",
+    "https://www.historyhit.com/facts-about-sir-francis-drake/"
+   ]
+  },
+  {
+   "claim": "In 2011 divers found wreckage thought to be the Elizabeth and Delight, two of Drake's ships scuttled in Portobelo Bay after his death; the coffin was not found ('In twenty eleven they found wrecks thought to be two of his ships. Not the coffin.', 'TWO WRECKS, NO COFFIN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Drake%27s_Assault_on_Panama",
+    "https://www.upi.com/Expedition-seeks-Sir-Francis-Drake-remains/70231319677128/",
+    "https://mass.cultureelerfgoed.nl/elizabeth"
+   ]
+  },
+  {
+   "claim": "Caption: Drake was knighted by Elizabeth I in 1581, aboard the Golden Hind at Deptford (after the circumnavigation; cause not asserted)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francis_Drake",
+    "https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of December 2026: RMG's current page says 'his body remains lost at sea'; Wikipedia's live articles say attempts to locate the coffin 'have been unsuccessful' and searches are ongoing; History Hit: 'remains lost at sea'; a September 2026 Portobelo travel piece says it has never been conclusively identified; no find reported 2024-2026",
+   "sources": [
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts",
+    "https://en.wikipedia.org/wiki/Drake%27s_Assault_on_Panama",
+    "https://www.historyhit.com/facts-about-sir-francis-drake/",
+    "https://www.thelostandfoundhostel.com/blog/2026/9/5/sir-francis-drake-and-the-mystery-beneath-the-waters-of-panama"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Sir Francis Drake, 1540-96 RMG BHC2662.tiff",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASir_Francis_Drake%2C_1540-96_RMG_BHC2662.tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Sir_Francis_Drake%2C_1540-96_RMG_BHC2662.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Marcus Gheeraerts the Younger",
+   "date": "1591date QS:P571,+1591-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING, 1591, Marcus Gheeraerts the Younger (Royal Museums Greenwich): Drake's face, head and shoulders, white lace ruff, dark coat, against a brown background. A portrait made in his lifetime, five years before his death; crop of a three-quarter-length painting.",
+   "orig_size": "5002x6317"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:1583 portrait of Sir Francis Drake.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A1583_portrait_of_Sir_Francis_Drake.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/1583_portrait_of_Sir_Francis_Drake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Jodocus Hondius I",
+   "date": "1583",
+   "depicts": "ENGRAVING, plate c.1583 (this impression a later state, printed from the original plate in the 18th century), attributed to Jodocus Hondius: Drake half-length in a slashed doublet, a globe hanging at left, his coat of arms at right. Made in his lifetime to celebrate his voyage round the world (1577-",
+   "orig_size": "7454x9498"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Drake burial Davidson.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADrake_burial_Davidson.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Drake_burial_Davidson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Thomas Davidson",
+   "date": "1500",
+   "depicts": "OIL PAINTING, undated (painter Thomas Davidson, d. 1919), \"Burial of Admiral Drake\": crew on a ship's deck lowering a body wrapped in the cross of St George, drummers and trumpeters, another ship firing a salute. A later imagining, painted about 300 years after the event, not the real moment; nothin",
+   "orig_size": "1200x788"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Portobelo RMG F0068.tiff",
+   "url": "https://commons.wikimedia.org/wiki/File%3APortobelo_RMG_F0068.tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Portobelo_RMG_F0068.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "J. C. Morris",
+   "date": "circa 1740date QS:P571,+1740-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "MANUSCRIPT CHART, c.1740, J. C. Morris (Royal Museums Greenwich): pen-and-ink outline of Portobelo bay with a small ship drawn in the water and forts labelled \"Glory Castle\" and \"St Jeronimo\". Drawn about 140 years after Drake; the ship drawn is not Drake's ship and the chart does not mark his grave",
+   "orig_size": "3424x5266"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Colombie. Porto-Bello (près Colon). Vue de la ville - (photogr.) A. S(alles) - btv1b532085548 (1 of 3).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AColombie._Porto-Bello_%28pr%C3%A8s_Colon%29._Vue_de_la_ville_-_%28photogr.%29_A._S%28alles%29_-_btv1b532085548_%281_of_3%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Colombie._Porto-Bello_%28pr%C3%A8s_Colon%29._Vue_de_la_ville_-_%28photogr.%29_A._S%28alles%29_-_btv1b532085548_%281_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Salles, André (1860-1929). Photographe",
+   "date": "1889date QS:P571,+1889-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH, 27 March 1889, André Salles (Bibliothèque nationale de France): the bay of Portobelo seen from a wooded hill, the town's roofs at the water's edge, hills beyond. Shown as a positive made from the glass negative. The place in 1889, not in 1596 and not now.",
+   "orig_size": "9092x6604"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT CLEAN (death 28 Jan 1596 off Portobelo, 2011 wrecks 'thought to be', no 2025-26 coffin find). IMAGE CLEAN (Commons dates Davidson's painting '1500', clearly wrong; 'centuries later' holds). No change."
+}

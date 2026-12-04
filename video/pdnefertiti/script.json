@@ -1,0 +1,203 @@
+{
+ "title": "Nefertiti's Lost Tomb",
+ "subtitle": "Egypt · the 1300s BC",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One of the most famous faces of ancient Egypt. Her tomb has never been found. This bust of Queen Nefertiti is more than three thousand three hundred years old.",
+   "cap": "HER TOMB\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (modern, 2006) of the painted limestone bust of Nefertiti (made about 1345 BC), Commons user Zserghei, Berlin: her face three-quarter view, tall flat-topped blue crown with a coloured band, painted eyes and lips, long neck. Modern photo of an ancient sculpture: the photo has no ancient date; the bust is ancient. The bust was found at Amarna in 1912 in the workshop of the sculptor Thutmose; it is in Berlin. One eye of the real bust is blank (no inlay) — not visible as a point here, do not claim it."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "She was queen to the pharaoh Akhenaten. Here they sit with three of their daughters under the Aten, the sun disc.",
+   "cap": "QUEEN TO\nAKHENATEN",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (modern, 2023), Commons user Neoclassicism Enthusiast, of a limestone house-altar relief from Amarna, about 1340 BC (Egyptian Museum, Berlin): Akhenaten (left) and Nefertiti (right) seated facing each other with three small daughters, the sun disc of the Aten above with rays ending in hands. Modern photo of an ancient carving."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "When and how she died is not known.",
+   "cap": "DATE OF DEATH\nUNKNOWN",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (museum, Metropolitan Museum of Art, New York) of a sandstone relief of Queen Nefertiti, about 1353–1336 BC, probably from Karnak (Thebes): her head in profile wearing a short wig, a column of hieroglyphs at right. Probably from Thebes, NOT from Amarna or a tomb."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Many kings of her era were buried in this valley, near Thebes. Her mummy has never been identified.",
+   "cap": "MUMMY NEVER\nIDENTIFIED",
+   "amber": true,
+   "img": "B04",
+   "picture": "PHOTOGRAPH, about 1857 (printed 1870s), Francis Frith: the Valley of the Kings near Thebes — a dry valley under a pyramid-shaped peak, cliffs, three tiny figures with donkeys on the path. Her tomb is not known to be here; say it is where Egypt's kings of her era were buried, not \"her tomb\"."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Some think a hidden doorway in Tutankhamun's burial chamber leads to her tomb. Years of scans have disagreed.",
+   "cap": "TUTANKHAMUN'S\nBURIAL CHAMBER",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, January 1924, Harry Burton: Howard Carter (the man kneeling in the cap) and colleagues at the opened doors of the gilded shrines inside Tutankhamun's burial chamber (KV62). The Griffith Institute notes it may be a staged re-take of the opening. It shows Tutankhamun's chamber, not any hidden chamber and nothing of Nefertiti."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Nefertiti was the Great Royal Wife (principal wife, queen) of the pharaoh Akhenaten (Amenhotep IV) and lived in the 14th century BC, c. 1370-c. 1330 BC ('She was queen to the pharaoh Akhenaten', 'QUEEN TO AKHENATEN'; caption 'In the 1300s BC, in Egypt')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nefertiti",
+    "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/the-queen/",
+    "https://www.britannica.com/biography/Nefertiti"
+   ]
+  },
+  {
+   "claim": "B01: the painted, stucco-coated limestone bust of Nefertiti is believed made about 1345 BC (about 3,370 years ago) by the sculptor Thutmose, in whose workshop at Amarna it was found in December 1912 by the German Oriental Company excavation led by Ludwig Borchardt; it is now in the Neues Museum, Berlin ('This bust of Queen Nefertiti is more than three thousand three hundred years old'; caption: found at Amarna in 1912 in the workshop of the sculptor Thutmose, now in Berlin)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+    "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/the-queen/",
+    "https://www.britannica.com/biography/Nefertiti"
+   ]
+  },
+  {
+   "claim": "The bust is one of the most copied / reproduced works of ancient Egyptian art, i.e. one of the most famous faces of ancient Egypt ('One of the most famous faces of ancient Egypt'; worded as 'one of', not 'the most famous'; refers to the sculpted face, no claim it is a portrait from life)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+    "https://en.wikipedia.org/wiki/Nefertiti",
+    "https://www.nationalgeographic.com/history/history-magazine/article/nefertiti-was-more-than-just-a-pretty-face"
+   ]
+  },
+  {
+   "claim": "Nefertiti's tomb has never been found / securely identified and her mummy has never been identified; candidates (the KV35 'Younger Lady', the KV21 mummies) are unconfirmed ('Her tomb has never been found', 'HER TOMB NEVER FOUND', 'Her mummy has never been identified', 'MUMMY NEVER IDENTIFIED'; caption: several mummies proposed, none confirmed)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nefertiti",
+    "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/the-queen/",
+    "https://www.nationalgeographic.com/adventure/article/150814-nefertiti-tomb-tutankhamun-tut-archaeology-egypt-dna",
+    "https://explorersweb.com/four-years-later-an-update-on-the-supposed-discovery-of-nefertitis-tomb/",
+    "https://www.arabnews.com/middle-east/new-scans-revive-hunt-for-nefertitis-tomb-behind-tutankhamuns-burial-chamber-3002850"
+   ]
+  },
+  {
+   "claim": "B02: the limestone house altar from Amarna (Berlin, ÄM 14145, 1351-1334 BC) shows Akhenaten and Nefertiti seated with three of their daughters under the Aten, the sun disc, whose rays end in hands ('Here they sit with three of their daughters under the Aten, the sun disc'); the Aten was the sun disc at the centre of Akhenaten's religion (caption: 'who turned Egypt toward the worship of the sun disc, the Aten')",
+   "sources": [
+    "https://www.smb.museum/en/online-offers/detail/looked-at-house-altar-featuring-akhenaten-nefertiti-and-three-of-their-daughters-under-the-solar-aten/",
+    "https://artsandculture.google.com/asset/house-altar-akhenaten-nefertiti-and-their-three-daughters-under-the-strahlenaton-artist-unknown/aAHTtvV7GG3L3Q",
+    "https://en.wikipedia.org/wiki/Nefertiti",
+    "https://www.worldhistory.org/video/219/house-altar-depicting-akhenaten-nefertiti-and-thre/"
+   ]
+  },
+  {
+   "claim": "The date and cause of Nefertiti's death remain unknown (SMB: since neither her mummy nor her husband's has been identified, date and cause remain unknown; Britannica: no record of her death) ('When and how she died is not known', 'DATE OF DEATH UNKNOWN'; caption 'When and how she died is not known')",
+   "sources": [
+    "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/the-queen/",
+    "https://www.britannica.com/question/How-did-Nefertiti-die",
+    "https://en.wikipedia.org/wiki/Nefertiti"
+   ]
+  },
+  {
+   "claim": "B04: the Valley of the Kings, on the west bank of the Nile opposite Thebes (Luxor), was the burial place of New Kingdom pharaohs c. 1539-1075 BC, including kings of Nefertiti's time (her father-in-law Amenhotep III, Tutankhamun, Ay, Horemheb); Akhenaten's own tomb was at Amarna, hence 'Kings of her time', not 'her husband' or 'her tomb' ('Kings of her time were buried in this valley, near Thebes', the picture being Frith's c.1857 photograph of the valley, no year said)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+    "https://whc.unesco.org/en/list/87/",
+    "https://en.wikipedia.org/wiki/KV62"
+   ]
+  },
+  {
+   "claim": "B05 is a Harry Burton photograph (1920s) of Howard Carter at the opened doors of the gilded shrines inside Tutankhamun's burial chamber, KV62 ('TUTANKHAMUN'S BURIAL CHAMBER'; caption 'a 1920s photograph inside Tutankhamun's tomb'; no claim it shows the exact moment of opening)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harry_Burton_(Egyptologist)",
+    "https://en.wikipedia.org/wiki/KV62",
+    "https://hyperallergic.com/141745/discovering-tutankhamun-with-photographer-harry-burton/"
+   ]
+  },
+  {
+   "claim": "Theory (stated as theory): since 2015 Nicholas Reeves and others have argued that a hidden doorway behind the (north) wall of Tutankhamun's burial chamber leads to Nefertiti's burial; scans have disagreed: a 2016 radar survey reported voids, a 2018 radar survey found no hidden chambers, and a 2026 geophysical survey (Eldamaty et al.) reported possible hidden spaces that scientists say do not show her tomb ('Some think a hidden doorway in Tutankhamun's burial chamber leads to her tomb. Years of scans have disagreed.'; caption sentence)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nefertiti",
+    "https://www.history.com/articles/has-queen-nefertitis-tomb-been-found",
+    "https://www.nationalgeographic.com/history/article/151128-tut-tomb-scans-hidden-chambers",
+    "https://www.khaleejtimes.com/world/asia/could-nefertiti-be-hidden-beyond-tutankhamuns-tomb-new-scans-revive-mystery",
+    "https://www.arabnews.com/middle-east/new-scans-revive-hunt-for-nefertitis-tomb-behind-tutankhamuns-burial-chamber-3002850"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of December 2026: Arab News (23 Sep 2026): 'her final resting place has never been found'; Khaleej Times (28 Sep 2026): 'scientists are not claiming they have found her tomb'; Live Science (Jan 2026): Hawass says only that he may be close; his repeated predictions (2022 KV21 claim, 2023-25 'within months') produced no confirmed identification; no confirmed find in news searched through Dec 2026",
+   "sources": [
+    "https://www.arabnews.com/middle-east/new-scans-revive-hunt-for-nefertitis-tomb-behind-tutankhamuns-burial-chamber-3002850",
+    "https://www.khaleejtimes.com/world/asia/could-nefertiti-be-hidden-beyond-tutankhamuns-tomb-new-scans-revive-mystery",
+    "https://www.livescience.com/archaeology/ancient-egyptians/famed-archaeologist-zahi-hawass-says-hes-close-to-finding-nefertitis-tomb-in-new-documentary",
+    "https://explorersweb.com/four-years-later-an-update-on-the-supposed-discovery-of-nefertitis-tomb/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Nefertiti berlin.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ANefertiti_berlin.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Nefertiti_berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "No machine-readable author provided. Zserghei assumed (based on copyright claims).",
+   "date": "18 April 2006 (according to Exif data)",
+   "depicts": "PHOTOGRAPH (modern, 2006) of the painted limestone bust of Nefertiti (made about 1345 BC), Commons user Zserghei, Berlin: her face three-quarter view, tall flat-topped blue crown with a coloured band, painted eyes and lips, long neck. Modern photo of an ancient sculpture: the photo has no ancient da",
+   "orig_size": "1275x1700"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Relief of the royal family, Akhenaten, Nefertiti and the three daughters, 1352–1336 BC, painted limestone, 25 × 20 cm, Egyptian Museum of Berlin.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARelief_of_the_royal_family%2C_Akhenaten%2C_Nefertiti_and_the_three_daughters%2C_1352%E2%80%931336_BC%2C_painted_limestone%2C_25_%C3%97_20_cm%2C_Egyptian_Museum_of_Berlin.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Relief_of_the_royal_family%2C_Akhenaten%2C_Nefertiti_and_the_three_daughters%2C_1352%E2%80%931336_BC%2C_painted_limestone%2C_25_%C3%97_20_cm%2C_Egyptian_Museum_of_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Neoclassicism Enthusiast",
+   "date": "2023-07-05 16:32:56",
+   "depicts": "PHOTOGRAPH (modern, 2023), Commons user Neoclassicism Enthusiast, of a limestone house-altar relief from Amarna, about 1340 BC (Egyptian Museum, Berlin): Akhenaten (left) and Nefertiti (right) seated facing each other with three small daughters, the sun disc of the Aten above with rays ending in han",
+   "orig_size": "3703x2639"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Relief of Queen Nefertiti MET DT200592.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARelief_of_Queen_Nefertiti_MET_DT200592.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Relief_of_Queen_Nefertiti_MET_DT200592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "unknown",
+   "date": "circa 1353date QS:P571,+1353-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "PHOTOGRAPH (museum, Metropolitan Museum of Art, New York) of a sandstone relief of Queen Nefertiti, about 1353–1336 BC, probably from Karnak (Thebes): her head in profile wearing a short wig, a column of hieroglyphs at right. Probably from Thebes, NOT from Amarna or a tomb.",
+   "orig_size": "4000x3200"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:-Valley of the Kings, Thebes- MET DP116369.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A-Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/-Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Francis Frith / Francis Frith",
+   "date": "circa 1857date QS:P571,+1857-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "PHOTOGRAPH, about 1857 (printed 1870s), Francis Frith: the Valley of the Kings near Thebes — a dry valley under a pyramid-shaped peak, cliffs, three tiny figures with donkeys on the path. Her tomb is not known to be here; say it is where Egypt's kings of her era were buried, not \"her tomb\".",
+   "orig_size": "3889x3082"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:The Moment Carter Opens the Shrine.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_Moment_Carter_Opens_the_Shrine.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/The_Moment_Carter_Opens_the_Shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Harry Burton",
+   "date": "3 January 1924 or 4 January 1924",
+   "depicts": "PHOTOGRAPH, January 1924, Harry Burton: Howard Carter (the man kneeling in the cap) and colleagues at the opened doors of the gilded shrines inside Tutankhamun's burial chamber (KV62). The Griffith Institute notes it may be a staged re-take of the opening. It shows Tutankhamun's chamber, not any hid",
+   "orig_size": "2360x3370"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-03; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival4.md.",
+ "blind_checks": "2026-12-03 blind checks (fresh Opus seats; FACT seat read su-json + caption only, IMAGE seat read a builder-note-free sheet): FACT CLEAN (no 2025-26 confirmation; Sept 2026 Factum survey 'tantalizing', nothing opened). IMAGE CLEAN (B01 PD-self checked hard: Sony DSC-P100 EXIF, handheld 1/13 s, case glass edge, uploaded 3 days later). Optional applied (both seats flagged it: Akhenaten was buried at Amarna): B04 'Kings of her time were buried in this valley, near Thebes.' -> 'Many kings of her era were buried in this valley, near Thebes.'; caption 'ancient carvings' -> 'ancient sculpture'."
+}

@@ -1,4 +1,8 @@
 {
+ "alarictomb": {
+  "fb_published_at": "2026-12-03T01:45:36+00:00",
+  "fb_video_id": "998583786197194"
+ },
  "alexandertomb": {
   "fb_published_at": "2026-11-27T01:45:40+00:00",
   "fb_video_id": "1878552576496567"
@@ -10,6 +14,10 @@
  "anghiari": {
   "fb_published_at": "2026-11-29T01:45:38+00:00",
   "fb_video_id": "1154669257158142"
+ },
+ "arkaiggold": {
+  "fb_published_at": "2026-12-03T15:45:43+00:00",
+  "fb_video_id": "1769632611187923"
  },
  "atalanta": {
   "fb_published_at": "2026-11-01T15:45:34+00:00",
@@ -108,6 +116,10 @@
   "fb_published_at": "2026-11-13T15:45:40+00:00",
   "fb_video_id": "1814702510658653"
  },
+ "dhammazedi": {
+  "fb_published_at": "2026-12-02T01:45:36+00:00",
+  "fb_video_id": "1677930587350449"
+ },
  "dodecahedron": {
   "fb_published_at": "2026-11-18T01:45:41+00:00",
   "fb_video_id": "2087538788559028"
@@ -155,6 +167,10 @@
  "flight19lost": {
   "fb_published_at": "2026-11-16T01:45:37+00:00",
   "fb_video_id": "1200497302417913"
+ },
+ "flordelamar": {
+  "fb_published_at": "2026-12-04T01:45:37+00:00",
+  "fb_video_id": "1865668647786365"
  },
  "gardner": {
   "fb_published_at": "2026-11-25T01:45:29+00:00",
@@ -232,6 +248,10 @@
   "fb_published_at": "2026-11-26T15:45:33+00:00",
   "fb_video_id": "1109759561896174"
  },
+ "mahoganyship": {
+  "fb_published_at": "2026-12-02T15:45:49+00:00",
+  "fb_video_id": "1443362607785482"
+ },
  "maryceleste": {
   "fb_published_at": "2026-10-16T15:45:34+00:00",
   "fb_video_id": "1761333614920760"
@@ -272,6 +292,18 @@
   "fb_published_at": "2026-11-30T21:45:37+00:00",
   "fb_video_id": "1501818905210330"
  },
+ "pdglennmiller": {
+  "fb_published_at": "2026-12-01T21:45:32+00:00",
+  "fb_video_id": "1456727553108216"
+ },
+ "pdhudson": {
+  "fb_published_at": "2026-12-03T21:45:39+00:00",
+  "fb_video_id": "1177329668093568"
+ },
+ "pdleichhardt": {
+  "fb_published_at": "2026-12-02T21:45:38+00:00",
+  "fb_video_id": "1730672068633717"
+ },
  "pdprinces": {
   "fb_published_at": "2026-11-29T21:45:38+00:00",
   "fb_video_id": "2947409822281571"
@@ -279,6 +311,10 @@
  "pdscorpion": {
   "fb_published_at": "2026-11-28T21:45:37+00:00",
   "fb_video_id": "1624052898907465"
+ },
+ "pekingfossils": {
+  "fb_published_at": "2026-12-01T15:45:46+00:00",
+  "fb_video_id": "1455414379524448"
  },
  "phaistos": {
   "fb_published_at": "2026-10-24T15:45:35+00:00",

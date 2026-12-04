@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdboone",
+ "kicker": "DANIEL BOONE'S GRAVE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdboone",
+   "img": "B01",
+   "vo": "Daniel Boone has a grave in Kentucky and one in Missouri, and both claim him. He was painted in Missouri in eighteen twenty, months before he died.",
+   "cap": "TWO GRAVES",
+   "amber": true
+  },
+  {
+   "src": "pdboone",
+   "img": "B02",
+   "vo": "The man who blazed the road into Kentucky had made Missouri his home.",
+   "cap": "BOONE · 1820"
+  },
+  {
+   "src": "pdboone",
+   "img": "B03",
+   "vo": "He died that September in St. Charles County, and was buried beside his wife, Rebecca, near Marthasville.",
+   "cap": "ST. CHARLES\nCOUNTY"
+  },
+  {
+   "src": "pdboone",
+   "img": "B04",
+   "vo": "In eighteen forty-five, their remains, or what were taken for them, were reburied in Frankfort, Kentucky.",
+   "cap": "REBURIED IN\nKENTUCKY"
+  },
+  {
+   "src": "pdboone",
+   "img": "B05",
+   "vo": "In Missouri, some say the wrong grave was opened, and Boone never left. Neither side has ever proved its case.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}
