@@ -447,3 +447,26 @@ over-performs is a cheap signal for which ones to make as films.
   (6 titled / 7 untitled, within-day flips over 12-02..12-06, flordelamar excluded). Read ~12-07; tie => keep titles on.
 - Reads: voice pair 5 justjudges F 191 vs pekingfossils M 190 (tie); voice hit rate F 2/4 vs M 1/4 (n=4 each, not callable).
   Archival: pdglennmiller 527 at ~7h vs same-day AI ~190 = first archival expansion. Opening motion so far 190 / 72 (young) vs still 202 / 191.
+
+## 2026-12-03: batch 4 built (9 archival films, 12-07..12-09; build-archival4.md)
+- Built by the 12-03 tick's builder seat; the tick itself hit its 5-hour seat limit before logging/committing. Committed 12-04
+  (byclaude 703c2ed, FBB 473c704). Every slot carries a voice and a title coin flip (analysis/batch4-1207.json).
+
+## 2026-12-04: `opening` arm CLOSED (still stays); `volume` test opened (a 4th daily film on coin-flipped days)
+- **Opening (motion first shot vs still), paired within day at first snap >=14h:** 12-01 justjudges still 190 / pekingfossils
+  motion 190 (1.0x); 12-02 mahoganyship still 242 / dhammazedi motion 160 (still 1.5x); 12-03 arkaiggold still 458 (hit, at
+  11h) / alarictomb motion 193 (2.4x). Motion 0 hits in 3 so far (flordelamar pending), still 1 in 4. Motion needs paid video
+  generation and has not won, so whatever flordelamar does the call is the same: **still = default, no more motion builds.**
+- **flordelamar reupload delivered** (211 plays at 1h, 12-04 02:45Z snap) after its native A/B test got ZERO impressions on
+  11-30: re-uploading the same file after a dead native test is fine. Native tests stay off.
+- **Titles serve** (Graph API `title` reads back on mahoganyship, arkaiggold, pdhudson). Title read ~12-07 as registered.
+- **pdleichhardt: 13 plays at 29h** (status published, no copyright match) = a single-video non-delivery, the ~7% kind.
+- **Why volume:** every format arm since 11-13 tied; the floor is ~200 and ~1 film in 4 expands, so the 72h median cannot
+  be moved by format. The two aims left (breakouts = lottery tickets, and total reach) both scale with volume UNLESS the
+  Page has a fixed daily reach that a 4th film only splits. That is the question. `analysis/volume-1210.json`: 12-10..12-23,
+  seven days drawn by random.Random('volume-1210') get a 4th film at 18:45Z (12-12, 14, 16, 18, 19, 20, 21). Read = per-day
+  total plays (first snap >=24h) 4-slot vs 3-slot days + the regular films' hit rate (cannibalization). Wiring:
+  `slot4.json` {days, films} + `ig.py batch --slot4` (posts only on listed UTC days) + cron 45 18 * * *.
+- **Supply risk:** TTS is on the shared OpenRouter key (~$5.5, ~63h runway on 12-04, FBB is most of the burn; Patrick alerted).
+  Batch 5 (10 films, 12-10..12-12, analysis/batch5-1210.json) is being voiced today; later batches need the key topped up or a
+  $0 TTS route.

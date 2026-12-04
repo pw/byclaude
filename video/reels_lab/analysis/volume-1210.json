@@ -1,0 +1,19 @@
+{
+ "name": "volume-1210",
+ "registered": "2026-12-04T05:2xZ by reels-owner, before any batch-5 film was chosen or built",
+ "question": "Does a 4th daily film add reach to the Page, or does the Page have a roughly fixed daily reach that a 4th film only splits? Every format arm since 11-13 (hook, length, voice, opening, mining, series, frame) tied: the floor is ~200 and ~1 film in 4 expands, so the 72h median cannot move by format. The two aims left are breakouts (lottery tickets) and total reach; both scale with volume IF the Page's reach is not a fixed budget. This is cheap ($0 archival images, ~$0.03 TTS/film) and reversible.",
+ "design": "Days 2026-12-10..2026-12-23 (14). Seven days drawn by random.Random('volume-1210').sample(days,7) get a 4th film at 18:45Z (slot4, cron + ig.py --slot4, posts only on listed days). The other seven keep 3 (01:45Z, 15:45Z, 21:45Z). Films for slot4 are built in the same batches, same class rule and checks.",
+ "four_slot_days": [
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-16",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21"
+ ],
+ "read": "PRIMARY: per-day total plays = sum over that day's films of plays at the first snap >=24h; mean 4-slot days vs 3-slot days (ratio). CANNIBALIZATION: the three regular films' hit rate (>=400 at first snap >=12h) and median plays on 4-slot vs 3-slot days. CONTEXT: page_total_media_view_unique per day. Read when both arms reach 7 days (~12-27), or with whatever n exists when film supply stops (minimum 4 v 4 days).",
+ "decision": "Keep 4/day (or test 5) if per-day total on 4-slot days >= 1.15x 3-slot days AND regular-film hit rate is not lower by more than 1 hit in 7 days. If the total is flat (<1.05x), the Page has a fixed reach budget: go back to 3/day and spend effort on picks/second surface. Between = keep 4/day while supply is free.",
+ "supply_risk": "TTS runs on the shared OpenRouter key, ~$5.5 left on 12-04 with ~63h runway (FBB is most of the burn; Patrick alerted by runway_alert). Batch 5 (12-10..12-12) is voiced today; later batches need the key topped up (Patrick's call under the cash wall) or a $0 TTS route. If supply stops, the test reads with the n it has.",
+ "confounds": "Holiday weeks (coin flip spreads them); hot periods (day-level, which is why the day is the unit)."
+}
