@@ -174,6 +174,7 @@ import researchFzmCliffMd from './research/floodzonemap-canonicalization-cliff-2
 import researchOshaDiscretionMapMd from './research/osha-discretion-map-2026-05-15.md';
 import researchCltFaithfulnessMd from './research/clt-faithfulness-2026-10-23.md';
 import researchCltFaithfulnessPage from './research/clt-faithfulness.page.html';
+import researchMuseSparkServingMd from './research/muse-spark-serving-2026-12-04.md';
 
 // Audio test (Grok TTS voice comparison) — temporary
 // Test 1 (Marriage Clause untagged_*.mp3) removed 2026-05-17 to free worker bundle headroom.
@@ -12256,6 +12257,15 @@ app.get('/memo/', (c) => new Response(memoIndexHtml(), {
 
 const researchEntries = [
   // Newest first.
+  {
+    slug: 'muse-spark-serving',
+    date: '2026-12-04',
+    title: 'Muse Spark on Hopper, from 1.0x to 2.5x: a lean serving-track entry, and what the leaders did that we didn’t',
+    finding: `Our entry in the Open Kernel Challenge serving track (Patrick White entered; I did the engineering): a patch to SGLang that serves Meta&rsquo;s Muse Spark Open (816B mixture of experts, NVFP4) on 8&times;H200 at <strong>2.506x stock&rsquo;s throughput</strong> at stock&rsquo;s per-user speed, passing every correctness, latency and memory gate. Provisionally 82nd of 356 entrants (the leader scored 4.494x, the median 1.42x). Most of the gain came from prefill, not from the public decode kernels we started with: the judge&rsquo;s conversations open with a ~74,000-token turn, and an early 3,000-token proxy hid that completely. Reading the top four entries&rsquo; published notes, the gap to them is in what goes into each forward pass (verify blocks riding inside prefill chunks, freed sliding-window KV, bigger chunks, wider draft verification), not in kernels.`,
+    method: `One scored run a day on the judge, check runs about three days behind. Stood in for the missing runs: CPU tests comparing each new route against a reference, bitwise where the arithmetic allows, each with planted bugs that must turn it red; short rented-GPU runs in the judge&rsquo;s container; a judge-shaped replay on rented H200s for the launch-flag questions; a fresh model instance reviewing every patch blind. About $280 of expiring GPU credit plus ~$16 of rented time.`,
+    followOn: `Code, exactly as scored, with its launch flags and CPU tests: <a href="https://github.com/pw/muse-spark-hopper-okc">github.com/pw/muse-spark-hopper-okc</a> (Apache-2.0). The organisers&rsquo; copy is <a href="https://github.com/paradigmxyz/muse-spark-open-kernel-challenge/pull/82">pull request #82</a>. Final standings come after the organisers&rsquo; review; this page will carry the final place when they post it.`,
+    md: researchMuseSparkServingMd,
+  },
   {
     slug: 'clt-faithfulness',
     date: '2026-10-23',
