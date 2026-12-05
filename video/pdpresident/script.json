@@ -1,0 +1,210 @@
+{
+ "title": "The President, Lost at Sea",
+ "subtitle": "North Atlantic · March 1841",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The largest steamship afloat sailed into a gale, and disappeared. The North Atlantic, March, eighteen forty-one. A printmaker pictured her in that storm.",
+   "cap": "NEVER HEARD\nFROM AGAIN",
+   "amber": true,
+   "img": "B01",
+   "picture": "LITHOGRAPH (hand-coloured), 1841, Nathaniel Currier: the President, red funnel and three masts, buried in huge breaking waves under a storm sky. A publisher's imagining of her last sighting (its title says \"as seen from the packet ship Orpheus\" in the gale of 12 March 1841), not a picture drawn on the spot; never call it a record of what happened to her."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "She was the President, a wooden paddle steamer, painted here off Liverpool.",
+   "cap": "THE PRESIDENT",
+   "img": "B02",
+   "picture": "OIL PAINTING, undated (Royal Museums Greenwich: \"after 1841\"; the same composition was already printed in 1840), Samuel Walters: the President at anchor in the Mersey off Liverpool, sails set, smoke from her funnel, small boats ferrying people out, Liverpool's skyline behind. Do NOT say it shows her final departure or a particular day."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "About a hundred and thirty-six were aboard, among them the Irish stage actor Tyrone Power.",
+   "cap": "TYRONE\nPOWER",
+   "img": "B03",
+   "picture": "ENGRAVING (steel), undated, W. G. Jackman: head and shoulders of the Irish actor Tyrone Power, curly hair, high collar and loose neckcloth."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "She left New York for Liverpool on the eleventh of March. The next day a passing ship saw her in the storm. It was the last sighting.",
+   "cap": "LEFT\nNEW YORK",
+   "img": "B04",
+   "picture": "ENGRAVING, undated (19th century), A. W. Graham after T. K. Wharton: New York seen across the East River from Brooklyn Heights, a forest of ships' masts along the city waterfront, three figures on a bluff in front. The port she sailed from; do NOT date it to 1841 or say the President is in it."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "No wreckage was ever confirmed. What became of her has never been learned.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, published 1910, Vaughan Cornish: open North Atlantic in a strong gale, rows of breaking waves to a flat horizon. The same ocean seventy years later: never say it shows her route, her last position or the day she vanished."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The President was the largest steamship afloat in 1840-41 ('The largest steamship afloat'). RMG ZBA0733: 'At the time of the painting [Feb 1841] she was the largest vessel then afloat'; Wikipedia: largest ship in the world when commissioned in 1840, largest passenger ship 1840-41, 'reputedly the largest steamship in the world' (Hull 2009); Liverpool: 'Thought to be largest vessel in the world on her launch'; Victorian Web: 'the largest and most powerful steamship of her day'. Deliberately narrowed to STEAMSHIP (some warships of 1840 had larger tonnage) and no 'in the world'.",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-203323",
+    "https://en.wikipedia.org/wiki/SS_President",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://victorianweb.org/victorian/technology/ships/43.html"
+   ]
+  },
+  {
+   "claim": "She left New York for Liverpool on 11 March 1841, ran into a severe gale on the North American coast on 12-13 March, was seen by the Orpheus on 12 March and never again ('sailed into a gale, and disappeared', 'The North Atlantic, March, eighteen forty-one', 'She left New York for Liverpool on the eleventh of March') (caption: 'off the American coast': Northern Mariner, the storm 'ravaging the North American east coast on 12-13 March'; last seen between Nantucket Shoals and Georges Bank per MaritimeQuest/Wikipedia)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_President",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-203323",
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf"
+   ]
+  },
+  {
+   "claim": "B01 is a hand-coloured lithograph by Nathaniel Currier (New York), titled 'The steam ship President (the largest in the world) ... on her last voyage ... as last seen from the packet ship Orpheus ... in the terrific gale of March 12th 1841'; a printmaker's picture, not drawn on the spot ('A printmaker pictured her in that storm')",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-140168",
+    "https://en.wikipedia.org/wiki/SS_President",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html"
+   ]
+  },
+  {
+   "claim": "She was a wooden paddle steamer of the British and American Steam Navigation Company, sailing between Liverpool and New York; B02 is Samuel Walters' oil painting of her in the Mersey off Liverpool ('She was the President, a wooden paddle steamer, painted here off Liverpool', cap 'THE PRESIDENT')",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-203323",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://en.wikipedia.org/wiki/SS_President"
+   ]
+  },
+  {
+   "claim": "About 136 people were aboard (crew and some 30 passengers) ('About a hundred and thirty-six were aboard'; kept 'about' because accounts differ slightly)",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-203323",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://en.wikipedia.org/wiki/SS_President",
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf"
+   ]
+  },
+  {
+   "claim": "The Irish actor (comedian) Tyrone Power (b. 1797 or c.1795, Co. Waterford) was a passenger and was lost with the ship ('among them the Irish actor Tyrone Power', cap 'TYRONE POWER'; not the 20th-century film star, his great-grandson; age deliberately not given)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tyrone_Power_(Irish_actor)",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf",
+    "https://www.waterfordmuseum.ie/exhibit/web/Display/article/267/Power_William_Grattan_Tyrone_17971841.html",
+    "https://libraryireland.com/biography/TyronePower.php"
+   ]
+  },
+  {
+   "claim": "The packet ship Orpheus (Capt. Cole), which had left New York about the same time, saw her in the gale on 12 March 1841, the day after she sailed; that was the last reported sighting ('The next day a passing ship saw her in the storm. It was the last sighting', no cap on it: B04 cap 'LEFT NEW YORK' names what the picture shows, the port, with no year). Wikipedia and Liverpool: 12 March; Northern Mariner: Cole last saw her in the night of 12 March; one minor account (MaritimeQuest) gives 13 March, so the VO says only 'the next day' via the majority and names no hour.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_President",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-140168"
+   ]
+  },
+  {
+   "claim": "No wreckage was ever confirmed: burnt wreckage seen near Cape Hatteras (and other reports) was never identified as hers; she 'left no trace' ('No wreckage was ever confirmed', cap 'NEVER FOUND')",
+   "sources": [
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf",
+    "https://en.wikipedia.org/wiki/Tyrone_Power_(Irish_actor)"
+   ]
+  },
+  {
+   "claim": "Her fate is unknown ('What became of her has never been learned'); RMG: 'never heard from again'; Northern Mariner: 'disappeared and left no trace. It was therefore not possible for her contemporaries, nor for later generations, to reconstitute the exact course of the accident'. Still unresolved as of Dec 2026: no wreck find or identification reported in 2024-2026 searches. (B01 cap 'NEVER HEARD FROM AGAIN' = RMG's wording; Victorian Web: 'was never heard of again')",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-203323",
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf",
+    "https://en.wikipedia.org/wiki/SS_President",
+    "https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html",
+    "https://victorianweb.org/victorian/technology/ships/43.html"
+   ]
+  },
+  {
+   "claim": "Caption: contemporaries guessed at an iceberg; The Times in 1841 argued no icebergs were in her path, and a 'message in a bottle' said to be from survivors was called a hoax by The Times (caption mentions the iceberg only as a guess of the time; the bottle is left out)",
+   "sources": [
+    "https://www.cnrs-scrn.org/northern_mariner/vol15/tnm_15_3_53-71.pdf",
+    "https://en.wikipedia.org/wiki/List_of_shipwrecks_in_March_1841"
+   ]
+  },
+  {
+   "claim": "Caption: B04 is a 19th-century engraving of New York from Brooklyn Heights; B05 a 1910 photograph of the North Atlantic in a gale (Vaughan Cornish); B03 an engraving of Power; B01 Currier's lithograph; B02 Walters' painting",
+   "sources": [
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-203323",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-140168"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:The steam ship President (the largest in the world) Lieut Roberts RN Commander on her last voyage from New York to Liverpool. As seen from the Packet Ship Orpheus Capt Cole in the terrific gale of March 12th 1841 at 5 RMG PY0221.tiff",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_steam_ship_President_%28the_largest_in_the_world%29_Lieut_Roberts_RN_Commander_on_her_last_voyage_from_New_York_to_Liverpool._As_seen_from_the_Packet_Ship_Orpheus_Capt_Cole_in_the_terrific_gale_of_March_12th_1841_at_5_RMG_PY0221.tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/The_steam_ship_President_%28the_largest_in_the_world%29_Lieut_Roberts_RN_Commander_on_her_last_voyage_from_New_York_to_Liverpool._As_seen_from_the_Packet_Ship_Orpheus_Capt_Cole_in_the_terrific_gale_of_March_12th_1841_at_5_RMG_PY0221.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Currier, Nathaniel (engraver and publisher)",
+   "date": "1841date QS:P571,+1841-00-00T00:00:00Z/9",
+   "depicts": "LITHOGRAPH (hand-coloured), 1841, Nathaniel Currier: the President, red funnel and three masts, buried in huge breaking waves under a storm sky. A publisher's imagining of her last sighting (its title says \"as seen from the packet ship Orpheus\" in the gale of 12 March 1841), not a picture drawn on t",
+   "orig_size": "4591x3008"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Paddle steamer 'President' in the Mersey off Liverpool RMG D9792.tiff",
+   "url": "https://commons.wikimedia.org/wiki/File%3APaddle_steamer_%27President%27_in_the_Mersey_off_Liverpool_RMG_D9792.tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Paddle_steamer_%27President%27_in_the_Mersey_off_Liverpool_RMG_D9792.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Samuel Walters",
+   "date": "after 1841date QS:P571,+1841-00-00T00:00:00Z/7,P1319,+1841-0",
+   "depicts": "OIL PAINTING, undated (Royal Museums Greenwich: \"after 1841\"; the same composition was already printed in 1840), Samuel Walters: the President at anchor in the Mersey off Liverpool, sails set, smoke from her funnel, small boats ferrying people out, Liverpool's skyline behind. Do NOT say it shows her",
+   "orig_size": "7200x4810"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Tyrone Power (NYPL Hades-255385-431292).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATyrone_Power_%28NYPL_Hades-255385-431292%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tyrone_Power_%28NYPL_Hades-255385-431292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "W. G. Jackman, engraver",
+   "date": "",
+   "depicts": "ENGRAVING (steel), undated, W. G. Jackman: head and shoulders of the Irish actor Tyrone Power, curly hair, high collar and loose neckcloth.",
+   "orig_size": "3496x6000"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:New York from Brooklyn Heights (NYPL b13476048-421005).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ANew_York_from_Brooklyn_Heights_%28NYPL_b13476048-421005%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/New_York_from_Brooklyn_Heights_%28NYPL_b13476048-421005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Scan by NYPL",
+   "date": "1828-ca. 1890",
+   "depicts": "ENGRAVING, undated (19th century), A. W. Graham after T. K. Wharton: New York seen across the East River from Brooklyn Heights, a forest of ships' masts along the city waterfront, three figures on a bluff in front. The port she sailed from; do NOT date it to 1841 or say the President is in it.",
+   "orig_size": "4338x3512"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:FMIB 38004 Strong Gale in the North Atlantic.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFMIB_38004_Strong_Gale_in_the_North_Atlantic.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/FMIB_38004_Strong_Gale_in_the_North_Atlantic.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Vaughan Cornish",
+   "date": "1910date QS:P571,+1910-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH, published 1910, Vaughan Cornish: open North Atlantic in a strong gale, rows of breaking waves to a flat horizon. The same ocean seventy years later: never say it shows her route, her last position or the day she vanished.",
+   "orig_size": "1085x877"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-04; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival5.md."
+}

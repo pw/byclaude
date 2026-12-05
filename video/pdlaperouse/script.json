@@ -1,0 +1,166 @@
+{
+ "title": "La Pérouse, Vanished",
+ "subtitle": "Botany Bay to Vanikoro · 1788",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Botany Bay, March, seventeen eighty-eight. Jean-François de La Pérouse sailed out with two French frigates, and vanished.",
+   "cap": "SAILED OUT\nAND VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, undated (late 18th / early 19th century), engraved by Branche: head-and-shoulders portrait of Jean-François de La Pérouse in a naval coat with epaulettes, a powdered wig tied with a ribbon, a faint half-smile. A printed portrait, not a photograph; date unknown, so give it no year."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In seventeen eighty-five, Louis the Sixteenth had sent him round the world, a scene painted decades later.",
+   "cap": "SENT ROUND\nTHE WORLD",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1817, Nicolas-André Monsiau: Louis XVI, seated in a pale silk suit, points at a large map held open by La Pérouse (left, in blue naval coat and red breeches); a gilded globe on the table, courtiers behind. Painted 32 years after the event (the June 1785 audience): a later imagining, not an eyewitness picture."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His ships, the Boussole and the Astrolabe, were drawn at anchor during the voyage.",
+   "cap": "BOUSSOLE AND\nASTROLABE",
+   "img": "B03",
+   "picture": "DRAWING (wash), 1786, unknown artist of the expedition: the two frigates, Astrolabe and Boussole, at anchor below forested slopes and snow mountains, small boats alongside, probably on the Alaskan coast. Drawn during the voyage, two years before the disappearance; it is not Botany Bay and not Vanikoro."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen twenty-eight, a French ship named for the lost Astrolabe reached Vanikoro, where both frigates had been wrecked on the reefs.",
+   "cap": "VANIKORO · 1828",
+   "img": "B04",
+   "picture": "LITHOGRAPH, published 1833 (scene of 1828), after Louis-Auguste de Sainson, Dumont d'Urville's expedition: a three-masted ship under sail on a choppy sea, a low mountainous island (Vanikoro) on the horizon, a small canoe sail near it. The ship is d'Urville's corvette L'Astrolabe (a later ship that took the old name), NOT La Pérouse's Astrolabe."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Islanders said survivors built a small boat and sailed away. What became of them, and of La Pérouse, has never been learned.",
+   "cap": "FATE\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "ENGRAVING, 1873, Jules Noël (from 'Les Naufrages célèbres'): a tall monument in a museum room at the Louvre, its sides hung with recovered pieces (cannon barrels, rings, wheels), the base lettered 'DÉBRIS DU NAUFRAGE DE LA PÉROUSE'. A display of wreck relics in Paris, not the wreck site."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The expedition (frigates Boussole and Astrolabe) left Botany Bay in March 1788 (10 March per Wikipedia, Milsom, Discovery UK, collection-laperouse.fr; no day used in vo/cap/caption) and disappeared: neither La Pérouse nor any of his men were seen again by Europeans ('Botany Bay, March, seventeen eighty-eight', 'sailed out with two French frigates, and vanished', 'SAILED OUT AND VANISHED'; Milsom 2025: 'On 10 March LaPérouse put to sea again and disappeared'; The Conversation: 'sailed out of Botany Bay in March 1788')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901",
+    "https://www.discoveryuk.com/mysteries/what-happened-to-the-lost-expedition-of-laperouse/",
+    "https://en.wikipedia.org/wiki/French_ship_Astrolabe_(1781)"
+   ]
+  },
+  {
+   "claim": "Boussole and Astrolabe were frigates ('two French frigates')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/French_ship_Astrolabe_(1781)",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://musee-marine.fr/en/collections/brest/titre-par-defaut-1.html"
+   ]
+  },
+  {
+   "claim": "In June 1785 Louis XVI appointed La Pérouse to lead an expedition around the world (global exploration of the Pacific); the ships left Brest on 1 August 1785 ('In seventeen eighty-five, Louis the Sixteenth had sent him round the world', 'SENT ROUND THE WORLD')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://www.collection-laperouse.fr/en/history"
+   ]
+  },
+  {
+   "claim": "B02 is Nicolas-André Monsiau's painting 'Louis XVI giving his instructions to La Pérouse', 1817 (Château de Versailles), 32 years after the 1785 audience ('a scene painted decades later'; no day given: sources differ 26 vs 29 June)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Louis_XVI_et_La_P%C3%A9rouse.jpg",
+    "https://en.wikipedia.org/wiki/Louis_XVI_Giving_His_Instructions_to_La_P%C3%A9rouse",
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse"
+   ]
+  },
+  {
+   "claim": "B03 is a drawing of the frigates Astrolabe and Boussole at anchor made during the La Pérouse expedition, c.1786, probably on the Alaskan coast (the expedition was at Alaska in June-July 1786) ('His ships, the Boussole and the Astrolabe, were drawn at anchor during the voyage', 'BOUSSOLE AND ASTROLABE'; artist unknown, so no artist named; place not named in vo)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Fr%C3%A9gates_Astrolabe_et_Boussole_vers_1786_pendant_l%27expedition_La_Perouse.jpg",
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://www.collection-laperouse.fr/en/history"
+   ]
+  },
+  {
+   "claim": "In 1828 Dumont d'Urville reached Vanikoro in the corvette Astrolabe (the former Coquille, renamed Astrolabe in honour of La Pérouse's ship) and collected remains of the wrecks; B04 is the 1833 lithograph after Louis-Auguste de Sainson of this ship off Vanikoro ('In eighteen twenty-eight, a French ship named for the lost Astrolabe reached Vanikoro', 'VANIKORO · 1828'; it does NOT say d'Urville found the site first: Dillon was there in 1827)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jules_Dumont_d%27Urville",
+    "https://www.collection-laperouse.fr/en/history",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://commons.wikimedia.org/wiki/File:Durville-Vanikoro-Astrolabe.jpg"
+   ]
+  },
+  {
+   "claim": "Both frigates had been wrecked on the reefs of Vanikoro (Santa Cruz group, Solomon Islands) ('where both frigates had been wrecked on the reefs'; Wikipedia: 'Both ships had been wrecked on Vanikoro's reefs'; The Conversation: 'both frigates had smashed against the island's fringing reef')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901",
+    "https://www.discoveryuk.com/mysteries/what-happened-to-the-lost-expedition-of-laperouse/",
+    "https://www.collection-laperouse.fr/en/history"
+   ]
+  },
+  {
+   "claim": "According to Vanikoro islanders' accounts (gathered by Dillon and d'Urville), some survivors built a small two-masted vessel from the wreckage and sailed away; what became of them is unknown ('Islanders said survivors built a small boat and sailed away'; stated as islanders' account, not fact)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901",
+    "https://www.discoveryuk.com/mysteries/what-happened-to-the-lost-expedition-of-laperouse/",
+    "https://www.collection-laperouse.fr/en/history",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf"
+   ]
+  },
+  {
+   "claim": "What became of the survivors and of La Pérouse has never been established ('What became of them, and of La Pérouse, has never been learned', 'FATE UNKNOWN'; Discovery UK 2022: 'Nobody has ever discerned the fate of any of these men'; Dillon's 1827 letter quoted by Milsom 2025: 'their ultimate fate is still unknown'; Conversation: 'What became of this vessel and its crew ... has been an ongoing mystery')",
+   "sources": [
+    "https://www.discoveryuk.com/mysteries/what-happened-to-the-lost-expedition-of-laperouse/",
+    "https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://www.collection-laperouse.fr/en/history"
+   ]
+  },
+  {
+   "claim": "Caption: Irish captain Peter Dillon traced relics (swords) on Tikopia to Vanikoro in 1826 and recovered anchors, cannonballs, bells and other remains at Vanikoro in 1827; d'Urville followed in 1828",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://www.collection-laperouse.fr/en/history",
+    "https://www.discoveryuk.com/mysteries/what-happened-to-the-lost-expedition-of-laperouse/"
+   ]
+  },
+  {
+   "claim": "Caption: one researcher (Garrick Hitchcock, ANU, Journal of Pacific History 2017) has suggested, from an 1818 castaway's account, that the survivors' boat may have been wrecked in Torres Strait (a theory only)",
+   "sources": [
+    "https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901",
+    "https://phys.org/news/2017-08-clue-reveal-fate-famous-french.html",
+    "https://www.sciencedaily.com/releases/2017/08/170830114820.htm"
+   ]
+  },
+  {
+   "claim": "Caption/B05: relics recovered from Vanikoro were brought to Paris and put on display (Musée de la Marine, housed in the Louvre from 1827); B05 is Jules Noël's 1873 engraving of the relic monument lettered 'Débris du naufrage de La Pérouse'; Vanikoro material is now held by the Musée national de la Marine in Paris and the maritime museum in Nouméa (no claim in vo; picture only)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Naufrage_de_la_P%C3%A9rouse-d%C3%A9bris_expos%C3%A9s_au_Louvre-gravure.jpg",
+    "https://en.wikipedia.org/wiki/Mus%C3%A9e_national_de_la_Marine",
+    "https://collections.sea.museum/objects/135735/plan-des-iles-vanikoro-ou-de-la-perouse-reconnues-par-le-ca"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Hakluyt Society journal, June 2025 (Milsom, 'A Tangled Web: The Search for LaPérouse') treats the expedition as having 'sailed away beyond the horizon and never been heard from again'; Solomon Times, 26 November 2026: the Solomon Islands culture ministry and France plan new archaeological research on Vanikoro (around June 2027) 'to find further evidence of La Pérouse's expedition'; no report 2024-2026 of the survivors or La Pérouse being found",
+   "sources": [
+    "https://www.solomontimes.com/news/culture-ministry-and-france-to-pursue-la-prouse-research-on-vanikoro/13443",
+    "https://www.hakluyt.com/downloadable_files/Journal/Milsom_Laperouse.pdf",
+    "https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901"
+   ]
+  }
+ ]
+}

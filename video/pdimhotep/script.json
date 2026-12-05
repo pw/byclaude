@@ -1,0 +1,160 @@
+{
+ "title": "The Lost Grave of Imhotep",
+ "subtitle": "Saqqara, Egypt · c.2650 BC",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This man became a god. Imhotep. Centuries later, Egyptians prayed to him for healing, and cast bronzes like this one. No one has ever found his grave.",
+   "cap": "A MAN WHO\nBECAME A GOD",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (modern museum photo, Metropolitan Museum of Art) of a BRONZE STATUETTE made 332–30 BC (Ptolemaic Period), maker unknown: Imhotep seated, skullcap, inlaid eyes, an open papyrus roll across his lap. Made about 2,300 years after he lived: a later devotional image of the deified Imhotep, not a portrait from life. 14 cm tall."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "More than forty-six centuries ago, he served this king, Djoser, as chancellor and high priest.",
+   "cap": "KING DJOSER",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (modern, 2025) of a LIMESTONE STATUE, Third Dynasty, Egyptian Museum Cairo: the seated King Djoser (Netjerikhet), head and chest, headdress, long beard, damaged face. This is the king Imhotep served. This statue does NOT carry Imhotep's name (that is a different statue base); never say it does. Modern photo: never give the photo a past year."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Tradition credits him with Djoser's Step Pyramid, Egypt's first pyramid, here in the eighteen hundreds.",
+   "cap": "STEP PYRAMID\nSAQQARA",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (albumen print), 1870–1888, Antonio Beato: the Step Pyramid of Djoser at Saqqara, six stepped tiers, sand drifted around its base, unexcavated ground. A 19th-century view; do not give it one exact year."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He most likely lies somewhere in this desert. In the nineteen sixties, an archaeologist spent years searching here for his tomb.",
+   "cap": "SEARCHED\nFOR YEARS",
+   "amber": true,
+   "img": "B04",
+   "picture": "PHOTOGRAPH (glass-plate negative, 19th century, undated, photographer unknown): the Saqqara desert, a ruined rubble pyramid in front, the Step Pyramid behind, a man riding a donkey across the sand. The front pyramid is NOT the Step Pyramid and NOT Imhotep's tomb."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Today the pyramid still stands, and the search for the man credited with it goes on.",
+   "cap": "THE SEARCH\nGOES ON",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, before May 2026), lumoplank: the Step Pyramid of Djoser at Saqqara today from the desert floor, blue sky, a small modern hut at the left. Modern photo: never give it a past year."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Imhotep, a non-royal official of King Djoser, was deified after his death: from the Late Period his cult grew (temples, priests, first at Saqqara) and he was worshipped as a god of healing/medicine; the Greeks equated him with Asclepius ('This man became a god', 'Egyptians prayed to him for healing', 'A MAN WHO BECAME A GOD'; Wikipedia: 'among fewer than a dozen non-royal Egyptians who were deified after their deaths', 'Two thousand years after his death, Imhotep's status had risen to that of a god of medicine and healing')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://arce.org/?p=2456",
+    "https://www.britannica.com/biography/Imhotep"
+   ]
+  },
+  {
+   "claim": "B01 is the Met's 'Statue of Seated Imhotep', 332-30 BCE (Ptolemaic Period), cupreous metal with precious-metal inlay, H. 14 cm, acc. 26.7.852a,b: one of many small bronze votive statuettes of the deified Imhotep made in the Late and Ptolemaic periods, over 2,000 years after he lived (Djoser c.2667-2648 BC; statuette 332-30 BC = c.2,300+ years) ('Centuries later ... cast bronzes like this one'; deliberately not presented as a portrait from life)",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/548300",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/548300",
+    "https://www.metmuseum.org/art/collection/search/551301",
+    "https://en.wikipedia.org/wiki/Imhotep"
+   ]
+  },
+  {
+   "claim": "Imhotep's tomb has never been found / its location is unknown ('No one has ever found his grave'; Wikipedia: 'The location of his tomb remains unknown, despite efforts to find it'; ARCE: the tomb has yet to be discovered; ARCE notes some experts allow it may have been found already but never identified, so 'found' here = found and identified as his)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://arce.org/?p=2456",
+    "https://greekreporter.com/2026/10/27/ancient-egyptian-statues-point-imhotep-tomb/"
+   ]
+  },
+  {
+   "claim": "Imhotep served King Djoser (Third Dynasty, reign c.2667-2648 BC per Wikipedia; Britannica c.2650-2575 BC for the dynasty era) as chancellor (royal seal-bearer of the king of Lower Egypt) and high priest of Heliopolis (of Ra), titles on the base of a Djoser statue (Cairo JE 49889) ('More than forty-six centuries ago' = before c.2610 BC under any common chronology; 'he served this king, Djoser, as chancellor and high priest'; 'KING DJOSER' names the king in B02's statue, which is not the inscribed base)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://arce.org/?p=2456",
+    "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+    "https://www.britannica.com/biography/Imhotep"
+   ]
+  },
+  {
+   "claim": "Imhotep is credited by later tradition and by many Egyptologists with designing Djoser's Step Pyramid at Saqqara (Manetho, 3rd century BC: 'inventor of building in stone'); no text from his lifetime calls him its architect ('Tradition credits him with Djoser's Step Pyramid')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+    "https://arce.org/?p=2456"
+   ]
+  },
+  {
+   "claim": "The Step Pyramid of Djoser at Saqqara is Egypt's first pyramid ('the first Egyptian pyramid to be built', 'the earliest colossal stone building in Egypt') ('Egypt's first pyramid', 'STEP PYRAMID SAQQARA')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+    "https://www.smithsonianmag.com/smart-news/egypts-oldest-pyramid-reopens-public-after-14-year-hiatus-180974393/",
+    "https://www.aljazeera.com/news/2020/03/egypt-reopens-oldest-pyramid-14-year-restoration-200305193034122.html",
+    "https://en.wikipedia.org/wiki/Saqqara"
+   ]
+  },
+  {
+   "claim": "B03 is an albumen print by Antonio Beato, 1870-1888, of the Step Pyramid ('here in the eighteen hundreds': true for the 1870-88 range, no exact year given)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/Category:Pyramid_of_Djoser",
+    "https://en.wikipedia.org/wiki/Antonio_Beato"
+   ]
+  },
+  {
+   "claim": "Most experts think Imhotep's tomb lies in the Saqqara / Abusir necropolis; Wikipedia infobox: burial 'Saqqara (probable)'; ARCE: two main theories, in Djoser's complex or in North Saqqara ('He most likely lies somewhere in this desert'; B04 shows the Saqqara desert)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://arce.org/?p=2456",
+    "https://greekreporter.com/2026/10/27/ancient-egyptian-statues-point-imhotep-tomb/"
+   ]
+  },
+  {
+   "claim": "British archaeologist Walter B. Emery searched North Saqqara for Imhotep's tomb from 1964 to 1971 (Egypt Exploration Society); he found the Sacred Animal Necropolis and believed tomb S 3518 might be Imhotep's, but this was never confirmed ('In the nineteen sixties, an archaeologist spent years searching here for his tomb', 'SEARCHED FOR YEARS')",
+   "sources": [
+    "https://arce.org/?p=2456",
+    "https://archive.aramcoworld.com/issue/197104/search.for.imhotep.htm",
+    "https://time.com/archive/6874981/archaeology-search-for-the-first-intellectual",
+    "https://en.wikipedia.org/wiki/Walter_Bryan_Emery"
+   ]
+  },
+  {
+   "claim": "The search continues: in January 2025 an Egyptian team at Saqqara said it hopes to discover the tomb of Imhotep; in October 2026 Greek Reporter reported a Journal of Egyptian Archaeology study by Zahi Hawass arguing statues from the Fifth-Dynasty tomb of Userefre date to Djoser's era and strengthen the case for searching northern Saqqara, with no link to the burial and no inscription naming Imhotep ('the search for the man credited with it goes on', 'THE SEARCH GOES ON'; the 2026 study itself is NOT stated in vo/caption: one secondary source only)",
+   "sources": [
+    "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-egypt/more-discoveries-at-saqqara/",
+    "https://greekreporter.com/2026/10/27/ancient-egyptian-statues-point-imhotep-tomb/",
+    "https://arce.org/?p=2456"
+   ]
+  },
+  {
+   "claim": "B05 is a modern photograph of the Step Pyramid, which still stands at Saqqara ('Today the pyramid still stands')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+    "https://www.smithsonianmag.com/smart-news/egypts-oldest-pyramid-reopens-public-after-14-year-hiatus-180974393/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of December 2026: Greek Reporter, 27 Oct 2026: the statues have not been linked to his burial; Wikipedia: 'The location of his tomb remains unknown'; no announced discovery of Imhotep's tomb 2024-2026 (Archaeology magazine's Oct 2026 Saqqara reports concern other tombs)",
+   "sources": [
+    "https://greekreporter.com/2026/10/27/ancient-egyptian-statues-point-imhotep-tomb/",
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://archaeology.org/news/2026/10/28/old-kingdom-tombs-investigated-in-saqqara/",
+    "https://arce.org/?p=2456"
+   ]
+  },
+  {
+   "claim": "Caption: Imhotep is one of the few non-royal Egyptians to be deified; the Greeks identified him with their healing god Asclepius; Emery believed one North Saqqara tomb (S 3518) might be his, but it was never confirmed; experts point to Saqqara or nearby Abusir",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imhotep",
+    "https://arce.org/?p=2456",
+    "https://time.com/archive/6874981/archaeology-search-for-the-first-intellectual"
+   ]
+  }
+ ]
+}

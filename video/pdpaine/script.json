@@ -1,0 +1,165 @@
+{
+ "title": "Thomas Paine's Lost Remains",
+ "subtitle": "New Rochelle, New York, and England · 1809 / 1819 / 1835",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Thomas Paine, who wrote Common Sense, has no grave. He was buried on his farm at New Rochelle in eighteen-oh-nine.",
+   "cap": "NO GRAVE",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, c. 1876 (a copy of George Romney's 1792 portrait), Auguste Millière, National Portrait Gallery London: Thomas Paine's face, close, half-smiling, brown coat and white cravat; the old paint shows fine cracks. A later copy after Romney's portrait, not painted from life: never say \"painted in his lifetime\" or \"Romney's painting\"."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "His farmhouse still stands there. Ten years after the burial, the grave was opened.",
+   "cap": "NEW ROCHELLE",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, undated (Historic American Buildings Survey, 20th century), photographer not named: the Thomas Paine cottage at New Rochelle, a two-storey shingled farmhouse with shutters among trees. Undated: never give it a year. It shows his house, not his grave; the cottage was later moved from its first spot, so do not say \"the spot where he was buried\"."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "An English admirer, William Cobbett, carried the bones to England for a monument that was never built.",
+   "cap": "WILLIAM\nCOBBETT",
+   "img": "B03",
+   "picture": "OIL PAINTING, 1831, attributed to George Cooke, National Portrait Gallery London: William Cobbett, white-haired, heavy-set, dark coat and white cravat, against a red curtain. Painted twelve years after he took the bones; he is older here than in 1819."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A cartoon mocked him as a body snatcher. Cobbett kept the bones until his death in eighteen thirty-five.",
+   "cap": "MOCKED · 1819",
+   "img": "B04",
+   "picture": "HAND-COLOURED ETCHING, 1819, Isaac Robert Cruikshank (published by E. King), \"The Political Champion turned Resurrection Man!\": a cartoon Cobbett in a top hat with a tricolour cockade, quill raised, riding a grinning horned demon through clouds; speech bubbles (\"How to delude the Populace...\", \"Welcome, welcome, Brother Scribe\"). A satire of his return with Paine's remains; the part of the print showing the remains is cropped out, so never say the frame shows the bones or Paine. It is a mocking cartoon, not a record of the event."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "After that, they passed through other hands, and were lost. New Rochelle has his monument, but not his bones.",
+   "cap": "LOST",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 1905, published by the Paine Memorial Association (James B. Elliott): a crowd in hats around the Paine monument at New Rochelle (a stone shaft topped by a bust of Paine) hung with American flags, at its rededication on 14 October 1905. Paine's bones are not under it: never say this is his grave or that he lies here. Small original (upscaled 2.3x); grainy book halftone. (Builder note: B05 since cropped a little tighter to remove a printed copyright mark; description still holds.)"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Thomas Paine wrote the 1776 pamphlet Common Sense and is counted among the Founding Fathers ('Thomas Paine, who wrote Common Sense'; caption 'the author of Common Sense'; 'founding father' appears only as a hashtag)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://www.britannica.com/biography/Thomas-Paine"
+   ]
+  },
+  {
+   "claim": "Paine has no grave: the Thomas Paine National Historical Association (FAQ dated 5 May 2025): 'Thomas Paine is the only Founder without a gravesite'; 'Paine was scattered throughout the world and has no grave' ('has no grave', cap 'NO GRAVE')",
+   "sources": [
+    "https://thomaspaine.org/resources/faqs/where-are-paines-remains-and-does-he-have-a-gravesite/",
+    "https://thomaspaine.org/?p=6007",
+    "https://en.wikipedia.org/wiki/Thomas_Paine"
+   ]
+  },
+  {
+   "claim": "Paine died on 8 June 1809 in New York City (Greenwich Village); the Quakers refused him burial in their ground, so he was buried on his farm at New Rochelle ('He was buried on his farm at New Rochelle in eighteen-oh-nine'; caption 'In June 1809 ... died in New York City and was buried on his farm at New Rochelle')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://www.thomaspaine.org/resources/brief-history-of-the-remains-of-thomas-paine",
+    "https://www.americanheritage.com/have-you-seen-founding-father"
+   ]
+  },
+  {
+   "claim": "B02 is the Thomas Paine Cottage, Paine's farmhouse on the farm New York State granted him in 1784; he lived there 1802-1806; it still stands in New Rochelle (moved about 440 yards in 1908 to 20 Sicard Avenue, still on part of the old farm; National Historic Landmark) ('His farmhouse still stands there'; cap 'NEW ROCHELLE' names the place, no year)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine_Cottage",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/72000920_text"
+   ]
+  },
+  {
+   "claim": "In 1819 (about September, ten years after the June 1809 burial) William Cobbett, an English journalist and admirer of Paine, dug up Paine's remains at New Rochelle and took them to England, landing at Liverpool on 21 November 1819 ('Ten years after the burial, the grave was opened'; 'An English admirer, William Cobbett, carried the bones to England')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://en.wikipedia.org/wiki/William_Cobbett",
+    "https://www.thomaspaine.org/resources/brief-history-of-the-remains-of-thomas-paine",
+    "https://www.americanheritage.com/have-you-seen-founding-father",
+    "https://thomaspaine.org/resources/faqs/where-are-paines-remains-and-does-he-have-a-gravesite/"
+   ]
+  },
+  {
+   "claim": "Cobbett's plan was a memorial / 'heroic reburial' and monument for Paine in England; it was never carried out ('for a monument that was never built'; Wikipedia: 'this never came to pass'; American Heritage: the planned monument was never built)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://en.wikipedia.org/wiki/William_Cobbett",
+    "https://www.americanheritage.com/have-you-seen-founding-father",
+    "https://www.thomaspaine.org/resources/brief-history-of-the-remains-of-thomas-paine"
+   ]
+  },
+  {
+   "claim": "B03 is an oil portrait of William Cobbett, c. 1831, possibly by George Cooke (NPG 1549, National Portrait Gallery London); VO names him, no year on the beat",
+   "sources": [
+    "https://www.npg.org.uk/collections/search/portrait/mw01360/William-Cobbett",
+    "https://npgshop.org.uk/products/william-cobbett-npg-1549-card"
+   ]
+  },
+  {
+   "claim": "B01 is Auguste Millière's oil copy, c. 1876, after William Sharp's engraving of George Romney's 1792 portrait of Paine (NPG 897); the words never claim it is from life or a photograph",
+   "sources": [
+    "https://www.npg.org.uk/collections/search/portrait/mw04829/Thomas-Paine",
+    "https://npgshop.org.uk/products/thomas-paine-npg-897-print"
+   ]
+  },
+  {
+   "claim": "B04: 'The political champion turned resurrection man!', a satirical print by (Isaac) Robert Cruikshank published December 1819 by E. King, London, mocking Cobbett's return with Paine's remains; 'resurrection man' = body-snatcher (British Museum note) ('A cartoon mocked him as a body snatcher', cap 'MOCKED · 1819'; caption 'a London cartoon')",
+   "sources": [
+    "https://collections.library.yale.edu/catalog/33247081",
+    "https://commons.wikimedia.org/wiki/File:The_political_champion_turned_resurrection_man!_(BM_1868,0808.8476).jpg"
+   ]
+  },
+  {
+   "claim": "Cobbett died 18 June 1835 (Normandy farm, Surrey); Paine's remains were still among his effects (kept in a trunk) when he died ('Cobbett kept the bones until his death in eighteen thirty-five')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Cobbett",
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://www.thomaspaine.org/resources/brief-history-of-the-remains-of-thomas-paine"
+   ]
+  },
+  {
+   "claim": "After Cobbett's death the remains passed through other hands (estate receiver, later others) and were lost; there is no confirmed account of what became of them ('After that, they passed through other hands, and were lost'; caption 'passed through other hands and were lost'; no later holder named)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://en.wikipedia.org/wiki/William_Cobbett",
+    "https://www.americanheritage.com/have-you-seen-founding-father",
+    "https://www.thomaspaine.org/resources/brief-history-of-the-remains-of-thomas-paine",
+    "https://content.time.com/time/specials/packages/article/0,28804,1988719_1988728_1988696,00.html"
+   ]
+  },
+  {
+   "claim": "A New Rochelle monument to Paine (marble column 1839, bronze bust 1899, moved in 1905 and formally presented to the city on 14 October 1905) stands near his first burial place, but his bones were never recovered, so they are not there ('New Rochelle has his monument, but not his bones'; B05 is the 1905 ceremony photo; never called his grave)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Paine_Monument",
+    "https://www.americanheritage.com/have-you-seen-founding-father",
+    "https://thomaspaine.org/resources/faqs/where-are-paines-remains-and-does-he-have-a-gravesite/"
+   ]
+  },
+  {
+   "claim": "Caption: a skull in Australia has been claimed as Paine's since 1988; no testing has confirmed it (stated as a claim)",
+   "sources": [
+    "https://thomaspaine.org/resources/faqs/where-are-paines-remains-and-does-he-have-a-gravesite/",
+    "https://www.americanheritage.com/have-you-seen-founding-father",
+    "https://australia-explained.com.au/history/history-the-skull-of-american-radical-democrat-thomas-paine-in-australia"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: the Thomas Paine National Historical Association's FAQ (dated 5 May 2025, site copyright 2026) says Paine 'has no grave', his remains are scattered, and the skull claim is unconfirmed; it holds only hair and a piece of brain; no recovery or confirmed identification reported 2024-2026",
+   "sources": [
+    "https://thomaspaine.org/resources/faqs/where-are-paines-remains-and-does-he-have-a-gravesite/",
+    "https://en.wikipedia.org/wiki/Thomas_Paine",
+    "https://www.americanheritage.com/have-you-seen-founding-father"
+   ]
+  }
+ ]
+}

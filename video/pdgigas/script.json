@@ -1,0 +1,208 @@
+{
+ "title": "The Codex Gigas, Cut Pages",
+ "subtitle": "Bohemia, early 13th century · now National Library of Sweden, Stockholm",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A devil fills a whole page of a giant medieval book. Bohemia, early in the twelve hundreds.",
+   "cap": "A FULL-PAGE\nDEVIL",
+   "amber": true,
+   "img": "B01",
+   "picture": "MANUSCRIPT PAGE (detail), early 13th century, Codex Gigas (Bohemia): the painted devil, folio 290 recto: horned head with green face, red tongues, clawed hands raised, on ruled parchment."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Facing him, the city of Heaven. The Codex Gigas is believed to be the largest medieval manuscript to survive.",
+   "cap": "HEAVEN,\nFACING HIM",
+   "img": "B02",
+   "picture": "MANUSCRIPT PAGE (detail), early 13th century, Codex Gigas: the Heavenly City page that faces the devil (folio 289 verso): rows of orange walls, green and grey towers and buildings. A detail of the full-page picture."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "But it is not whole. Eight to twelve leaves, by different counts, were cut out.",
+   "cap": "LEAVES\nCUT OUT",
+   "amber": true,
+   "img": "B03",
+   "picture": "MANUSCRIPT PAGE (detail), Codex Gigas: the book's first page: alphabet samples on the left (Greek and Latin letters, and a dark pasted-in patch), and the red text column with the large red heading \"INCIPIT LIBER GENESIS\" (here begins the book of Genesis) on the right. Some samples on this page were added later than the 13th century (Commons notes one pasted in \"at a later date\")."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Swedish soldiers took it from Prague in sixteen forty-eight, to the royal castle in Stockholm.",
+   "cap": "STOCKHOLM\nCASTLE",
+   "img": "B04",
+   "picture": "ETCHING, 1667, Jean Marot after Erik Dahlberg (Suecia Antiqua et Hodierna): Tre Kronor, the royal castle in Stockholm, seen from the city side, with its round tower; Latin title at top. The library where the codex was kept from 1649 was in this castle."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "When the castle burned in sixteen ninety-seven, the book was thrown from a window, and survived. Who cut its pages out, and why, has never been established.",
+   "cap": "NEVER\nESTABLISHED",
+   "img": "B05",
+   "picture": "ENGRAVING, 1697, unknown artist (\"Der Große Brand deß Koniglichen Schloßes in Stockholm\"): Tre Kronor castle burning on 7 May 1697, huge smoke clouds over the city and water. A period news print, not an eyewitness drawing of the codex."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Codex Gigas contains a large full-page portrait of the Devil, folio 290 recto ('A devil fills a whole page', 'A FULL-PAGE DEVIL'; B01 is a detail of that page). KB: 'a large, full-page portrait of the Devil'; manuscripta.se (KB catalogue): 'f. 290r Full-page miniature: Devil'",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas.html",
+    "https://manuscripta.se/ms/100500",
+    "https://en.wikipedia.org/wiki/Codex_Gigas"
+   ]
+  },
+  {
+   "claim": "It was written in the Kingdom of Bohemia between 1204 and 1230 ('Bohemia, early in the twelve hundreds'). KB: 'written in the Kingdom of Bohemia ... sometime between 1204 and 1230'; manuscripta.se: 'Bohemia, between 1204 and 1230'. Podlažice deliberately NOT named as the place of making: KB says it is 'unlikely that the manuscript was produced there' (Wikipedia says it was); Podlažice is only the first known owner",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/history-of-the-codex-gigas.html",
+    "https://manuscripta.se/ms/100500",
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://www.history.com/articles/codex-gigas-devils-bible"
+   ]
+  },
+  {
+   "claim": "'Giant medieval book': leaves about 89 x 49 cm, the book weighs about 75 kg (KB); 'Codex Gigas' means 'giant book' (KB)",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/appearance-of-the-codex-gigas.html",
+    "https://www.kb.se/eng/the-codex-gigas.html",
+    "https://en.wikipedia.org/wiki/Codex_Gigas"
+   ]
+  },
+  {
+   "claim": "Directly opposite the Devil (f. 290r) is a full-page picture of the Heavenly City (f. 289v) ('Facing him, the city of Heaven', 'HEAVEN, FACING HIM'; B02 is a detail of that page). manuscripta.se: 'f. 289v Full-page miniature: Heavenly City of Jerusalem'; Wikipedia: 'Directly opposite the Devil is a full page depiction of the Kingdom of Heaven'; History.com: 'opposite an equally large image of the Heavenly City'",
+   "sources": [
+    "https://manuscripta.se/ms/100500",
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://www.history.com/articles/codex-gigas-devils-bible"
+   ]
+  },
+  {
+   "claim": "It is believed to be the largest preserved medieval manuscript ('is believed to be the largest medieval manuscript to survive'). KB: 'believed to be the world's largest preserved medieval manuscript'; KB appearance page: 'probably makes the Codex Gigas the world's largest preserved medieval manuscript'",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas.html",
+    "https://www.kb.se/eng/the-codex-gigas/appearance-of-the-codex-gigas.html",
+    "https://en.wikipedia.org/wiki/Codex_Gigas"
+   ]
+  },
+  {
+   "claim": "Leaves were cut out of the manuscript; sources disagree on how many: twelve of 320 (Wikipedia, citing Boldan et al. 2007), ten (OpenCulture, BookRiot), eight of 320 (National Geographic Polska); KB: 'One part of the Codex Gigas has been lost because the pages were cut out of the manuscript' ('it is not whole', 'Eight to twelve leaves, by different counts, were cut out', 'LEAVES CUT OUT'). B03 is the first page; the words do not say it shows the gap",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/content-of-the-codex-gigas.html",
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://www.openculture.com/2018/04/behold-the-codex-gigas-aka-devils-bible-the-largest-medieval-manuscript-in-the-world.html",
+    "https://bookriot.com/2015/07/15/10-things-know-devils-bible/",
+    "https://www.national-geographic.pl/historia/kodeks-gigas-najwiekszy-sredniowieczny-manuskrypt-na-swiecie/"
+   ]
+  },
+  {
+   "claim": "The Swedish army took it from Prague in 1648 (Thirty Years' War) as war booty; it went to Stockholm, to the royal library in the castle (KB: 'placed in the library at Stockholm Palace'; manuscripta.se: 'Acquisition 1649 to the Royal Library as a war booty'; Wikipedia: Royal Library at the Tre Kronor castle) ('Swedish soldiers took it from Prague in sixteen forty-eight, to the royal castle in Stockholm', 'STOCKHOLM CASTLE'; B04 is a 1667 etching of that castle, Tre Kronor)",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/history-of-the-codex-gigas.html",
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://manuscripta.se/ms/100500",
+    "https://en.wikipedia.org/wiki/Tre_Kronor_(castle)"
+   ]
+  },
+  {
+   "claim": "Tre Kronor castle burned on 7 May 1697, destroying much of the Royal Library; the Codex Gigas was saved by being thrown out of a window ('When the castle burned in sixteen ninety-seven, the book was thrown from a window, and survived'). KB: 'The Devil's Bible is saved when someone throws it out of a window'; the words do not link the fire to the missing leaves (History.com does; KB and Wikipedia do not; brief: do not link)",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/history-of-the-codex-gigas.html",
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://en.wikipedia.org/wiki/Tre_Kronor_(castle)"
+   ]
+  },
+  {
+   "claim": "Who removed the leaves, when, and why is unknown ('Who cut its pages out, and why, has never been established', 'NEVER ESTABLISHED'). Wikipedia: 'It is unknown who removed the pages or for what purpose'; OpenCulture: pages 'cut from the manuscript at an unknown date'; KB names no remover",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://www.openculture.com/2018/04/behold-the-codex-gigas-aka-devils-bible-the-largest-medieval-manuscript-in-the-world.html",
+    "https://www.kb.se/eng/the-codex-gigas/content-of-the-codex-gigas.html"
+   ]
+  },
+  {
+   "claim": "Caption: the National Library of Sweden says the lost part was the Rule of Saint Benedict, a 6th-century guide to monastic life (stated in the caption as the library's belief, not fact)",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/content-of-the-codex-gigas.html",
+    "https://www.openculture.com/2018/04/behold-the-codex-gigas-aka-devils-bible-the-largest-medieval-manuscript-in-the-world.html"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: KB content page (snapshot last updated 2025-11-07, live 2026) still says only that the pages 'were cut out', naming no one; Wikipedia (read 2026-12-04): 'It is unknown who removed the pages or for what purpose'; History.com (updated 21 Aug 2026) and All That's Interesting (updated 8 Oct 2026) report no identification; no 2024-26 news of the leaves being found or the remover identified",
+   "sources": [
+    "https://www.kb.se/eng/the-codex-gigas/content-of-the-codex-gigas.html",
+    "https://en.wikipedia.org/wiki/Codex_Gigas",
+    "https://www.history.com/articles/codex-gigas-devils-bible",
+    "https://allthatsinteresting.com/codex-gigas"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:CodexGigas 577 TheDevil.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACodexGigas_577_TheDevil.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/CodexGigas_577_TheDevil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Benedictine monastery of Podlažice",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "depicts": "MANUSCRIPT PAGE (detail), early 13th century, Codex Gigas (Bohemia): the painted devil, folio 290 recto: horned head with green face, red tongues, clawed hands raised, on ruled parchment.",
+   "orig_size": "4209x7421"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:CodexGigas 576 HeavenlyCity.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACodexGigas_576_HeavenlyCity.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/CodexGigas_576_HeavenlyCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Benedictine monastery of Podlažice",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "depicts": "MANUSCRIPT PAGE (detail), early 13th century, Codex Gigas: the Heavenly City page that faces the devil (folio 289 verso): rows of orange walls, green and grey towers and buildings. A detail of the full-page picture.",
+   "orig_size": "4393x7484"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:CodexGigas 002 Alphabets.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACodexGigas_002_Alphabets.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/CodexGigas_002_Alphabets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Benedictine monastery of Podlažice",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "depicts": "MANUSCRIPT PAGE (detail), Codex Gigas: the book's first page: alphabet samples on the left (Greek and Latin letters, and a dark pasted-in patch), and the red text column with the large red heading \"INCIPIT LIBER GENESIS\" (here begins the book of Genesis) on the right. Some samples on this page were ",
+   "orig_size": "4023x7458"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Gezicht op kasteel Tre Kronor in Stockholm, aan stadszijde, BI-1924-103-12.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGezicht_op_kasteel_Tre_Kronor_in_Stockholm%2C_aan_stadszijde%2C_BI-1924-103-12.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Gezicht_op_kasteel_Tre_Kronor_in_Stockholm%2C_aan_stadszijde%2C_BI-1924-103-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "1667",
+   "depicts": "ETCHING, 1667, Jean Marot after Erik Dahlberg (Suecia Antiqua et Hodierna): Tre Kronor, the royal castle in Stockholm, seen from the city side, with its round tower; Latin title at top. The library where the codex was kept from 1649 was in this castle.",
+   "orig_size": "3458x2904"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Slottsbranden 1697.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASlottsbranden_1697.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Slottsbranden_1697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1697",
+   "depicts": "ENGRAVING, 1697, unknown artist (\"Der Große Brand deß Koniglichen Schloßes in Stockholm\"): Tre Kronor castle burning on 7 May 1697, huge smoke clouds over the city and water. A period news print, not an eyewitness drawing of the codex.",
+   "orig_size": "2346x1512"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-04; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival5.md."
+}

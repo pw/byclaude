@@ -1,0 +1,161 @@
+{
+ "title": "Velázquez's Lost Grave",
+ "subtitle": "Madrid · August 1660",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Diego Velázquez painted his own face into Las Meninas. His grave has never been found.",
+   "cap": "GRAVE\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING (detail), 1656, Diego Velázquez: Velázquez's own face, from his self-portrait inside Las Meninas; dark hair, upturned moustache, looking straight out. A detail of the larger painting, not a separate portrait."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "There he stands at his easel, the king and queen in the mirror behind him.",
+   "cap": "LAS MENINAS\n1656",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1656, Diego Velázquez: Las Meninas (Prado, Madrid), cropped to the figures: the painter at his easel on the left, the little princess Margarita in white at the centre with her maids, a dwarf, a boy and a dog, the king and queen reflected in the mirror on the back wall, a man in the bright doorway. The ceiling and top of the canvas are cropped out."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He died in Madrid in August, sixteen sixty, and was buried near the royal palace, in the church of San Juan.",
+   "cap": "DIED\nAUG 1660",
+   "img": "B03",
+   "picture": "OIL PAINTING, c.1670, anonymous (Museo Soumaya, Mexico City): the royal palace (the old Alcázar) of Madrid on its ridge above the river, the city's towers stretching right, and a bullfight/hunt with crowds on the riverbank below. Painted about ten years AFTER his death; it shows the palace he served and lived in, not any event of his life."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "By eighteen eleven, that church had been pulled down, and the place of his tomb was lost.",
+   "cap": "SAN JUAN\n1656 MAP",
+   "amber": true,
+   "img": "B04",
+   "picture": "ENGRAVED MAP (detail), 1656, Pedro Teixeira: Teixeira's map of Madrid, the streets just east of the royal palace; the open \"Plaça de Palacio\" on the left; centre-right, beside the letter F and \"Calle de S. Juan\", the small church with a tower that the map's own key lists as F = \"S. Juan\" (San Juan Bautista), his parish and burial church. Black-and-white engraving; the church is small in the frame."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Near this statue of his king, digs in nineteen ninety-nine and two thousand found old burials. None could be shown to be his.",
+   "cap": "NEVER\nIDENTIFIED",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (stereo-card half), between 1862 and 1876, Jean Andrieu: the bronze horseman statue of King Philip IV in the Plaza de Oriente, Madrid, with the Royal Palace behind on the left. This is NOT the church site and NOT his grave; the church site (today Plaza de Ramales) is a short walk away and out of frame. The palace in the photo is the later palace built after the old Alcázar burned in 1734, not the building he knew."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "B01 is Velázquez's own face as he painted it inside Las Meninas (1656), where he shows himself at his easel ('Diego Velázquez painted his own face into Las Meninas'; B02 'There he stands at his easel')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Las_Meninas",
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f"
+   ]
+  },
+  {
+   "claim": "The burial place of Velázquez is unknown: the church was destroyed and 'the location of his grave is now unknown' (Wikipedia); Libertad Digital 2001: the search was given up, catas 'infructuosas'; UAM 2007: 'Los restos del pintor no fueron identificados'; Vozpopuli 7 Sep 2025: 'Tendremos que seguir buscando' ('His grave has never been found', 'GRAVE NEVER FOUND'; conservative 'never been found', not 'no one knows')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://www.libertaddigital.com/cultura/2001-01-23/descartan-encontrar-los-restos-de-velazquez-en-la-plaza-madrilena-de-ramales-16155/",
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content",
+    "https://www.vozpopuli.com/altavoz/cultura/la-segunda-vida-de-los-muertos-olvidados-de-madrid-de-la-busqueda-de-velazquez-y-larra-al-sueno-de-carlos-iii.html"
+   ]
+  },
+  {
+   "claim": "Las Meninas is dated 1656 (Commons gives 1656-57 for the canvas) and hangs in the Prado; a mirror on the back wall reflects King Philip IV and Queen Mariana ('the king and queen in the mirror behind him', 'LAS MENINAS 1656')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Las_Meninas",
+    "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f",
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+   ]
+  },
+  {
+   "claim": "Velázquez died in Madrid on 6 August 1660 ('He died in Madrid in August, sixteen sixty', 'DIED AUG 1660'; B03 picture is a c.1670 painting of the palace, the cap names the event, not the picture's date)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://www.vozpopuli.com/altavoz/cultura/la-segunda-vida-de-los-muertos-olvidados-de-madrid-de-la-busqueda-de-velazquez-y-larra-al-sueno-de-carlos-iii.html",
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content"
+   ]
+  },
+  {
+   "claim": "He was buried (7 August 1660) in the Fuensalida vault/chapel of the parish church of San Juan Bautista, which stood near the royal palace (the old Alcázar) ('was buried near the royal palace, in the church of San Juan')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Juan_Bautista_(Madrid)",
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content",
+    "https://www.vozpopuli.com/altavoz/cultura/la-segunda-vida-de-los-muertos-olvidados-de-madrid-de-la-busqueda-de-velazquez-y-larra-al-sueno-de-carlos-iii.html",
+    "https://www.madridcitytourism.com/en/editorial/famous-tombs-in-churches-in-madrid"
+   ]
+  },
+  {
+   "claim": "B04: Teixeira's 1656 map of Madrid; the church marked F = 'S. Juan' beside Calle de S. Juan, a few streets east of the Plaça de Palacio ('SAN JUAN 1656 MAP'; the map predates his burial and is never said to show his grave)",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Plano_de_Teixeira",
+    "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card001601.pdf"
+   ]
+  },
+  {
+   "claim": "The church of San Juan Bautista was demolished under Joseph Bonaparte: es.wikipedia and the Plaza de Ramales article give 1810-1811, en.wikipedia 'around 1809', Libertad Digital 1810; all agree it was gone by 1811 ('By eighteen eleven, that church had been pulled down'; no one named as responsible in VO)",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Juan_Bautista_(Madrid)",
+    "https://es.wikipedia.org/wiki/Plaza_de_Ramales",
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://www.libertaddigital.com/cultura/2001-01-23/descartan-encontrar-los-restos-de-velazquez-en-la-plaza-madrilena-de-ramales-16155/",
+    "https://www.madridcitytourism.com/en/editorial/famous-tombs-in-churches-in-madrid"
+   ]
+  },
+  {
+   "claim": "With the church gone, the location of his grave was lost (Wikipedia 'the location of his grave is now unknown'; Libertad Digital: the plaza was built without regard to the subsoil) ('the place of his tomb was lost')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://www.libertaddigital.com/cultura/2001-01-23/descartan-encontrar-los-restos-de-velazquez-en-la-plaza-madrilena-de-ramales-16155/",
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content"
+   ]
+  },
+  {
+   "claim": "B05: the bronze equestrian statue of Philip IV (Pietro Tacca, 1634-1640, based in part on drawings by Velázquez) stands in the Plaza de Oriente; the church site, today's Plaza de Ramales (40.4170,-3.7117), is about 170 m away ('Near this statue of his king'); Velázquez served Philip IV from 1623 until his death",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Monument_to_Philip_IV_of_Spain",
+    "https://www.esmadrid.com/en/tourist-information/escultura-ecuestre-de-felipe-iv",
+    "https://es.wikipedia.org/wiki/Plaza_de_Ramales",
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+   ]
+  },
+  {
+   "claim": "Archaeological campaigns at the Plaza de Ramales church site in 1999 and 2000 (during the plaza remodelling and underground car park works) uncovered the church's foundations and recovered many human remains, including ossuaries and a crypt of infants; several bones were found but none could be confirmed as Velázquez's; the search was given up in January 2001 ('digs in nineteen ninety-nine and two thousand found old burials. None could be shown to be his.', 'NEVER IDENTIFIED')",
+   "sources": [
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content",
+    "https://www.libertaddigital.com/cultura/2001-01-23/descartan-encontrar-los-restos-de-velazquez-en-la-plaza-madrilena-de-ramales-16155/",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Juan_Bautista_(Madrid)"
+   ]
+  },
+  {
+   "claim": "Caption: his wife Juana Pacheco was buried beside him within about a week",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content"
+   ]
+  },
+  {
+   "claim": "Caption: in 1999 two mummified bodies at the convent of San Plácido (found 1994) were suggested to be Velázquez and his wife; analysis (incl. of the clothing; El País, 5 Oct 1999, as cited by UAM) ruled that out ('tests ruled that out')",
+   "sources": [
+    "https://www.eltiempo.com/archivo/documento/MAM-916337",
+    "https://repositorio.uam.es/server/api/core/bitstreams/01e4b1fa-8be2-451e-abc2-539206231b33/content",
+    "https://www.vozpopuli.com/altavoz/cultura/la-segunda-vida-de-los-muertos-olvidados-de-madrid-de-la-busqueda-de-velazquez-y-larra-al-sueno-de-carlos-iii.html"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Vozpopuli (7 Sep 2025) on the search for Velázquez's remains: never found, 'Tendremos que seguir buscando'; Wikipedia: grave location unknown; no find reported in 2024-2026 (2026 Velázquez news is about rediscovered paintings, not his remains)",
+   "sources": [
+    "https://www.vozpopuli.com/altavoz/cultura/la-segunda-vida-de-los-muertos-olvidados-de-madrid-de-la-busqueda-de-velazquez-y-larra-al-sueno-de-carlos-iii.html",
+    "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+    "https://www.libertaddigital.com/cultura/2001-01-23/descartan-encontrar-los-restos-de-velazquez-en-la-plaza-madrilena-de-ramales-16155/"
+   ]
+  }
+ ]
+}

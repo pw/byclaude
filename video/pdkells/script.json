@@ -1,0 +1,157 @@
+{
+ "title": "The Book of Kells, Stolen for Its Cover",
+ "subtitle": "Kells, Ireland · about 1006",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This book was stolen for its cover, more than a thousand years ago. It is the Book of Kells.",
+   "cap": "STOLEN FOR\nITS COVER",
+   "amber": true,
+   "img": "B01",
+   "picture": "MANUSCRIPT PAGE (photograph of folio 7v), c. 800, Book of Kells, unknown Irish scribes/artists: the Virgin Mary, haloed and enthroned, holding the Christ child, two angels with staffs above her, framed in interlace. Reproduced from a book scan; do not call it \"the first page\" or \"the cover\"."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Irish annals called it the most precious object of the western world.",
+   "cap": "MOST PRECIOUS\nIN THE WEST",
+   "img": "B02",
+   "picture": "MANUSCRIPT PAGE (photograph of folio 34r, the Chi Rho page), c. 800, Book of Kells: the upper part of the huge decorated Greek letters Chi and Rho (the start of Christ's name), filled with spirals and knotwork in gold, purple and red. Cropped: the full page and its tiny cats-and-mice details are not in the frame."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It was kept at Kells in Ireland, a monastery town of Saint Columba.",
+   "cap": "KELLS,\nIRELAND",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 14 August 1939, Berit Wallenberg (Swedish heritage board archive): \"St Columba's House\" at Kells, a small steep-roofed early medieval stone building behind a wall and iron railings, a 20th-century house beside it. This is NOT the church the book was stolen from (the annal names the great stone church, which no longer stands); say only that it is old Kells / the monastic town. 1939 photo: not medieval Kells. Small original (upscaled 2x)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In about ten oh six, it was taken by night from the church there. Two months and twenty nights later, it was found under a sod, stripped of its gold.",
+   "cap": "FOUND\nUNDER A SOD",
+   "amber": true,
+   "img": "B04",
+   "picture": "MANUSCRIPT PAGE (photograph of folio 32v), c. 800, Book of Kells: Christ enthroned under an arch, golden hair, holding a red book, peacocks at his head, small attendant figures in side panels. The book itself survived; do not say this page was damaged or show where it lay."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Its gold shrine was something like this, a modern copy of another book's. That cover has never been found.",
+   "cap": "THE COVER:\nNEVER FOUND",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, CC0, Metropolitan Museum of Art) of an early-20th-century REPLICA of the shrine of the Stowe Missal (the original Irish book-shrine is c. 1030, in Dublin): a box-like metal book cover with checker and triangle panels, an oval central boss, Irish inscriptions round the edges, gilt plaques on the side. A SIMILAR SHRINE, NOT THE LOST KELLS COVER — say \"a cover like this\" / \"a shrine of this kind\"; never say it is the cover, or that it is from Kells, or that it is 11th-century metal (this object is a modern copy)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Annals of Ulster (entry U1007.11; the year is often corrected to 1006, and Trinity's library page gives 1006) record that the great Gospel of Colum Cille was stolen by night from the western sacristy of the great stone church of Kells (Cenannas); Trinity says it was stolen 'for its ornamental cumdach (shrine)', older translations say 'on account of its wrought shrine' ('This book was stolen for its cover', 'STOLEN FOR ITS COVER', 'In about ten oh six, it was taken by night from the church there'; B04 VO is over a manuscript page, not a church picture)",
+   "sources": [
+    "https://celt.ucc.ie/published/T100001A.html",
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "https://ireland-calling.com/when-the-priceless-book-of-kells-was-discarded-under-a-sod"
+   ]
+  },
+  {
+   "claim": "More than a thousand years ago: 1006/1007 to 2026 is about 1,020 years ('more than a thousand years ago')",
+   "sources": [
+    "https://celt.ucc.ie/published/T100001A.html",
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php"
+   ]
+  },
+  {
+   "claim": "The stolen 'great Gospel of Colum Cille' is the Book of Kells: Trinity's library page states it as such; Wikipedia notes it is 'generally assumed'; Trinity news 2025: 'likely' ('It is the Book of Kells'; the pages in B01, B02, B04 are folios 7v, 34r, 32v of the Book of Kells, so 'this book' is true of the pictures)",
+   "sources": [
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "https://www.tcd.ie/news_events/articles/2025/book-of-kells-exploring-the-evidence-that-points-to-pictish-origins-/"
+   ]
+  },
+  {
+   "claim": "The annal calls it the most precious object of the western world (CELT translation: 'the most precious object of the western world'; Trinity: 'the chief treasure of the western world'; older translation: 'the chief relic of the Western World') ('Irish annals called it the most precious object of the western world', 'MOST PRECIOUS IN THE WEST')",
+   "sources": [
+    "https://celt.ucc.ie/published/T100001A.html",
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://en.wikipedia.org/wiki/Book_of_Kells"
+   ]
+  },
+  {
+   "claim": "The book was kept at Kells, County Meath, Ireland, home of a monastery of St Columba (Colum Cille)'s community from the early 9th century (Columban monks took refuge in a new monastery at Kells after the 806 Iona raid); it remained at Kells through the Middle Ages ('It was kept at Kells in Ireland, a monastery town of Saint Columba', 'KELLS, IRELAND'; B03 is a 1939 photo of St Columba's House at Kells, a real Kells building; no year in the cap; the VO does not say it is the church of the theft)",
+   "sources": [
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://en.wikipedia.org/wiki/Abbey_of_Kells",
+    "https://en.wikipedia.org/wiki/Book_of_Kells"
+   ]
+  },
+  {
+   "claim": "It was recovered after two months and twenty nights, its gold taken off it and a sod over it ('Two months and twenty nights later, it was found under a sod, stripped of its gold', 'FOUND UNDER A SOD'; NatGeo: recovered 'under a sod, apparently, stripped of its gold binding'; Wikipedia: recovered a few months later minus its golden and bejewelled cover 'under a sod'; Trinity's visitor site: 'found after over two months under a sod')",
+   "sources": [
+    "https://celt.ucc.ie/published/T100001A.html",
+    "https://www.nationalgeographic.com/history/article/book-of-kells-picts-irish",
+    "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "https://www.visittrinity.ie/?p=3901"
+   ]
+  },
+  {
+   "claim": "Its cover / shrine (cumdach) was lost in the theft and has never been found: Wikipedia (Cumdach): 'the Book of Kells lost its cumdach when it was stolen in 1006'; Ireland Calling: the cover 'was never recovered'; National Geographic (19 Dec 2025): the original front and back were lost 'forever to posterity'; no recovery reported 2024-2026 ('That cover has never been found', 'THE COVER: NEVER FOUND'; 'gold shrine': the annal says its gold was taken off, Wikipedia 'golden and bejewelled cover')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cumdach",
+    "https://ireland-calling.com/when-the-priceless-book-of-kells-was-discarded-under-a-sod",
+    "https://www.nationalgeographic.com/history/article/book-of-kells-picts-irish",
+    "https://en.wikipedia.org/wiki/Book_of_Kells"
+   ]
+  },
+  {
+   "claim": "B05 is NOT the Kells cover: it is the Metropolitan Museum's early-20th-century copy of the cumdach (book-shrine) of the Stowe Missal (original dated 1025-52, now in Dublin), a surviving Irish book-shrine of the same kind ('something like this, a modern copy of another book's'; 'something like' because the Kells shrine's appearance is unknown and Wikipedia notes it may have been an ornamental container rather than a sealed cover)",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/463587",
+    "https://en.wikipedia.org/wiki/Stowe_Missal",
+    "https://en.wikipedia.org/wiki/Cumdach"
+   ]
+  },
+  {
+   "claim": "Caption: the book was made around 800 (Trinity: 'close to the year 800', 2025 Trinity news: 'most likely dates to the late 8th century'; NatGeo: c. A.D. 800); scholars differ",
+   "sources": [
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://www.tcd.ie/news_events/articles/2025/book-of-kells-exploring-the-evidence-that-points-to-pictish-origins-/",
+    "https://www.nationalgeographic.com/history/article/book-of-kells-picts-irish"
+   ]
+  },
+  {
+   "claim": "Caption: around 30 folios (leaves) went missing in the medieval and early modern periods (Trinity); the leaves missing from the start and end may have been lost when the cover was torn off (Wikipedia: 'may account for'; Trinity visitor site: 'possibly went missing at this time') - stated as a possibility",
+   "sources": [
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "https://www.visittrinity.ie/?p=3901"
+   ]
+  },
+  {
+   "claim": "Caption: the annals do not say who took it; no thief is named in the record",
+   "sources": [
+    "https://celt.ucc.ie/published/T100001A.html",
+    "https://ireland-calling.com/when-the-priceless-book-of-kells-was-discarded-under-a-sod"
+   ]
+  },
+  {
+   "claim": "Caption: the book has been at Trinity College Dublin since the 1660s (presented through Henry Jones, 1661)",
+   "sources": [
+    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
+    "https://en.wikipedia.org/wiki/Book_of_Kells"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: National Geographic (19 Dec 2025) says the original front and back were lost 'forever to posterity'; Trinity's 2025 article (updated Aug 2026) reports no recovery; Wikipedia: lost its cumdach in 1006; no find reported 2024-2026",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/book-of-kells-picts-irish",
+    "https://www.tcd.ie/news_events/articles/2025/book-of-kells-exploring-the-evidence-that-points-to-pictish-origins-/",
+    "https://en.wikipedia.org/wiki/Cumdach"
+   ]
+  }
+ ]
+}

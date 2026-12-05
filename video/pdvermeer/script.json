@@ -1,0 +1,156 @@
+{
+ "title": "Girl with a Pearl Earring",
+ "subtitle": "Johannes Vermeer · Delft · around 1665",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Her face is known around the world. Her name is not. Johannes Vermeer painted her around sixteen sixty-five.",
+   "cap": "NAME\nUNKNOWN",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, c.1665, Johannes Vermeer: Girl with a Pearl Earring (Mauritshuis, Google Art Project scan), head and shoulders: she looks back over her left shoulder, blue and yellow turban, lips parted, the large pearl drop at her ear, dark background."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Look closer: parted lips, a glance back, and a pearl that may be only glass or tin.",
+   "cap": "THE PEARL",
+   "img": "B02",
+   "picture": "OIL PAINTING (detail), c.1665, Johannes Vermeer: close detail of the same painting: her eyes, nose, parted red lips, the pearl and the white collar; the fine cracks of the old paint are visible. Same painting as B01, closer."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Vermeer lived and painted in Delft. So little was known of him that he was called the Sphinx of Delft.",
+   "cap": "THE SPHINX\nOF DELFT",
+   "img": "B03",
+   "picture": "OIL PAINTING, c.1660-1661, Johannes Vermeer: View of Delft (Mauritshuis): his home town across the water, red roofs, the Schiedam and Rotterdam gates, towers, boats, a few small figures on the near bank, a big cloudy sky (top of the sky cropped)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He painted another girl like her, also unnamed. Such heads, called tronies, were often studies, not portraits.",
+   "cap": "ANOTHER\nUNNAMED GIRL",
+   "img": "B04",
+   "picture": "OIL PAINTING, c.1665-1667, Johannes Vermeer: Study of a Young Woman (Metropolitan Museum of Art, New York): another girl, broad forehead, small smile, looking over her shoulder, wrapped in a pale blue cloth, dark background. A DIFFERENT painting and a different (also unnamed) sitter; never say it is the same girl."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Today she hangs in the Mauritshuis, in The Hague. Scans in twenty eighteen found her eyelashes, but not her name.",
+   "cap": "SCANS FOUND\nNO NAME",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, c.1860-c.1900, attributed to Andries Jager: the Mauritshuis in The Hague, the square building with a pediment, railings and people standing in the street in front. The painting hangs there now; this photo may predate its arrival (1902-1903), so never say the painting is inside in this picture."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Girl with a Pearl Earring is an oil painting by Johannes Vermeer, dated c.1665 (Mauritshuis, The Hague) ('Johannes Vermeer painted her around sixteen sixty-five'; B01 picture is the painting, so 'painted' makes the medium plain)",
+   "sources": [
+    "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
+    "https://frick.org/exhibitions/mauritshuis/670",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+   ]
+  },
+  {
+   "claim": "The sitter's identity is unknown / has never been established; it is one of the most famous paintings in the world ('Her face is known around the world. Her name is not.', 'NAME UNKNOWN'; Frick: 'her identity is unknown'; Wikipedia: 'The identity of the subject is disputed'; PBS 2020: Mauritshuis director: 'we didn't find out who this young lady was and if she ever really existed')",
+   "sources": [
+    "https://frick.org/exhibitions/mauritshuis/670",
+    "https://www.pbs.org/newshour/arts/hi-tech-scans-uncover-new-details-of-girl-with-a-pearl-earring-but-not-her-identity",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+   ]
+  },
+  {
+   "claim": "The painting shows the girl with parted lips, glancing back over her shoulder, with a large pearl drop at her ear ('parted lips, a glance back, and a pearl'; visible in B02)",
+   "sources": [
+    "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+   ]
+  },
+  {
+   "claim": "The 'pearl' may not be a real pearl: the Frick/Mauritshuis text says the model 'likely wore a glass drop varnished to look like a true pearl'; astrophysicist Vincent Icke (2014) argued it looks 'more like polished tin than pearl' ('a pearl that may be only glass or tin'; hedged as 'may be')",
+   "sources": [
+    "https://frick.org/exhibitions/mauritshuis/670",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+   ]
+  },
+  {
+   "claim": "Vermeer was born (baptized 31 Oct 1632) in Delft, lived and worked there, and died in Delft on 15 Dec 1675; B03 is his View of Delft (Mauritshuis) ('Vermeer lived and painted in Delft')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+    "https://www.mauritshuis.nl/en/our-collection/our-masters/johannes-vermeer/",
+    "https://en.wikipedia.org/wiki/View_of_Delft"
+   ]
+  },
+  {
+   "claim": "The 19th-century critic Theophile Thore-Burger called Vermeer 'the Sphinx of Delft' because so little was known of his life (past tense in VO: 'So little was known of him that he was called the Sphinx of Delft')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+    "https://artsandculture.google.com/theme/is-vermeer-still-the-%E2%80%98sphinx-of-delft%E2%80%99/YAKSAIB-SeBYIQ",
+    "https://www.essentialvermeer.com/references/dates.html"
+   ]
+  },
+  {
+   "claim": "B04 is Vermeer's Study of a Young Woman, c.1665-67 (Metropolitan Museum of Art), a different painting whose sitter is also unidentified ('He painted another girl like her, also unnamed', 'ANOTHER UNNAMED GIRL'; 'like her' = same kind of head, looking over the shoulder against a dark ground; never said to be the same girl)",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/437879",
+    "https://en.wikipedia.org/wiki/Study_of_a_Young_Woman",
+    "https://www.essentialvermeer.com/catalogue/study_of_a_young_woman.html"
+   ]
+  },
+  {
+   "claim": "Both paintings are usually described as tronies, a Dutch 17th-century type of 'head' or face study not meant as a portrait of a particular person ('Such heads, called tronies, were often studies, not portraits'; softened with 'often', since some scholars think a real model sat and one 2025 proposal treats it as a portrait)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "https://frick.org/exhibitions/mauritshuis/670",
+    "https://en.wikipedia.org/wiki/Study_of_a_Young_Woman"
+   ]
+  },
+  {
+   "claim": "The painting is now in the Mauritshuis in The Hague (B05 is a 19th-century photograph of the building; VO says 'Today she hangs in the Mauritshuis', never that it is inside in this photo)",
+   "sources": [
+    "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
+    "https://frick.org/exhibitions/mauritshuis/670",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+   ]
+  },
+  {
+   "claim": "The Mauritshuis research project 'The Girl in the Spotlight' examined the painting with scans in 2018 (in public, Feb-Mar 2018; results April 2020) and found tiny, mostly faded eyelashes and a green curtain behind her, but not her identity ('Scans in twenty eighteen found her eyelashes, but not her name', 'SCANS FOUND NO NAME'; PBS: 'Spoiler alert: No, sadly we didn't find out who this young lady was')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/hi-tech-scans-uncover-new-details-of-girl-with-a-pearl-earring-but-not-her-identity",
+    "https://www.smithsonianmag.com/smart-news/hague-shares-new-insights-vermeers-girl-pearl-earring-180974775/",
+    "https://www.dutchnews.nl/2020/04/vermeers-girl-with-the-pearl-earring-had-eyelashes-research/",
+    "https://www.mauritshuis.nl/en/explore/restoration-and-research/girl-in-the-spotlight/"
+   ]
+  },
+  {
+   "claim": "Caption: in 1881 the painting sold at auction in The Hague for two guilders (plus a thirty-cent premium) to Arnoldus des Tombe, who left it to the Mauritshuis on his death in 1902 (bequest received 1903) ('about two guilders')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "https://en.wikipedia.org/wiki/Arnoldus_Andries_des_Tombe",
+    "https://mauritshuis.nl/en/our-collection/restoration-and-research/closer-to-vermeer-and-the-girl/girl-with-a-blog/how-much-is-the-girl-with-a-pearl-earring-of-vermeer-worth"
+   ]
+  },
+  {
+   "claim": "Caption: in October 2025 art historian Andrew Graham-Dixon proposed the sitter was a daughter of Vermeer's patrons; other experts dispute it (stated only as a proposal; candidate not named)",
+   "sources": [
+    "https://news.artnet.com/art-world/vermeer-girl-with-a-pearl-earring-identity-van-ruijven-2700345",
+    "https://allthatsinteresting.com/girl-with-a-pearl-earring-identity",
+    "https://www.countrylife.co.uk/luxury/art-and-antiques/has-the-secret-of-vermeers-most-enigmatic-masterpiece-finally-been-revealed-a-british-art-historians-controversial-claim-to-have-uncovered-the-true-identity-of-girl-with-a-pearl-earring"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of Dec 2026: the Mauritshuis research (2018-2020) found no identity; the only recent identification (Graham-Dixon, Oct 2025) is a disputed proposal; Wikipedia: 'The identity of the subject is disputed'; no confirmed identification reported 2024-2026",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/hi-tech-scans-uncover-new-details-of-girl-with-a-pearl-earring-but-not-her-identity",
+    "https://allthatsinteresting.com/girl-with-a-pearl-earring-identity",
+    "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+   ]
+  }
+ ]
+}

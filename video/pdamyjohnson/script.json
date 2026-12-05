@@ -1,0 +1,138 @@
+{
+ "title": "Amy Johnson's Last Flight",
+ "subtitle": "Thames Estuary, off Herne Bay · 5 January 1941",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "She was seen alive in the icy water. A naval officer dived in to help, and did not survive. Amy Johnson was never found.",
+   "cap": "SEEN ALIVE\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (glass negative), May 1930, Fairfax Corporation (National Library of Australia): close portrait of Amy Johnson, aged 26, wavy bobbed hair, a light smile, looking off to the right; herringbone coat at the bottom edge. Taken at Mascot, Sydney, during her Australian tour."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In nineteen thirty, she was the first woman to fly solo from Britain to Australia, in this plane, Jason.",
+   "cap": "SOLO TO\nAUSTRALIA",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (glass negative), 16 June 1930, Fairfax Corporation (National Library of Australia): Amy Johnson smiling beside the nose of her de Havilland Gipsy Moth, the name 'Jason' painted in script on its side. Taken in Australia after the England-to-Australia flight (5-24 May 1930)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "She set record after record. Here, she leaves Paris, arms full of flowers.",
+   "cap": "RECORD\nBREAKER",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (press photo), December 1932, Agence Meurisse (BnF): Amy Johnson (by then Mrs Mollison) in a dark coat and scarf, laughing, arms full of flowers, beside a silver monoplane with a 'CASTROL' sign, at Le Bourget, Paris. The record says only 'departure of Mrs Mollison, Le Bourget'; do not name the flight or the plane."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In January nineteen forty-one, ferrying planes in wartime, she bailed out of an Airspeed Oxford like these over the Thames Estuary.",
+   "cap": "AIRSPEED\nOXFORD",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (aerial), between 1939 and 1945, Royal Air Force official photographer (IWM CH 1097): three Airspeed Oxford Mk I twin-engine trainers of the RAF flying in formation over a patchwork of English fields. SAME TYPE, NOT HER PLANE: an RAF Oxford, not the ATA aircraft she was ferrying."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "How she came to be off Herne Bay, and what happened in the water, were never established.",
+   "cap": "HERNE BAY",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (photo postcard, sepia-toned), between 1910 and 1913, Fred C. Palmer: a huge wave breaking against the Grand Pier Pavilion at Herne Bay, Kent, in a rough sea. Taken about 30 years before 1941: it shows the sea off Herne Bay, not the day she came down; never give it 1941 or describe it as that weather."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 5 January 1941 a person was seen alive in the water of the Thames Estuary after a parachute was seen coming down; this is taken to have been Amy Johnson, and she is described as last seen alive there ('She was seen alive in the icy water', 'SEEN ALIVE'). Wikipedia (citing Gillies 2004): a convoy 'spotted a parachute coming down and saw a person alive in the water calling for help, witnesses describing the voice as female'; BBC 2016: Herne Bay statue 'close to where she was last seen alive'; KentOnline: the pilot 'hit the icy water and drifted close to a convoy of ships', sailors heard cries for help. 'icy': KentOnline 'icy water'; HMS Conway 'icy sea'; Wikipedia 'snow was falling and it was intensely cold'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://www.bbc.co.uk/news/uk-england-37395430",
+    "https://www.kentonline.co.uk/herne-bay/news/mystery-of-legendary-pilots-tragic-final-flight-240182/",
+    "https://hmsconway.org/InMemoriumGC.html"
+   ]
+  },
+  {
+   "claim": "Lt Cdr Walter Fletcher, captain of HMS Haslemere, went into the sea in an attempt at rescue and died (of exposure, after being pulled out unconscious); posthumous Albert Medal May 1941 ('A naval officer dived in to help, and did not survive'). Timing of his death differs between sources (CWGC: died 5 January 1941; Wikipedia/HMS Conway: days later in hospital), so no timing is stated. Whom exactly he swam to is disputed (Wikipedia: possibly someone in a flying helmet; RAF Museum: possibly her bag / another airman), so the VO says only 'to help'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://hmsconway.org/InMemoriumGC.html",
+    "https://www.kentonline.co.uk/herne-bay/news/mystery-of-legendary-pilots-tragic-final-flight-240182/",
+    "https://www.cwgc.org/find-records/find-war-dead/casualty-details/2361382/walter-edmund-fletcher/",
+    "https://noonans.co.uk/news-and-events/latest-news/1292/"
+   ]
+  },
+  {
+   "claim": "Amy Johnson's body was never found/recovered ('Amy Johnson was never found', 'NEVER FOUND'); she is commemorated on the Air Forces Memorial at Runnymede as having no known grave.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://collection.sciencemuseumgroup.org.uk/people/cp37471/amy-johnson",
+    "https://www.history.co.uk/biographies/amy-johnson",
+    "https://www.kentonline.co.uk/herne-bay/news/mystery-of-legendary-pilots-tragic-final-flight-240182/",
+    "https://itv.com/news/meridian/2024-02-29/last-piece-of-famous-female-aviators-doomed-plane-sold-at-auction"
+   ]
+  },
+  {
+   "claim": "In May 1930 (left Croydon 5 May, reached Darwin 24 May) she became the first woman to fly solo from Britain to Australia, in a secondhand de Havilland Gipsy Moth she named Jason ('In nineteen thirty, she was the first woman to fly solo from Britain to Australia, in this plane, Jason', 'SOLO TO AUSTRALIA'). B02 is a 16 June 1930 photograph of her beside Jason, taken in Australia after the flight, so 'this plane, Jason' is true of the picture.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://collection.sciencemuseumgroup.org.uk/people/cp37471/amy-johnson",
+    "https://www.history.co.uk/biographies/amy-johnson",
+    "https://londonist.com/london/history/amy-johnson-aviatrix-croydon-plane-australia-flight"
+   ]
+  },
+  {
+   "claim": "Through the 1930s she set many long-distance records, solo and with her husband Jim Mollison ('She set record after record', 'RECORD BREAKER'). B03 is an Agence Meurisse press photograph (BnF, Dec 1932) recorded as the departure of Mrs Mollison from Le Bourget, the Paris airport ('Here, she leaves Paris, arms full of flowers': the flowers are visible; flight and plane not named).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://collection.sciencemuseumgroup.org.uk/people/cp37471/amy-johnson",
+    "https://www.history.co.uk/biographies/amy-johnson",
+    "https://gallica.bnf.fr/ark:/12148/btv1b53241689z",
+    "https://commons.wikimedia.org/wiki/File:1932,_l%27avion_de_Mollison_-_btv1b53241689z.jpg"
+   ]
+  },
+  {
+   "claim": "In the Second World War she flew for the Air Transport Auxiliary, which ferried aircraft for the RAF; on 5 January 1941 she was ferrying an Airspeed Oxford and bailed out by parachute over the Thames Estuary ('In January nineteen forty-one, ferrying planes in wartime, she bailed out of an Airspeed Oxford like these over the Thames Estuary', 'AIRSPEED OXFORD'). B04 shows three RAF Airspeed Oxfords (IWM CH 1097), the same type, not her aircraft; 'like these' says so.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://collection.sciencemuseumgroup.org.uk/people/cp37471/amy-johnson",
+    "https://www.kentonline.co.uk/herne-bay/news/mystery-of-legendary-pilots-tragic-final-flight-240182/",
+    "https://www.history.co.uk/biographies/amy-johnson",
+    "https://commons.wikimedia.org/wiki/File:Aircraft_of_the_Royal_Air_Force_1939-1945-_Airspeed_As_10_Oxford._CH1097.jpg"
+   ]
+  },
+  {
+   "claim": "She came down in the Thames Estuary off/near Herne Bay, Kent (Wikipedia: disappeared 'Thames Estuary, near Herne Bay'; KentOnline: 'near Tizard Bank off Herne Bay'; BBC: Herne Bay statue close to where she was last seen alive). Her route (Prestwick via Blackpool to RAF Kidlington near Oxford) did not lead there; KentOnline: 'more than 100 miles off course'. Why she was there (lost in bad weather / out of fuel, a secret mission, friendly fire) 'has never been determined' (KentOnline); the precise cause of death is unknown (Wikipedia) ('How she came to be off Herne Bay, and what happened in the water, were never established'). B05 cap 'HERNE BAY' names the place in a c.1910-13 postcard; no year and no weather claimed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://www.kentonline.co.uk/herne-bay/news/mystery-of-legendary-pilots-tragic-final-flight-240182/",
+    "https://www.bbc.co.uk/news/uk-england-37395430",
+    "https://www.history.co.uk/biographies/amy-johnson"
+   ]
+  },
+  {
+   "claim": "Caption: a 1999 claim that her aircraft was brought down by friendly fire has been discussed since but never confirmed (stated as a claim, no one named); witnesses believed a second person was in the water (not used in VO).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://www.history.co.uk/biographies/amy-johnson",
+    "https://www.kentonline.co.uk/herne-bay/news/mystery-of-legendary-pilots-tragic-final-flight-240182/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Feb 2024 coverage of the only known fragment of her aircraft (a parachute-exit door piece, bought by the Kent Battle of Britain Museum) restates that she was never found; Wikipedia (current, citing 2025 sources): body never recovered, precise cause of death unknown; Noonans (Feb/Mar 2026) offered Fletcher's Albert Medal, retelling the attempt with no new finding. No recovery or official determination reported 2024-2026.",
+   "sources": [
+    "https://itv.com/news/meridian/2024-02-29/last-piece-of-famous-female-aviators-doomed-plane-sold-at-auction",
+    "https://www.yorkshirepost.co.uk/news/people/fragment-from-legendary-yorkshire-aviator-amy-johnsons-doomed-plane-is-found-after-83-years-4490851",
+    "https://www.antiquestradegazette.com/print-edition/2024/march/2633/news/museum-buys-amy-johnson-crash-relic/",
+    "https://en.wikipedia.org/wiki/Amy_Johnson",
+    "https://noonans.co.uk/news-and-events/latest-news/1292/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Jean Mermoz, Lost at Sea",
+ "subtitle": "South Atlantic, between Dakar and Natal · 7 December 1936",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "He flew out over the South Atlantic with four men, and none was ever seen again. Jean Mermoz, legend of French airmail, December, nineteen thirty-six.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (press photo), 19 January 1935, Agence Meurisse (BnF, 'Conférence de Mermoz'): Jean Mermoz seated at a lecture table on a stage, dark suit, white pocket handkerchief, turned to his right as if speaking; a lamp and a water carafe on the table, a dark curtain behind. Taken at a talk he gave in 1935; do not name the place (the record does not)."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He had carried the mail across that ocean more than twenty times. Paris, nineteen thirty-four.",
+   "cap": "LE BOURGET\n1934",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 3 August 1934 (press date), Agence Meurisse: \"Mermoz arrives at Le Bourget\" — a group of men in suits and hats walking across the airfield toward the camera, a boy in shorts among them, a large aircraft wing behind. The press caption names Mermoz with the engineer Couzinet and the minister Denain, but does not say which man is which: never point to a particular man as Mermoz. Do not say this is the Croix-du-Sud."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His flying boat, the Croix-du-Sud: four engines, in back-to-back pairs.",
+   "cap": "CROIX-DU-SUD",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1935 (press date 10 August 1935), Agence Meurisse: the Latécoère 300 flying boat Croix-du-Sud on the water at Cherbourg before a departure, seen nose-on under its wing and two big engines; \"CROIX DU SUD\" painted on the hull; men working at the open cockpit. This is the aircraft later lost; the men are not identified (do not say Mermoz is in it). It is 1935, not the day of the loss."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Bound for Natal, where it had landed many times, it sent a last radio message four hours out: they were cutting the rear right engine.",
+   "cap": "LAST MESSAGE",
+   "amber": true,
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 31 July 1934, anonymous (published in L'Illustration, 17 November 1934): the Croix-du-Sud riding at anchor at Natal, Brazil, just after an ocean crossing; low far shore with trees. An earlier crossing (1934), not the 1936 flight; Natal is where the lost flight was going."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Then nothing. No wreckage, no trace of the five. Ninety years on, the cause is still unknown.",
+   "cap": "NO TRACE\nFOUND",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2013), NASA, from the International Space Station: storm clouds over the Atlantic Ocean near Brazil and the Equator, light breaking through onto dark water. Modern photo of the ocean region, not of the search or the crash site: never give it a past year or say the plane went down \"here\"."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 7 December 1936 Jean Mermoz disappeared over the South Atlantic aboard the Latécoère 300 flying boat Croix-du-Sud (F-AKGF) with four crew; none of the five was ever found ('He flew out over the South Atlantic with four men, and none was ever seen again', 'December, nineteen thirty-six', 'NEVER SEEN AGAIN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean_Mermoz",
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://www.historynet.com/triumphs-and-ultimate-tragedy-of-the-french-lindbergh/",
+    "https://sites.ac-nancy-metz.fr/ciras/un-grand-aviateur-disparait/",
+    "https://fr.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300"
+   ]
+  },
+  {
+   "claim": "Mermoz was a celebrated figure of French airmail (Aéropostale / Air France): fr.wikipedia 'figure légendaire de l'Aéropostale', 'surnommé l'Archange', 'un des héros les plus purs de l'aviation française'; HistoryNet calls him 'the French Lindbergh' ('legend of French airmail')",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://www.historynet.com/triumphs-and-ultimate-tragedy-of-the-french-lindbergh/",
+    "https://www.irsem.fr/storage/file_manager_files/2025/03/7-decembre-1936-mermoz.pdf"
+   ]
+  },
+  {
+   "claim": "Mermoz had crossed the South Atlantic on the mail line more than twenty times by 1936: fr.wikipedia body 'vingt-trois traversées' (1930-36) and the 1936 citation 'sa 24e traversée'; IRSEM: the 7 December 1936 flight was 'sa 25e traversée de l'Atlantique Sud' ('more than twenty times'; exact count deliberately not stated because sources differ)",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://www.irsem.fr/storage/file_manager_files/2025/03/7-decembre-1936-mermoz.pdf"
+   ]
+  },
+  {
+   "claim": "B02 is an Agence Meurisse press photograph, 'Arrivée de Mermoz au Bourget' (Le Bourget, the Paris airfield), press date 3 August 1934 ('Paris, nineteen thirty-four', 'LE BOURGET 1934'); the VO does not point to any man in it",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3AArriv%C3%A9e_de_Mermoz_au_Bourget_-_devant_son_appareil_avec_l%27ing%C3%A9nieur_Couzinzt_et_Denain_-_btv1b9026655r.jpg",
+    "https://gallica.bnf.fr/ark:/12148/btv1b9026655r"
+   ]
+  },
+  {
+   "claim": "The aircraft was the Latécoère 300 'Croix-du-Sud' ('Southern Cross'), a flying boat with four engines mounted in two tandem (push-pull) pairs, one engine facing forward and one back in each nacelle ('His flying boat, the Croix-du-Sud: four engines, in back-to-back pairs'); this is why the last message speaks of a 'rear' engine",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300",
+    "https://fr.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300",
+    "https://all-aero.com/2025/01/31/latecoere-late-300-late-301-late-302",
+    "https://military-history.fandom.com/wiki/Lat%C3%A9co%C3%A8re_300"
+   ]
+  },
+  {
+   "claim": "The flight was the Dakar-Natal (Brazil) South Atlantic mail run, which the Croix-du-Sud had flown many times: en.wikipedia 'completed 23 missions before being lost at sea on December 7, 1936', carrying mail 'from Dakar, Senegal to Natal, Brazil'; fr.wikipedia: the fatal flight was its '25e traversée postale' ('Bound for Natal, where it had landed many times'; B04 shows it at Natal in 1934)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300",
+    "https://fr.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300",
+    "https://www.historynet.com/triumphs-and-ultimate-tragedy-of-the-french-lindbergh/"
+   ]
+  },
+  {
+   "claim": "About four hours after its (second) departure from Dakar, the aircraft's radio sent a last Morse message that the rear right engine was being cut: 'Coupons moteur arrière droit' (variant 'Avons coupé moteur arrière droit'), sent by radio operator Edgar Cruveilher at about 10:43-10:47; nothing more was heard ('it sent a last radio message four hours out: they were cutting the rear right engine', 'LAST MESSAGE'; HistoryNet: 'Cutting right rear motor'; en.wikipedia: 'had to cut the power on the aft starboard engine')",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://fr.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300",
+    "https://sites.ac-nancy-metz.fr/ciras/un-grand-aviateur-disparait/",
+    "https://www.irsem.fr/storage/file_manager_files/2025/03/7-decembre-1936-mermoz.pdf",
+    "https://fr.linkedin.com/pulse/la-disparition-de-larchange-jean-mermoz-laurent-albaret",
+    "https://www.historynet.com/triumphs-and-ultimate-tragedy-of-the-french-lindbergh/",
+    "https://en.wikipedia.org/wiki/Jean_Mermoz"
+   ]
+  },
+  {
+   "claim": "Despite extensive searches, no wreckage and no trace of the aircraft or of any of the five men was ever found ('Then nothing. No wreckage, no trace of the five', 'NO TRACE FOUND'; fr.wikipedia/ac-nancy: 'on ne retrouva aucune trace de l'appareil ni de son équipage'; Albaret: 'Aucune épave et aucun corps ne seront rendus par l'Océan'); a rumour days later of a wreck off Brazil proved false",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://sites.ac-nancy-metz.fr/ciras/un-grand-aviateur-disparait/",
+    "https://fr.linkedin.com/pulse/la-disparition-de-larchange-jean-mermoz-laurent-albaret",
+    "https://www.historynet.com/triumphs-and-ultimate-tragedy-of-the-french-lindbergh/",
+    "https://en.wikipedia.org/wiki/Jean_Mermoz"
+   ]
+  },
+  {
+   "claim": "The cause has never been established; the most widely offered explanation (a theory) is that the rear right engine's reduction gear failed and the freed propeller damaged the tail or controls ('the cause is still unknown'; caption theory line)",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_300",
+    "https://sites.ac-nancy-metz.fr/ciras/un-grand-aviateur-disparait/",
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://en.wikipedia.org/wiki/Jean_Mermoz"
+   ]
+  },
+  {
+   "claim": "Crew (caption): Alexandre Pichodou (second pilot), Henri Ézan (navigator), Edgar Cruveilher (radio operator), Jean Lavidalie (mechanic); the same four names in all of these sources",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean_Mermoz",
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://sites.ac-nancy-metz.fr/ciras/un-grand-aviateur-disparait/",
+    "https://fr.linkedin.com/pulse/la-disparition-de-larchange-jean-mermoz-laurent-albaret",
+    "https://www.lejdd.fr/Societe/le-manteau-le-parachute-les-lunettes-les-derniers-tresors-de-jean-mermoz-mis-aux-encheres-187641"
+   ]
+  },
+  {
+   "claim": "Caption: the flight first turned back to Dakar with an engine fault (a gearbox/reduction-gear problem on a rear engine), was quickly repaired and took off again",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean_Mermoz",
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+    "https://www.historynet.com/triumphs-and-ultimate-tragedy-of-the-french-lindbergh/",
+    "https://sites.ac-nancy-metz.fr/ciras/un-grand-aviateur-disparait/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: no find reported 2024-2026; aerovfr.com (6 October 2026) calls him 'disparu il y a 90 ans'; Le JDD (3 November 2026, auction of his belongings) recounts the 1936 loss with no find; Wikipedia: 'neither the Laté 300 nor the crew were ever recovered' ('Ninety years on' = 7 December 1936 to December 2026)",
+   "sources": [
+    "https://www.aerovfr.com/2026/10/mermoz-aux-encheres/",
+    "https://www.lejdd.fr/Societe/le-manteau-le-parachute-les-lunettes-les-derniers-tresors-de-jean-mermoz-mis-aux-encheres-187641",
+    "https://en.wikipedia.org/wiki/Jean_Mermoz",
+    "https://fr.wikipedia.org/wiki/Jean_Mermoz"
+   ]
+  }
+ ]
+}
