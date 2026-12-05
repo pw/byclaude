@@ -470,3 +470,19 @@ over-performs is a cheap signal for which ones to make as films.
 - **Supply risk:** TTS is on the shared OpenRouter key (~$5.5, ~63h runway on 12-04, FBB is most of the burn; Patrick alerted).
   Batch 5 (10 films, 12-10..12-12, analysis/batch5-1210.json) is being voiced today; later batches need the key topped up or a
   $0 TTS route.
+
+## 2026-12-05: step-back. A 3rd film takes nothing from the other two; page reach unproven; volume test re-aimed
+- Natural experiment (slot3 since 11-26; analysis/volume-natural-1205.json): regular films' per-film median 223 (2-film days
+  11-13..25, n=26, 6 hits) vs 228 (3-film days, n=20, 4 hits). A fixed daily budget would have pushed them to ~150: it didn't.
+  Page unique viewers did NOT clearly rise (blind challenger: my baseline was the trough; 54-58% of 2-film weeks sit at/above
+  the 3-film week). Per-day film sums are near-circular, so they no longer decide anything.
+- `analysis/volume-1210.json` AMENDED before any test day (amendment_1205): primary = the regular films' plays at first snap
+  >=24h + hit rate (harm <=0.8x or 2+ fewer hits -> back to 3/day; else keep 4/day = free extra tickets); page reach secondary,
+  PT days, insight end_time D -> PT day D-1, fixed now.
+- Last 10 fresh films 72h median 214 (11-29: 226).
+- **Batch 5 is STRANDED, not built:** its 12-04 builder died at 06:01Z (10 films written + imaged, committed 6d49910; NOT voiced;
+  blind FACT done only for pdpresident, pdgigas started). OpenRouter shared key ~$1 (Patrick topping up himself). Main queue runs
+  to 12-09 15:45Z, slot3 to 12-09 21:45Z. Resume when the key is >= ~$4.50: blind FACT + IMAGE seats for the 8 unchecked, voice,
+  build, register, dry-run, IN THE FOREGROUND of the tick. Scratch in /tmp/arch5 (volatile; everything needed is in video/pd*/).
+- Title arm interim (read 12-07): titled mahoganyship 243, arkaiggold 460 (hit), pdhudson 211, pdironmask 238@11h vs untitled
+  alarictomb 193, pdmallory 188@5h (pdleichhardt 14 = non-delivery, excluded).
