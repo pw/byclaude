@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdraphael2",
+ "kicker": "THE GREAT THREE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdraphael2",
+   "img": "B01",
+   "vo": "Three masterpieces were hidden together in nineteen thirty-nine. Only two came home. This is one of them: Leonardo's Lady with an Ermine.",
+   "cap": "THREE\nHIDDEN",
+   "amber": true
+  },
+  {
+   "src": "pdraphael2",
+   "img": "B02",
+   "vo": "Another was this Rembrandt landscape. With a Raphael, they were known as the Czartoryski collection's Great Three.",
+   "cap": "THE GREAT\nTHREE"
+  },
+  {
+   "src": "pdraphael2",
+   "img": "B03",
+   "vo": "The third was Raphael's Portrait of a Young Man, here in an old photograph.",
+   "cap": "RAPHAEL"
+  },
+  {
+   "src": "pdraphael2",
+   "img": "B04",
+   "vo": "German occupiers took all three. After the war, the Leonardo and the Rembrandt were found and brought home.",
+   "cap": "HOME · 1946"
+  },
+  {
+   "src": "pdraphael2",
+   "img": "B05",
+   "vo": "The Raphael never came back. Its trail ends in January nineteen forty-five. In Kraków, its empty frame still waits.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

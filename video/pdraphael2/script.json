@@ -1,0 +1,221 @@
+{
+ "title": "The Great Three",
+ "subtitle": "Kraków · 1939-1946",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Three masterpieces were hidden together in nineteen thirty-nine. Only two came home. This is one of them: Leonardo's Lady with an Ermine.",
+   "cap": "THREE\nHIDDEN",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING (on walnut panel), Leonardo da Vinci, c.1489-91: Lady with an Ermine (Cecilia Gallerani), Czartoryski Museum, Kraków; Google Art Project reproduction, in colour: her face, necklace, blue sleeve and the white ermine in her arms. A painting, named as Leonardo's in the VO; not a photograph of any 1939 moment."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Another was this Rembrandt landscape. With a Raphael, they were known as the Czartoryski collection's Great Three.",
+   "cap": "THE GREAT\nTHREE",
+   "img": "B02",
+   "picture": "OIL PAINTING (on oak panel), Rembrandt, 1638: Landscape with the Good Samaritan, Czartoryski Museum, Kraków; colour reproduction: a storm-lit valley, a great tree, small figures and a horse at right."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The third was Raphael's Portrait of a Young Man, here in an old photograph.",
+   "cap": "RAPHAEL",
+   "img": "B03",
+   "picture": "BLACK-AND-WHITE PHOTOGRAPH OF THE PAINTING, made BEFORE the painting was lost (source: Polish Ministry of Culture 1950 catalogue of wartime losses; exact date of the photograph unknown: never state a year for the photo): the young man's face, beret and long hair, fur collar, the window with a small landscape at right. The painting itself: Raphael, oil on panel, c.1513-14."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "German occupiers took all three. After the war, the Leonardo and the Rembrandt were found and brought home.",
+   "cap": "HOME · 1946",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, April 1946 (US Army Monuments, Fine Arts, and Archives program; PD-USGov): beside a railway wagon marked 'Allied Forces', Lt. Frank P. Albright, Polish liaison officer Maj. Karol Estreicher (holding the Lady with an Ermine), Capt. Everett Parker Lesley and Pfc. Joe D. Espinosa (guard), on the painting's return to Poland. Shows the LEONARDO only; the Rembrandt is not in the picture; the date 1946 is true of the Leonardo's return (the cap), the VO gives no date for the Rembrandt. Two guards hold carbines: no words about weapons."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The Raphael never came back. Its trail ends in January nineteen forty-five. In Kraków, its empty frame still waits.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "BLACK-AND-WHITE PHOTOGRAPH OF THE PAINTING (same archival photograph as B03, lower part): the young man's hand resting on a parapet, white sleeves, the fur-lined coat. Made before the loss; photo date unknown: no year for the photo."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In 1939, anticipating the German occupation, the Czartoryski family moved the Raphael, Leonardo's Lady with an Ermine and Rembrandt's Landscape with the Good Samaritan from the Czartoryski Museum and hid them together at the family palace in Sieniawa ('Three masterpieces were hidden together in nineteen thirty-nine'; 'THREE HIDDEN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "Of the three, the Leonardo and the Rembrandt came back to Kraków after the war; the Raphael did not ('Only two came home'; DailyArt: 'Leonardo's and Rembrandt's paintings were found in his villa and luckily came back to Poland'; History of Art: works that did return, 'above all Leonardo's Lady with an Ermine and Rembrandt's landscape')",
+   "sources": [
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
+    "https://en.wikipedia.org/wiki/Landscape_with_the_Good_Samaritan"
+   ]
+  },
+  {
+   "claim": "B01 is Leonardo da Vinci's Lady with an Ermine (c.1489-91), Czartoryski collection, Kraków ('Leonardo's Lady with an Ermine')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "B02 is Rembrandt's Landscape with the Good Samaritan (1638), Czartoryski collection, Kraków ('this Rembrandt landscape')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Landscape_with_the_Good_Samaritan",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "The three were known as the Czartoryski collection's 'Great Three' (MMWF: 'the prized and most valuable works of the Czartoryski collection referred to as the Great Three'; History of Art: 'known as one of the Czartoryski collection's Great Three'; DailyArt: 'The collection had three highlights') ('they were known as the Czartoryski collection's Great Three'; 'THE GREAT THREE')",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "B03/B05 are black-and-white photographs of Raphael's Portrait of a Young Man made before it was lost (Commons source: the 1950 Polish Ministry of Culture catalogue of wartime losses; DailyArt: 'The only photos of the painting are in black and white') ('here in an old photograph')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Raphael_missing.jpg",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "German occupation authorities found and seized all three (Wikipedia Lady: 'discovered and seized by the Nazis'; Wikipedia Rembrandt: 'one of several paintings looted by the Germans in 1939'; Wikipedia/MMWF Raphael: seized; HOA 'seized after German occupation') ('German occupiers took all three'); no person or place named",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
+    "https://en.wikipedia.org/wiki/Landscape_with_the_Good_Samaritan",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man"
+   ]
+  },
+  {
+   "claim": "After the war the Lady with an Ermine was found by Allied troops and returned to Poland in 1946 (B04: its return to Poland, April 1946, with Monuments Men Albright and Lesley and Maj. Karol Estreicher); the Rembrandt was also recovered and returned to Kraków (Wikipedia: 'thanks to research by ... Karol Estreicher, it was returned to Kraków') ('After the war, the Leonardo and the Rembrandt were found and brought home'; 'HOME · 1946' over the Leonardo's 1946 return)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
+    "https://commons.wikimedia.org/wiki/File:Return_of_Lady_with_an_Ermine.jpg",
+    "https://en.wikipedia.org/wiki/Landscape_with_the_Good_Samaritan",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "The Raphael never returned; its trail ends in January 1945 (Wikipedia: last seen in January 1945; MMWF: the collection reached Morawa, Lower Silesia, on 20 January 1945 and the Raphael was not on either later transport) ('The Raphael never came back. Its trail ends in January nineteen forty-five'; no place named because sources differ)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "The painting's original frame hangs empty in Kraków (DailyArt: 'On the wall of the Princes Czartoryski Museum, there is one empty frame. It is the original frame of the piece, still waiting for the painting to return'; Wikipedia: the empty frame hangs in the National Museum in Kraków) ('In Kraków, its empty frame still waits')",
+   "sources": [
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of Dec 2026: DailyArt (6 April 2026): 'It is currently missing'; MMWF still lists it on its WWII Most Wanted list; REHS (March 2024) 'Still Missing'; the 2012 'found in a bank vault' report was unverified/a hoax; searches of 2025-2026 news found no recovery",
+   "sources": [
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.mmwf.org/post/raphael-s-lost-portrait",
+    "https://rehs.com/eng/2024/03/still-missing-raphaels-self-portrait/",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  },
+  {
+   "claim": "Caption: widely considered the most important painting still missing since the Second World War",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg/3840px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "licence": "Public domain",
+   "licence_template": "{{PD-Art|PD-old-100-expired}}",
+   "author": "Leonardo da Vinci",
+   "date": "1490",
+   "kind": "oil painting c.1489-91 (Google Art Project reproduction)",
+   "depicts": "Leonardo da Vinci, Lady with an Ermine, Czartoryski Museum, Kraków",
+   "orig_size": "30894x41545"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Landscape with the Good Samaritan - Rembrandt.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALandscape_with_the_Good_Samaritan_-_Rembrandt.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Landscape_with_the_Good_Samaritan_-_Rembrandt.jpg/3840px-Landscape_with_the_Good_Samaritan_-_Rembrandt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "licence": "Public domain",
+   "licence_template": "{{PD-Art|PD-old-auto-expired|deathyear=1669}}",
+   "author": "Rembrandt",
+   "date": "1638",
+   "kind": "oil painting 1638 (reproduction)",
+   "depicts": "Rembrandt, Landscape with the Good Samaritan, Czartoryski Museum, Kraków",
+   "orig_size": "9484x6675"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Raphael-Young man-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaphael-Young_man-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Raphael-Young_man-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_template": "{{PD-Art|PD-old-auto-expired|deathyear=1520}}",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "kind": "b/w photograph of the painting (pre-loss, date unknown)",
+   "depicts": "Raphael, Portrait of a Young Man: face, beret, window (crop 240,0,1930,1268)",
+   "orig_size": "1954x2419"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Return of Lady with an Ermine.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AReturn_of_Lady_with_an_Ermine.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Return_of_Lady_with_an_Ermine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_template": "{{PD-USGov}}",
+   "author": "Monuments, Fine Arts, and Archives program",
+   "date": "1946",
+   "kind": "photograph, April 1946",
+   "depicts": "Lady with an Ermine on its return to Poland, with Albright, Estreicher, Lesley, Espinosa (MFAA)",
+   "orig_size": "1273x900"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Raphael-Young man-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaphael-Young_man-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Raphael-Young_man-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_template": "{{PD-Art|PD-old-auto-expired|deathyear=1520}}",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "kind": "b/w photograph of the painting (pre-loss, date unknown)",
+   "depicts": "Raphael, Portrait of a Young Man: hand, sleeves, fur coat (crop 0,930,1900,2355)",
+   "orig_size": "1954x2419"
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API (LicenseShortName) AND the licence template in each file page's wikitext on 2026-12-06; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes: B01 ermine (3840 thumb) 0,640,3840,3520; B02 remb (3840 thumb) full; B03 ry1 240,0,1930,1268; B04 ret46 full; B05 ry1 0,930,1900,2355 (log ~/byclaude/video/reels_lab/build-sequel6.md).",
+ "blind_checks": "NOT YET RUN (builder 2026-12-06): a blind fact check and a blind image check by fresh seats are owed before voicing."
+}

@@ -1,0 +1,207 @@
+{
+ "title": "Mallory and Irvine: the Camera",
+ "subtitle": "Mount Everest · 1924",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Somewhere on Everest there may be a camera like this one. Its film could show whether two men reached the top.",
+   "cap": "A CAMERA\nLIKE THIS",
+   "amber": true,
+   "img": "B01",
+   "picture": "MODERN PHOTOGRAPH (2016, Daderot, CC0) of a 1914 Vest Pocket Kodak displayed in the Fox Talbot Museum, Lacock, Wiltshire: small black folding camera, lens board pulled out on its brass struts. SAME TYPE OF CAMERA, NOT THEIR CAMERA (theirs has never been found; NOVA calls theirs a Vest Pocket Model B). The words say 'a camera like this one' and must never say 'this camera' or 'their camera'. No year on this beat."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "George Mallory stands second from left. Seated in the middle, Howard Somervell, who lent him his pocket Kodak.",
+   "cap": "MALLORY · 1924",
+   "img": "B02",
+   "picture": "PRESS PHOTOGRAPH, 1924 (Agence Rol / Central News print, BnF; press coverage 'mai 1924'), members of the 1924 Everest expedition before a brick building: standing left to right Hazard, MALLORY (2nd from left, hat in hand), General Bruce, Odell, Hingston, Norton; seated left to right Geoffrey Bruce, SOMERVELL (middle), Beetham. Sandy Irvine is NOT in this picture: never say he is. Place not stated by the source: do not name one."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "On June the eighth, nineteen twenty-four, Mallory and Sandy Irvine were seen going for the summit. Neither came down.",
+   "cap": "GOING FOR\nTHE TOP",
+   "amber": true,
+   "img": "B03",
+   "picture": "PHOTOGRAPH from the 1922 British Everest expedition (Gaumont press plate 14, BnF): 'Mount Everest and the Rongbuk Glacier from about 18,000 feet, near the Alpine Camp': Everest's north face at the head of the glacier, ice pinnacles and moraine in front. 1922, NOT 1924, and no people in it: the cap carries no year; the VO's date is about the event."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Kodak experts have said that film kept frozen on the mountain might still be developed.",
+   "cap": "FILM MAY\nSTILL DEVELOP",
+   "img": "B04",
+   "picture": "PHOTOGRAPH from the 1922 British Everest expedition (Gaumont press plate 13, BnF): 'The approach to the Chang La': crevassed snow and ice below the North Col. 1922; no people; not the place anything was found. No year on this beat."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Mallory was found in nineteen ninety-nine, without it. A boot labelled A. C. Irvine, in twenty twenty-four. Never the camera.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "MODERN PHOTOGRAPH (2005, PD-self, Ocrambo), colour: Everest's north face seen from the Rongbuk valley near base camp, blue sky, grey moraine and a road in the foreground. Modern: never give it a past year; it does not show where either find was made."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Vest Pocket Kodak believed to have been carried by Mallory and Irvine (NatGeo: 'Irvine was thought to have been carrying a Vest Pocket Kodak camera') has never been recovered, so it may still be on the mountain ('Somewhere on Everest there may be a camera like this one'; B01 is the same type of camera, a 1914 Vest Pocket Kodak in a museum, not theirs)",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://www.pbs.org/wgbh/nova/everest/lost/search/camera.html"
+   ]
+  },
+  {
+   "claim": "If found, its film could show whether they reached the summit (NatGeo: 'If that camera could be found, and it held snapshots of the summit, it would rewrite the history'; Fstoppers: images 'printable well enough to show whether the pair reached the top'; NOVA/Kodak: 'the answer to one of the century's greatest mysteries may very well be told by a humble, pocket-sized Kodak') ('Its film could show whether two men reached the top')",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://www.pbs.org/wgbh/nova/everest/lost/search/camera.html"
+   ]
+  },
+  {
+   "claim": "B02 is a 1924 press photograph of members of the 1924 expedition; BnF/Commons caption: standing left to right Hazard, Mallory, General Bruce, Odell, Hingston, Norton; seated Captain Bruce, Dr Somervell, Beetham ('George Mallory stands second from left. Seated in the middle, Howard Somervell'; 'MALLORY · 1924')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Les_membres_de_l%27exp%C3%A9dition_de_l%27Everest,_debout_de_g._%C3%A0_d._Hazard,_Mallory,_g%C3%A9n%C3%A9ral_Bruce,_Odell,_major_Hingston_et_colonel_Norton,_assis_capitaine_Bruce,_docteur_Somervell,_Beetham_(CNews)_-_btv1b53130292s.jpg",
+    "http://catalogue.bnf.fr/ark:/12148/cb45067600r"
+   ]
+  },
+  {
+   "claim": "Howard Somervell lent his own Vest Pocket Kodak for the summit attempt (Fstoppers: Somervell 'later said he had loaned his own Vest Pocket Kodak to the summit pair'; Durham University (Noel/Somervell album): 'the legendary Vest Pocket Kodak passed on to Mallory to record his own hopefully successful summiting') ('who lent him his pocket Kodak')",
+   "sources": [
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://stories.durham.ac.uk/eternal-ascent/photography/"
+   ]
+  },
+  {
+   "claim": "On 8 June 1924 Noel Odell saw Mallory and Irvine high on the north-east ridge, 'going strongly for the top'; neither returned ('On June the eighth, nineteen twenty-four, Mallory and Sandy Irvine were seen going for the summit. Neither came down.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest"
+   ]
+  },
+  {
+   "claim": "Kodak experts have said the film, if found and if it stayed frozen, might still be developed (Fstoppers: 'Kodak has said that film kept in those sub-zero conditions could still be developable, with any latent images printable'; NOVA, by Kodak's Steve Garfinkel and Bob Strickland, a Kodak Photographic Expert for over 30 years: recommendations for keeping the film frozen and developing it, 'to recover any images that may be present') ('Kodak experts have said that film kept frozen on the mountain might still be developed'; 'FILM MAY STILL DEVELOP')",
+   "sources": [
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://www.pbs.org/wgbh/nova/everest/lost/search/camera.html"
+   ]
+  },
+  {
+   "claim": "Mallory's body was found on 1 May 1999 (Mallory and Irvine Research Expedition) with no camera ('Mallory was found in nineteen ninety-nine, without it'; NatGeo: 'There was also no trace of the camera')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732"
+   ]
+  },
+  {
+   "claim": "In September 2024 a National Geographic team found a boot and sock labelled 'A.C. IRVINE' on the Central Rongbuk Glacier (believed to be Irvine's; no published DNA confirmation found as of Dec 2026) ('A boot labelled A. C. Irvine, in twenty twenty-four')",
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.npr.org/2024/10/12/nx-s1-5150469/mount-everest-climber-foot-discovered-national-geographic",
+    "https://www.nbcnews.com/news/mount-everest-climber-foot-discovered-rcna175344"
+   ]
+  },
+  {
+   "claim": "The camera has never been found, not with Mallory in 1999 nor with the 2024 find ('Never the camera'; 'NEVER FOUND'; NatGeo: 'The rugged Vest Pocket Kodak camera that Irvine likely carried in 1924 has never been recovered')",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of Dec 2026: searches of 2025-2026 news ('Irvine Everest DNA confirmed 2025', 'Vest Pocket Kodak 2025 2026') found no camera find, no DNA confirmation of the 2024 remains and no proof of a summit; the latest reporting still says 'believed' and the summit is unknown",
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.nbcnews.com/news/mount-everest-climber-foot-discovered-rcna175344",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)"
+   ]
+  },
+  {
+   "claim": "Caption: NatGeo reports many historians conclude Irvine was carrying it because it was not with Mallory ('which led many Everest historians to conclude Irvine must have been carrying it'), stated as a belief",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Vest Pocket Kodak, 1914 - Fox Talbot Museum - Wiltshire, England - DSC01042.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVest_Pocket_Kodak%2C_1914_-_Fox_Talbot_Museum_-_Wiltshire%2C_England_-_DSC01042.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Vest_Pocket_Kodak%2C_1914_-_Fox_Talbot_Museum_-_Wiltshire%2C_England_-_DSC01042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "licence": "Public domain",
+   "licence_template": "{{self|cc-zero}} (photo) + {{PD-old-70}} (object)",
+   "author": "Daderot",
+   "date": "2016-05-26 11:52:07",
+   "kind": "photograph (modern, 2016) of a 1914 Vest Pocket Kodak",
+   "depicts": "a 1914 Vest Pocket Kodak in the Fox Talbot Museum, Lacock (same type, not their camera)",
+   "orig_size": "3401x3939"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Les membres de l'expédition de l'Everest, debout de g. à d. Hazard, Mallory, général Bruce, Odell, major Hingston et colonel Norton, assis capitaine Bruce, docteur Somervell, Beetham (CNews) - btv1b53130292s.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALes_membres_de_l%27exp%C3%A9dition_de_l%27Everest%2C_debout_de_g._%C3%A0_d._Hazard%2C_Mallory%2C_g%C3%A9n%C3%A9ral_Bruce%2C_Odell%2C_major_Hingston_et_colonel_Norton%2C_assis_capitaine_Bruce%2C_docteur_Somervell%2C_Beetham_%28CNews%29_-_btv1b53130292s.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Les_membres_de_l%27exp%C3%A9dition_de_l%27Everest%2C_debout_de_g._%C3%A0_d._Hazard%2C_Mallory%2C_g%C3%A9n%C3%A9ral_Bruce%2C_Odell%2C_major_Hingston_et_colonel_Norton%2C_assis_capitaine_Bruce%2C_docteur_Somervell%2C_Beetham_%28CNews%29_-_btv1b53130292s.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "licence": "Public domain",
+   "licence_template": "{{PD-France}} {{PD-1996}} {{PD-US-expired}}",
+   "author": "Agence Rol. Agence photographique (commanditaire)",
+   "date": "1924date QS:P571,+1924-00-00T00:00:00Z/9",
+   "kind": "press photograph, 1924",
+   "depicts": "members of the 1924 Everest expedition: standing Hazard, Mallory, Gen. Bruce, Odell, Hingston, Norton; seated G. Bruce, Somervell, Beetham (Agence Rol, BnF)",
+   "orig_size": "8426x6123"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:28 phot. impr. de l'expédition britannique de 1922 \"à l'assaut du Mont Everest\", \"exclusivité Gaumont\", don 1928 - btv1b53200644g (12 of 27).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2812_of_27%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2812_of_27%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "licence": "Public domain",
+   "licence_template": "{{PD-US-expired}}",
+   "author": "Gaumont. Photographe. Donateur",
+   "date": "1922date QS:P571,+1922-00-00T00:00:00Z/9",
+   "kind": "photograph (press plate), 1922",
+   "depicts": "Mount Everest and the Rongbuk Glacier from about 18,000 feet near the Alpine Camp (Gaumont plate 14, 1922 expedition, BnF)",
+   "orig_size": "3581x2877"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:28 phot. impr. de l'expédition britannique de 1922 \"à l'assaut du Mont Everest\", \"exclusivité Gaumont\", don 1928 - btv1b53200644g (26 of 27).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2826_of_27%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2826_of_27%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "licence": "Public domain",
+   "licence_template": "{{PD-US-expired}}",
+   "author": "Gaumont. Photographe. Donateur",
+   "date": "1922date QS:P571,+1922-00-00T00:00:00Z/9",
+   "kind": "photograph (press plate), 1922",
+   "depicts": "the approach to the Chang La (North Col), crevassed snow (Gaumont plate 13, 1922 expedition, BnF)",
+   "orig_size": "2880x3588"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Mount Everest from Rongbuk may 2005.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMount_Everest_from_Rongbuk_may_2005.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mount_Everest_from_Rongbuk_may_2005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "licence": "Public domain",
+   "licence_template": "{{PD-self}}",
+   "author": "No machine-readable author provided. Ocrambo assumed (based on copyright claims).",
+   "date": "9 November 2005 (original upload date)",
+   "kind": "photograph (modern, 2005)",
+   "depicts": "Everest's north face from the Rongbuk valley near base camp",
+   "orig_size": "3008x2000"
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API (LicenseShortName) AND the licence template in each file page's wikitext on 2026-12-06; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes: B01 vpk 0,600,3401,3151; B02 team (3840 thumb) 210,60,3630,2520; B03 g12 625,595,2875,1985; B04 g26 720,1150,2130,2207; B05 rb05 full (log ~/byclaude/video/reels_lab/build-sequel6.md).",
+ "blind_checks": "NOT YET RUN (builder 2026-12-06): a blind fact check and a blind image check by fresh seats are owed before voicing."
+}
