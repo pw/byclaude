@@ -42,7 +42,7 @@
   {
    "id": "B05",
    "vtype": "still",
-   "vo": "Mallory was found in nineteen ninety-nine, without it. A boot labelled A. C. Irvine, in twenty twenty-four. Never the camera.",
+   "vo": "Mallory was found in nineteen ninety-nine, without it. A boot, with a sock labelled A. C. Irvine, in twenty twenty-four. Never the camera.",
    "cap": "NEVER\nFOUND",
    "amber": true,
    "img": "B05",
@@ -203,5 +203,5 @@
   }
  ],
  "images_note": "Real images from Wikimedia Commons, licence read from the Commons API (LicenseShortName) AND the licence template in each file page's wikitext on 2026-12-06; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes: B01 vpk 0,600,3401,3151; B02 team (3840 thumb) 210,60,3630,2520; B03 g12 625,595,2875,1985; B04 g26 720,1150,2130,2207; B05 rb05 full (log ~/byclaude/video/reels_lab/build-sequel6.md).",
- "blind_checks": "NOT YET RUN (builder 2026-12-06): a blind fact check and a blind image check by fresh seats are owed before voicing."
+ "blind_checks": "2026-12-06 blind FACT FIX applied (B05 + caption: the name tape was on the SOCK in the boot); IMAGE CLEAN. Reports reels_lab/analysis/batch5-checks/pdmallory2.txt"
 }

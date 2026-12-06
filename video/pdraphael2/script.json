@@ -217,5 +217,5 @@
   }
  ],
  "images_note": "Real images from Wikimedia Commons, licence read from the Commons API (LicenseShortName) AND the licence template in each file page's wikitext on 2026-12-06; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes: B01 ermine (3840 thumb) 0,640,3840,3520; B02 remb (3840 thumb) full; B03 ry1 240,0,1930,1268; B04 ret46 full; B05 ry1 0,930,1900,2355 (log ~/byclaude/video/reels_lab/build-sequel6.md).",
- "blind_checks": "NOT YET RUN (builder 2026-12-06): a blind fact check and a blind image check by fresh seats are owed before voicing."
+ "blind_checks": "2026-12-06 blind FACT CLEAN, IMAGE CLEAN. Report reels_lab/analysis/batch5-checks/pdraphael2.txt"
 }

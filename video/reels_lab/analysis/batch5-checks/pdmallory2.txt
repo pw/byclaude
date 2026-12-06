@@ -1,0 +1,15 @@
+FILM pdmallory2
+WORDS VERDICT: FIX
+B05 vo: "A boot labelled A. C. Irvine, in twenty twenty-four." -> "A boot, with a sock labelled A. C. Irvine, in twenty twenty-four." (The name tape was on the sock inside the boot, not on the boot. Sources: https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest and https://www.npr.org/2024/10/12/nx-s1-5150469/mount-everest-climber-foot-discovered-national-geographic)
+caption.txt: "In 2024 a boot labelled A.C. Irvine was found on a glacier below the mountain." -> "In 2024 a boot, with a sock labelled A.C. Irvine inside it, was found on a glacier below the mountain." (same sources)
+Checked and fine:
+- B01 never says the camera was theirs. "A camera like this one" with the caption "A CAMERA LIKE THIS" reads as same kind, and the post caption says "the same type, not theirs". The Kodak claim is hedged ("may", "could", "might") and attributed. Wikipedia (George Mallory): "Experts from Kodak said it might be possible to develop images from the film", citing a 1984 Kodak Laboratories letter to Tom Holzel. Fstoppers: "Kodak has said that film kept in those sub-zero conditions could still be developable."
+- Somervell lent his Vest Pocket Kodak to Mallory. Wikipedia (George Mallory): "the Vest Pocket Kodak camera that Somervell had lent Mallory". Fstoppers says the same.
+- The 8 June 1924 sighting (Odell), Mallory found in 1999 without the camera, and the camera still missing (no 2025-2026 report of it being found) all check out. No violence words, no living private people.
+PICTURES VERDICT: CLEAN
+B01: CC0 photo ({{self|cc-zero}}; the 1914 camera itself is {{PD-old-70}}), a 2016 museum photo of a 1914 Vest Pocket Kodak. OK, shown as "like this", not theirs.
+B02: PD-France + PD-1996 + PD-US-expired, Agence Rol/Central News press photo dated May 1924. Its title lists standing L-R Hazard, Mallory, Gen. Bruce, Odell, Hingston, Norton, and seated Capt. Bruce, Dr Somervell, Beetham, so "Mallory second from left" and "Somervell seated in the middle" match. "MALLORY · 1924" is correct. OK.
+B03: PD-US-expired, a 1922 expedition photo (Gaumont/BnF) of Everest above the Rongbuk Glacier. The caption carries no year and shows the mountain, not the 1924 moment. OK.
+B04: PD-US-expired, 1922 expedition photo, a tiny roped party on a glacier. It sits under the Kodak line with no year and no names, so it does not imply Mallory/Irvine. OK.
+B05: {{PD-self}}, a 2005 photo of the north face from the Rongbuk valley. The caption carries no year, so it does not pass as period. OK.
+Post caption image sentence is accurate (1914 museum Kodak, 1924 press photo, two 1922 photos, one modern photo, all PD or CC0). Optional: the footer "archive images" is loose for the two modern photos, but the caption discloses them.
