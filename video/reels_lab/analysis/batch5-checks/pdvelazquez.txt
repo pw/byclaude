@@ -1,0 +1,15 @@
+FILM pdvelazquez
+WORDS VERDICT: FIX
+Post caption only (VO and on-screen caps check out): "In 1999 a mummy at the convent of San Plácido was also suggested to be him, until tests ruled that out." -> "In the 1990s a mummy found at the convent of San Plácido was also suggested to be him, until a 1999 study of its clothes ruled that out." (the bodies were found in 1994, and a 1998 Patrimonio report pointed to them; a joint commission's study of the clothing, reported by El País on 5 Oct 1999, said it was not him) https://es.wikipedia.org/wiki/Convento_de_San_Pl%C3%A1cido_(Madrid) + https://muyinteresante.okdiario.com/?p=190799
+Checked hardest, and they hold:
+- Died 6 Aug 1660, buried in the Fuensalida vault of San Juan Bautista; his wife was buried beside him within days. https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez
+- Church pulled down 1810-1811 on Joseph Bonaparte's order, near the palace, now Plaza de Ramales, so "by 1811" is OK. https://es.wikipedia.org/wiki/Iglesia_de_San_Juan_Bautista_(Madrid) + https://www.hmdb.org/m.asp?m=299530
+- Ramales digs (1999-2000, for the car park): bone remains found, none confirmed as his; NPR Feb 2000 reported the search abandoned. https://www.libertaddigital.com/cultura/2001-01-23/descartan-encontrar-los-restos-de-velazquez-en-la-plaza-madrilena-de-ramales-16155/ + https://www.npr.org/2000/02/16/1070417/search-for-velazquez
+- 2025-2026 news: only painting finds, no identification, so "Still unsolved" holds. No violence words, no living people.
+PICTURES VERDICT: CLEAN
+B01 Self-portrait detail from Las Meninas: "Public domain", {{PD-Art|PD-old-auto-expired}}. OK, his face, painted 1656.
+B02 Las Meninas: "Public domain", {{PD-Art|PD-old-auto-expired}}. OK; easel, mirror with the king and queen, 1656-57 matches the "1656" cap.
+B03 Anonymous view of the Alcázar Real, c.1670 (Museo Soumaya): "Public domain", {{PD-US}}{{PD-old}} + Soumaya donation. OK; it shows the royal palace of his day. Painted about ten years after his death, but the "DIED AUG 1660" cap does not date the image. The painting includes a bullfight scene with fallen figures, small and in the background; no gore.
+B04 Teixeira map of Madrid, 1656 (IGN; Commons lists it as the 1881 reproduction): "Public domain", {{PD-Art|PD-old-auto-expired}}. OK. San Juan is in frame (the towered church at "F" beside "Calle de S. Iuan"; it matches Commons' extract "6. Iglesia de San Juan"). "1656 MAP" is true.
+B05 Jean Andrieu stereo photo of the Philip IV statue in Plaza de Oriente, 1862-76 (Rijksmuseum): "CC0", {{CC-zero}}. Statue by Tacca, 1640, PD. OK; Plaza de Ramales is a block from the statue, so "near" holds. Nothing implies the photo is from the dig era.
+Post caption image line ("paintings by Velázquez and by an unknown artist, a 1656 map of Madrid and a 19th-century photograph, all public domain") is accurate. The footer is accurate (CC0 counts).

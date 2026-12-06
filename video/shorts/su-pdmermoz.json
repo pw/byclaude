@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmermoz",
+ "kicker": "JEAN MERMOZ, LOST AT SEA",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmermoz",
+   "img": "B01",
+   "vo": "He flew out over the South Atlantic with four men, and none was ever seen again. Jean Mermoz, legend of French airmail, December, nineteen thirty-six.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true
+  },
+  {
+   "src": "pdmermoz",
+   "img": "B02",
+   "vo": "By the end he had carried the mail across that ocean more than twenty times. Paris, nineteen thirty-four.",
+   "cap": "LE BOURGET\n1934"
+  },
+  {
+   "src": "pdmermoz",
+   "img": "B03",
+   "vo": "His flying boat, the Croix-du-Sud: four engines, in back-to-back pairs.",
+   "cap": "CROIX-DU-SUD"
+  },
+  {
+   "src": "pdmermoz",
+   "img": "B04",
+   "vo": "Bound for Natal, where it had landed many times, it sent a last radio message four hours out: they were cutting the rear right engine.",
+   "cap": "LAST MESSAGE",
+   "amber": true
+  },
+  {
+   "src": "pdmermoz",
+   "img": "B05",
+   "vo": "Then nothing. No wreckage, no trace of the five. Ninety years on, the cause is still unknown.",
+   "cap": "NO TRACE\nFOUND"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

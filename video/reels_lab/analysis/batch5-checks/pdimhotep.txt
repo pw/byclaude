@@ -1,0 +1,16 @@
+FILM pdimhotep
+WORDS VERDICT: FIX
+(VO and on-screen text are clean. The one fix is a single post-caption claim I could not source.)
+Post caption: "most experts think it lies somewhere at Saqqara or nearby Abusir." -> "most experts think it lies somewhere at Saqqara." The sources say "probably Saqqara" (Wikipedia infobox; ARCE). The only Abusir link I found is Emery's dig area "south-west of Abusir village", which is in fact North Saqqara. No source says "most experts" pick Abusir. https://en.wikipedia.org/wiki/Imhotep ; https://archive.aramcoworld.com/issue/197104/search.for.imhotep.htm
+Checked hardest, all hold:
+- Still unsolved as of Dec 2026. No discovery has been announced. GreekReporter 2026-10-27 says new Saqqara statue study "adds to that search without settling it". Hawass says he has evidence the tomb exists, which supports "the search goes on". https://greekreporter.com/2026/10/27/ancient-egyptian-statues-point-imhotep-tomb/ ; https://www.egyptindependent.com/egypt-to-announce-archaeological-surprise-in-2026-that-will-rewrite-history-zahi-hawass/
+- Emery searched North Saqqara 1964-1971, thought one mastaba might be Imhotep's, and died without confirming it. Supports "in the nineteen sixties ... spent years". https://archive.aramcoworld.com/issue/197104/search.for.imhotep.htm ; https://time.com/archive/6874981/archaeology-search-for-the-first-intellectual
+- Titles: chancellor + high priest, from the Djoser statue-base inscription. 27th century BC = "more than forty-six centuries ago". The Step Pyramid credit comes from later legend, so "tradition credits" is correct. Healing cult starts in the 30th Dynasty, about 2,200 years later, so "centuries later" is true. He is among fewer than a dozen deified non-royals. Linked with Asclepius. https://en.wikipedia.org/wiki/Imhotep
+No violence words, no living private people. "Most likely lies" is properly hedged.
+PICTURES VERDICT: CLEAN
+B01: CC0 ({{cc-zero}}, Met Open Access). Ptolemaic statuette of Imhotep, 332-30 BC, an ancient object, so it is public domain. OK.
+B02: CC0 ({{self|cc-zero}}). Photo dated 2025-02-02 of the Djoser statue in the Egyptian Museum, Cairo. Statue is ~4,600 years old, so PD. Post caption calls it a modern photograph, which is correct. OK.
+B03: CC0 ({{Cc-zero}}, Museo Egizio Turin). Antonio Beato albumen print of the Step Pyramid, 1870-1888. Matches "here in the eighteen hundreds". OK.
+B04: CC0 ({{Cc-zero}}, Museo Egizio Turin / UniTo). Undated glass negative, described as 19th century. Step Pyramid behind a ruined pyramid, with a man on a donkey. Saqqara is supported. OK. Minor, optional: the rider sits under "SEARCHED FOR YEARS" and the 1960s line, so a viewer could take him for the 1960s searcher. If you want: "spent years searching here" -> "spent years searching this ground".
+B05: CC0 ({{Cc-zero}}, Flickr lumoplank, FlickreviewR passed). Taken before 10 May 2026. It is visibly the Step Pyramid at Saqqara, and the "Today" narration fits. Its Commons coordinates point ~13 km north of the pyramid (metadata slip). OK.
+Post caption image sentence matches all five files. Footer "public domain": all five are CC0, which is acceptable. No painting is shown as a photo, and no modern photo is shown as period.

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdpaine",
+ "kicker": "THOMAS PAINE'S REMAINS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdpaine",
+   "img": "B01",
+   "vo": "Thomas Paine, who wrote Common Sense, has no grave. He was buried on his farm at New Rochelle in eighteen-oh-nine.",
+   "cap": "NO GRAVE",
+   "amber": true
+  },
+  {
+   "src": "pdpaine",
+   "img": "B02",
+   "vo": "His farmhouse still stands there. Ten years after the burial, the grave was opened.",
+   "cap": "NEW ROCHELLE"
+  },
+  {
+   "src": "pdpaine",
+   "img": "B03",
+   "vo": "An English admirer, William Cobbett, carried the bones to England for a monument that was never built.",
+   "cap": "WILLIAM\nCOBBETT"
+  },
+  {
+   "src": "pdpaine",
+   "img": "B04",
+   "vo": "A cartoon mocked him as a body snatcher. Cobbett kept the bones until his death in eighteen thirty-five.",
+   "cap": "MOCKED · 1819"
+  },
+  {
+   "src": "pdpaine",
+   "img": "B05",
+   "vo": "After that, they passed through other hands, and were lost. New Rochelle has his monument, but not his bones.",
+   "cap": "LOST",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

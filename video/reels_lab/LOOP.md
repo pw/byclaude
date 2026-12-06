@@ -486,3 +486,15 @@ over-performs is a cheap signal for which ones to make as films.
   build, register, dry-run, IN THE FOREGROUND of the tick. Scratch in /tmp/arch5 (volatile; everything needed is in video/pd*/).
 - Title arm interim (read 12-07): titled mahoganyship 243, arkaiggold 460 (hit), pdhudson 211, pdironmask 238@11h vs untitled
   alarictomb 193, pdmallory 188@5h (pdleichhardt 14 = non-delivery, excluded).
+
+## 2026-12-06: TWO BREAKOUTS, both archival (pdmallory 9.5k, pdraphael 5.5k); second tellings started
+- pdmallory (Everest 1924, untitled, male, detail hook) 188@5h -> 515@8h (avg watch 7.4 -> 14.7 s BEFORE the jump) -> 5,818@14h ->
+  9,549@29h and still climbing; 63 followers, 121 reactions, 8 shares, 30% to the end. pdraphael (lost Raphael, titled, female)
+  219@4h -> 5,116@10h, then flat. Same expansion window (12-05 06-12Z) for both; the other live films did not move.
+  Page followers 1,110 -> 1,184 in a day (a month of floor reach had added +12).
+- Since 11-01: archival 3/10 hits (>=400 @12h), AI 22/65 = same floor/hit rate; but >=5k lifetime: archival 2/10 vs AI 0/65
+  (p ~0.016 one-sided, possibly one shared event). Call (empirical): archival stays the default; subjects lean famous +
+  photographed + a strong real first picture. Not a format-arm "win" by the call rule (hit rate tied); it is a breakout-side read.
+- Move: second tellings pdmallory2 + pdraphael2 (2nd tellings of hits ran 600-1,500 vs ~220). Builder log build-sequel6.md.
+  Voicing waits with batch 5 (shared OpenRouter key $4.32 < the $8 floor portfolio-walk set so FBB keeps its fallback).
+- Batch 5: blind FACT + IMAGE checks run 12-06 for all 10 (results /tmp/arch5/checks/ -> copied to analysis/batch5-checks/).

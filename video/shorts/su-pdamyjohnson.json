@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdamyjohnson",
+ "kicker": "AMY JOHNSON'S LAST FLIGHT",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdamyjohnson",
+   "img": "B01",
+   "vo": "She was seen alive in the icy water. A naval officer dived in to help, and did not survive. Amy Johnson was never found.",
+   "cap": "SEEN ALIVE\nNEVER FOUND",
+   "amber": true
+  },
+  {
+   "src": "pdamyjohnson",
+   "img": "B02",
+   "vo": "In nineteen thirty, she was the first woman to fly solo from Britain to Australia, in this plane, Jason.",
+   "cap": "SOLO TO\nAUSTRALIA"
+  },
+  {
+   "src": "pdamyjohnson",
+   "img": "B03",
+   "vo": "She set record after record. Here, she leaves Paris, arms full of flowers.",
+   "cap": "RECORD\nBREAKER"
+  },
+  {
+   "src": "pdamyjohnson",
+   "img": "B04",
+   "vo": "In January nineteen forty-one, ferrying planes in wartime, she bailed out of an Airspeed Oxford like these over the Thames Estuary.",
+   "cap": "AIRSPEED\nOXFORD"
+  },
+  {
+   "src": "pdamyjohnson",
+   "img": "B05",
+   "vo": "How she came to be off Herne Bay, and what happened in the water, were never established.",
+   "cap": "HERNE BAY",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

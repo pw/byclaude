@@ -1,0 +1,15 @@
+FILM pdpresident
+WORDS VERDICT: CLEAN
+Checked hardest:
+- Left New York for Liverpool 11 March 1841 with about 136 aboard. The Irish comic actor Tyrone Power (1797-1841) was a passenger. https://en.wikipedia.org/wiki/SS_President and https://www.liverpool.ac.uk/~cmi/books/emigrant/pres.html (136 = 30 passengers + 106 crew; a later relief report suggests fewer crew, so "about" is right)
+- Last seen 12 March by the packet ship Orpheus (Capt. Cole) in a gale between Nantucket Shoals and George's Bank (39°46'N 71°W). That fits "off the American coast" and "the last sighting". Same two sources.
+- Wooden paddle steamer and largest steamship afloat: about 2,350-2,366 tons, bigger than British Queen and Great Western; Great Britain was not launched until 1843. "No wreckage was ever confirmed": burnt wreckage off Cape Hatteras (2 June) and the Ronda report (30 July) were never identified as hers. The cause is unknown and the wreck has never been found; I found no 2025-2026 discovery news (the 2025 Le Lyonnais find off Massachusetts is a different ship). The iceberg line is framed as a guess (the RMG catalogue says "supposed to have struck an iceberg"). No violence words, no living people.
+Note: imgcheck/pdpresident.txt says "Irish actor" where su-pdpresident.json now says "Irish stage actor". Both are true.
+
+PICTURES VERDICT: CLEAN
+B01: Public domain, {{PD-Art|PD-old-100-1923}}. Nathaniel Currier hand-coloured lithograph, 1841, titled as the President seen from the Orpheus in the gale of 12 March 1841. It matches the VO ("a printmaker pictured her") and the caption. OK
+B02: Public domain, {{PD-Art|PD-old-100-1923}}. Samuel Walters oil painting (RMG ZBA0733) of the President at anchor in the Mersey off Liverpool, with a PRESIDENT pennant. The VO says "painted", so it is not passed off as a photo. OK
+B03: Public domain, {{PD-scan|PD-old-70}}. Engraved portrait of Tyrone Power (1797-1841) by W. G. Jackman, NYPL. Right person. OK
+B04: Public domain, {{PD-scan|PD-1923|deathyear=1890}}. "New York from Brooklyn Heights", engraving by A. W. Graham, NYPL, dated 1828-ca.1890 (category: History of the City of New York, 1859). It is an undated view of the sailing-era harbour, and the caption "LEFT NEW YORK" claims no date or specific event. OK
+B05: Public domain, {{PD-UWASH-FMIB}}. Vaughan Cornish photograph, "Strong Gale in the North Atlantic", published 1910 (Waves of the Sea, Fisher Unwin, p.47). The narration does not imply it is 1841, and the post caption calls it a 1910 photograph. OK
+Post caption image sentence (period lithograph, a painting, two engravings, a 1910 photograph, all public domain) is accurate. The footer "archive images · public domain" holds.

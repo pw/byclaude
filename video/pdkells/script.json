@@ -8,7 +8,7 @@
   {
    "id": "B01",
    "vtype": "still",
-   "vo": "This book was stolen for its cover, more than a thousand years ago. It is the Book of Kells.",
+   "vo": "This book was stolen for its cover, more than a thousand years ago. It is almost certainly the Book of Kells.",
    "cap": "STOLEN FOR\nITS COVER",
    "amber": true,
    "img": "B01",
@@ -33,7 +33,7 @@
   {
    "id": "B04",
    "vtype": "still",
-   "vo": "In about ten oh six, it was taken by night from the church there. Two months and twenty nights later, it was found under a sod, stripped of its gold.",
+   "vo": "In ten oh seven, it was taken by night from the church there. Two months and twenty nights later, it was found under a sod, stripped of its gold.",
    "cap": "FOUND\nUNDER A SOD",
    "amber": true,
    "img": "B04",
@@ -42,7 +42,7 @@
   {
    "id": "B05",
    "vtype": "still",
-   "vo": "Its gold shrine was something like this, a modern copy of another book's. That cover has never been found.",
+   "vo": "Its shrine was something like this, a modern copy of another book's. That cover has never been found.",
    "cap": "THE COVER:\nNEVER FOUND",
    "img": "B05",
    "picture": "PHOTOGRAPH (modern, CC0, Metropolitan Museum of Art) of an early-20th-century REPLICA of the shrine of the Stowe Missal (the original Irish book-shrine is c. 1030, in Dublin): a box-like metal book cover with checker and triangle panels, an oval central boss, Irish inscriptions round the edges, gilt plaques on the side. A SIMILAR SHRINE, NOT THE LOST KELLS COVER — say \"a cover like this\" / \"a shrine of this kind\"; never say it is the cover, or that it is from Kells, or that it is 11th-century metal (this object is a modern copy)."

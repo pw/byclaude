@@ -1,0 +1,17 @@
+FILM pdlaperouse
+WORDS VERDICT: FIX
+(All six VO beats and big captions check out; both fixes are in the post caption only.)
+- "In 1826 the Irish captain Peter Dillon traced relics to Vanikoro" -> "In 1826 the sea captain Peter Dillon traced relics to Vanikoro" (Dillon was born in Martinique to an Irish father and is described as "French" on one page and "Irish" on another, so the neutral word is safer) https://en.wikipedia.org/wiki/Peter_Dillon
+- "and in 1827 he recovered remains there:" -> "and in 1827 he recovered relics there:" ("remains" reads as human remains; what he took in Sept 1827 was wreck items, e.g. a French-made ship's bell) https://en.wikipedia.org/wiki/Peter_Dillon ; https://musee-marine.fr/en/collections/brest/titre-par-defaut-1.html
+Claims checked hardest (all hold):
+- Left Botany Bay on 10 March 1788 with the Boussole and Astrolabe; left Brest on 1 Aug 1785 under Louis XVI's orders; never seen by Europeans again. https://en.wikipedia.org/wiki/Jean-François_de_Galaup,_comte_de_Lapérouse ; https://adb.anu.edu.au/biography/la-perouse-jeanfrancois-de-galaup-2329
+- In 1828 d'Urville's ship, the Coquille renamed Astrolabe in honour of La Pérouse's ship, reached Vanikoro (his survey chart is dated Feb-Mar 1828); both frigates wrecked on its reefs (Boussole wreck found 1964, identified 2005). https://en.wikipedia.org/wiki/French_ship_Astrolabe_(1811) ; https://collections.sea.museum/objects/43026
+- Islanders' account that survivors built a boat and left; Hitchcock's 2017 Torres Strait idea is his own stated hypothesis; La Pérouse's fate is still unknown in 2025-26 news (nothing new beyond a June 2025 Hakluyt review article). https://theconversation.com/the-mystery-of-the-la-perouse-expedition-survivors-wrecked-in-torres-strait-81901
+No violence words, no living private people, no speculation stated as fact.
+PICTURES VERDICT: CLEAN
+B01 Jean-François de La Pérouse.jpg - "Public domain", {{PD-Art|PD-old-70}}; engraved portrait (artist "Branche"), matches "an engraved portrait". OK
+B02 Louis XVI et La Pérouse.jpg - "Public domain", {{PD-Art|PD-old-auto-expired|deathyear=1837}}; Monsiau oil painting, 1817, Versailles; the VO itself says "painted decades later". OK
+B03 Frégates Astrolabe et Boussole vers 1786... - "Public domain", {{PD-Art-100-1923}}; a drawing made on the expedition, 1786, the two ships at anchor (probably Alaska); matches the VO. OK
+B04 Durville-Vanikoro-Astrolabe.jpg - "Public domain", {{PD-old-70-1923}}; 1833 lithograph from d'Urville's voyage, "L'Astrolabe en vue de Vanikoro" (the Commons date 2017 is the upload date; the author field oddly names d'Urville, but the PD status is not in doubt). It shows the 1828 visit, so "VANIKORO · 1828" is fair, and the post caption calls it an 1833 lithograph. OK
+B05 Naufrage de la Pérouse-débris exposés au Louvre-gravure.jpg - "Public domain", {{PD-old-100-1923}}; Jules Noël engraving (1873; 3rd edition 1877) of the "Débris du naufrage de La Pérouse" display; matches "1873 engraving of the relics shown in Paris". OK
+No painting or drawing is presented as a photo. The caption's image sentence and the footer "archive images · public domain" are accurate.

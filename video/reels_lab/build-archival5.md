@@ -31,3 +31,15 @@
 - 05:58Z pdpresident writer returned (detail hook 'The largest steamship afloat sailed into a gale, and disappeared.', 91 w, kicker THE STEAMSHIP PRESIDENT; B01 cap now 'NEVER HEARD / FROM AGAIN' (RMG wording; verified: 'seen again' gone from all three files); 'largest steamship afloat' not 'in the world'; bottle message out (called a hoax 1841); iceberg caption-only as a guess of the time; Orpheus sighting 'the next day', ship unnamed in VO; no Power age/descendant). images_source written (5 PD); FACT + IMAGE blind seats started.
 - 06:00Z pdkells images landed (seat C done); contact sheet looked at: f.7v Virgin and Child (reads at 270 px); f.34r Chi Rho (top); Wallenberg 1939 St Columba's House, Kells ({{PD-Sweden-photo}}, Swedish photographer: valid; 780 px x2.05; NOT the church of the theft); f.32v Christ enthroned; Met CC0 photo of an early-1900s replica of the Stowe Missal shrine (a similar shrine, NOT the lost cover). Writer started (onyx).
 - 06:01Z pdpresident FACT CLEAN (largest steamer afloat, 11 March 1841, about 136, Orpheus 12 March, burnt-wreck reports never tied to her); optional APPLIED: B03 VO + caption 'the Irish actor' -> 'the Irish stage actor' (not the Hollywood great-grandson). Pre-fix copies /tmp/arch5/prefix/pdpresident/.
+
+## 2026-12-06 resume (reels-owner tick, foreground): blind FACT + IMAGE checks for all 10
+- One Opus seat per film did both checks blind (prompt /tmp/arch5/checks/PROMPT.txt; reports copied to analysis/batch5-checks/).
+- PICTURES: all 10 CLEAN (licence templates read; no painting passed as photo).
+- WORDS: CLEAN gigas, amyjohnson, vermeer, president, paine. FIX applied (pre-fix copies /tmp/arch5/prefix6/):
+  pdmermoz B02 "He had carried" -> "By the end he had carried" (24 crossings counted to 1936, not 1934);
+  pdimhotep caption drop "or nearby Abusir"; B04 "searching here" -> "searching this ground" (rider under the 1960s line);
+  pdkells B01 "It is almost certainly the Book of Kells."; B04 "In ten oh seven"; B05 "Its shrine" (the copy is silver); caption 1007 + "generally taken to be";
+  pdlaperouse caption "the sea captain Peter Dillon", "recovered relics there";
+  pdvelazquez caption San Plácido mummy dated right (found 1994, ruled out by a 1999 clothing study).
+- eqcheck OK on all 10 (script.json == su json). Word counts 90-97.
+- NOT DONE: voicing (shared OpenRouter key $4.32 < $8 floor so FBB keeps its fallback; note 1f15fcbf), build, register, dry-run. ~10 min of work once the key is topped up.

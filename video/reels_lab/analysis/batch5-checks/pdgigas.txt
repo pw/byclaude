@@ -1,0 +1,14 @@
+FILM pdgigas
+WORDS VERDICT: CLEAN
+No problems found. Claims checked hardest:
+- "Eight to twelve leaves, by different counts, were cut out" / "who cut its pages out, and why, has never been established": counts really do vary (Wikipedia says 12 removed of 320, and also 310 surviving, which makes 10; KB-derived accounts say 8; one weak source says 16). National Library of Sweden (KB): the pages "were cut out", the lost text was the Rule of St Benedict, and who removed them is unknown. No 2025-2026 news of the leaves being found or the remover identified. https://en.wikipedia.org/wiki/Codex_Gigas ; https://www.kb.se/eng/the-codex-gigas/content-of-the-codex-gigas.html (KB blocks fetching from this box; its wording was read through search excerpts) ; https://www.labrujulaverde.com/en/2026/08/the-codex-gigas-the-largest-medieval-illuminated-manuscript-was-created-by-a-single-monk-who-took-30-years-to-complete-it/
+- 1648 Swedish army took it from Prague (Rudolf II's collection) -> Stockholm royal library from 1649; 1697 Tre Kronor fire, saved by being thrown from a window (KB doubts only the injured-bystander detail, which the film leaves out). Wikipedia (above); https://zayera.com/codex-gigas-devils-bible-stockholm/
+- Early 13th c., Podlazice, Bohemia (c.1204-1230); the full-page Devil (f.290r) faces the Heavenly City; "believed to be the largest" is a fair hedge on "largest extant medieval (illuminated) manuscript". Wikipedia + the Commons description.
+No violence verbs, no living people, the speculation is labelled ("believes", "by different counts").
+PICTURES VERDICT: CLEAN
+B01 CodexGigas 577 TheDevil: LicenseShortName "Public domain", template {{PD-Art|1=PD-old-100}}, 13th c. The Devil page itself. OK.
+B02 CodexGigas 576 HeavenlyCity: "Public domain", {{PD-Art|1=PD-old-100}}. The facing Heavenly City page. OK.
+B03 CodexGigas 002 Alphabets: "Public domain", {{PD-Art|1=PD-old-100}}. This is the opening page (alphabets + the start of Genesis), not the gap itself, but it is a page of the same book and nothing says it shows the cut. The pasted-in note at lower left appears to be the Podlazice record that names the Benedictine Rule, so it fits. OK (optional: a frame showing the stubs would be more literal; not needed).
+B04 Gezicht op kasteel Tre Kronor...BI-1924-103-12: "CC0", {{CC-zero}}. Rijksmuseum etching by Jean Marot, 1667 (Suecia Antiqua), Tre Kronor from the city side. "STOCKHOLM CASTLE" is right, and nothing dates it to 1648. OK.
+B05 Slottsbranden 1697: "Public domain", {{PD-old-100}}, 1697 print "Der Grosse Brand des Koniglichen Schlosses in Stockholm" (Kungliga biblioteket). A period print of the fire itself. OK.
+No paintings passed off as photos and no modern photos. The post caption's image sentence ("pages of the manuscript and two 17th-century prints of the castle, all public domain") and the footer are accurate (CC0 counts).

@@ -1,0 +1,16 @@
+FILM pdkells
+WORDS VERDICT: FIX
+- VO B01 "It is the Book of Kells." -> "It is almost certainly the Book of Kells." The annal names only "the Great Gospel of Colum Cille"; the match to Kells is "generally assumed", not proven. https://en.wikipedia.org/wiki/Book_of_Kells (citing Banville, FT 2012); https://celt.ucc.ie/published/T100001A/text577.html
+- Caption "the great Gospel of Colum Cille, the Book of Kells, was stolen" -> "the great Gospel of Colum Cille, generally taken to be the Book of Kells, was stolen" (same source)
+- VO B04 "In about ten oh six" -> "In ten oh seven". 1007 is the corrected year used by CELT (U1007.11), Wikipedia and Bourke's "Stolen by night in 1007". "About 1006" is not false, but 1007 is the standard. https://www.academia.edu/116940885/Stolen_by_night_in_1007_a_crux_in_the_history_of_the_Book_of_Kells
+- Caption "Around 1006 (1007 in the Annals of Ulster)" -> "In 1007 (some sources give 1006)". The current wording reads as if the date were uncertain and 1007 were the outlier. In fact 1007 is the standard date, and 1006 is the old uncorrected year.
+Checked hardest, and these are OK: the CELT translation says "most precious object of the western world", "stolen by night ... great stone church of Cenannas", and "recovered after two months and twenty nights, its gold having been taken off it and with a sod over it". About 30 folios are missing and may have been lost in the theft. Given to Trinity in 1661. The shrine has never been recovered and no thief is named, so "Still unsolved." holds. No violence words, no living people.
+PICTURES VERDICT: FIX (minor)
+B01 KellsFol007v: {{PD-Art}}, Public domain. OK (Virgin and Child, f.7v, scan from a 1977 book).
+B02 KellsFol034r: {{PD-Art|PD-old-100}}, Public domain. OK (Chi Rho, f.34r).
+B03 St Columba's House, Kells, KMB: {{PD-Sweden-photo}}, Public domain. OK (Berit Wallenberg, 14 Aug 1939; St Columb's House is the stone oratory at Kells, and the narration doesn't claim it is the church the book was stolen from).
+B04 KellsFol032v: {{PD-Art|PD-old-100}}, Public domain. OK (Christ Enthroned, f.32v).
+B05 Stowe Missal shrine, MET 12.4.12: {{Cc-zero}}, CC0. Licence OK. The Met record says "early 20th century (original dated 1025-52)", "Reproductions-Metalwork", made of wood, brass and silver gilt. So "modern copy of another book's" is true.
+Problem: the VO says "gold shrine" over a box that is plainly mostly silver.
+- VO B05 "Its gold shrine was something like this, a modern copy of another book's." -> "Its shrine was something like this, a modern copy of another book's."
+Post caption image sentence: accurate (three page scans, a 1939 photo, a modern photo of a museum copy). Footer "public domain": OK (all PD or CC0).

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdimhotep",
+ "kicker": "WHERE IS IMHOTEP?",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdimhotep",
+   "img": "B01",
+   "vo": "This man became a god. Imhotep. Centuries later, Egyptians prayed to him for healing, and cast bronzes like this one. No one has ever found his grave.",
+   "cap": "A MAN WHO\nBECAME A GOD",
+   "amber": true
+  },
+  {
+   "src": "pdimhotep",
+   "img": "B02",
+   "vo": "More than forty-six centuries ago, he served this king, Djoser, as chancellor and high priest.",
+   "cap": "KING DJOSER"
+  },
+  {
+   "src": "pdimhotep",
+   "img": "B03",
+   "vo": "Tradition credits him with Djoser's Step Pyramid, Egypt's first pyramid, here in the eighteen hundreds.",
+   "cap": "STEP PYRAMID\nSAQQARA"
+  },
+  {
+   "src": "pdimhotep",
+   "img": "B04",
+   "vo": "He most likely lies somewhere in this desert. In the nineteen sixties, an archaeologist spent years searching this ground for his tomb.",
+   "cap": "SEARCHED\nFOR YEARS",
+   "amber": true
+  },
+  {
+   "src": "pdimhotep",
+   "img": "B05",
+   "vo": "Today the pyramid still stands, and the search for the man credited with it goes on.",
+   "cap": "THE SEARCH\nGOES ON"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

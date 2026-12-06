@@ -1,0 +1,14 @@
+FILM pdamyjohnson
+WORDS VERDICT: CLEAN
+Claims checked hardest:
+- 5 Jan 1941: Johnson, ferrying an Airspeed Oxford for the ATA, bailed out over the Thames Estuary off Herne Bay. Convoy crews saw her parachute, then a person alive in the water calling for help ("Hurry, please hurry"). HMS Haslemere's captain, Lt Cdr Walter Fletcher, dived in and died of exposure. He got a posthumous Albert Medal (London Gazette, 16 May 1941). Her body was never recovered and there was no inquest. https://en.wikipedia.org/wiki/Amy_Johnson ; https://www.rafmuseum.org.uk/research/archive-exhibitions/wonderful-amy/amys-death/ ; https://thegazette.co.uk/London/issue/35164/data.pdf
+- 1930: first woman to fly solo from Britain to Australia, in the Gipsy Moth "Jason". The 1999 friendly-fire claim (Tom Mitchell) is correctly called "only a claim". https://en.wikipedia.org/wiki/Amy_Johnson
+- Still unresolved: searched 2025-2026 news and found no new finding. How she ended up off course and what happened in the water are still not established; the Yorkshire Post calls it unsolved. https://www.yorkshirepost.co.uk/heritage-and-retro/retro/enduring-mystery-amy-johnsons-fate-1824817
+No violence verbs, no living private people, and the hedges are right ("someone alive" in the caption; "never established"). B03 "she leaves Paris": the BnF record for that photo is "Le Bourget, départ de Mme Molisson" (press coverage dated 19 Dec 1932, on her way back from the Cape record). That supports the line. It is Le Bourget, Paris's airport.
+PICTURES VERDICT: CLEAN
+B01: Public domain, {{PD-Australia}} (Fairfax, May 1930, NLA). Real portrait of Johnson. OK. The caption gives no date, so nothing period is misstated.
+B02: Public domain, {{PD-Australia}} (Fairfax, 16 Jun 1930). Johnson beside the "Jason" lettering, in Australia, 1930. It matches "in this plane, Jason". OK.
+B03: Public domain, {{PD-France}} + {{PD-1996}} (Agence Meurisse 1932, BnF Gallica). Mrs Mollison at Le Bourget holding a large bunch of flowers in front of a Puss Moth-type cabin monoplane. It matches "leaves Paris, arms full of flowers". OK.
+B04: Public domain, {{PD-Scan|PD-UKGov}} (RAF official photographer 1939-45, IWM CH 1097; Crown copyright expired). Three RAF Airspeed Oxfords in formation, and the VO says "like these", so it does not claim to be her plane. OK.
+B05: Public domain, {{PD-Art|PD-old-70-1923}} (Fred C. Palmer, died 1936-39; photo postcard of Herne Bay Grand Pier Pavilion in rough sea, 1910-13). The right place, and it is not presented as 1941. The post caption discloses it truthfully ("a photo postcard of Herne Bay pier from about 1910"). OK.
+All five are photographs (no paintings), all PD. The footer "archive images · public domain" and the caption's image sentence ("photographs from 1930 to the Second World War and a photo postcard ... about 1910") are accurate.

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdpresident",
+ "kicker": "THE STEAMSHIP PRESIDENT",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdpresident",
+   "img": "B01",
+   "vo": "The largest steamship afloat sailed into a gale, and disappeared. The North Atlantic, March, eighteen forty-one. A printmaker pictured her in that storm.",
+   "cap": "NEVER HEARD\nFROM AGAIN",
+   "amber": true
+  },
+  {
+   "src": "pdpresident",
+   "img": "B02",
+   "vo": "She was the President, a wooden paddle steamer, painted here off Liverpool.",
+   "cap": "THE PRESIDENT"
+  },
+  {
+   "src": "pdpresident",
+   "img": "B03",
+   "vo": "About a hundred and thirty-six were aboard, among them the Irish stage actor Tyrone Power.",
+   "cap": "TYRONE\nPOWER"
+  },
+  {
+   "src": "pdpresident",
+   "img": "B04",
+   "vo": "She left New York for Liverpool on the eleventh of March. The next day a passing ship saw her in the storm. It was the last sighting.",
+   "cap": "LEFT\nNEW YORK"
+  },
+  {
+   "src": "pdpresident",
+   "img": "B05",
+   "vo": "No wreckage was ever confirmed. What became of her has never been learned.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

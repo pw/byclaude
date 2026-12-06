@@ -1,0 +1,14 @@
+FILM pdvermeer
+WORDS VERDICT: CLEAN
+Hardest-checked claims:
+- 1881 sale / 1902 bequest (caption): bought at a Hague auction by Arnoldus des Tombe for 2 guilders + 30 cents commission ("about two guilders" is fair); he died 16 Dec 1902 and left it to the Mauritshuis by secret will (the museum's provenance line records the bequest as 1903, the year it came in). https://mauritshuis.nl/en/our-collection/restoration-and-research/closer-to-vermeer-and-the-girl/girl-with-a-blog/how-much-is-the-girl-with-a-pearl-earring-of-vermeer-worth ; https://en.wikipedia.org/wiki/Arnoldus_Andries_des_Tombe
+- 2018 scans: the Girl in the Spotlight examination (2018, results 2020) found eyelashes and a faded green curtain, and the museum said it did not find out who she was. https://www.pbs.org/newshour/arts/hi-tech-scans-uncover-new-details-of-girl-with-a-pearl-earring-but-not-her-identity ; https://mauritshuis.nl/en/explore/restoration-and-research/girl-in-the-spotlight/
+- Still unsolved / 2025 claim: Graham-Dixon (Vermeer: A Life Lost and Found, Oct 2025) named Magdalena van Ruijven, a daughter of the patrons. The claim is contested, and the Mauritshuis still calls the work a tronie. No accepted identification as of Dec 2026. https://news.artnet.com/art-world/vermeer-girl-with-a-pearl-earring-identity-van-ruijven-2700345
+Also confirmed: c.1665 date; "Sphinx of Delft" (Thoré-Bürger); pearl may be glass (Roelofs) or tin (Icke): https://www.smithsonianmag.com/smart-news/did-vermeers-girl-really-have-a-pearl-earring-180981638/ ; the Met's Study of a Young Woman is Vermeer, c.1665-67, an unidentified tronie. "Today she hangs in the Mauritshuis" is true: the Osaka loan ran 21 Aug-27 Sep 2026 and she was back from early October. No violence words, no living private people, no speculation stated as fact.
+PICTURES VERDICT: CLEAN
+B01: Public domain ({{PD-Art|PD-old-auto-expired|deathyear=1675}}). Meisje met de parel, Vermeer c.1665, Mauritshuis. OK.
+B02: Public domain (same file, same template). The crop shows lips, glance and pearl. OK.
+B03: Public domain ({{PD-Art|PD-old-auto-expired}}). View of Delft, Vermeer c.1660-61, Mauritshuis. Shown as Delft, his city. OK.
+B04: CC0 ({{Cc-zero}}). Study of a Young Woman, Vermeer c.1665-67, Met 1979.396.1. Matches "another unnamed girl". OK.
+B05: CC0 ({{CC-zero}}). Rijksmuseum RP-F-F00925-R, Mauritshuis in The Hague, albumen print attributed to Andries Jager, c.1860-1900. The caption's "19th-century photograph" is accurate. OK. Minor, no fix needed: "Today" is spoken over a 19th-century view, but no year is shown on screen and the post caption gives the photo's age.
+Image mix: four Vermeer paintings, none presented as photographs, plus one period photo. The caption sentence and the footer "archive images · public domain" are truthful (CC0 counts).

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdkells",
+ "kicker": "THE BOOK OF KELLS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdkells",
+   "img": "B01",
+   "vo": "This book was stolen for its cover, more than a thousand years ago. It is almost certainly the Book of Kells.",
+   "cap": "STOLEN FOR\nITS COVER",
+   "amber": true
+  },
+  {
+   "src": "pdkells",
+   "img": "B02",
+   "vo": "Irish annals called it the most precious object of the western world.",
+   "cap": "MOST PRECIOUS\nIN THE WEST"
+  },
+  {
+   "src": "pdkells",
+   "img": "B03",
+   "vo": "It was kept at Kells in Ireland, a monastery town of Saint Columba.",
+   "cap": "KELLS,\nIRELAND"
+  },
+  {
+   "src": "pdkells",
+   "img": "B04",
+   "vo": "In ten oh seven, it was taken by night from the church there. Two months and twenty nights later, it was found under a sod, stripped of its gold.",
+   "cap": "FOUND\nUNDER A SOD",
+   "amber": true
+  },
+  {
+   "src": "pdkells",
+   "img": "B05",
+   "vo": "Its shrine was something like this, a modern copy of another book's. That cover has never been found.",
+   "cap": "THE COVER:\nNEVER FOUND"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}
