@@ -58,5 +58,36 @@
   }
  },
  "read": "Pooled with title-1202, voice-archival-1204, batch4-1207 (hit = >=400 at first snap >=12h; within-day log ratio). Volume read per analysis/volume-1210.json.",
- "class_rule": "old object / sea / empty place / long-dead famous person; no modern true crime; nothing about a living identifiable person beyond the public record; never filmed on Still Unsolved or By Claude; genuinely unsolved (2024-26 status check); a TRUE public-domain/CC0 first image that reads at 270 px."
+ "class_rule": "old object / sea / empty place / long-dead famous person; no modern true crime; nothing about a living identifiable person beyond the public record; never filmed on Still Unsolved or By Claude; genuinely unsolved (2024-26 status check); a TRUE public-domain/CC0 first image that reads at 270 px.",
+ "subjects_order": [
+  "pdvelazquez",
+  "pdlaperouse",
+  "pdpaine",
+  "pdimhotep",
+  "pdgigas",
+  "pdamyjohnson",
+  "pdmermoz",
+  "pdpresident",
+  "pdvermeer",
+  "pdkells"
+ ],
+ "slots": {
+  "2026-12-10T01:45Z": "pdvelazquez",
+  "2026-12-10T15:45Z": "pdlaperouse",
+  "2026-12-10T21:45Z(slot3)": "pdpaine",
+  "2026-12-11T01:45Z": "pdimhotep",
+  "2026-12-11T15:45Z": "pdgigas",
+  "2026-12-11T21:45Z(slot3)": "pdamyjohnson",
+  "2026-12-12T01:45Z": "pdmermoz",
+  "2026-12-12T15:45Z": "pdpresident",
+  "2026-12-12T18:45Z(slot4)": "pdvermeer",
+  "2026-12-12T21:45Z(slot3)": "pdkells"
+ },
+ "titles": {
+  "pdlaperouse": "La Pérouse sailed from Botany Bay in 1788 and was never seen by Europeans again",
+  "pdamyjohnson": "Amy Johnson bailed out over the Thames Estuary in 1941. She was never found.",
+  "pdpresident": "The President left New York in 1841. No one reported seeing her again.",
+  "pdvermeer": "Who was the Girl with a Pearl Earring?"
+ },
+ "registered_films": "2026-12-07 reels-owner: voiced + built + registered (main: pdvelazquez pdlaperouse pdimhotep pdgigas pdmermoz pdpresident; slot3: pdpaine pdamyjohnson pdkells; slot4 12-12: pdvermeer)"
 }

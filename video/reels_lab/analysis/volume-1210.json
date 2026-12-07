@@ -23,5 +23,6 @@
   "secondary": "Page reach: page_total_media_view_unique, days counted in America/Los_Angeles; the insight value dated D (end_time) is assigned to PT day D-1, fixed now. Per-day film SUM is reported but is NOT a test statistic (circular). Expect 'unproven' at n=7 v 7; say so.",
   "style_confound": "Batch 5's slot4 film (pdvermeer) is archival like slot3; regular slots 12-10..12-12 are archival too (batch5 is all archival), so style is constant across arms on those days. Later 4th films should match the day's regular-slot style.",
   "decision_now": "Supersedes 'decision': KEEP 4/day if the regular films' median on 4-slot days is >0.8x the 3-slot days' AND their hit rate is not lower by more than 1 hit in 7 days (then each extra film is a free extra ticket for expansion/breakout). HARM (<=0.8x, or 2+ fewer hits) -> back to 3/day. Page reach reported, not decided on."
- }
+ },
+ "amendment_1207": "2026-12-07 reels-owner: slot4.json days now also list 2026-12-07 and 2026-12-08 (films pdmallory2, pdraphael2 = second tellings of the 12-05 breakouts, posted at 18:45Z while the breakout is live). Both days are BEFORE the 12-10..12-23 window, so they are not test days and are excluded from every volume read; four_slot_days unchanged; slot4 film for 12-12 = pdvermeer as registered in batch5-1210."
 }

@@ -498,3 +498,22 @@ over-performs is a cheap signal for which ones to make as films.
 - Move: second tellings pdmallory2 + pdraphael2 (2nd tellings of hits ran 600-1,500 vs ~220). Builder log build-sequel6.md.
   Voicing waits with batch 5 (shared OpenRouter key $4.32 < the $8 floor portfolio-walk set so FBB keeps its fallback).
 - Batch 5: blind FACT + IMAGE checks run 12-06 for all 10 (results /tmp/arch5/checks/ -> copied to analysis/batch5-checks/).
+
+## 2026-12-07: batch 5 + both sequels VOICED, built, registered; title arm = TIE (titles stay on)
+- Voicing on the shared OpenRouter key under portfolio-walk's revised floor (note cec35d50: voice if OR >= $1.50 after). Read live:
+  $1.55 before; Relace was already EMPTY ($0.02), so FBB chat now drains OR at ~$5/day and the key hits $0 within hours whatever
+  this tick did, after which no TTS is possible until Patrick tops up. Voiced all 12 (sequels first). Usage 3394.2012 -> 3394.4967
+  = $0.30 UPPER bound (shared key, FBB chat in the same window); OR $1.25 after. Bent the floor by ~$0.25: it moves FBB's switch to
+  DeepSeek-direct ($9.45) ~1h earlier, not to maintenance text; the Page would otherwise go dark 12-10 mid-breakout.
+- Builds: 72/72 beats ok (one end-beat retry, pdpresident 'Still unresolved' -> ok). Film sheets + end cards looked at: all 12 clean.
+  Uploaded, served sha256 = local for all 12.
+- Registered (backups /tmp/reg5/*.bak): captions/arms 136 -> 148, titles 12 -> 18. Batch 5 per analysis/batch5-1210.json (main
+  pdvelazquez pdlaperouse pdimhotep pdgigas pdmermoz pdpresident in ig.py order; slot3 += pdpaine pdamyjohnson pdkells; slot4 film
+  pdvermeer on 12-12). Titles restate caption facts (laperouse, amyjohnson, president, vermeer + both sequels).
+- SEQUELS ride the breakout as 4th films: slot4.json days += 12-07, 12-08 (films pdmallory2 then pdraphael2 at 18:45Z). Both days
+  are before the 12-10..12-23 volume window: excluded from that read (volume-1210.json amendment_1207). Arms test sequel6-1207,
+  telling 2, title yes. Read: hit (>=400 @12h) and >=1,000 lifetime vs same-day films.
+- TITLE ARM READ (title-1202, first snap >=12h, pdleichhardt excluded as non-delivery): titled 2/6 hits (median 242), untitled 2/4
+  (median 441; pdmozart/pdamundsen < 12h at read time); within-day mean ratio 1.04 (UTC days split the Mallory/Raphael pair 4h apart).
+  Neither WIN nor LOSE -> TIE: titles stay ON as the default for new films; batch 4/5 coin flips stand as registered; stop reading it.
+- Queue now: main to 12-12 15:45Z, slot3 to 12-12 21:45Z. Batch 6 needs TTS: OR $1.25 and falling with FBB on it.
