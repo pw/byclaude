@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdvenus",
+ "kicker": "THE VENUS DE MILO'S ARMS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdvenus",
+   "img": "B01",
+   "vo": "The Venus de Milo's arms have never been found. A farmer dug her up on the Greek island of Melos, in eighteen twenty.",
+   "cap": "ARMS NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "src": "pdvenus",
+   "img": "B02",
+   "vo": "A French officer who was there drew the pieces: her two halves, and two stone pillars.",
+   "cap": "DRAWN AT\nTHE FIND"
+  },
+  {
+   "src": "pdvenus",
+   "img": "B03",
+   "vo": "Near this spot, a hand holding an apple turned up. No one has proved it is hers.",
+   "cap": "WHERE SHE\nWAS FOUND"
+  },
+  {
+   "src": "pdvenus",
+   "img": "B04",
+   "vo": "She has been in the Louvre since eighteen twenty-one. Once, she was crated like this to be carried out.",
+   "cap": "PACKED\nIN A CRATE"
+  },
+  {
+   "src": "pdvenus",
+   "img": "B05",
+   "vo": "That is her, at the far end. What she held, and which goddess she is, have never been settled.",
+   "cap": "WHAT DID\nSHE HOLD?",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

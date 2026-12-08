@@ -1,0 +1,16 @@
+FILM pdgoya
+WORDS VERDICT: FIX
+- B04 VO: "In eighteen eighty-eight, the tomb was opened to bring him home to Spain. He came home without his skull." -> "In eighteen eighty-eight, the tomb was opened to bring him home to Spain. He came home, years later, without his skull." Reason: next to the 1888 line a viewer hears the return as 1888; the 1888 exhumation did not lead to a transfer. He was exhumed again and reached Madrid in 1899. Source: https://es.wikipedia.org/wiki/Francisco_de_Goya ("En 1888 ... no confluyó en traslado. En 1899 se exhumaron de nuevo y llegaron finalmente a Madrid").
+- Optional, caption: "One leading theory is that the skull was taken for study in the age of phrenology, but none has been proven." -> "...in the age of phrenology, but no theory has been proven." (grammar only)
+Checked and OK:
+- Died 16 Apr 1828 in Bordeaux. Buried in La Chartreuse beside Goicoechea, his friend and consuegro (his son Javier married Gumersinda Goicoechea). The 1888 exhumation was 60 years on and the skull was missing. Moved to San Antonio de la Florida in 1919. Dome frescoes painted 1798. Source: es.wikipedia Goya + Ermita pages.
+- "A friend painted him at eighty": Vicente López, 1826, inscribed "López a su Amigo Goya" (Commons/Prado). Goya was born March 1746.
+- Still unsolved: Smithsonian (June 2026) says he is "still missing his head" (https://www.smithsonianmag.com/smart-news/stunning-frescoes-in-this-madrid-church-received-a-facelift-but-goya-the-spanish-artist-buried-beneath-them-is-still-missing-his-head-180988756/). The 2019 Bordeaux (Musée d'Aquitaine) skull lead was never confirmed (https://www.meganoticias.cl/mundo/285336-cabeza-del-pintor-francisco-de-goya-misterio-1ab.html).
+- No violence words, no living private people. The phrenology idea is framed as "Some think".
+PICTURES VERDICT: CLEAN
+- B01 Autorretrato 1815 (Prado), "Public domain", template {{PD-Art|PD-old-auto-expired}}. Goya self-portrait, matches "painted his own face". OK
+- B02 Vicente López, 1826 (Prado), "Public domain", {{PD-Art-two-auto}}. Inscription "López a su Amigo Goya" visible, supports "friend" and "at eighty". OK
+- B03 La lechera de Burdeos, c.1825-27 (Prado), "Public domain", {{PD-old-100}} + {{PD-Art-YorckProject}}. A late Bordeaux work, fits "painted almost to the end". (Attribution once questioned; the Prado still lists it as Goya.) OK
+- B04 Mausoleo-conjunto-1898: halftone photo of the joint Goya/Meléndez/Donoso/Moratín mausoleum in Madrid, Dec 1898, by Repullés y Vargas (died 1922). "Public domain", {{PD-old-70}}. It is the monument his remains went to in 1900; no year on screen. OK
+- B05 La Esfera, 6 May 1916: exterior photo of the Ermita de San Antonio de la Florida. "Public domain", {{PD-anon-80}} (cat. PD-Spain-anon-80). The real chapel; caption has no date claim. OK
+- Post caption image sentence ("paintings of Goya and from his last years, and period photographs of a Madrid monument and the chapel") and the footer are accurate. No painting is presented as a photo.

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdvangogh",
+ "kicker": "VAN GOGH'S LOST PAINTING",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdvangogh",
+   "img": "B01",
+   "vo": "This Van Gogh has been missing since nineteen forty-five. He painted himself on the road to Tarascon, summer, eighteen eighty-eight. This is a printed copy.",
+   "cap": "MISSING\nSINCE 1945",
+   "amber": true
+  },
+  {
+   "src": "pdvangogh",
+   "img": "B02",
+   "vo": "He wrote that it showed him laden with boxes, sticks, a canvas. This is his face, a year later.",
+   "cap": "VAN GOGH · 1889"
+  },
+  {
+   "src": "pdvangogh",
+   "img": "B03",
+   "vo": "He drew the same road that summer, under a blazing sun.",
+   "cap": "THE ROAD\nTO TARASCON"
+  },
+  {
+   "src": "pdvangogh",
+   "img": "B04",
+   "vo": "In nineteen twelve, this museum in Magdeburg bought it.",
+   "cap": "MAGDEBURG"
+  },
+  {
+   "src": "pdvangogh",
+   "img": "B05",
+   "vo": "In the war it was stored in a salt mine. In April nineteen forty-five, fire broke out there. It may have burned, or been taken. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

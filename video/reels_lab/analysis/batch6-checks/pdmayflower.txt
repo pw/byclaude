@@ -1,0 +1,15 @@
+FILM pdmayflower
+WORDS VERDICT: CLEAN
+Hardest-checked claims (all hold):
+- 41 signers of the Compact, aboard while anchored in Provincetown Harbor at the tip of Cape Cod, Nov 1620; 102 passengers (Britannica: "41 of a total of 102 passengers") - https://www.britannica.com/topic/Mayflower-Compact ; https://en.wikipedia.org/wiki/Mayflower
+- 1624 appraisal for the High Court of Admiralty (26 May 1624, requested by three of four owners incl. Jones's widow, appraisers "of Redriffe"/Rotherhithe, ship "of London"), ship described "in ruinis", total 128.08.04 = about £128 - https://mayflowerhistory.com/probate-inventory-of-the-mayflower ; National Archives HCA 24/81
+- Sailed for England 5 April 1621 (O.S.) with only crew aboard; passengers lived aboard through the 1620-21 winter; Jones died March 1622/23 (Wikipedia gives "March 5, 1622", O.S.), so "soon died" and "within two years" both hold. Fate still unknown: Britannica says the true fate remains unknown (likely broken up); no 2025-2026 reporting of new evidence (the recent wreck-dating news concerns the Sparrow-Hawk, a different ship). Jordans barn correctly framed as unproven.
+No violence words, no living private people, no speculation stated as fact.
+
+PICTURES VERDICT: CLEAN
+B01 Halsall, "Mayflower in Plymouth Harbor": Public domain ({{PD-Art|PD-old-auto-1923|deathyear=1919}}); oil painting, 1882, Pilgrim Hall Museum. OK: narration says "a painter's guess, from 1882" (exact).
+B02 Matteson/Gauthier, "Pilgrims signing the compact": Public domain ({{PD-old-100-1923}}; LOC "no known restrictions" sits beside a real PD tag); engraving entered 1859. OK: subject = the Compact signing, aboard ship.
+B03 Gisbert, "Desembarco de los puritanos en America": Public domain ({{PD-Art|PD-old-100}}); oil, dated 1883 on Commons, Spanish Senate. OK: a painted landing scene under "102 PASSENGERS"; nothing implies a photo or a date.
+B04 Boughton, "Return of the Mayflower" (NYPL, Detroit Publishing Co. postcard, after 1898): Public domain ({{PD-scan|PD-1923}}). OK: the ship on the horizon matches "sailed home April 1621"; this is the "early postcard" the post caption names, so that sentence is truthful.
+B05 L. Birge Harrison, "The Return of the Mayflower" (1886): Public domain ({{PD-old-70-1923}}). OK: woman watching a sail vanish under "NO RECORD AFTER 1624" reads as mood, not as a depiction of 1624; still a painting from the 1800s.
+Post caption image line ("paintings and an engraving from the 1800s, one reproduced on an early postcard, all public domain; no one knows exactly what the real ship looked like") and footer "archive images · public domain" are accurate. No painting presented as a photo; no modern photos.

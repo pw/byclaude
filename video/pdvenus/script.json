@@ -1,0 +1,199 @@
+{
+ "title": "The Venus de Milo's Arms",
+ "subtitle": "Melos · 1820",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The Venus de Milo's arms have never been found. A farmer dug her up on the Greek island of Melos, in eighteen twenty.",
+   "cap": "ARMS NEVER\nFOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (modern, 2007), Jastrow (Marie-Lan Nguyen), Louvre: the Venus de Milo from the head to the waist against a black background, her face turned slightly, the stump of her right upper arm at left, her left shoulder broken off at right. A modern photo: never give it a past year."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "A French officer who was there drew the pieces: her two halves, and two stone pillars.",
+   "cap": "DRAWN AT\nTHE FIND",
+   "img": "B02",
+   "picture": "DRAWING (line drawing), 1820, Olivier Voutier (published later, in 1892): the statue's upper half (1) and draped lower half (2) as separate pieces, beside two stone pillar-busts (herms) found with her (3, 4). Commons says it was drawn at the time of the discovery by Voutier, a French naval officer who was there; say \"a drawing made at the find\", not a photograph."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Near this spot, a hand holding an apple turned up. No one has proved it is hers.",
+   "cap": "WHERE SHE\nWAS FOUND",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, published 1919, Fred Boissonnas: a rocky slope above a bay on Melos with mountains across the water; the book captions it as the place where the Venus was found. Taken about a century after the find; the hillside, not the statue."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "She has been in the Louvre since eighteen twenty-one. Once, she was crated like this to be carried out.",
+   "cap": "PACKED\nIN A CRATE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (albumen print in a book), c. 1861 - by 1871, unknown photographer: the statue's head and shoulders boxed inside a wooden packing crate; the printed caption says she had been placed in this crate to be carried out of the Louvre. Do not claim a date or reason the photo does not give (sources tie it to the war of 1870-71 - say \"is said to\" if used)."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "That is her, at the far end. What she held, and which goddess she is, have never been settled.",
+   "cap": "WHAT DID\nSHE HOLD?",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, c. 1890, Hippolyte Blancard: a long arched Louvre gallery lined with statues; the small white figure at the far end is the Venus de Milo. She is tiny in the frame; the words should name the gallery, not describe her detail."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The statue known as the Venus de Milo is missing both arms, and its arms have never been found / recovered ('The Venus de Milo's arms have never been found', 'ARMS NEVER FOUND'; Britannica: arms never found; History.com: most scholars think they were already missing when it was found; Louvre: the statue is incomplete, missing the left arm and most of the right arm)",
+   "sources": [
+    "https://www.britannica.com/topic/Venus-de-Milo",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms",
+    "https://collections.louvre.fr/en/ark:/53355/cl010277627",
+    "https://en.wikipedia.org/wiki/Venus_de_Milo"
+   ]
+  },
+  {
+   "claim": "It was found in 1820 by a Greek farmer on the island of Melos (Milos), then part of the Ottoman Empire (Wikipedia: 8 April 1820; other sources say February or spring; film says only 'eighteen twenty') ('A farmer dug her up on the Greek island of Melos, in eighteen twenty')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms",
+    "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+    "https://collections.louvre.fr/en/ark:/53355/cl010277627"
+   ]
+  },
+  {
+   "claim": "Olivier Voutier, a French naval officer (navy ensign / sailor), was present at the find and helped the farmer uncover the pieces; he drew the statue's pieces and the herms found with it shortly after the discovery (B02 is that drawing) ('A French officer who was there drew the pieces', 'DRAWN AT THE FIND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms",
+    "https://commons.wikimedia.org/wiki/Category:Venus_de_Milo"
+   ]
+  },
+  {
+   "claim": "The statue was found as two large pieces (upper and lower halves) plus a smaller piece, and herms (stone pillar-busts) were found alongside it ('her two halves, and two stone pillars'; Wikipedia: 'two large pieces of the sculpture and a third, smaller piece'; 'two herms were also found alongside the statue')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms"
+   ]
+  },
+  {
+   "claim": "A hand holding an apple, of the same Parian marble, was found near the statue; it may be hers but this is not proven (Louvre: 'may once have been hers'; History.com: whether that hand belonged to the statue 'has often been questioned') ('a hand holding an apple turned up. No one has proved it is hers'). B03 is a 1919 Boissonnas photograph captioned as the place of the find; the words say 'near this spot' and its cap 'WHERE SHE WAS FOUND' carries no year",
+   "sources": [
+    "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+    "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-welcome-newcomer-to-the-louvre",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms",
+    "https://en.wikipedia.org/wiki/Venus_de_Milo"
+   ]
+  },
+  {
+   "claim": "She was given to King Louis XVIII, who gave her to the Louvre in (March) 1821; she has been in the Louvre since ('She has been in the Louvre since eighteen twenty-one'; caption: given to King Louis XVIII)",
+   "sources": [
+    "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+    "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-welcome-newcomer-to-the-louvre",
+    "https://collections.louvre.fr/en/ark:/53355/cl010277627",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms"
+   ]
+  },
+  {
+   "claim": "The statue has at times been removed from the Louvre for safety (Wikipedia: removed from the museum in 1870 for protection; WWII at Chateau de Valencay); B04's printed caption says she was placed in this crate to be carried out of the Louvre ('Once, she was crated like this to be carried out', 'PACKED IN A CRATE'; no date or reason given in the film)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "https://commons.wikimedia.org/wiki/Category:Venus_de_Milo"
+   ]
+  },
+  {
+   "claim": "B05: c.1890 Hippolyte Blancard photograph of a long Louvre sculpture gallery with the Venus de Milo at its far end (Louvre: first placed in the Galerie des Antiques; today 'in the last of a long series of rooms') ('That is her, at the far end')",
+   "sources": [
+    "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+    "https://commons.wikimedia.org/wiki/Category:Venus_de_Milo"
+   ]
+  },
+  {
+   "claim": "What she held and who she represents are unsettled: usually called Aphrodite (Venus), some scholars suggest the sea goddess Amphitrite (worshipped on Melos); proposed attributes include an apple, mirror, shield, distaff; there is no consensus ('What she held, and which goddess she is, have never been settled', 'WHAT DID SHE HOLD?')",
+   "sources": [
+    "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+    "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-welcome-newcomer-to-the-louvre",
+    "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms",
+    "https://www.smithsonianmag.com/smart-news/3-d-printing-offers-guess-what-venus-de-milo-might-have-been-holding-180955176/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: History.com (updated 28 May 2025): evidence 'suggests' an apple, the hand's attribution 'often questioned'; Louvre: her 'original appearance is still something of a mystery'; no find of the arms or settled identification reported 2024-26",
+   "sources": [
+    "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms",
+    "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-welcome-newcomer-to-the-louvre",
+    "https://en.wikipedia.org/wiki/Venus_de_Milo"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Venus de Milo Louvre Ma399 n14.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVenus_de_Milo_Louvre_Ma399_n14.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Venus_de_Milo_Louvre_Ma399_n14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown artistUnknown artist",
+   "date": "",
+   "depicts": "PHOTOGRAPH (modern, 2007), Jastrow (Marie-Lan Nguyen), Louvre: the Venus de Milo from the head to the waist against a black background, her face turned slightly, the stump of her right upper arm at left, her left shoulder broken off at right. A modern photo: never give it a past year.",
+   "orig_size": "4050x2700"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Dessin de Voutier.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADessin_de_Voutier.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Dessin_de_Voutier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Olivier Voutier",
+   "date": "19th centurydate QS:P,+1850-00-00T00:00:00Z/7",
+   "depicts": "DRAWING (line drawing), 1820, Olivier Voutier (published later, in 1892): the statue's upper half (1) and draped lower half (2) as separate pieces, beside two stone pillar-busts (herms) found with her (3, 4). Commons says it was drawn at the time of the discovery by Voutier, a French naval officer w",
+   "orig_size": "2203x1517"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Milo Lieu ou puit ou fut découverte la Venus - Baud-bovy Daniel Boissonnas Frédéric - 1919.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMilo_Lieu_ou_puit_ou_fut_d%C3%A9couverte_la_Venus_-_Baud-bovy_Daniel_Boissonnas_Fr%C3%A9d%C3%A9ric_-_1919.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Milo_Lieu_ou_puit_ou_fut_d%C3%A9couverte_la_Venus_-_Baud-bovy_Daniel_Boissonnas_Fr%C3%A9d%C3%A9ric_-_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Frederic Boissonnas",
+   "date": "1919",
+   "depicts": "PHOTOGRAPH, published 1919, Fred Boissonnas: a rocky slope above a bay on Melos with mountains across the water; the book captions it as the place where the Venus was found. Taken about a century after the find; the hillside, not the statue.",
+   "orig_size": "1500x816"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Venus van Milo in een transportkist Vénus de Milo (titel op object), RP-F-2001-7-122-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVenus_van_Milo_in_een_transportkist_V%C3%A9nus_de_Milo_%28titel_op_object%29%2C_RP-F-2001-7-122-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Venus_van_Milo_in_een_transportkist_V%C3%A9nus_de_Milo_%28titel_op_object%29%2C_RP-F-2001-7-122-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "ca. 1861 - in of voor 1871",
+   "depicts": "PHOTOGRAPH (albumen print in a book), c. 1861 - by 1871, unknown photographer: the statue's head and shoulders boxed inside a wooden packing crate; the printed caption says she had been placed in this crate to be carried out of the Louvre. Do not claim a date or reason the photo does not give (sourc",
+   "orig_size": "5872x4688"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Galerie de la Vénus de Milo, musée du Louvre, 1er arrondissement, Paris, PH77981.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGalerie_de_la_V%C3%A9nus_de_Milo%2C_mus%C3%A9e_du_Louvre%2C_1er_arrondissement%2C_Paris%2C_PH77981.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Galerie_de_la_V%C3%A9nus_de_Milo%2C_mus%C3%A9e_du_Louvre%2C_1er_arrondissement%2C_Paris%2C_PH77981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Blancard, Hippolyte (1843 - 1924), photographe",
+   "date": "circa 1890date QS:P,+1890-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, c. 1890, Hippolyte Blancard: a long arched Louvre gallery lined with statues; the small white figure at the far end is the Venus de Milo. She is tiny in the frame; the words should name the gallery, not describe her detail.",
+   "orig_size": "2175x1715"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

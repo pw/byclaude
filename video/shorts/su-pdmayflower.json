@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmayflower",
+ "kicker": "THE MAYFLOWER'S FATE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmayflower",
+   "img": "B01",
+   "vo": "The Mayflower carried the Pilgrims to America in sixteen twenty. Where the ship herself ended up is still not known. This is a painter's guess, from eighteen eighty-two.",
+   "cap": "THE MAYFLOWER\nFATE UNKNOWN",
+   "amber": true
+  },
+  {
+   "src": "pdmayflower",
+   "img": "B02",
+   "vo": "Aboard her, off Cape Cod, forty-one men signed the Mayflower Compact.",
+   "cap": "MAYFLOWER\nCOMPACT"
+  },
+  {
+   "src": "pdmayflower",
+   "img": "B03",
+   "vo": "She had carried a hundred and two passengers, and sheltered them through that first hard winter.",
+   "cap": "102\nPASSENGERS"
+  },
+  {
+   "src": "pdmayflower",
+   "img": "B04",
+   "vo": "In April sixteen twenty-one she sailed home. None of the settlers went with her.",
+   "cap": "SAILED HOME\nAPRIL 1621"
+  },
+  {
+   "src": "pdmayflower",
+   "img": "B05",
+   "vo": "Her captain soon died. In sixteen twenty-four, she was valued in London and described as in ruins. Then the record goes silent.",
+   "cap": "NO RECORD\nAFTER 1624",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

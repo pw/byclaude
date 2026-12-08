@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdbayeux",
+ "kicker": "THE BAYEUX TAPESTRY'S END",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdbayeux",
+   "img": "B01",
+   "vo": "The Bayeux Tapestry has no ending. It tells the story of ten sixty-six in wool. Here, men marvel at Halley's comet that spring.",
+   "cap": "THE ENDING\nIS MISSING",
+   "amber": true
+  },
+  {
+   "src": "pdbayeux",
+   "img": "B02",
+   "vo": "Made within a few decades of the events, and nearly seventy metres long, it opens with England's King Edward.",
+   "cap": "NEARLY\n70 METRES"
+  },
+  {
+   "src": "pdbayeux",
+   "img": "B03",
+   "vo": "Duke William's fleet crosses to England. Here the horses leave the ships, that September.",
+   "cap": "SEPTEMBER\n1066"
+  },
+  {
+   "src": "pdbayeux",
+   "img": "B04",
+   "vo": "At Hastings, the English turn in flight. Then the stitching simply stops.",
+   "cap": "THEN IT\nSTOPS",
+   "amber": true
+  },
+  {
+   "src": "pdbayeux",
+   "img": "B05",
+   "vo": "Was the end lost, or never finished? Scholars often guess it showed William crowned king. What it showed is still not known.",
+   "cap": "LOST, OR\nNEVER FINISHED?"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

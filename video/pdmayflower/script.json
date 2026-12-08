@@ -1,0 +1,195 @@
+{
+ "title": "The Mayflower's Fate",
+ "subtitle": "Plymouth, New England and London · 1620-1624",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The Mayflower carried the Pilgrims to America in sixteen twenty. Where the ship herself ended up is still not known. This is a painter's guess, from eighteen eighty-two.",
+   "cap": "THE MAYFLOWER\nFATE UNKNOWN",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1882, William Halsall (\"The Mayflower on Her Arrival in Plymouth Harbor\", Pilgrim Hall Museum): the Mayflower at anchor in a cold harbour at dusk, sails half furled, a rowing boat of men in the foreground. Painted 262 years later from imagination: not a picture of the real ship as she looked; never call it a photograph."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Aboard her, off Cape Cod, forty-one men signed the Mayflower Compact.",
+   "cap": "MAYFLOWER\nCOMPACT",
+   "img": "B02",
+   "picture": "ENGRAVING, 1859, Gauthier after a painting by T. H. Matteson: men crowded in a ship's cabin around a table with a document, women and children resting nearby (the Mayflower Compact, November 1620). A later imagining, not the real moment."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "She had carried a hundred and two passengers, and sheltered them through that first hard winter.",
+   "cap": "102\nPASSENGERS",
+   "img": "B03",
+   "picture": "OIL PAINTING, 1883, Antonio Gisbert (\"Desembarco de los puritanos en América\", Spanish Senate): Pilgrims landing on a rocky shore, a minister with a raised book, men and women praying, a three-masted ship behind them. A later imagining, not the real landing; the ship is the painter's idea of the Mayflower."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In April sixteen twenty-one she sailed home. None of the settlers went with her.",
+   "cap": "SAILED HOME\nAPRIL 1621",
+   "img": "B04",
+   "picture": "COLOUR POSTCARD PRINT, c.1900 (Detroit Publishing/A. S. Burbank), of George H. Boughton's 1869 painting \"The Return of the Mayflower\": a Pilgrim couple on a grassy shore, other settlers further off, a tiny sail on the horizon. The ship leaving for England (April 1621) as imagined by a 19th-century painter."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Her captain soon died. In sixteen twenty-four, she was valued in London and described as in ruins. Then the record goes silent.",
+   "cap": "NO RECORD\nAFTER 1624",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING, 1886, L. Birge Harrison (\"The Return of the Mayflower\"): a lone cloaked woman on a sandy shore lifts her hand toward a tiny distant sail. A later imagining."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In 1620 the Mayflower carried the Pilgrims (among 102 passengers) across the Atlantic to New England ('The Mayflower carried the Pilgrims to America in sixteen twenty'; caption: 'carried 102 passengers, the Pilgrims among them, across the Atlantic to New England'; B03 'She had carried a hundred and two passengers', cap '102 PASSENGERS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayflower",
+    "https://www.britannica.com/topic/Mayflower-ship",
+    "https://www.plimoth.org/mayflower"
+   ]
+  },
+  {
+   "claim": "No record of the ship after the 1624 appraisal has been found; her fate is unknown/unresolved; still so as of 2026 (no find or proof reported 2024-26) ('Where the ship herself ended up is still not known', 'FATE UNKNOWN', 'Then the record goes silent', 'NO RECORD AFTER 1624'; caption 'No later record of her has been found')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayflower",
+    "https://www.britannica.com/topic/Mayflower-ship",
+    "https://voyagingthroughhistory.exeter.ac.uk/2019/06/28/the-mayflower-barn-mystery-and-history-in-buckinghamshire/",
+    "https://newenglandhistoricalsociety.com/april-5-the-day-the-mayflower-sailed-for-england/"
+   ]
+  },
+  {
+   "claim": "No detailed description, plans or contemporary picture of the original ship survive; very little is known of her appearance; Mayflower II was designed from a 1950s reconstruction by William A. Baker ('This is a painter's guess'; caption 'no one knows exactly what the real ship looked like')",
+   "sources": [
+    "https://www.britannica.com/topic/Mayflower-ship",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-66270",
+    "https://en.wikipedia.org/wiki/Mayflower_II",
+    "https://en.wikipedia.org/wiki/Mayflower"
+   ]
+  },
+  {
+   "claim": "B01 is William Halsall's oil painting 'The Mayflower on Her Arrival in Plymouth Harbor', 1882 (Pilgrim Hall Museum) ('from eighteen eighty-two')",
+   "sources": [
+    "https://mail.pilgrimhall.org/ce_history_paintings.htm",
+    "https://blog.genealogybank.com/tag/artists"
+   ]
+  },
+  {
+   "claim": "The Mayflower Compact was signed aboard the ship off Cape Cod on 11 November 1620 (Old Style; 21 Nov New Style) by 41 male passengers ('Aboard her, off Cape Cod, forty-one men signed the Mayflower Compact'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayflower_Compact",
+    "https://en.wikipedia.org/wiki/Mayflower_Compact_signatories",
+    "https://www.history.com/articles/mayflower"
+   ]
+  },
+  {
+   "claim": "The ship stayed in Plymouth harbour through the winter of 1620-21 (Jones's crew was sick); passengers lived aboard through much of that hard winter, with heavy disease ('sheltered them through that first hard winter'; caption 'stayed through the hard first winter at Plymouth')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayflower",
+    "https://newenglandhistoricalsociety.com/april-5-the-day-the-mayflower-sailed-for-england/",
+    "https://www.history.com/articles/mayflower"
+   ]
+  },
+  {
+   "claim": "She sailed from Plymouth for England on 5 April 1621 (Old Style) and reached England in May 1621; Jones offered passage home and none of the colonists took it; only crew returned ('In April sixteen twenty-one she sailed home. None of the settlers went with her.'; cap 'SAILED HOME APRIL 1621')",
+   "sources": [
+    "https://newenglandhistoricalsociety.com/april-5-the-day-the-mayflower-sailed-for-england/",
+    "https://en.wikipedia.org/wiki/Mayflower"
+   ]
+  },
+  {
+   "claim": "Master Christopher Jones died in March 1622 (buried Rotherhithe; 5 March 1622 Old Style = 1623 by the modern calendar, so 'soon'/'within two years' is safe either way) ('Her captain soon died'; caption 'died within two years')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayflower",
+    "https://newenglandhistoricalsociety.com/april-5-the-day-the-mayflower-sailed-for-england/"
+   ]
+  },
+  {
+   "claim": "In May 1624, after Jones's death, three of the four owners (incl. his widow) had the ship appraised for the High Court of Admiralty in London (appraisers from Rotherhithe); she was valued at £128 8s 4d; the request described her as 'in ruinis' / the last official record described her as in ruins ('In sixteen twenty-four, she was valued in London and described as in ruins'; caption)",
+   "sources": [
+    "https://mayflowerhistory.com/probate-inventory-of-the-mayflower",
+    "https://newenglandhistoricalsociety.com/april-5-the-day-the-mayflower-sailed-for-england/",
+    "https://en.wikipedia.org/wiki/Mayflower"
+   ]
+  },
+  {
+   "claim": "Caption: a barn at Jordans, Buckinghamshire, is said (tradition since the early 20th century, J. Rendel Harris 1920) to be built from Mayflower timbers; this has never been proven and is disputed",
+   "sources": [
+    "https://voyagingthroughhistory.exeter.ac.uk/2019/06/28/the-mayflower-barn-mystery-and-history-in-buckinghamshire/",
+    "https://en.wikipedia.org/wiki/Mayflower",
+    "https://newenglandhistoricalsociety.com/april-5-the-day-the-mayflower-sailed-for-england/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Mayflower in Plymouth Harbor, by William Halsall.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "William Halsall",
+   "date": "1882date QS:P571,+1882-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING, 1882, William Halsall (\"The Mayflower on Her Arrival in Plymouth Harbor\", Pilgrim Hall Museum): the Mayflower at anchor in a cold harbour at dusk, sails half furled, a rowing boat of men in the foreground. Painted 262 years later from imagination: not a picture of the real ship as she ",
+   "orig_size": "1973x1012"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:The pilgrims signing the compact, on board the May Flower, Nov. 11th, 1620 - painted by T.H. Matteson ; engraved by Gauthier. LCCN2005684450.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_pilgrims_signing_the_compact%2C_on_board_the_May_Flower%2C_Nov._11th%2C_1620_-_painted_by_T.H._Matteson_%3B_engraved_by_Gauthier._LCCN2005684450.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/The_pilgrims_signing_the_compact%2C_on_board_the_May_Flower%2C_Nov._11th%2C_1620_-_painted_by_T.H._Matteson_%3B_engraved_by_Gauthier._LCCN2005684450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Matteson, Tompkins Harrison, 1813-1884, artist",
+   "date": "1859",
+   "depicts": "ENGRAVING, 1859, Gauthier after a painting by T. H. Matteson: men crowded in a ship's cabin around a table with a document, women and children resting nearby (the Mayflower Compact, November 1620). A later imagining, not the real moment.",
+   "orig_size": "5766x4564"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Desembarco de los puritanos en América (Antonio Gisbert).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADesembarco_de_los_puritanos_en_Am%C3%A9rica_%28Antonio_Gisbert%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Desembarco_de_los_puritanos_en_Am%C3%A9rica_%28Antonio_Gisbert%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Antonio Gisbert",
+   "date": "1883date QS:P571,+1883-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING, 1883, Antonio Gisbert (\"Desembarco de los puritanos en América\", Spanish Senate): Pilgrims landing on a rocky shore, a minister with a raised book, men and women praying, a three-masted ship behind them. A later imagining, not the real landing; the ship is the painter's idea of the May",
+   "orig_size": "3543x2566"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Return of the Mayflower, by Geo. H. Boughton (NYPL b12647398-79378).tiff",
+   "url": "https://commons.wikimedia.org/wiki/File%3AReturn_of_the_Mayflower%2C_by_Geo._H._Boughton_%28NYPL_b12647398-79378%29.tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Return_of_the_Mayflower%2C_by_Geo._H._Boughton_%28NYPL_b12647398-79378%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Scan by NYPL",
+   "date": "after 1898date QS:P,+1898-00-00T00:00:00Z/7,P1319,+1898-00-0",
+   "depicts": "COLOUR POSTCARD PRINT, c.1900 (Detroit Publishing/A. S. Burbank), of George H. Boughton's 1869 painting \"The Return of the Mayflower\": a Pilgrim couple on a grassy shore, other settlers further off, a tiny sail on the horizon. The ship leaving for England (April 1621) as imagined by a 19th-century p",
+   "orig_size": "2384x1634"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Harrison Birge Return of the Mayflower 1886.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHarrison_Birge_Return_of_the_Mayflower_1886.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Harrison_Birge_Return_of_the_Mayflower_1886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "L. Birge Harrison (1854-1929)",
+   "date": "1886",
+   "depicts": "OIL PAINTING, 1886, L. Birge Harrison (\"The Return of the Mayflower\"): a lone cloaked woman on a sandy shore lifts her hand toward a tiny distant sail. A later imagining.",
+   "orig_size": "1597x1114"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

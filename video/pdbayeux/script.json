@@ -1,0 +1,222 @@
+{
+ "title": "The Bayeux Tapestry's Missing End",
+ "subtitle": "Norman Conquest · 1066 · Bayeux, Normandy",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The Bayeux Tapestry has no ending. It tells the story of ten sixty-six in wool. Here, men marvel at Halley's comet that spring.",
+   "cap": "THE ENDING\nIS MISSING",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (2017, of the 11th-century embroidery), Bayeux Museum high-resolution campaign: men in a tower point up at a star with a fiery tail; stitched words \"ISTI MIRANT STELLA\" (\"these men marvel at the star\") — Halley's comet of April 1066. Detail of the real embroidery."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Made within a few decades of the events, and nearly seventy metres long, it opens with England's King Edward.",
+   "cap": "NEARLY\n70 METRES",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (2017, of the 11th-century embroidery): the opening scene — King Edward (\"EDWARD REX\") enthroned, speaking with two men (the figure facing him is usually read as Harold). The real first scene."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Duke William's fleet crosses to England. Here the horses leave the ships, that September.",
+   "cap": "SEPTEMBER\n1066",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (2017, of the 11th-century embroidery): Norman ships beached, men lowering a mast, a horse led off a ship; stitched words \"HIC EXEUNT CABALLI DE NAVIBUS\" (\"here the horses leave the ships\") — the landing in England, September 1066."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "At Hastings, the English turn in flight. Then the stitching simply stops.",
+   "cap": "THEN IT\nSTOPS",
+   "amber": true,
+   "img": "B04",
+   "picture": "PHOTOGRAPH (2017, of the 11th-century embroidery): the very end of the embroidery as it survives — English figures on foot and on horseback fleeing, then the ragged edge where the stitching stops, then plain modern backing cloth. The surviving end (much repaired; see rules)."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Was the end lost, or never finished? Scholars often guess it showed William crowned king. What it showed is still not known.",
+   "cap": "LOST, OR\nNEVER FINISHED?",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2025): the courtyard of the Bayeux Tapestry Museum (Centre Guillaume-le-Conquérant), Bayeux, Normandy, where it hangs today. Modern photo: never give it a past year. [Builder note: since September 2026 the tapestry is on loan to the British Museum, London; this is its home museum in Bayeux, closed for renovation, not where it hangs now.]"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The surviving Bayeux Tapestry has no ending: it stops abruptly after the English flight at Hastings; the end 'has been missing from time immemorial' ('The Bayeux Tapestry has no ending', 'THE ENDING IS MISSING', 'Then the stitching simply stops', 'THEN IT STOPS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/",
+    "https://www.ianvisits.co.uk/articles/bayeux-tapestrys-lost-ending-reimagined-for-westminster-abbey-exhibition-93072/"
+   ]
+  },
+  {
+   "claim": "It tells the story of the Norman Conquest of 1066 (with the events leading up to it, from c.1064) in wool embroidery on linen; technically an embroidery, not a woven tapestry ('tells the story of ten sixty-six in wool'; caption 'in wool on linen', 'in fact an embroidery')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/"
+   ]
+  },
+  {
+   "claim": "The scene with men pointing at a star with a fiery tail, captioned ISTI MIRANT STELLA, shows Halley's comet, visible from about 24 April 1066, i.e. that spring ('men marvel at Halley's comet that spring'; 'marvel' translates the stitched 'mirant'); sources differ on the first sighting date, so only 'that spring' is said",
+   "sources": [
+    "https://www.esa.int/ESA_Multimedia/Images/2004/03/Comet_Halley_depicted_on_the_Bayeux_tapestry",
+    "https://www.popsci.com/science/why-the-1066-appearance-of-halleys-comet-terrified-the-medieval-world/",
+    "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings"
+   ]
+  },
+  {
+   "claim": "It was made within a few decades of the events, probably in England (commonly linked to Bishop Odo and the 1077 consecration of Bayeux Cathedral; dates up to after 1082 proposed) ('Made within a few decades of the events'; caption 'probably in England'; who ordered it and who stitched it deliberately not stated)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.nationalgeographic.com/history/article/bayeux-tapestry-meaning-interpretation",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings"
+   ]
+  },
+  {
+   "claim": "It is nearly 70 metres long (68.38 m; about 230 ft) and about half a metre high ('nearly seventy metres long', 'NEARLY 70 METRES')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings"
+   ]
+  },
+  {
+   "claim": "It opens with King Edward the Confessor (captioned EDWARD REX) with Harold, the first scene ('it opens with England's King Edward')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/"
+   ]
+  },
+  {
+   "claim": "Duke William of Normandy's fleet crossed to England and landed at Pevensey in late September (28 September) 1066; the stitched caption HIC EXEUNT CABALLI DE NAVIBUS = 'here the horses leave the ships' ('Duke William's fleet crosses to England. Here the horses leave the ships, that September', 'SEPTEMBER 1066' = date of the depicted event)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Norman_Conquest",
+    "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+   ]
+  },
+  {
+   "claim": "The surviving embroidery ends with the English fleeing at the Battle of Hastings (14 October 1066) ('At Hastings, the English turn in flight'; caption 'Then it stops, with the English in flight')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings"
+   ]
+  },
+  {
+   "claim": "The surviving last section was heavily repaired/reworked in the 19th-century restoration; its final caption 'Et fuga verterunt Angli' is said to be spurious, added shortly before 1814 (caption: 'that last stretch was heavily repaired in the 1800s'; the VO does not quote the final words or call the end untouched)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.nationalgeographic.com/history/article/bayeux-tapestry-meaning-interpretation"
+   ]
+  },
+  {
+   "claim": "Whether the end was lost or never finished is not known; what it showed is not known; a common guess (not a fact) is William's coronation at Westminster Abbey on Christmas Day 1066 ('Was the end lost, or never finished?', 'Scholars often guess it showed William crowned king', 'What it showed is still not known', caption 'no one knows what it showed')",
+   "sources": [
+    "https://www.ianvisits.co.uk/articles/bayeux-tapestrys-lost-ending-reimagined-for-westminster-abbey-exhibition-93072/",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings",
+    "https://www.historyhit.com/facts-about-the-bayeux-tapestry/",
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+   ]
+  },
+  {
+   "claim": "Caption: William of Normandy won the English throne in 1066 (crowned king Christmas Day 1066)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Norman_Conquest",
+    "https://en.wikipedia.org/wiki/William_the_Conqueror"
+   ]
+  },
+  {
+   "claim": "Caption: long kept in Bayeux (Bayeux Cathedral treasury until the late 18th century; on display in Bayeux since 1983); since September 2026 on loan to the British Museum in London (10 Sept 2026 - 11 July 2027) while the Bayeux museum is renovated; B05 is captioned in words only as its home museum in Bayeux, not where it hangs now",
+   "sources": [
+    "https://www.britishmuseum.org/exhibitions/bayeux-tapestry",
+    "https://www.gov.uk/government/news/bayeux-tapestry-to-go-on-display-at-the-british-museum-in-2026",
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/over-the-centuries/a-new-museum-by-2027/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: ianVisits (6 Oct 2026) says the tapestry 'is thought to be missing its final panel, either because it was lost or never completed' and that what it looked like can only be imagined; a reimagined ending by Helene Delprat is to be shown at Westminster Abbey in 2027; no find of the lost end reported 2024-2026",
+   "sources": [
+    "https://www.ianvisits.co.uk/articles/bayeux-tapestrys-lost-ending-reimagined-for-westminster-abbey-exhibition-93072/",
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://www.history.com/articles/bayeux-tapestry-facts-england-battle-hastings"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Bayeux Tapestry Scene 32 (cropped).png",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABayeux_Tapestry_Scene_32_%28cropped%29.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bayeux_Tapestry_Scene_32_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne photographique 2017 de la Fabrique de patrimoines en ",
+   "date": "2017",
+   "depicts": "PHOTOGRAPH (2017, of the 11th-century embroidery), Bayeux Museum high-resolution campaign: men in a tower point up at a star with a fiery tail; stitched words \"ISTI MIRANT STELLA\" (\"these men marvel at the star\") — Halley's comet of April 1066. Detail of the real embroidery.",
+   "orig_size": "3991x3751"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Bayeux Tapestry Scene 01 (cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABayeux_Tapestry_Scene_01_%28cropped%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bayeux_Tapestry_Scene_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne photographique 2017 de la Fabrique de patrimoines en ",
+   "date": "2017",
+   "depicts": "PHOTOGRAPH (2017, of the 11th-century embroidery): the opening scene — King Edward (\"EDWARD REX\") enthroned, speaking with two men (the figure facing him is usually read as Harold). The real first scene.",
+   "orig_size": "5895x3790"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Bayeux Tapestry Scene 39 (cropped).png",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABayeux_Tapestry_Scene_39_%28cropped%29.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bayeux_Tapestry_Scene_39_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne photographique 2017 de la Fabrique de patrimoines en ",
+   "date": "2017",
+   "depicts": "PHOTOGRAPH (2017, of the 11th-century embroidery): Norman ships beached, men lowering a mast, a horse led off a ship; stitched words \"HIC EXEUNT CABALLI DE NAVIBUS\" (\"here the horses leave the ships\") — the landing in England, September 1066.",
+   "orig_size": "5406x3734"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Bayeux Tapestry Scene 58.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABayeux_Tapestry_Scene_58.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Bayeux_Tapestry_Scene_58.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne photographique 2017 de la Fabrique de patrimoines en ",
+   "date": "2017",
+   "depicts": "PHOTOGRAPH (2017, of the 11th-century embroidery): the very end of the embroidery as it survives — English figures on foot and on horseback fleeing, then the ragged edge where the stitching stops, then plain modern backing cloth. The surviving end (much repaired; see rules).",
+   "orig_size": "18446x5550"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Bayeux Tapestry Museum 2025-03-26.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABayeux_Tapestry_Museum_2025-03-26.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bayeux_Tapestry_Museum_2025-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Andy Li",
+   "date": "2025-03-26 12:22:58",
+   "depicts": "PHOTOGRAPH (modern, 2025): the courtyard of the Bayeux Tapestry Museum (Centre Guillaume-le-Conquérant), Bayeux, Normandy, where it hangs today. Modern photo: never give it a past year. [Builder note: since September 2026 the tapestry is on loan to the British Museum, London; this is its home museum",
+   "orig_size": "8160x6144"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

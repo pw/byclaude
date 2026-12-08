@@ -1,0 +1,15 @@
+FILM pdvangogh
+WORDS VERDICT: CLEAN
+No problems found. The three claims I checked hardest:
+- The quote and the date. Letter 660 to Theo, c. 13 Aug 1888: "a quick sketch I made of myself laden with boxes, sticks, a canvas, on the sunny Tarascon road." "Summer, 1888" is right (Commons dates it July 1888). https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon
+- 1912, the mine, the April 1945 fires, and "may have burned, or been taken." The Kaiser Friedrich Museum in Magdeburg bought it in 1912, one of the first Van Goghs in a public collection. It was stored in the Neu-Stassfurt salt mine. Fires started 12 Apr 1945 (hours after US troops arrived) and again 30 Apr. Investigators found "no clear evidence" of accident or arson, and looting is suspected. The burning is presumed, not confirmed. https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war and https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon
+- Still unsolved. MMWF still lists it on its WWII Most Wanted list (reward up to $25,000) as not recovered. I found no 2025-26 report that it has been found. The caption uses the Foundation's current name.
+Also checked: "a year later" (the Orsay self-portrait is from Sept 1889, which fits). No violence words, no living private people, and the speculation is framed as possibility.
+
+PICTURES VERDICT: CLEAN
+B01: Vincent Van Gogh 0013.jpg. "Public domain", {{PD-Art|PD-old-100-1923}}. OK. It is the lost painting itself, scanned from a 1977 Piper book, so "a printed copy" is accurate.
+B02: Self-Portrait (Google Art Project). "Public domain", {{PD-Art|PD-old-100-expired}}. OK. Orsay, 1889, which matches the caption.
+B03: GUGG The Road to Tarascon.jpg. "Public domain", {{Cc-zero}} + {{PD-old-auto|deathyear=1890}}. OK. A Guggenheim reed-pen drawing from late July to early Aug 1888, with the sun visible; presented as a drawing.
+B04: Kaiser-Friedrich-Museum postcard (Zeno). "Public domain", {{PD-Art-Zeno}} + {{PD-old-70-1923}}. OK. The correct building, about 1907.
+B05: Stassfurt Abbau im Kainit.jpg. "Public domain", {{PD-because|anonymous, 70 years after publication}}, published before 1925. OK. It shows a Stassfurt salt mine, not confirmed as the Neu-Stassfurt shaft. The VO ("a salt mine") and the post caption ("a Stassfurt salt mine") don't claim it is the exact shaft, so it is acceptable as written.
+The post caption's list of images is accurate, and the footer "archive images · public domain" is true for all five. No painting is presented as a photo, and no modern photo is presented as period.

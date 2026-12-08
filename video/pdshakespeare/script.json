@@ -1,0 +1,200 @@
+{
+ "title": "Shakespeare's Lost Years",
+ "subtitle": "Stratford-upon-Avon and London · 1585–1592",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "For seven years, William Shakespeare left almost no trace. No record says where he was, or what he was doing.",
+   "cap": "7 LOST\nYEARS",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1623, Martin Droeshout (title page of the First Folio, Bodleian Library copy): William Shakespeare's face and starched collar, head and shoulders. Made seven years after his death; whether it looks like him is not known (it is one of only two likenesses with a good claim)."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He grew up on Henley Street, in Stratford-upon-Avon, and married Anne Hathaway at eighteen.",
+   "cap": "HENLEY STREET\nSTRATFORD",
+   "img": "B02",
+   "picture": "PHOTOCHROM (colour photographic print, c.1890–1900, Detroit Publishing Co.): the timber-framed house on Henley Street, Stratford-upon-Avon, known as Shakespeare's Birthplace. Restored in the 1850s; the colour is the period photochrom process, not a modern colourisation; never say it shows the house as it was in the 1500s."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In this church, in February fifteen eighty-five, his twins Hamnet and Judith were baptised. Then the record goes almost silent.",
+   "cap": "TWINS BAPTISED\nFEB 1585",
+   "img": "B03",
+   "picture": "PHOTOCHROM (colour photographic print, c.1890–1900, Detroit Publishing Co.): Holy Trinity Church, Stratford-upon-Avon, with its spire and churchyard gravestones — where his twins Hamnet and Judith were baptised (2 February 1585) and where he is buried."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Schoolmaster, soldier, lawyer's clerk, travelling player: every theory is a guess. When he surfaces, he is in London.",
+   "cap": "ONLY\nGUESSES",
+   "amber": true,
+   "img": "B04",
+   "picture": "ENGRAVING, 1616, Claes Jansz. Visscher (Library of Congress print of the panorama): London across the Thames — St Paul's (the old cathedral, with its spire already gone) above the city, boats on the river, and Bankside in the foreground with the round playhouses including the Globe (labelled). London as engraved in 1616, not as it was in 1585–92."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In fifteen ninety-two, a pamphlet in Robert Greene's name sneers at an upstart crow, the only Shake-scene in a country.",
+   "cap": "UPSTART CROW\n1592",
+   "img": "B05",
+   "picture": "TITLE PAGE (of a 1923 facsimile reprint) of 'Greenes Groats-worth of Witte', London 1592: printed title \"Greenes, Groats-worth of witte, bought with a million of Repentance ... Written before his death and published at his dyeing request.\" The 'upstart Crow' passage is inside the book, not on this page."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Shakespeare's 'lost years': after the baptism of his twins in February 1585 there is almost no documentary record of him until 1592, when he appears on the London theatre scene; no record says where he was or what he was doing ('For seven years, William Shakespeare left almost no trace', 'No record says where he was, or what he was doing', '7 LOST YEARS', 'Then the record goes almost silent'; 'almost' because of a passing mention in a lawsuit of his parents, see below). SBT: 'There is no documentary evidence of his life during this period'; Wikipedia: 'Scholars refer to the years between 1585 and 1592 as Shakespeare's lost years'; History Today 2025 (Alexander Lee) finds none of the proposed roles backed by solid evidence",
+   "sources": [
+    "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/shakespeares-lost-years/",
+    "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "https://internetshakespeare.uvic.ca/Library/SLT/life/youth/lostyears.html",
+    "https://www.historytoday.com/node/57442"
+   ]
+  },
+  {
+   "claim": "The one exception sometimes cited: his name appears in a lawsuit brought by his parents (John Shakespeare v. John Lambert, over the Wilmcote/Asbies property; Wikipedia dates the passing mention to 1588) (caption: 'apart from a passing mention in a lawsuit of his parents'; year deliberately not stated)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greene%27s_Groats-Worth_of_Wit",
+    "https://shakespearedocumented.folger.edu/resource/family-legal-property-records/shakespeares-family?page=7",
+    "https://images.nationalarchives.gov.uk/asset/6916"
+   ]
+  },
+  {
+   "claim": "B01 picture: the Droeshout engraving of Shakespeare, published 1623 with the First Folio (no year or claim of likeness in vo/cap; caption: 'a 1623 engraving of Shakespeare')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Droeshout_portrait",
+    "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "https://www.metmuseum.org/en/essays/shakespeare-portrayed"
+   ]
+  },
+  {
+   "claim": "He was baptised in Stratford-upon-Avon on 26 April 1564 and grew up in his father's house on Henley Street, now Shakespeare's Birthplace ('He grew up on Henley Street, in Stratford-upon-Avon'; cap 'HENLEY STREET STRATFORD' names the place in the c.1900 photochrom, no year)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shakespeare%27s_Birthplace",
+    "https://www.shakespeare.org.uk/visit/shakespeares-birthplace/",
+    "https://en.wikipedia.org/wiki/William_Shakespeare"
+   ]
+  },
+  {
+   "claim": "In November 1582, aged 18, he married Anne Hathaway (26); their daughter Susanna was baptised 26 May 1583 ('married Anne Hathaway at eighteen'; caption: 'married to Anne Hathaway, with a young daughter, Susanna')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "https://en.wikipedia.org/wiki/Anne_Hathaway_(wife_of_Shakespeare)",
+    "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/"
+   ]
+  },
+  {
+   "claim": "His twins Hamnet and Judith were baptised on 2 February 1585 at Holy Trinity Church, Stratford-upon-Avon (register entry, Shakespeare Documented doc. 461); B03 shows Holy Trinity, where he was later buried ('In this church, in February fifteen eighty-five, his twins Hamnet and Judith were baptised', cap 'TWINS BAPTISED FEB 1585' = the event date, not the photo date; he was 20)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hamnet_Shakespeare",
+    "https://shakespearedocumented.folger.edu/resource/family-legal-property-records?page=6",
+    "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Stratford-upon-Avon",
+    "https://en.wikipedia.org/wiki/William_Shakespeare"
+   ]
+  },
+  {
+   "claim": "Theories for the lost years include country schoolmaster (John Aubrey, 1681), soldier, legal/lawyer's clerk, and joining a touring company of players; all are speculation ('Schoolmaster, soldier, lawyer's clerk, travelling player: every theory is a guess', 'ONLY GUESSES')",
+   "sources": [
+    "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/shakespeares-lost-years/",
+    "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "https://www.historytoday.com/node/57442"
+   ]
+  },
+  {
+   "claim": "When he reappears in the record (1592) he is in London, an established playwright ('When he surfaces, he is in London'). B04 is Visscher's 1616 engraved panorama of London, shown without a year in vo/cap",
+   "sources": [
+    "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/shakespeares-lost-years/",
+    "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "https://en.wikipedia.org/wiki/Visscher_panorama",
+    "https://folger.edu/explore/collection-highlights/visschers-view-of-london"
+   ]
+  },
+  {
+   "claim": "In 1592 (entered in the Stationers' Register 20 September 1592) the pamphlet 'Greenes, Groats-worth of Witte', published in Robert Greene's name after his death (authorship disputed: Greene, or Henry Chettle who prepared it), mocks 'an upstart Crow, beautified with our feathers ... the onely Shake-scene in a countrey'; it does not print Shakespeare's name but is almost universally read as him ('a pamphlet in Robert Greene's name sneers at an upstart crow, the only Shake-scene in a country', cap 'UPSTART CROW 1592'; B05 = its title page from a 1923 facsimile)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greene%27s_Groats-Worth_of_Wit",
+    "https://internetshakespeare.uvic.ca/Library/SLT/life/youth/groatsworth2.html",
+    "https://shakespearedocumented.org/node/86",
+    "https://www.folger.edu/blogs/shakespeare-and-beyond/life-of-an-icon-shakespeare-as-playwright-and-poet/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: SBT 'no documentary evidence of his life during this period'; History Today (2025) finds no proposed role backed by solid evidence; the 2024-25 Bristol/Shakespeare Quarterly find (the 'J. Shakespeare' testament reattributed to his sister Joan) does not concern his whereabouts 1585-92",
+   "sources": [
+    "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/shakespeares-lost-years/",
+    "https://www.historytoday.com/node/57442",
+    "https://www.yahoo.com/news/articles/remarkable-discovery-document-shatters-one-123500220.html"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Shakespeare Droeshout 1623 From the First Folio Edition.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AShakespeare_Droeshout_1623_From_the_First_Folio_Edition.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Shakespeare_Droeshout_1623_From_the_First_Folio_Edition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Martin Droeshout",
+   "date": "1623",
+   "depicts": "ENGRAVING, 1623, Martin Droeshout (title page of the First Folio, Bodleian Library copy): William Shakespeare's face and starched collar, head and shoulders. Made seven years after his death; whether it looks like him is not known (it is one of only two likenesses with a good claim).",
+   "orig_size": "3102x3740"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Shakespeare's birthplace, Stratford-on-Avon, England-LCCN2002708133.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AShakespeare%27s_birthplace%2C_Stratford-on-Avon%2C_England-LCCN2002708133.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Shakespeare%27s_birthplace%2C_Stratford-on-Avon%2C_England-LCCN2002708133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Photochrom Print Collection",
+   "date": "between 1890 and 1900date QS:P571,+1500-00-00T00:00:00Z/6,P1",
+   "depicts": "PHOTOCHROM (colour photographic print, c.1890–1900, Detroit Publishing Co.): the timber-framed house on Henley Street, Stratford-upon-Avon, known as Shakespeare's Birthplace. Restored in the 1850s; the colour is the period photochrom process, not a modern colourisation; never say it shows the house ",
+   "orig_size": "3650x2770"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Trinity Church yard, Stratford-on-Avon, England-LCCN2002708131.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATrinity_Church_yard%2C_Stratford-on-Avon%2C_England-LCCN2002708131.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Trinity_Church_yard%2C_Stratford-on-Avon%2C_England-LCCN2002708131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Photochrom Print Collection",
+   "date": "between 1890 and 1900date QS:P571,+1500-00-00T00:00:00Z/6,P1",
+   "depicts": "PHOTOCHROM (colour photographic print, c.1890–1900, Detroit Publishing Co.): Holy Trinity Church, Stratford-upon-Avon, with its spire and churchyard gravestones — where his twins Hamnet and Judith were baptised (2 February 1585) and where he is buried.",
+   "orig_size": "3608x2716"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:London panorama, 1616.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALondon_panorama%2C_1616.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/London_panorama%2C_1616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Claes Janszoon Visscher II",
+   "date": "1616",
+   "depicts": "ENGRAVING, 1616, Claes Jansz. Visscher (Library of Congress print of the panorama): London across the Thames — St Paul's (the old cathedral, with its spire already gone) above the city, boats on the river, and Bankside in the foreground with the round playhouses including the Globe (labelled). Londo",
+   "orig_size": "10206x2908"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Groatsworth.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGroatsworth.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Groatsworth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "en:User:HaarFager",
+   "date": "1592",
+   "depicts": "TITLE PAGE (of a 1923 facsimile reprint) of 'Greenes Groats-worth of Witte', London 1592: printed title \"Greenes, Groats-worth of witte, bought with a million of Repentance ... Written before his death and published at his dyeing request.\" The 'upstart Crow' passage is inside the book, not on this p",
+   "orig_size": "1296x1969"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

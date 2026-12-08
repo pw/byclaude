@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdshakespeare",
+ "kicker": "SHAKESPEARE'S LOST YEARS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdshakespeare",
+   "img": "B01",
+   "vo": "For seven years, William Shakespeare left almost no trace. No record says where he was, or what he was doing.",
+   "cap": "7 LOST\nYEARS",
+   "amber": true
+  },
+  {
+   "src": "pdshakespeare",
+   "img": "B02",
+   "vo": "He grew up on Henley Street, in Stratford-upon-Avon, and married Anne Hathaway at eighteen.",
+   "cap": "HENLEY STREET\nSTRATFORD"
+  },
+  {
+   "src": "pdshakespeare",
+   "img": "B03",
+   "vo": "In this church, in February fifteen eighty-five, his twins Hamnet and Judith were baptised. Then the record goes almost silent.",
+   "cap": "TWINS BAPTISED\nFEB 1585"
+  },
+  {
+   "src": "pdshakespeare",
+   "img": "B04",
+   "vo": "Schoolmaster, soldier, lawyer's clerk, travelling player: every theory is a guess. When he surfaces, he is in London.",
+   "cap": "ONLY\nGUESSES",
+   "amber": true
+  },
+  {
+   "src": "pdshakespeare",
+   "img": "B05",
+   "vo": "In fifteen ninety-two, a pamphlet in Robert Greene's name sneers at an upstart crow, the only Shake-scene in a country.",
+   "cap": "UPSTART CROW\n1592"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,206 @@
+{
+ "title": "Van Gogh's Lost Painter on the Road",
+ "subtitle": "Magdeburg and Stassfurt, Germany · April 1945",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Van Gogh has been missing since nineteen forty-five. He painted himself on the road to Tarascon, summer, eighteen eighty-eight. This is a printed copy.",
+   "cap": "MISSING\nSINCE 1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "COLOUR REPRODUCTION of an OIL PAINTING, painted 1888 by Vincent van Gogh (reproduced from a 1977 art book): Van Gogh himself walking along a sunny road between two trees, straw hat, blue clothes, canvas and paint box on his back, a long dark shadow on the yellow road. This is a printed copy of the lost painting, not the painting and not a photograph of it in the museum; its colours come from an old reproduction and may not match the original. The trees' tops are cropped."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He wrote that it showed him laden with boxes, sticks, a canvas. This is his face, a year later.",
+   "cap": "VAN GOGH · 1889",
+   "img": "B02",
+   "picture": "OIL PAINTING (self-portrait), September 1889, Vincent van Gogh (Musée d'Orsay, Paris): his face, red beard, pale blue swirling background. Painted a year after the lost picture, in Saint-Rémy; it is not the lost painting and not from Arles."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He drew the same road that summer, under a blazing sun.",
+   "cap": "THE ROAD\nTO TARASCON",
+   "img": "B03",
+   "picture": "DRAWING (reed pen and ink), late July-early August 1888, Vincent van Gogh (Guggenheim, New York): \"The Road to Tarascon\" - the road edged by two trees under a blazing sun, fields beyond, no figure. The same road and the same summer as the lost painting; a different work."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In nineteen twelve, this museum in Magdeburg bought it.",
+   "cap": "MAGDEBURG",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (picture postcard), c. 1907, Metz & Lautz: the Kaiser-Friedrich-Museum in Magdeburg, a large towered stone building with people and a lamppost in the street. The museum that bought the painting in 1912; the postcard is older than the purchase, so it does not show the painting there."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In the war it was stored in a salt mine. In April nineteen forty-five, fire broke out there. It may have burned, or been taken. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (picture postcard), before 1925, unknown photographer, publ. Gebrüder Schenker, Stassfurt: miners with picks and a ladder working rock in a Stassfurt potash/salt mine. Shows the Stassfurt mines in ordinary working days decades before the war: never say it shows the shaft where the art was stored, the 1945 fire, or the painting."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Van Gogh's 'The Painter on the Road to Tarascon' (also 'The Painter on His Way to Work'), oil, 1888, is a self-portrait of the artist on the road to Tarascon, painted in Arles in summer 1888 (Commons says July; his letter describing it is c. 13 August 1888) ('He painted himself on the road to Tarascon, summer, eighteen eighty-eight'; caption 'In the summer of 1888, near Arles'; Art Newspaper: painted on the outskirts of Arles)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://vangoghletters.org/vg/letters/let660/letter.html",
+    "https://www.theartnewspaper.com/2022/05/13/have-you-seen-these-lost-van-goghs-which-disappeared-during-the-nazi-period",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon"
+   ]
+  },
+  {
+   "claim": "The painting has been missing since April 1945 (MMWF lists it missing from the Stassfurt repository after the April 1945 fires; Art Newspaper 2022: 'No trace has ever been found of the Van Gogh') ('This Van Gogh has been missing since nineteen forty-five', 'MISSING SINCE 1945', 'It has never been found', 'NEVER FOUND')",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2022/05/13/have-you-seen-these-lost-van-goghs-which-disappeared-during-the-nazi-period",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "B01 is a printed colour reproduction of the lost painting (from a 1977 art book); the painting was photographed in colour in the 1930s and only a glass negative and colour reproductions survive ('This is a printed copy'; caption 'a printed colour copy of the lost painting')",
+   "sources": [
+    "https://www.theartnewspaper.com/2021/01/15/a-lost-van-gogh-self-portrait-had-the-most-extraordinary-frame-that-included-his-much-loved-sunflowershere-it-is-reconstructed",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "In his letter to Theo (c. 13 August 1888) Van Gogh described it as 'a quick sketch I made of myself laden with boxes, sticks, a canvas, on the sunny Tarascon road' ('He wrote that it showed him laden with boxes, sticks, a canvas'; caption quote)",
+   "sources": [
+    "https://vangoghletters.org/vg/letters/let660/letter.html",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://www.theartnewspaper.com/2022/05/13/have-you-seen-these-lost-van-goghs-which-disappeared-during-the-nazi-period"
+   ]
+  },
+  {
+   "claim": "B02 is Van Gogh's self-portrait of September 1889 (Musée d'Orsay), painted a year after the lost picture ('This is his face, a year later', 'VAN GOGH · 1889')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Van_Gogh_self-portrait_(1889)",
+    "https://artsandculture.google.com/asset/self-portrait/9gFw_1Vou2CkwQ"
+   ]
+  },
+  {
+   "claim": "B03 is Van Gogh's reed-pen drawing 'The Road to Tarascon', Arles, c. 31 July-3 August 1888 (Guggenheim, Thannhauser Collection 78.2514.22): same road, same summer ('He drew the same road that summer, under a blazing sun', 'THE ROAD TO TARASCON')",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/828508",
+    "https://www.guggenheim.org/artwork/artist/vincent-van-gogh",
+    "https://www.pubhist.com/w12638"
+   ]
+  },
+  {
+   "claim": "The Kaiser Friedrich Museum in Magdeburg (now the Kulturhistorisches Museum Magdeburg) bought the painting in 1912, one of the first Van Goghs to enter a public collection ('In nineteen twelve, this museum in Magdeburg bought it'; B04 is a c.1907 postcard of that museum building, cap 'MAGDEBURG' carries no year)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://www.theartnewspaper.com/2022/05/13/have-you-seen-these-lost-van-goghs-which-disappeared-during-the-nazi-period"
+   ]
+  },
+  {
+   "claim": "During the Second World War (1943) the museum's paintings, over 400 of them, were moved for protection from bombing to a salt mine at Stassfurt, about 30 km from Magdeburg ('In the war it was stored in a salt mine'; caption)",
+   "sources": [
+    "https://www.theartnewspaper.com/2021/01/15/a-lost-van-gogh-self-portrait-had-the-most-extraordinary-frame-that-included-his-much-loved-sunflowershere-it-is-reconstructed",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "In April 1945 fires broke out in the mine (first on 12 April, a second on 30 April); a Monuments Men report found the stored contents 'entirely reduced to ashes', though some items were later recovered ('In April nineteen forty-five, fire broke out there'; caption 'much of what was stored there was destroyed'). No person or army named as responsible (sources: no clear evidence whether accidental or deliberate)",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "The painting is presumed/believed destroyed in the fire, but this has never been confirmed; it may have been looted and could survive (stated as possibility only: 'It may have burned, or been taken'; caption 'presumed to have burned, but that has never been confirmed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://www.theartnewspaper.com/2021/01/15/a-lost-van-gogh-self-portrait-had-the-most-extraordinary-frame-that-included-his-much-loved-sunflowershere-it-is-reconstructed",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://www.theartnewspaper.com/2022/05/13/have-you-seen-these-lost-van-goghs-which-disappeared-during-the-nazi-period"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: the Monuments Men and Women Foundation's live 'WWII Most Wanted' page (footer (c) 2026) still asks for information on its whereabouts with a reward of up to $25,000; Wikipedia: fate not confirmed, listed as missing; no recovery reported 2024-2026 (caption 'still lists it among its most wanted works')",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Vincent van Gogh",
+   "date": "July 1888",
+   "depicts": "COLOUR REPRODUCTION of an OIL PAINTING, painted 1888 by Vincent van Gogh (reproduced from a 1977 art book): Van Gogh himself walking along a sunny road between two trees, straw hat, blue clothes, canvas and paint box on his back, a long dark shadow on the yellow road. This is a printed copy of the l",
+   "orig_size": "2760x3072"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Vincent van Gogh - Self-Portrait - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Vincent van Gogh",
+   "date": "1889date QS:P571,+1889-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING (self-portrait), September 1889, Vincent van Gogh (Musée d'Orsay, Paris): his face, red beard, pale blue swirling background. Painted a year after the lost picture, in Saint-Rémy; it is not the lost painting and not from Arles.",
+   "orig_size": "3142x3820"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:GUGG The Road to Tarascon.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGUGG_The_Road_to_Tarascon.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/GUGG_The_Road_to_Tarascon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Vincent van Gogh",
+   "date": "Late July-early August 1888",
+   "depicts": "DRAWING (reed pen and ink), late July-early August 1888, Vincent van Gogh (Guggenheim, New York): \"The Road to Tarascon\" - the road edged by two trees under a blazing sun, fields beyond, no figure. The same road and the same summer as the lost painting; a different work.",
+   "orig_size": "3000x2288"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Magdeburg, Sachsen-Anhalt - Kaiser-Friedrich-Museum (Zeno Ansichtskarten).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMagdeburg%2C_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_%28Zeno_Ansichtskarten%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Magdeburg%2C_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_%28Zeno_Ansichtskarten%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Metz &amp; Lautz GmbH",
+   "date": "circa 1907date QS:P571,+1907-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "PHOTOGRAPH (picture postcard), c. 1907, Metz & Lautz: the Kaiser-Friedrich-Museum in Magdeburg, a large towered stone building with people and a lamppost in the street. The museum that bought the painting in 1912; the postcard is older than the purchase, so it does not show the painting there.",
+   "orig_size": "2143x1410"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Stassfurt Abbau im Kainit.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AStassfurt_Abbau_im_Kainit.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stassfurt_Abbau_im_Kainit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "before 1925date QS:P,+1925-00-00T00:00:00Z/7,P1326,+1925-00-",
+   "depicts": "PHOTOGRAPH (picture postcard), before 1925, unknown photographer, publ. Gebrüder Schenker, Stassfurt: miners with picks and a ladder working rock in a Stassfurt potash/salt mine. Shows the Stassfurt mines in ordinary working days decades before the war: never say it shows the shaft where the art was",
+   "orig_size": "1610x1002"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}
