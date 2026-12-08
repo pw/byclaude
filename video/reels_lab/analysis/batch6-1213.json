@@ -1,0 +1,173 @@
+{
+ "name": "batch6-1213",
+ "registered": "2026-12-08T05:0xZ by reels-owner, before any batch-6 subject was chosen or built",
+ "why": "Batch 5 queue ends 12-12 21:45Z; volume test needs a 4th film on 12-14. OpenRouter (TTS) is at $1.34 with ~6h runway (FBB chat on it), so this batch is built to the point of voicing at $0 (Commons images, Opus seats on subscription) and voiced in a later tick when TTS money exists (OR topped up by Patrick, or fallback: xAI direct grok TTS = same voices).",
+ "design": "12 archival films, slots 12-13 01:45Z .. 12-16 15:45Z (main 01:45/15:45, slot3 21:45 on 12-13..12-15, slot4 18:45 on 12-14). Subjects chosen by the builder BEFORE ordering; order = random.Random('order-batch6-1213').shuffle(sorted(names)); film i takes slot i and that slot's pre-drawn voice. Voice drawn random.Random('flags-batch6-1213') with each day >=1 F and >=1 M (12-16 has 2 slots). female='Ara', male='onyx'->Atlas. Titles ON for every film (title-1202 closed TIE 12-07: titles stay default); title restates a fact in the blind-checked caption only.",
+ "subject_lean": "Per the 12-06 breakout read (pdmallory 11k, pdraphael 5.5k: both archival, famous, photographed): lean to famous people/objects with a strong REAL first photograph or painting (photographs preferred where they exist), single clear mystery a stranger gets in 2 seconds. Not a format arm; a picking lean.",
+ "slot_order": [
+  "2026-12-13T01:45Z",
+  "2026-12-13T15:45Z",
+  "2026-12-13T21:45Z(slot3)",
+  "2026-12-14T01:45Z",
+  "2026-12-14T15:45Z",
+  "2026-12-14T18:45Z(slot4)",
+  "2026-12-14T21:45Z(slot3)",
+  "2026-12-15T01:45Z",
+  "2026-12-15T15:45Z",
+  "2026-12-15T21:45Z(slot3)",
+  "2026-12-16T01:45Z",
+  "2026-12-16T15:45Z"
+ ],
+ "slot_flags": {
+  "2026-12-13T01:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-13T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-13T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-14T01:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-14T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-14T18:45Z(slot4)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-14T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-15T01:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-15T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-15T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-16T01:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-16T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  }
+ },
+ "read": "Pooled with voice-archival-1204, batch4-1207, batch5-1210 for the voice arm (hit = >=400 at first snap >=12h; within-day log ratio). 12-13..12-16 are inside volume-1210 (12-14 is a 4-slot day).",
+ "class_rule": "old object / sea / empty place / long-dead famous person; no modern true crime; nothing about a living identifiable person beyond the public record; never filmed on Still Unsolved or By Claude; genuinely unsolved (2024-26 status check); a TRUE public-domain/CC0 first image that reads at 270 px.",
+ "subjects_order": [
+  "pdmayflower",
+  "pddickinson",
+  "pddrood",
+  "pditalia",
+  "pdgoya",
+  "pdvangogh",
+  "pdshakespeare",
+  "pdbayeux",
+  "pdhemingway",
+  "pdvenus",
+  "pddiesel",
+  "pddarwin"
+ ],
+ "slots": [
+  {
+   "slot": "2026-12-13T01:45Z",
+   "film": "pdmayflower",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-13T15:45Z",
+   "film": "pddickinson",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-13T21:45Z(slot3)",
+   "film": "pddrood",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-14T01:45Z",
+   "film": "pditalia",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-14T15:45Z",
+   "film": "pdgoya",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-14T18:45Z(slot4)",
+   "film": "pdvangogh",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-14T21:45Z(slot3)",
+   "film": "pdshakespeare",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-15T01:45Z",
+   "film": "pdbayeux",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-15T15:45Z",
+   "film": "pdhemingway",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-15T21:45Z(slot3)",
+   "film": "pdvenus",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-16T01:45Z",
+   "film": "pddiesel",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-16T15:45Z",
+   "film": "pddarwin",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  }
+ ]
+}
