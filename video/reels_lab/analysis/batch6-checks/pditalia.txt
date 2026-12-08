@@ -1,0 +1,14 @@
+FILM pditalia
+WORDS VERDICT: CLEAN
+Claims checked hardest:
+- 16 men aboard; 10 thrown onto the ice with the control cabin (9 survivors + Pomella, who died soon after); 6 carried off in the envelope, which with its men "has never been found"; reached the Pole 00:24 on 24 May, came down 25 May; ~120 km NE of Nordaustlandet (so "north-east of Svalbard" holds). https://en.wikipedia.org/wiki/Airship_Italia ; https://aviation-safety.net/wikibase/48416
+- "Most were rescued that summer" / "last of them by the Soviet icebreaker Krassin in July": 8 of the 10 rescued (Pomella died at the crash, Malmgren on the trek); Krasin took the last five plus Mariano and Zappi on 12 July 1928. Same Wikipedia page.
+- Still unsolved + "searchers in 2018 scanned the sea floor with sonar": PolarQuest2018 ran a Kongsberg EM-2040 multibeam sonar from the Nanuq and did not find the wreck; they plan to go back for the 2028 centenary. I found no 2025-2026 report of a find (English and Italian searches). https://polarquest.org/2018/citizen-science/marine-archeology/
+Nobile was the designer and commander, and he survived. The film uses no violence words, names no living private people and states no speculation as fact.
+PICTURES VERDICT: CLEAN
+B01: Public domain ({{PD-anon-70-EU}} + {{PD-US}}). OK. Spaarnestad photo, Kings Bay, Spitsbergen, May 1928, Italia setting off for the Pole flight; "Spitsbergen, May 1928" matches the record exactly.
+B02: Public domain ({{PD-Sweden-photo}} + {{PD-US-expired}}). OK. Tekniska museet portrait of Umberto Nobile, dated 1930 in the description. The post caption's "1930" covers it, and "survived" fits a later portrait.
+B03: Public domain ({{PD-Sweden-photo}} + {{PD-US-expired}}). OK. The Italia in flight over Stockholm (3 May 1928, on the way north). Only sky is visible, so "REACHED THE POLE" makes no false place claim; it is a real 1928 photo of the ship.
+B04: Public domain ({{PD-US-expired}}; a 1928 publication, US PD since 2024; author unknown). OK. 1928 commemorative postcard with 16 numbered crew portraits under "16 ABOARD", a good match. It is a composite postcard, not a photo of the moment, and the post caption says "commemorative postcard". The Commons source (oceanskycruises.com) is weak, but the date and PD-US basis hold.
+B05: Public domain ({{PD-Sweden-photo}} + {{PD-US-expired}}). OK. Drift ice in the Arctic Ocean, Swedish rescue expedition 1928. It is a period photo of the general area, and nothing says it is the crash site.
+Post caption image sentence ("period photographs from 1928 and 1930 and a 1928 commemorative postcard, all public domain") and footer "archive images · public domain": accurate.

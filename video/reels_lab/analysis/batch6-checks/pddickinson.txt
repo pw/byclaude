@@ -1,0 +1,12 @@
+FILM pddickinson
+WORDS VERDICT: CLEAN
+- Hardest-checked: (1) three drafts to "Master", 1858-61, with no evidence any finished version was sent; they "express an intense love" (Emily Dickinson Museum, https://www.emilydickinsonmuseum.org/roomitem/master-letters). "Around eighteen sixty" fits, and handwriting dating puts them c.1860. "Wild Nights" is dated c.1861 (Johnson 249 / Franklin 269), so "the years of this poem" holds.
+- (2) Candidates: the museum lists minister Charles Wadsworth, Judge Otis Phillips Lord and Susan Dickinson (sister-in-law). Samuel Bowles, editor of the Springfield Republican, appears as a leading candidate in the scholarship (https://muse.jhu.edu/journals/biography/v023/23.3mcdermott.html; Walsh 2012 argues for Lord, per LARB "Master Narrative"). Britannica notes Bowles is doubted on dating, but "scholars have named" stays true and "none has ever been proved" holds.
+- (3) Found among her papers after her death in 1886, with nearly 1,800 poems: standard and confirmed. Still open as of Dec 2026: no 2025-26 identification found (latest major work is Werner 2021, which treats them as writings, not solved). No violence words, no living private people, no speculation stated as fact.
+- Optional, not required: B03's caption NO NAME BUT MASTER sits over an envelope that plainly shows a name (Higginson). The VO resolves it ("Letters she sent bore a name, like this one"), so it stays.
+PICTURES VERDICT: CLEAN
+B01: Public domain ({{PD-old-70-1923}}), 1846-47 daguerreotype of ED at 16 (Amherst College). OK.
+B02: Public domain ({{PD-scan|PD-old-100}}), ED manuscript of "Wild nights". OK; the VO names it as a poem, not a Master draft.
+B03: Public domain ({{PD-old}}), envelope of her 25 Apr 1862 letter to T. W. Higginson. The address "T. W. Higginson / Worcester / Mass." matches the record for BPL Higg 51 (https://archive.emilydickinson.org/correspondence/higginson/jnl261.html). OK. The record does not name who wrote the address, but no other hand is noted, so the post caption's "an envelope she addressed" is accepted.
+B04: Public domain ({{PD-1923}} in {{Book}}), Poems (first series), Roberts Brothers 1890 (IA poemssucc00dickrich). OK. The scanned copy may be a later printing with the same cover; "(1890)" is the book's date, which is fine.
+B05: CC0 ({{cc-zero}}), Highsmith/Library of Congress photo, 19 May 2019. No date is implied on screen, and the post caption calls it "a modern photograph of her family home". OK. The footer "archive images · public domain" is acceptable since CC0 counts.

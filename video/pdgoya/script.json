@@ -1,0 +1,208 @@
+{
+ "title": "Goya's Missing Skull",
+ "subtitle": "Bordeaux and Madrid · 1828-1919",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Francisco de Goya painted his own face. Sixty years after he died, his grave was opened, and his skull was missing.",
+   "cap": "GOYA'S SKULL\nIS MISSING",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING (self-portrait), 1815, Francisco de Goya (Museo del Prado): Goya's own face, close, dark tousled hair, heavy-lidded eyes looking straight out, white shirt at the collar. He painted it at about 69. It is a painting, never a photograph."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "A friend painted him at eighty. Two years later, in eighteen twenty-eight, he died in exile in Bordeaux.",
+   "cap": "DIED IN EXILE\n1828",
+   "img": "B02",
+   "picture": "OIL PAINTING (portrait), 1826, Vicente López Portaña (Museo del Prado): Goya at about 80, white-haired, grey coat, frowning at the viewer, brushes in hand; the painted inscription \"López a su amigo Goya\" at left. Painted in Madrid on Goya's visit from exile, two years before his death; not painted in Bordeaux."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He painted almost to the end. He was buried in Bordeaux, beside a good friend.",
+   "cap": "BURIED IN\nBORDEAUX",
+   "img": "B03",
+   "picture": "OIL PAINTING, c. 1825-1827, attributed to Francisco de Goya (Museo del Prado): \"The Milkmaid of Bordeaux\", a young woman in a headscarf and shawl, looking down, against a blue sky. One of his last paintings, from his Bordeaux years; a few scholars have questioned the attribution, so say \"attributed to\" or \"the Prado's late Goya\", not \"his last painting\"."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen eighty-eight, the tomb was opened to bring him home to Spain. He came home without his skull.",
+   "cap": "HOME WITHOUT\nHIS SKULL",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (book plate), December 1898, from E. M. Repullés y Vargas, \"Panteones y sepulcros\": the monument in Madrid's San Isidro cemetery built for Goya, Meléndez Valdés, Donoso Cortés and Moratín, behind iron railings among cypresses. Taken before Goya's remains arrived (they were placed here in 1900); do not say the photo shows his remains or his burial."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He now lies beneath the dome he painted. Some think his skull was taken for study. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, published 6 May 1916 in La Esfera, unknown photographer: the small domed chapel of San Antonio de la Florida, Madrid, with bare trees and people in the square. Goya painted its dome in 1798; his remains were moved here in 1919, so this 1916 photo is the chapel before his reburial - never call it 'his tomb' in the photo's own time."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "B01 is Goya's own self-portrait (Self-Portrait at 69 Years, oil, 1815, Museo del Prado P000723; inscribed 'Goya, Aragonese, by himself, 1815') ('Francisco de Goya painted his own face')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+    "https://fundaciongoyaenaragon.es/eng/obra/autorretrato/213"
+   ]
+  },
+  {
+   "claim": "Goya died in Bordeaux on 16 April 1828; the first exhumation of his tomb in Bordeaux was in 1888, sixty years later ('a los sesenta años', es.wikipedia), and his skull was found missing ('Sixty years after he died, his grave was opened, and his skull was missing'; 'GOYA'S SKULL IS MISSING')",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya",
+    "https://www.miradormadrid.com/craneo-de-goya/",
+    "https://en.wikipedia.org/wiki/Francisco_Goya",
+    "https://www.smithsonianmag.com/smart-news/stunning-frescoes-in-this-madrid-church-received-a-facelift-but-goya-the-spanish-artist-buried-beneath-them-is-still-missing-his-head-180988756/"
+   ]
+  },
+  {
+   "claim": "B02 is Vicente López Portaña's portrait 'The Painter Francisco de Goya', 1826 (Prado P000864), inscribed 'López a su amigo Goya' (López to his friend Goya), painted during Goya's 1826 visit to Madrid from Bordeaux, when Goya was 80 (born 30 March 1746) ('A friend painted him at eighty'; no place stated in VO)",
+   "sources": [
+    "https://www.museodelprado.es/en/the-collection/art-work/the-painter-francisco-de-goya/d24dba94-d730-44c5-8b46-1f1732d2b571",
+    "https://en.wikipedia.org/wiki/Vicente_L%C3%B3pez_Porta%C3%B1a",
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya"
+   ]
+  },
+  {
+   "claim": "Goya left Spain in 1824 and lived his last years in Bordeaux in (self-imposed) exile; he died there on 16 April 1828, two years after the 1826 portrait ('Two years later, in eighteen twenty-eight, he died in exile in Bordeaux'; 'DIED IN EXILE 1828')",
+   "sources": [
+    "https://www.britannica.com/biography/Francisco-Goya/The-Napoleonic-invasion-and-period-after-the-restoration",
+    "https://en.wikipedia.org/wiki/Francisco_Goya",
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya",
+    "https://www.museodelprado.es/en/the-collection/art-work/the-painter-francisco-de-goya/d24dba94-d730-44c5-8b46-1f1732d2b571"
+   ]
+  },
+  {
+   "claim": "Goya kept painting in his Bordeaux years almost until his death; works such as The Milkmaid of Bordeaux (Prado, dated 1825-27, now labelled 'attributed to Goya'; one of his last works) date from then ('He painted almost to the end'; VO does not claim B03 is his last painting nor states its authorship)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Milkmaid_of_Bordeaux",
+    "https://fundaciongoyaenaragon.es/eng/obra/la-lechera-de-burdeos/488",
+    "https://www.frick.org/exhibitions/past/2006/goyas-last-works"
+   ]
+  },
+  {
+   "claim": "Goya was buried in Bordeaux's La Chartreuse cemetery, in a tomb beside his good friend and in-law (consuegro) Martín Miguel de Goicoechea, who had died three years earlier (sources differ whether the mausoleum belonged to the Goicoechea or the Muguiro family, so the VO says only 'beside a good friend') ('He was buried in Bordeaux, beside a good friend'; 'BURIED IN BORDEAUX')",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya",
+    "https://www.miradormadrid.com/craneo-de-goya/",
+    "https://invisiblebordeaux.blogspot.com/2012/06/francisco-goya-bulls-milkmaids-and.html"
+   ]
+  },
+  {
+   "claim": "Efforts from Spain to bring Goya's remains home began in 1869; the 1888 exhumation was made with that aim (it did not lead to a transfer then); in 1899 the remains were exhumed again and reached Madrid, were placed in 1900 in the San Isidro monument to illustrious men (B04's monument), without the skull ('In eighteen eighty-eight, the tomb was opened to bring him home to Spain. He came home without his skull' (the return came in 1899-1900); 'HOME WITHOUT HIS SKULL'; the VO does not say the 1898 photo shows his remains)",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya",
+    "https://www.miradormadrid.com/craneo-de-goya/",
+    "https://www.nuevarevista.net/wp-content/uploads/2024/03/La-calavera-de-Goya.pdf",
+    "https://faroutmagazine.co.uk/strange-case-francisco-goya-missing-skull/"
+   ]
+  },
+  {
+   "claim": "Since 1919 Goya's remains have lain in the chapel of San Antonio de la Florida, Madrid, beneath the dome he painted in 1798 ('He now lies beneath the dome he painted'; B05 is a 1916 photo of the chapel, the VO's 'now' refers to today)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Royal_Chapel_of_St._Anthony_of_La_Florida",
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya",
+    "https://www.esmadrid.com/en/goyas-madrid",
+    "https://www.smithsonianmag.com/smart-news/stunning-frescoes-in-this-madrid-church-received-a-facelift-but-goya-the-spanish-artist-buried-beneath-them-is-still-missing-his-head-180988756/"
+   ]
+  },
+  {
+   "claim": "Leading theory (unproven, no one named): the skull was taken for study, phrenology being popular at the time ('Some think his skull was taken for study')",
+   "sources": [
+    "https://faroutmagazine.co.uk/strange-case-francisco-goya-missing-skull/",
+    "https://www.miradormadrid.com/craneo-de-goya/",
+    "https://www.smithsonianmag.com/smart-news/stunning-frescoes-in-this-madrid-church-received-a-facelift-but-goya-the-spanish-artist-buried-beneath-them-is-still-missing-his-head-180988756/"
+   ]
+  },
+  {
+   "claim": "The skull has never been found ('It has never been found'; 'NEVER FOUND'); still unresolved as of 2026: Smithsonian (2025) 'Goya ... is still missing his head'; El Debate (30 May 2026) on 'la cabeza desaparecida'; miradormadrid: 'aún sigue sin resolver'. A 2019 report of an unidentified skull in the Musée d'Aquitaine was never confirmed (no DNA result found 2020-26)",
+   "sources": [
+    "https://www.smithsonianmag.com/smart-news/stunning-frescoes-in-this-madrid-church-received-a-facelift-but-goya-the-spanish-artist-buried-beneath-them-is-still-missing-his-head-180988756/",
+    "https://www.eldebate.com/cultura/libros/20260530/cabeza-goya-intrahistoria-cabeza-desaparecida-genial-pintor_422433.html",
+    "https://www.miradormadrid.com/craneo-de-goya/",
+    "https://faroutmagazine.co.uk/strange-case-francisco-goya-missing-skull/"
+   ]
+  },
+  {
+   "claim": "Caption: Goya left Spain for France in 1824; remains reached Madrid 1899; Goya painted the chapel's dome in 1798",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Francisco_de_Goya",
+    "https://en.wikipedia.org/wiki/Francisco_Goya",
+    "https://en.wikipedia.org/wiki/Royal_Chapel_of_St._Anthony_of_La_Florida"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Autorretrato Goya 1815.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAutorretrato_Goya_1815.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Autorretrato_Goya_1815.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Francisco Goya",
+   "date": "1815date QS:P571,+1815-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING (self-portrait), 1815, Francisco de Goya (Museo del Prado): Goya's own face, close, dark tousled hair, heavy-lidded eyes looking straight out, white shirt at the collar. He painted it at about 69. It is a painting, never a photograph.",
+   "orig_size": "2268x3051"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Vicente López Portaña - el pintor Francisco de GoyaFXD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_GoyaFXD.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_GoyaFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Vicente López Portaña",
+   "date": "1826",
+   "depicts": "OIL PAINTING (portrait), 1826, Vicente López Portaña (Museo del Prado): Goya at about 80, white-haired, grey coat, frowning at the viewer, brushes in hand; the painted inscription \"López a su amigo Goya\" at left. Painted in Madrid on Goya's visit from exile, two years before his death; not painted i",
+   "orig_size": "2478x3051"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:La lechera de Burdeos, Francisco de Goya.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALa_lechera_de_Burdeos%2C_Francisco_de_Goya.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/La_lechera_de_Burdeos%2C_Francisco_de_Goya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Francisco Goya",
+   "date": "circa 1827date QS:P571,+1827-00-00T00:00:00Z/9,P1480,Q572790",
+   "depicts": "OIL PAINTING, c. 1825-1827, attributed to Francisco de Goya (Museo del Prado): \"The Milkmaid of Bordeaux\", a young woman in a headscarf and shawl, looking down, against a blue sky. One of his last paintings, from his Bordeaux years; a few scholars have questioned the attribution, so say \"attributed ",
+   "orig_size": "2024x2301"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Mausoleo-conjunto-1898.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMausoleo-conjunto-1898.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mausoleo-conjunto-1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Enrique María Repullés y Vargas",
+   "date": "December 1898",
+   "depicts": "PHOTOGRAPH (book plate), December 1898, from E. M. Repullés y Vargas, \"Panteones y sepulcros\": the monument in Madrid's San Isidro cemetery built for Goya, Meléndez Valdés, Donoso Cortés and Moratín, behind iron railings among cypresses. Taken before Goya's remains arrived (they were placed here in ",
+   "orig_size": "1573x2396"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:1916-05-06 LA ESFERA 2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A1916-05-06_LA_ESFERA_2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/1916-05-06_LA_ESFERA_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1916-05-06",
+   "depicts": "PHOTOGRAPH, published 6 May 1916 in La Esfera, unknown photographer: the small domed chapel of San Antonio de la Florida, Madrid, with bare trees and people in the square. Goya painted its dome in 1798; his remains were moved here in 1919, so this 1916 photo is the chapel before his reburial - never",
+   "orig_size": "4772x3147"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

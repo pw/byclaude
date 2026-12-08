@@ -1,0 +1,185 @@
+{
+ "title": "The Airship Italia",
+ "subtitle": "North-east of Svalbard · May 1928",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Six men drifted off aboard this airship, and were never found. The Italia, Spitsbergen, May, nineteen twenty-eight.",
+   "cap": "SIX MEN\nDRIFTED OFF",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, May 1928, photographer unknown (Spaarnestad press archive): the airship Italia, its name painted on the hull, hanging low over the snow at Kings Bay (Ny-Alesund), Spitsbergen, with a long line of people in heavy coats beneath it and snowy hills behind. The archive caption says it was taken as she set off for the North Pole flight; do not claim it is the exact moment of the 23 May departure or the crash flight itself."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Her designer and commander, Umberto Nobile, was among those who survived.",
+   "cap": "UMBERTO NOBILE",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, dated 1930 in the museum record, photographer unknown (Swedish rescue expedition collection, Tekniska museet): Umberto Nobile, the airship's designer and commander, in a suit, head resting on his hand, looking at the camera. Taken AFTER the disaster (he survived): never say it shows him before the flight or on the ice."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "She reached the North Pole on May the twenty-fourth. Heading home, she came down on the pack ice.",
+   "cap": "REACHED\nTHE POLE",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 3 May 1928 (date stamped on the print), photographer unknown (Tekniska museet): the Italia in flight against a pale sky, ITALIA lettered on the side, gondolas and engine cars visible beneath. The museum says she was over Stockholm, on her way north to Spitsbergen; this is not the polar flight."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Of the sixteen men aboard, ten were thrown onto the ice. Most were rescued that summer.",
+   "cap": "16 ABOARD",
+   "img": "B04",
+   "picture": "POSTCARD (printed), 1928, maker unknown: a commemorative card with numbered oval portraits of the sixteen men of the expedition crew around a map of the polar route to the North Pole and a drawing of the airship. A drawing and photo collage, not a photograph of the airship; no one is singled out."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Free of the cabin's weight, what was left of the airship rose, and drifted off with six men aboard. Neither the men nor the envelope has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 1928, photographer unknown (Swedish rescue expedition, Tekniska museet): broken drift ice floating on dark open water in the Arctic Ocean under a grey sky. Generic Arctic drift ice seen by the 1928 searchers: NOT the crash site and NOT where the envelope went down; never say 'here'."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In May 1928 the airship Italia was based at Kings Bay (Ny-Alesund), Spitsbergen, and left there for the North Pole on 23 May 1928 ('The Italia, Spitsbergen, May, nineteen twenty-eight'; matches the B01 photograph at Kings Bay, May 1928)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration"
+   ]
+  },
+  {
+   "claim": "After the crash, the envelope, freed of the control cabin's weight, rose and drifted away with six crewmen aboard (Alessandrini, Arduino, Caratti, Ciocca, Lago, Pontremoli); neither the six men nor the envelope has ever been found ('Six men drifted off aboard this airship, and were never found', 'SIX MEN DRIFTED OFF', 'Free of the cabin's weight, what was left of the airship rose, and drifted off with six men aboard. Neither the men nor the envelope has ever been found', 'NEVER FOUND'; Wikipedia: the envelope 'has never been found'; Oceanwide: 'The envelope and the six men aboard it have never been found'; IEEE Spectrum: the balloon, freed from the carriage's weight, rose and carried away six crew members, 'never to be seen again')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration",
+    "https://spectrum.ieee.org/solar-storms-sos-red-tent-expedition-2650280250"
+   ]
+  },
+  {
+   "claim": "Umberto Nobile designed the Italia and commanded the 1928 expedition, and survived the crash (he was among the men on the ice and was later flown out) ('Her designer and commander, Umberto Nobile, was among those who survived'; B02 photo dated 1930, after the disaster)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Umberto_Nobile",
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration"
+   ]
+  },
+  {
+   "claim": "The Italia reached the North Pole at 00:24 on 24 May 1928 ('She reached the North Pole on May the twenty-fourth', cap 'REACHED THE POLE' is a fact about the ship, not a claim that the B03 photo shows the Pole)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration"
+   ]
+  },
+  {
+   "claim": "On the return flight, on the morning of 25 May 1928, the airship became heavy, descended and its control car struck the pack ice about 120 km north-east of Nordaustlandet, Svalbard ('Heading home, she came down on the pack ice'; caption 'came down on the pack ice north-east of Svalbard')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration",
+    "https://spectrum.ieee.org/solar-storms-sos-red-tent-expedition-2650280250"
+   ]
+  },
+  {
+   "claim": "Sixteen men were aboard on the polar flight; ten were left on the ice (nine survivors plus Pomella, who died shortly after the crash), six were carried off in the envelope ('Of the sixteen men aboard, ten were thrown onto the ice', '16 ABOARD'; B04 postcard shows sixteen numbered crew portraits)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration",
+    "https://spectrum.ieee.org/solar-storms-sos-red-tent-expedition-2650280250"
+   ]
+  },
+  {
+   "claim": "Most of the men left on the ice were rescued that summer: Nobile was flown out in June by the Swede Einar Lundborg, and the Soviet icebreaker Krassin picked up the remaining survivors on 12 July 1928 (eight of the ten were rescued; Pomella died in the crash and Malmgren died on the march) ('Most were rescued that summer'; caption: 'the last of them by the Soviet icebreaker Krassin in July')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration",
+    "https://en.wikipedia.org/wiki/Krasin_(1916_icebreaker)"
+   ]
+  },
+  {
+   "claim": "Caption: a 2018 expedition (PolarQuest2018) searched the sea floor near Biagi's first SOS position with multi-beam sonar and found nothing",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://polarquest.org/2018/about/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Wikipedia states that as of 2025 no trace of the envelope and its crew has been found; PolarQuest (18 March 2025) describes the search for the missing envelope crew as still the subject of study; no find reported 2024-2026",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airship_Italia",
+    "https://www.polarquest.org/2025/03/18/albertinis-arctic-legacy/",
+    "https://oceanwide-expeditions.com/blog/the-loss-of-the-airship-italia-the-final-curtain-call-of-polar-airship-exploration"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Het luchtschip Italia onder commando van generaal Arturo Nobile bij de afvaart voor de, SFA001014043.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHet_luchtschip_Italia_onder_commando_van_generaal_Arturo_Nobile_bij_de_afvaart_voor_de%2C_SFA001014043.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Het_luchtschip_Italia_onder_commando_van_generaal_Arturo_Nobile_bij_de_afvaart_voor_de%2C_SFA001014043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928-05",
+   "depicts": "PHOTOGRAPH, May 1928, photographer unknown (Spaarnestad press archive): the airship Italia, its name painted on the hull, hanging low over the snow at Kings Bay (Ny-Alesund), Spitsbergen, with a long line of people in heavy coats beneath it and snowy hills behind. The archive caption says it was tak",
+   "orig_size": "2915x2193"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Svenska undsättningsexpeditionen 1928- Nobile porträtt- DIG136395.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASvenska_unds%C3%A4ttningsexpeditionen_1928-_Nobile_portr%C3%A4tt-_DIG136395.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Nobile_portr%C3%A4tt-_DIG136395.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928date QS:P571,+1928-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH, dated 1930 in the museum record, photographer unknown (Swedish rescue expedition collection, Tekniska museet): Umberto Nobile, the airship's designer and commander, in a suit, head resting on his hand, looking at the camera. Taken AFTER the disaster (he survived): never say it shows him ",
+   "orig_size": "2646x3543"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Svenska undsättningsexpeditionen 1928- Luftskeppet Italia- DIG136341.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASvenska_unds%C3%A4ttningsexpeditionen_1928-_Luftskeppet_Italia-_DIG136341.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Luftskeppet_Italia-_DIG136341.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928date QS:P571,+1928-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH, 3 May 1928 (date stamped on the print), photographer unknown (Tekniska museet): the Italia in flight against a pale sky, ITALIA lettered on the side, gondolas and engine cars visible beneath. The museum says she was over Stockholm, on her way north to Spitsbergen; this is not the polar f",
+   "orig_size": "3543x2766"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Crew of the Italia (airship).png",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACrew_of_the_Italia_%28airship%29.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Crew_of_the_Italia_%28airship%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928",
+   "depicts": "POSTCARD (printed), 1928, maker unknown: a commemorative card with numbered oval portraits of the sixteen men of the expedition crew around a map of the polar route to the North Pole and a drawing of the airship. A drawing and photo collage, not a photograph of the airship; no one is singled out.",
+   "orig_size": "1302x890"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Svenska undsättningsexpeditionen 1928- Drivis- DIG136355.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASvenska_unds%C3%A4ttningsexpeditionen_1928-_Drivis-_DIG136355.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Drivis-_DIG136355.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928date QS:P571,+1928-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH, 1928, photographer unknown (Swedish rescue expedition, Tekniska museet): broken drift ice floating on dark open water in the Arctic Ocean under a grey sky. Generic Arctic drift ice seen by the 1928 searchers: NOT the crash site and NOT where the envelope went down; never say 'here'.",
+   "orig_size": "3543x2462"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

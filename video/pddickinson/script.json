@@ -1,0 +1,202 @@
+{
+ "title": "Emily Dickinson's 'Master'",
+ "subtitle": "Amherst, Massachusetts · c.1858-1861",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Emily Dickinson wrote three love letters to someone she called only Master. Who it was has never been proved.",
+   "cap": "WHO WAS\nMASTER?",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (DAGUERREOTYPE), c. December 1846 - early 1847 (scholars debate the exact date), unknown photographer: Emily Dickinson aged about 16, seated, dark dress with a ribbon at the collar, the gilt mat of the case at the edges. The only authenticated photograph of her (Amherst College Archives). Unretouched scan: the scratches are on the plate."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "They survive only as drafts in her hand, from around eighteen sixty, the years of this poem. Wild nights, wild nights.",
+   "cap": "IN HER\nOWN HAND",
+   "img": "B02",
+   "picture": "MANUSCRIPT (facsimile of her handwriting), c.1861, Emily Dickinson: the opening of her poem 'Wild nights - Wild nights!' in her own hand (\"Were I with thee / Wild nights should be / Our luxury!\"). It is a POEM, NOT one of the Master letters; it may be said to date from the same years. Never call it a letter."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Letters she sent bore a name, like this one. The drafts name no one but Master, and may never have been sent.",
+   "cap": "NO NAME\nBUT MASTER",
+   "img": "B03",
+   "picture": "ENVELOPE (facsimile), 1862 per the Commons file, Emily Dickinson: an envelope addressed in her hand \"T. W. Higginson. Worcester. Mass.\", two stamps, a postmark. Commons shows it with her second letter to Higginson (April 1862). Higginson is NOT a Master candidate: never present him as the answer. He was the critic she first wrote to in 1862 and later co-edited her poems."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "They were found among her papers after her death in eighteen eighty-six, with nearly eighteen hundred poems.",
+   "cap": "FOUND AFTER\nHER DEATH",
+   "img": "B04",
+   "picture": "BOOK COVER, 1890, Roberts Brothers, Boston: the cloth cover of 'Poems' by Emily Dickinson, the first book of her poems, published four years after her death (1886), edited by Mabel Loomis Todd and T. W. Higginson. Not the Master letters."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Scholars have named a minister, an editor, a judge, even her sister-in-law. None has ever been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2019), Carol M. Highsmith: The Homestead in Amherst, Massachusetts, the yellow house where she was born and lived most of her life, now the Emily Dickinson Museum. Modern photo: never give it a past year."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Emily Dickinson wrote three letters addressed only to 'Master' (the 'Master letters'); they express love (Museum: 'intense love fraught with indecision and separation'; NYRB 2025: 'three anguished love letters'; Dartmouth: 'passionate') ('wrote three love letters to someone she called only Master'; caption and title 'three love letters')",
+   "sources": [
+    "https://www.emilydickinsonmuseum.org/roomitem/master-letters",
+    "https://www.nybooks.com/articles/2025/02/27/a-loving-caw-from-a-nameless-friend-letters-of-emily-dickinson/",
+    "https://journeys.dartmouth.edu/whiteheat/?p=2137",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson"
+   ]
+  },
+  {
+   "claim": "The identity of 'Master' has never been established; it remains debated (Wikipedia: 'drafted to an unknown man ... continue to be the subject of speculation and contention amongst scholars'; Dartmouth: 'readers have puzzled over the identity of Master and have come up with different answers'; NYRB 2025 treats it as open, 'male or female'; some scholars think there may have been no single recipient) ('Who it was has never been proved', 'WHO WAS MASTER?', 'None has ever been proved', 'NEVER PROVED'). 'Someone' and no pronoun used because a woman (Susan Dickinson) is among the candidates.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "https://www.emilydickinsonmuseum.org/roomitem/master-letters",
+    "https://journeys.dartmouth.edu/whiteheat/?p=2137",
+    "https://www.nybooks.com/articles/2025/02/27/a-loving-caw-from-a-nameless-friend-letters-of-emily-dickinson/",
+    "https://www.nybooks.com/articles/2021/07/01/emily-dickinson-master-letters-improvisations/"
+   ]
+  },
+  {
+   "claim": "The Master letters survive only as drafts in her handwriting, dated c.1858-1861 (Franklin: spring 1858, early 1861, summer 1861; some scholars differ) ('They survive only as drafts in her hand, from around eighteen sixty'; 'IN HER OWN HAND' is also literally true of the B02 picture, her handwriting)",
+   "sources": [
+    "https://www.emilydickinsonmuseum.org/roomitem/master-letters",
+    "https://archive.emilydickinson.org/classroom/spring99/edition/franklin/f-master.htm",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "https://www.nybooks.com/articles/2021/07/01/emily-dickinson-master-letters-improvisations/"
+   ]
+  },
+  {
+   "claim": "B02 shows her poem 'Wild nights - Wild nights!', which is dated 1861 (first published 1891) ('the years of this poem. Wild nights, wild nights.' = the opening words in the picture)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wild_Nights_%E2%80%93_Wild_Nights!",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson"
+   ]
+  },
+  {
+   "claim": "The drafts address no one by name beyond 'Master' (the recipient is unnamed; Franklin notes the recipient was concealed in the 1894 edition) and there is no evidence that they were ever sent (Museum: 'no evidence to confirm that finished versions were ever sent'; Franklin: 'no evidence the letters were ever posted'; NYRB 2021: 'unsent') ('The drafts name no one but Master, and may never have been sent', 'NO NAME BUT MASTER'). B03 envelope is a real letter she did send (to T. W. Higginson, 1862): 'Letters she sent bore a name, like this one.' Higginson not presented as a candidate.",
+   "sources": [
+    "https://www.emilydickinsonmuseum.org/roomitem/master-letters",
+    "https://archive.emilydickinson.org/classroom/spring99/edition/franklin/f-master.htm",
+    "https://therumpus.net/2011/05/the-dark-mystery-of-emily-dickinsons-master-letters/",
+    "https://www.nybooks.com/articles/2021/07/01/emily-dickinson-master-letters-improvisations/"
+   ]
+  },
+  {
+   "claim": "The drafts were found among her papers after her death on 15 May 1886 (Franklin: Lavinia found manuscripts in the week after her death; McDermott: after her death drafts of correspondence were discovered in her room along with almost 1,800 poems; Rumpus: found shortly after she died); nearly 1,800 poems were found ('They were found among her papers after her death in eighteen eighty-six, with nearly eighteen hundred poems', 'FOUND AFTER HER DEATH'). Exact date/batch of discovery is not settled, so no more precise wording used.",
+   "sources": [
+    "https://archive.emilydickinson.org/classroom/spring99/edition/franklin/f-master.htm",
+    "https://muse.jhu.edu/journals/biography/v023/23.3mcdermott.html",
+    "https://therumpus.net/2011/05/the-dark-mystery-of-emily-dickinsons-master-letters/",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson"
+   ]
+  },
+  {
+   "claim": "B04 is the cover of 'Poems' (1890), the first book of her poems, edited by Mabel Loomis Todd and T. W. Higginson, four years after her death (caption only; VO does not describe the book)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "https://www.britannica.com/topic/Poems-by-Emily-Dickinson",
+    "https://archive.emilydickinson.org/classroom/spring99/edition/franklin/f-poems.htm"
+   ]
+  },
+  {
+   "claim": "Proposed recipients (theories only): the Rev. Charles Wadsworth (a minister), Samuel Bowles (editor of the Springfield Republican), Judge Otis Phillips Lord, and Susan (Gilbert) Dickinson, her sister-in-law; others too (George Gould, William Smith Clarke) ('Scholars have named a minister, an editor, a judge, even her sister-in-law')",
+   "sources": [
+    "https://www.emilydickinsonmuseum.org/roomitem/master-letters",
+    "https://therumpus.net/2011/05/the-dark-mystery-of-emily-dickinsons-master-letters/",
+    "https://muse.jhu.edu/journals/biography/v023/23.3mcdermott.html",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "https://en.wikipedia.org/wiki/Susan_Huntington_Gilbert_Dickinson"
+   ]
+  },
+  {
+   "claim": "Caption: B01 is a daguerreotype of her at about 16, c. December 1846 or early 1847; B05 is the Homestead in Amherst, where she was born and lived for much of her life, now the Emily Dickinson Museum (modern photo)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson_Museum"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: NYRB review (27 Feb 2025) of the 2024 complete Letters edition treats Master's identity as open ('may have been intended for a specific Master, male or female' or creative experiments); Emily Dickinson Museum lists several posited recipients with none confirmed; no identification reported 2024-2026",
+   "sources": [
+    "https://www.nybooks.com/articles/2025/02/27/a-loving-caw-from-a-nameless-friend-letters-of-emily-dickinson/",
+    "https://www.emilydickinsonmuseum.org/roomitem/master-letters",
+    "https://en.wikipedia.org/wiki/Emily_Dickinson"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:ED-dag-cropped-720dpi.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AED-dag-cropped-720dpi.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/ED-dag-cropped-720dpi.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "1847-01-01",
+   "depicts": "PHOTOGRAPH (DAGUERREOTYPE), c. December 1846 - early 1847 (scholars debate the exact date), unknown photographer: Emily Dickinson aged about 16, seated, dark dress with a ribbon at the collar, the gilt mat of the case at the edges. The only authenticated photograph of her (Amherst College Archives).",
+   "orig_size": "4788x2797"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Emily Dickinson \"Wild nights\" manuscript.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEmily_Dickinson_%22Wild_nights%22_manuscript.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Emily_Dickinson_%22Wild_nights%22_manuscript.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "unknown",
+   "date": "",
+   "depicts": "MANUSCRIPT (facsimile of her handwriting), c.1861, Emily Dickinson: the opening of her poem 'Wild nights - Wild nights!' in her own hand (\"Were I with thee / Wild nights should be / Our luxury!\"). It is a POEM, NOT one of the Master letters; it may be said to date from the same years. Never call it ",
+   "orig_size": "1324x1872"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Emily Dickinson´s letter about her love.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEmily_Dickinson%C2%B4s_letter_about_her_love.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Emily_Dickinson%C2%B4s_letter_about_her_love.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "unknown",
+   "date": "",
+   "depicts": "ENVELOPE (facsimile), 1862 per the Commons file, Emily Dickinson: an envelope addressed in her hand \"T. W. Higginson. Worcester. Mass.\", two stamps, a postmark. Commons shows it with her second letter to Higginson (April 1862). Higginson is NOT a Master candidate: never present him as the answer. He",
+   "orig_size": "648x1160"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Emily Dickinson Poems (1890).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEmily_Dickinson_Poems_%281890%29.djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Emily_Dickinson_Poems_%281890%29.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Emily Dickinson",
+   "date": "",
+   "depicts": "BOOK COVER, 1890, Roberts Brothers, Boston: the cloth cover of 'Poems' by Emily Dickinson, the first book of her poems, published four years after her death (1886), edited by Mabel Loomis Todd and T. W. Higginson. Not the Master letters.",
+   "orig_size": "2288x3510"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:The Homestead, the birthplace and home of the acclaimed poet Emily Dickinson at the Emily Dickinson Museum site in Amherst, Mass, by Carol M. Highsmith, 2019, from the Library of Congress - master-pnp-highsm-57700-57797a.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_Homestead%2C_the_birthplace_and_home_of_the_acclaimed_poet_Emily_Dickinson_at_the_Emily_Dickinson_Museum_site_in_Amherst%2C_Mass%2C_by_Carol_M._Highsmith%2C_2019%2C_from_the_Library_of_Congress_-_master-pnp-highsm-57700-57797a.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Homestead%2C_the_birthplace_and_home_of_the_acclaimed_poet_Emily_Dickinson_at_the_Emily_Dickinson_Museum_site_in_Amherst%2C_Mass%2C_by_Carol_M._Highsmith%2C_2019%2C_from_the_Library_of_Congress_-_master-pnp-highsm-57700-57797a.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Carol M. Highsmith",
+   "date": "Taken on 19 May 2019, 12:51 (according to Exif data)",
+   "depicts": "PHOTOGRAPH (modern, 2019), Carol M. Highsmith: The Homestead in Amherst, Massachusetts, the yellow house where she was born and lived most of her life, now the Emily Dickinson Museum. Modern photo: never give it a past year.",
+   "orig_size": "10716x8658"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}
