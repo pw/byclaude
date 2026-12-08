@@ -1,0 +1,194 @@
+{
+ "title": "Rudolf Diesel Vanishes",
+ "subtitle": "The steamer Dresden, Antwerp to Harwich · 29 September 1913",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The man who invented the diesel engine went to his cabin on an overnight steamer. By morning, he was gone. Rudolf Diesel, nineteen thirteen.",
+   "cap": "GONE BY\nMORNING",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (printed as the frontispiece of a 1912 lecture booklet), c.1912 or earlier, photographer unknown: Rudolf Diesel, head and shoulders, bald, white moustache, pince-nez, white collar and tie, looking straight at the camera against a dark background. A halftone printing screen is visible; it is a reproduction in a book, not the original print."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "By nineteen twelve, engines like this ran factories, and the first ocean-going motor ships.",
+   "cap": "ON LAND\nAND SEA",
+   "img": "B02",
+   "picture": "ENGRAVING / BOOK ILLUSTRATION (halftone), published 1912 (Rankin Kennedy, Modern Engines, vol. II): the upper part of a 40-horsepower twin-cylinder vertical diesel engine, its valve gear, a railed platform and a large toothed flywheel. A typical early diesel engine of his design type, not a specific engine he built: never say 'his first engine' or 'the engine he built'. Base of the engine cropped off."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In April nineteen twelve, he sat here with Thomas Edison.",
+   "cap": "WITH EDISON\n1912",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1 April 1912 (U.S. National Park Service record), photographer unknown: Rudolf Diesel (left, pince-nez) and Thomas Edison (right) sitting side by side in the library of Edison's laboratory at West Orange, New Jersey; a rolltop desk, papers and a marble statue behind; a handwritten archive number '799a' on the desk edge."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "On the evening of September the twenty-ninth, nineteen thirteen, he sailed from Antwerp for England.",
+   "cap": "SAILED FROM\nANTWERP",
+   "img": "B04",
+   "picture": "POSTCARD (photographic, sepia), c.1910, publisher Hermans, Antwerp: Antwerp seen from the river Scheldt, the cathedral spire above the waterfront buildings, sailing boats, a small steamer and a rowing boat on the water. The port he sailed from, around 1910; not the night of 29 Sept 1913, and the ships shown are not the Dresden."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "His ship, the Dresden, is painted here. His cabin was found empty, the bed not slept in. How he left the ship has never been established.",
+   "cap": "BED NOT\nSLEPT IN",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING, 1915, Alfred J. Jansen (Colchester Museums, Essex, catalogued as 'SS Dresden'): a two-funnelled passenger steamer with buff funnels, DRESDEN on the bow, steaming through a green sea under a cloudy sky. A painting made two years after the voyage, not a photograph; Commons files it as the 1896/97 Great Eastern Railway Harwich-Antwerp steamer Dresden, the ship he sailed on."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Rudolf Diesel (born Paris 18 March 1858, died 1913) invented the diesel engine, which is named for him ('The man who invented the diesel engine', 'Rudolf Diesel')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://www.history.com/this-day-in-history/inventor-rudolf-diesel-vanishes",
+    "https://lemelson.mit.edu/resources/rudolf-diesel"
+   ]
+  },
+  {
+   "claim": "On 29 September 1913 he sailed from Antwerp on the steamer Dresden for Harwich, England, an overnight crossing; he went to his cabin about 10 p.m. after dinner, asked to be called at 6:15 a.m., and in the morning was not aboard ('went to his cabin on an overnight steamer. By morning, he was gone', 'GONE BY MORNING', 'nineteen thirteen'; B04 'On the evening of September the twenty-ninth, nineteen thirteen, he sailed from Antwerp for England'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://en.wikipedia.org/wiki/SS_Dresden_(1896)",
+    "https://www.history.com/this-day-in-history/inventor-rudolf-diesel-vanishes",
+    "https://www.historicmysteries.com/diesel/"
+   ]
+  },
+  {
+   "claim": "[DROPPED 2026-12-08 after blind check: single uncited source] By 1912 more than 70,000 diesel engines were at work around the world, mostly in factories and generators ('By nineteen twelve, more than seventy thousand engines like this were at work around the world', '70,000 ENGINES'; B02 picture is a 1912 book illustration of an early diesel engine, 'like this' = a diesel engine, not one he built). Note: some sources put the 70,000 figure at his death in 1913; '1912' follows History.com and the Automotive Hall of Fame",
+   "sources": [
+    "https://www.history.com/this-day-in-history/inventor-rudolf-diesel-vanishes",
+    "https://automotivehalloffame.org/meet-mr-diesel"
+   ]
+  },
+  {
+   "claim": "B03 is an April 1912 photograph of Rudolf Diesel with Thomas Edison in the library of Edison's West Orange, New Jersey laboratory (NPS record, 'April 1912', public domain; The Henry Ford dates its print c.1912) ('In April nineteen twelve, he sat here with Thomas Edison', 'WITH EDISON 1912'; caption 'met Thomas Edison at his laboratory in New Jersey')",
+   "sources": [
+    "https://npgallery.nps.gov/AssetDetail/ff713d866fd545cb93a4245d35d6150a",
+    "https://www.thehenryford.org/collections/explore/artifact/97370"
+   ]
+  },
+  {
+   "claim": "The ship was the steamer Dresden (1896/97, Great Eastern Railway); B05 is a 1915 painting of her by A. J. Jansen ('His ship, the Dresden, is painted here'; caption 'a 1915 painting of the Dresden')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Dresden_(1896)",
+    "https://www.history.com/this-day-in-history/inventor-rudolf-diesel-vanishes",
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel"
+   ]
+  },
+  {
+   "claim": "In the morning his cabin was empty and his bed had not been slept in; his nightshirt was laid out ('His cabin was found empty, the bed not slept in', 'BED NOT SLEPT IN'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://time.com/4049401/diesel-disappearance/",
+    "https://www.historicmysteries.com/diesel/"
+   ]
+  },
+  {
+   "claim": "He was travelling to a meeting in London (Consolidated Diesel Manufacturing company) (caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://en.wikipedia.org/wiki/SS_Dresden_(1896)"
+   ]
+  },
+  {
+   "claim": "How and why he left the ship has never been established; many theories, none proven ('How he left the ship has never been established', caption). Wikipedia: 'his disappearance and death remain unsolved'; History.com (updated 27 May 2025): 'the mystery will probably never be solved' (it also notes a contemporary official suicide verdict, which many disputed); Time: there was never an official investigation",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://www.history.com/this-day-in-history/inventor-rudolf-diesel-vanishes",
+    "https://time.com/4049401/diesel-disappearance/",
+    "https://www.historicmysteries.com/diesel/"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: no new evidence or official finding reported 2024-2026; the most recent treatments are Douglas Brunt's 2023 book (a theory, not a finding) and History.com's 2025 page update ('the mystery will probably never be solved'); Wikipedia: 'remain unsolved'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://www.history.com/this-day-in-history/inventor-rudolf-diesel-vanishes",
+    "https://billypenn.com/2023/10/19/diesel-engine-inventor-mystery-douglas-brunt/"
+   ]
+  },
+  {
+   "claim": "By 1912 diesel engines powered factories and the first ocean-going motor ships (MS Selandia, completed February 1912).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/MS_Selandia",
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Diesel - The Present Status of The Diesel Engine in Europe, 1912 Front.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADiesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe%2C_1912_Front.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Diesel_-_The_Present_Status_of_The_Diesel_Engine_in_Europe%2C_1912_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Rudolf Diesel",
+   "date": "1912",
+   "depicts": "PHOTOGRAPH (printed as the frontispiece of a 1912 lecture booklet), c.1912 or earlier, photographer unknown: Rudolf Diesel, head and shoulders, bald, white moustache, pince-nez, white collar and tie, looking straight at the camera against a dark background. A halftone printing screen is visible; it ",
+   "orig_size": "1420x1900"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:40hp twin cylinder diesel engine (Rankin Kennedy, Modern Engines, Vol II).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A40hp_twin_cylinder_diesel_engine_%28Rankin_Kennedy%2C_Modern_Engines%2C_Vol_II%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/40hp_twin_cylinder_diesel_engine_%28Rankin_Kennedy%2C_Modern_Engines%2C_Vol_II%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Andy Dingley (scanner)",
+   "date": "1905",
+   "depicts": "ENGRAVING / BOOK ILLUSTRATION (halftone), published 1912 (Rankin Kennedy, Modern Engines, vol. II): the upper part of a 40-horsepower twin-cylinder vertical diesel engine, its valve gear, a railed platform and a large toothed flywheel. A typical early diesel engine of his design type, not a specific",
+   "orig_size": "838x948"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Thomas Edison in the Library of his West Orange Laboratory with Dr. Rudolf Diesel. (ff713d866fd545cb93a4245d35d6150a).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Edison_in_the_Library_of_his_West_Orange_Laboratory_with_Dr._Rudolf_Diesel._%28ff713d866fd545cb93a4245d35d6150a%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Thomas_Edison_in_the_Library_of_his_West_Orange_Laboratory_with_Dr._Rudolf_Diesel._%28ff713d866fd545cb93a4245d35d6150a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "Taken on 1 April 1912",
+   "depicts": "PHOTOGRAPH, 1 April 1912 (U.S. National Park Service record), photographer unknown: Rudolf Diesel (left, pince-nez) and Thomas Edison (right) sitting side by side in the library of Edison's laboratory at West Orange, New Jersey; a rolltop desk, papers and a marble statue behind; a handwritten archiv",
+   "orig_size": "2803x2193"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Anvers. Vue de la Rade et Panorama de la Ville (02), GP095541.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAnvers._Vue_de_la_Rade_et_Panorama_de_la_Ville_%2802%29%2C_GP095541.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Anvers._Vue_de_la_Rade_et_Panorama_de_la_Ville_%2802%29%2C_GP095541.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1910",
+   "depicts": "POSTCARD (photographic, sepia), c.1910, publisher Hermans, Antwerp: Antwerp seen from the river Scheldt, the cathedral spire above the waterfront buildings, sailing boats, a small steamer and a rowing boat on the water. The port he sailed from, around 1910; not the night of 29 Sept 1913, and the shi",
+   "orig_size": "4148x2691"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:A. J. Jansen - SS 'Dresden' ESX COM COLEM 1963 614 4-001.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AA._J._Jansen_-_SS_%27Dresden%27_ESX_COM_COLEM_1963_614_4-001.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/A._J._Jansen_-_SS_%27Dresden%27_ESX_COM_COLEM_1963_614_4-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Harry J. Jansen",
+   "date": "1915date QS:P571,+1915-00-00T00:00:00Z/9",
+   "depicts": "OIL PAINTING, 1915, Alfred J. Jansen (Colchester Museums, Essex, catalogued as 'SS Dresden'): a two-funnelled passenger steamer with buff funnels, DRESDEN on the bow, steaming through a green sea under a cloudy sky. A painting made two years after the voyage, not a photograph; Commons files it as th",
+   "orig_size": "800x537"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

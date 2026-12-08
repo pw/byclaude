@@ -1,0 +1,200 @@
+{
+ "title": "The Mystery of Edwin Drood",
+ "subtitle": "Gad's Hill, Kent · June 1870",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Charles Dickens died in June, eighteen seventy, halfway through a mystery. He never wrote the ending.",
+   "cap": "HE NEVER\nWROTE THE ENDING",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 1860s (US National Archives dates it c.1860-65 and files it under Mathew Brady's studio; other sources date this portrait to Dickens's American tour of 1867-68 — say only 'in the 1860s'), studio not certain: Charles Dickens seated, head and beard, dark coat with a flower pin. Do not name the photographer or a year."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The Mystery of Edwin Drood. Twelve monthly parts were planned. He had written six.",
+   "cap": "6 OF 12\nPARTS",
+   "img": "B02",
+   "picture": "PRINTED PAPER WRAPPER, May 1870, Chapman & Hall, London: the illustrated cover of a monthly part of 'The Mystery of Edwin Drood by Charles Dickens, with illustrations', title in a wreath of branches with small scenes around it. This copy is Part II (May 1870); the same cover design was used on every part. Do not call the colour green."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His illustrator drew Edwin and Rosa Bud, engaged by their fathers' wish. Then, after a Christmas Eve dinner, Edwin vanishes.",
+   "cap": "EDWIN\nVANISHES",
+   "amber": true,
+   "img": "B03",
+   "picture": "WOOD ENGRAVING, 1870, after Luke Fildes (the novel's illustrator): a young man and a young woman sitting apart on a bench under trees beside a church: Edwin Drood and Rosa Bud, the engaged pair at the heart of the book. A scene from the novel (fiction), drawn in 1870; not a real event."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "On the eighth of June, he was still writing it at Gad's Hill. That evening, a stroke. He never woke.",
+   "cap": "HIS EMPTY\nCHAIR",
+   "img": "B04",
+   "picture": "WATERCOLOUR, June 1870, Luke Fildes: 'The Empty Chair, Gad's Hill — 9th of June 1870': Dickens's study at Gad's Hill Place, his desk and the empty chair, the day after he died there. Painted by Fildes from the real room; a print of it appeared in The Graphic at Christmas 1870."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The book's cathedral town was drawn from Rochester. Edwin is never found. What became of him has never been known.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOCHROM PRINT (colour photomechanical print of the period, made from a photograph; not later colourised), c.1890-1900, Detroit Publishing Co.: Rochester Cathedral and the town from above, the River Medway behind. Rochester is the real city behind the novel's 'Cloisterham'. Taken twenty-odd years after 1870: never say 'in Dickens's day'."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Charles Dickens died on 9 June 1870 with The Mystery of Edwin Drood unfinished: six of a planned twelve monthly parts written, i.e. half ('died in June, eighteen seventy, halfway through a mystery', 'He never wrote the ending', 'HE NEVER WROTE THE ENDING'; Wikipedia: 'only six of a planned twelve instalments having been written'; Britannica: only 6 of the 12 projected parts completed at his death)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://www.britannica.com/topic/The-Mystery-of-Edwin-Drood",
+    "https://charlesdickenspage.com/drood.html",
+    "https://en.wikipedia.org/wiki/Charles_Dickens"
+   ]
+  },
+  {
+   "claim": "The novel's title is The Mystery of Edwin Drood; it was planned as twelve monthly parts (Chapman & Hall), of which Dickens wrote six; the six came out monthly April-September 1870, the last three after his death ('Twelve monthly parts were planned. He had written six.', '6 OF 12 PARTS'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://charlesdickenspage.com/drood.html",
+    "https://www.britannica.com/topic/The-Mystery-of-Edwin-Drood",
+    "https://www.collections.dickensmuseum.com/object--lib-6350"
+   ]
+  },
+  {
+   "claim": "B03 is Luke Fildes's plate 'Under the Trees' (April 1870 part): Edwin Drood and Rosa Bud seated on a bench under the elm trees; Fildes was the novel's illustrator ('His illustrator drew Edwin and Rosa Bud')",
+   "sources": [
+    "https://victorianweb.org/art/illustration/fildes/d25.html",
+    "https://victorianweb.org/art/illustration/fildes/drood.html",
+    "https://en.wikipedia.org/wiki/Luke_Fildes",
+    "https://charlesdickenspage.com/drood.html"
+   ]
+  },
+  {
+   "claim": "Edwin and Rosa's betrothal was arranged by their fathers (EBSCO: both requested in their will that the children become engaged) ('engaged by their fathers' wish')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://www.ebsco.com/research-starters/literature-and-writing/mystery-edwin-drood-charles-dickens"
+   ]
+  },
+  {
+   "claim": "In the novel Edwin disappears after the Christmas Eve dinner (he and Neville go down to the river at midnight; next morning, Christmas morning per EBSCO, he is missing); the book never says what became of him and never says he was killed ('after a Christmas Eve dinner, Edwin vanishes', 'EDWIN VANISHES'; Wikipedia: 'His killer, if any, is not revealed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://www.ebsco.com/research-starters/literature-and-writing/mystery-edwin-drood-charles-dickens",
+    "https://charlesdickenspage.com/drood.html"
+   ]
+  },
+  {
+   "claim": "On 8 June 1870 Dickens worked on Edwin Drood at Gad's Hill Place (his home near Rochester, Kent); that evening he had a stroke, never regained consciousness, and died the next day, 9 June 1870, at Gad's Hill Place ('On the eighth of June, he was still writing it at Gad's Hill. That evening, a stroke. He never woke.'; the VO deliberately does not say WHERE the stroke happened, since a minority theory places his collapse in Peckham; the official account and the Dickens Fellowship place it at Gad's Hill)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Dickens",
+    "https://charlesdickenspage.com/drood.html",
+    "https://www.smithsonianmag.com/history/untold-story-charles-dickens-death-and-burial-180974126/",
+    "https://beinecke.library.yale.edu/node/34504"
+   ]
+  },
+  {
+   "claim": "B04 is Luke Fildes's 'The Empty Chair', showing Dickens's empty chair in his study at Gad's Hill, made just after his death; a version appeared in The Graphic, Christmas 1870 ('HIS EMPTY CHAIR'; caption: Fildes's 1870 watercolour of his empty chair)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luke_Fildes",
+    "https://victorianweb.org/painting/fildes/drawings/7.html",
+    "https://victorianweb.org/authors/dickens/gallery/91.html"
+   ]
+  },
+  {
+   "claim": "The novel is set in Cloisterham, a lightly disguised Rochester, Kent ('The book's cathedral town was drawn from Rochester')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://charlesdickenspage.com/drood.html"
+   ]
+  },
+  {
+   "claim": "In the six written parts Edwin is never found (his watch and shirt pin are found in the river, his body is not); Dickens left no detailed plan or solution and how he meant the book to end is unknown; many endings by others have been attempted ('Edwin is never found. What became of him has never been known', 'NEVER FOUND'; caption 'Readers have argued over it ever since')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://www.ebsco.com/research-starters/literature-and-writing/mystery-edwin-drood-charles-dickens",
+    "https://charlesdickenspage.com/drood.html",
+    "https://www.britannica.com/topic/The-Mystery-of-Edwin-Drood"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: no ending by Dickens has ever surfaced; scholars still propose rival solutions (e.g. Mark Wheats in The Dickensian, summer 2024, arguing for a different culprit than the usual Jasper reading), and Wikipedia records no solution; ('Still unsolved' = the ending and Edwin's fate)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood",
+    "https://charlesdickenspage.com/drood.html",
+    "https://www.mentalfloss.com/literature/books/queen-victoria-almost-learned-ending-charles-dickens-mystery-edwin-drood"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Charles Dickens - NARA - 526411.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACharles_Dickens_-_NARA_-_526411.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Charles_Dickens_-_NARA_-_526411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Mathew Benjamin Brady",
+   "date": "between circa 1860 and circa 1865date QS:P571,+1860-00-00T00",
+   "depicts": "PHOTOGRAPH, 1860s (US National Archives dates it c.1860-65 and files it under Mathew Brady's studio; other sources date this portrait to Dickens's American tour of 1867-68 — say only 'in the 1860s'), studio not certain: Charles Dickens seated, head and beard, dark coat with a flower pin. Do not name",
+   "orig_size": "3000x2253"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Drood serial cover.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADrood_serial_cover.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Drood_serial_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Chapman &amp; Hall",
+   "date": "1870",
+   "depicts": "PRINTED PAPER WRAPPER, May 1870, Chapman & Hall, London: the illustrated cover of a monthly part of 'The Mystery of Edwin Drood by Charles Dickens, with illustrations', title in a wreath of branches with small scenes around it. This copy is Part II (May 1870); the same cover design was used on every",
+   "orig_size": "1691x2617"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Mystery of edwin drood 0043.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMystery_of_edwin_drood_0043.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mystery_of_edwin_drood_0043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Luke Fides",
+   "date": "1870",
+   "depicts": "WOOD ENGRAVING, 1870, after Luke Fildes (the novel's illustrator): a young man and a young woman sitting apart on a bench under trees beside a church: Edwin Drood and Rosa Bud, the engaged pair at the heart of the book. A scene from the novel (fiction), drawn in 1870; not a real event.",
+   "orig_size": "3108x2024"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Samuel Luke Fildes - The Empty Chair.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASamuel_Luke_Fildes_-_The_Empty_Chair.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Samuel_Luke_Fildes_-_The_Empty_Chair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Luke Fildes",
+   "date": "June 1870date QS:P571,+1870-06-00T00:00:00Z/10",
+   "depicts": "WATERCOLOUR, June 1870, Luke Fildes: 'The Empty Chair, Gad's Hill — 9th of June 1870': Dickens's study at Gad's Hill Place, his desk and the empty chair, the day after he died there. Painted by Fildes from the real room; a print of it appeared in The Graphic at Christmas 1870.",
+   "orig_size": "743x424"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:The cathedral, Rochester, England-LCCN2002708075.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_cathedral%2C_Rochester%2C_England-LCCN2002708075.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_cathedral%2C_Rochester%2C_England-LCCN2002708075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Photochrom Print Collection",
+   "date": "between 1890 and 1900date QS:P571,+1500-00-00T00:00:00Z/6,P1",
+   "depicts": "PHOTOCHROM PRINT (colour photomechanical print of the period, made from a photograph; not later colourised), c.1890-1900, Detroit Publishing Co.: Rochester Cathedral and the town from above, the River Medway behind. Rochester is the real city behind the novel's 'Cloisterham'. Taken twenty-odd years ",
+   "orig_size": "3691x2780"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

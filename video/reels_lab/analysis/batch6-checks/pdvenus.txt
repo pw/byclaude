@@ -1,0 +1,17 @@
+FILM pdvenus
+WORDS VERDICT: CLEAN
+Checked hardest:
+1. Arms never found / the apple hand. The Louvre's own page says "A hand holding an apple, found near the statue, may once have been hers" and offers a shield as the other possibility (https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-welcome-newcomer-to-the-louvre). Wikipedia says 2010 analyses "supported" the hand and arm fragment belonging to her, which is support, not proof (https://en.wikipedia.org/wiki/Venus_de_Milo). So "No one has proved it is hers" and "never been settled" hold. Searches for 2025-2026 news found nothing new: no arms found and no identification settled.
+2. Discovery and Voutier. A Greek farmer found her on Melos on 8 April 1820. Voutier, an ensign on the Estafette, was there and drew the statue's two halves with the herms (Wikipedia; Louvre dossier: the drawing was made at Milos in 1820; https://en.wikipedia.org/wiki/Olivier_Voutier). Louis XVIII gave her to the Louvre in 1821 (Louvre page). Some sources make Aphrodite vs Amphitrite (Reinach) a scholarly suggestion, and the caption words it that way.
+3. Crated and carried out. She was taken out of the Louvre in 1870-71 (siege/Commune), in WWI (Toulouse) and in 1939 (crated, to Valençay) (Wikipedia; https://www.slate.fr/culture/evacuation-secrete-louvre-tableaux-statues-joconde-venus-milo-victoire-samothrace).
+Optional polish (true as written; these wordings are tighter):
+- "She has been in the Louvre since eighteen twenty-one." -> "She has belonged to the Louvre since eighteen twenty-one." (she has left the building several times, including the 1964 Japan loan, and the next line mentions one of them)
+- Caption "a French naval officer, Olivier Voutier" -> "a young French naval ensign, Olivier Voutier" (some sources call him an aspirant/midshipman)
+
+PICTURES VERDICT: CLEAN
+B01 Venus de Milo Louvre Ma399 n14.jpg: "Public domain", template {{PD-self}} (Jastrow 2007 photo, self-released). Modern photo with no date implied. OK
+B02 Dessin de Voutier.jpg: "Public domain", {{PD-scan}} -> PD-old-70 (Voutier d. 1877). It is Voutier's drawing of the two halves and two herms, reproduced in an 1892 publication, shown as a drawing. "Stone pillars" matches the herms as drawn. OK
+B03 Milo Lieu ... Boissonnas 1919.jpg: "Public domain", {{PD-scan|PD-old-70}}{{PD-1996}} (Boissonnas d. 1946). Filed under "Site of the discovery of the Venus de Milo (Melos)". The caption says no year. OK
+B04 Venus van Milo in een transportkist RP-F-2001-7-122-1.jpg: "CC0", {{CC-zero}}, Rijksmuseum albumen print ca. 1861-1871, the real statue in a crate ("Dans la caisse ... vue de face"). OK
+B05 Galerie de la Vénus de Milo ... PH77981.jpg: "CC0", {{CC-0}}, Hippolyte Blancard c. 1890 (Paris Musées/Carnavalet). The statue is visible at the far end of the gallery, as the narration says. OK
+Post-caption image sentence (modern photo, drawing made at the find, 19th/early-20th-c photos, all public domain) and footer: accurate (CC0 counts as a public-domain dedication).

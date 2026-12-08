@@ -1,0 +1,24 @@
+FILM pddiesel
+WORDS VERDICT: FIX
+B02 vo "By nineteen twelve, more than seventy thousand engines like this were at work around the world." -> "By nineteen twelve, engines like this ran factories, and the first ocean-going motor ships."
+- Why: the 70,000 count has only ONE uncited secondary source (automotivehalloffame.org/meet-mr-diesel). It is not in Wikipedia, Britannica or IEEE, and it may be mixed up with his 70,000 marks a year in royalties (TIME archive).
+- Source for the replacement: MS Selandia, the first ocean-going diesel motor ship, was completed Feb 1912 (https://en.wikipedia.org/wiki/MS_Selandia).
+B02 cap "70,000\nENGINES" -> "ON LAND\nAND SEA"
+caption.txt "By 1912 more than 70,000 diesel engines were at work around the world, and in April 1912" -> "By 1912 his engines were at work in factories and in the first ocean-going motor ships, and in April 1912" (same source)
+Checked hard and true:
+- Dresden from Antwerp, evening of 29 Sep 1913; cabin at about 10 pm, call at 6:15; in the morning the cabin was empty and the bed not slept in. Sources: https://en.wikipedia.org/wiki/Rudolf_Diesel, https://time.com/4049401/diesel-disappearance/, History.com.
+- Edison at West Orange, NJ, April 1912 (NPS photo record).
+- "Still unsolved." is honest:
+  - History.com says the death "was officially judged a suicide" but cites no inquest or ruling.
+  - Wikipedia says the death "remain[s] unsolved".
+  - The 2023 Brunt book and the 2023 Hagerty rebuttal are still arguing it, and I found no 2025-26 resolution.
+  - The VO's claim ("How he left the ship has never been established") holds under any theory, and it says nothing about an investigation either way.
+  - Do NOT add "never an official investigation": I found no reliable source for it.
+- Register wall met: no suicide, murder, overboard, body or recovery wording.
+PICTURES VERDICT: CLEAN
+B01 Public domain {{PD-scan|PD-old-auto-expired|deathyear=1913}}. Diesel portrait from his own 1912 book. OK.
+B02 Public domain. The 'Scans from Rankin Kennedy, Modern Engines', 1912 template expands to PD-old. 40 hp twin-cylinder diesel, fits "engines like this". OK. Commons DateTimeOriginal says 1905, but the series is the 1912 Vol II, so "1912 book illustration" holds.
+B03 Public domain {{PD-US-expired}}. NPS photo, Diesel with Edison in the West Orange library, April 1912. Exact match. OK.
+B04 Public domain {{PD-old}}. Antwerp harbour postcard, ca. 1910. Generic port view; the narration never says the steamer in it is the Dresden. OK.
+B05 Public domain {{PD-Art|PD-old-auto-1923|deathyear=1943}}. A. J. Jansen oil painting of SS 'Dresden', 1915, Colchester 1963.614.4. Category Dresden (ship, 1896) = the Great Eastern Railway Harwich steamer Diesel sailed on (Wikipedia uses the same painting). "Is painted here" means it is not presented as a photo. OK.
+The caption's image sentence and the footer "archive images · public domain" are accurate.

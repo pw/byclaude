@@ -1,0 +1,206 @@
+{
+ "title": "Darwin's Mystery Illness",
+ "subtitle": "Down House, Kent · c.1840–1882",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "For some forty years, Charles Darwin was ill, and no doctor could ever say why.",
+   "cap": "ILL FOR\n40 YEARS",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (carbon print), taken c.1868 (printed 1875), Julia Margaret Cameron: Charles Darwin in profile facing left, bald head, long white beard, dark coat, against a dark background. The unretouched scan (Art Institute of Chicago), not the restored copy."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "As a young man he had sailed five years on the Beagle, painted here during that voyage.",
+   "cap": "THE BEAGLE\n1831–1836",
+   "img": "B02",
+   "picture": "WATERCOLOUR (reproduced in a book), painted during the voyage of the Beagle, between 1832 and 1836, Conrad Martens: HMS Beagle under sail in a calm channel of Tierra del Fuego, snowy mountains behind; in the foreground a canoe with Fuegian people, one man standing with raised arms. Martens sailed on the Beagle 1833-34; Darwin is not visible. The Commons page warns the reproduction may be flipped left-right, so do not name an exact bay."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Home again, he sat for this portrait in eighteen forty. By then, the sickness had begun.",
+   "cap": "ILL\nBY 1840",
+   "img": "B03",
+   "picture": "WATERCOLOUR, 1840, George Richmond: the young Darwin, aged about 31, seated, brown hair and side-whiskers, dark coat, blue waistcoat and black stock, looking at the viewer. Painted four years after the voyage, around the time his long illness had begun; a portrait, not a photograph."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "At Down House, his letters and his own health diary record it: vomiting, trembling, a racing heart, skin trouble.",
+   "cap": "A DIARY OF\nSYMPTOMS",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, c.1930, photographer unknown: Darwin's old study at Down House, Kent - a white marble fireplace, a mantel crowded with small bottles and jars, a mirror and framed pictures, a rope pull hanging down, pigeon-hole shelves, and his armchair with a writing board laid across it. Taken nearly fifty years after his death, around the time Down House became a museum: the room as preserved, never 'Darwin at work' or a year in his lifetime."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He walked this path almost every day for decades. The guesses run from a parasite caught on the voyage to anxiety. None has been proven.",
+   "cap": "NEVER\nPROVEN",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 2008), Ted Grant: the gravel path through woodland in the grounds of Down House that Darwin walked daily for exercise and thought (his 'thinking path', the Sandwalk), spring trees, ivy and fallen logs. Modern photo: never give it a past year."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Darwin was ill, intermittently, for some forty years, from the late 1830s (symptoms recorded after the Beagle's return; first mention of 'periodical vomiting' 1840; earlier palpitations 1831) until his death in 1882; Wikipedia: intermittent illness 'for more than 40 years' ('For some forty years, Charles Darwin was ill', 'ILL FOR 40 YEARS'; caption 'ill, on and off, for some forty years')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Health_of_Charles_Darwin",
+    "https://www.darwinproject.ac.uk/people/about-darwin/darwins-health",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9711051/",
+    "https://www.history.com/articles/what-killed-charles-darwin"
+   ]
+  },
+  {
+   "claim": "The cause was never diagnosed: the physicians of his day could not identify it (History.com: England's most prominent physicians 'failed to decode' his symptoms; Wikipedia: undiagnosed, treatments gave at best temporary relief); since then it has been widely debated with no proven cause ('no doctor could ever say why', 'None has been proven', 'NEVER PROVEN'; caption 'could not find the cause', 'only brief relief', 'None has been proven')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Health_of_Charles_Darwin",
+    "https://www.history.com/articles/what-killed-charles-darwin",
+    "https://www.darwinproject.ac.uk/people/about-darwin/darwins-health",
+    "https://hekint.org/2025/12/01/charles-darwins-illnesses-on-hms-beagle/"
+   ]
+  },
+  {
+   "claim": "Voyage of HMS Beagle, 27 December 1831 to 1836, almost five years ('sailed five years on the Beagle', 'THE BEAGLE 1831–1836'); Darwin was 22 at departure ('As a young man')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+   ]
+  },
+  {
+   "claim": "B02 is a watercolour by Conrad Martens, the expedition's artist, who sailed on the Beagle 1833-34 and painted scenes of the voyage, including Tierra del Fuego ('painted here during that voyage')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Conrad_Martens",
+    "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+   ]
+  },
+  {
+   "claim": "B03 is George Richmond's chalk-and-watercolour portrait of Darwin, signed and dated 'G. Richmond 1840' (frame inscription 'age 31 March 1840'), a pair with Emma's marking their 1839 marriage ('he sat for this portrait in eighteen forty', 'ILL BY 1840' paired with: first mention of 'periodical vomiting' 1840, illness worsening after the 1839 marriage)",
+   "sources": [
+    "https://www.darwinproject.ac.uk/about-darwin/portraits-charles-darwin-catalogue/12-george-richmond-marriage-portrait",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/charles-darwin-3",
+    "https://www.darwinproject.ac.uk/people/about-darwin/darwins-health",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9711051/"
+   ]
+  },
+  {
+   "claim": "Darwin moved to Down House, Kent, in September 1842 and lived there until his death on 19 April 1882 ('At Down House'; caption 'his death at Down House in Kent in 1882')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "https://en.wikipedia.org/wiki/Down_House"
+   ]
+  },
+  {
+   "claim": "His letters and the health diary he kept 1 July 1849 to 16 January 1855 record his symptoms, including vomiting (letters: 'incessant vomiting', 'vomiting every week'; the diary marks each episode of vomiting), trembling, palpitations/racing heart (tachycardia) and skin trouble (eczema, boils) ('his letters and his own health diary record it: vomiting, trembling, a racing heart, skin trouble')",
+   "sources": [
+    "https://www.darwinproject.ac.uk/people/about-darwin/darwins-health",
+    "https://darwin-online.org.uk/converted/pdf/Darwin_C_R_Health_Diary_EH88202563.pdf",
+    "https://en.wikipedia.org/wiki/Health_of_Charles_Darwin",
+    "https://www.history.com/articles/what-killed-charles-darwin"
+   ]
+  },
+  {
+   "claim": "Darwin walked the Sandwalk, a path at the edge of the Down House grounds (later called his 'thinking path'), as his daily walk for decades ('He walked this path almost every day for decades')",
+   "sources": [
+    "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/things-to-do/",
+    "https://en.wikipedia.org/wiki/Down_House",
+    "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/history/description/"
+   ]
+  },
+  {
+   "claim": "Proposed causes are theories only, incl. Chagas disease (a parasite he may have caught in South America on the Beagle voyage), cyclical vomiting syndrome, lactose intolerance, anxiety/panic disorder and psychosomatic illness; more than 40 have been proposed (Cureus 2022 table lists ~49); none proven ('The guesses run from a parasite caught on the voyage to anxiety'; caption 'dozens of causes have been proposed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Health_of_Charles_Darwin",
+    "https://www.history.com/articles/what-killed-charles-darwin",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9711051/",
+    "https://www.darwinproject.ac.uk/people/about-darwin/darwins-health"
+   ]
+  },
+  {
+   "claim": "Caption: he wrote On the Origin of Species (1859) in these years; water-cure treatment at Malvern from 1849 gave some but only temporary relief",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "https://en.wikipedia.org/wiki/Health_of_Charles_Darwin",
+    "https://www.darwinproject.ac.uk/people/about-darwin/darwins-health"
+   ]
+  },
+  {
+   "claim": "Still unresolved as of 2026: Hektoen International (Fall 2025, hekint.org 2025-12-01): 'Their cause has been widely debated'; Wikipedia: cause remained undiagnosed, recent reviews 2021-2022 find no settled diagnosis; no 2024-2026 confirmed diagnosis found",
+   "sources": [
+    "https://hekint.org/2025/12/01/charles-darwins-illnesses-on-hms-beagle/",
+    "https://en.wikipedia.org/wiki/Health_of_Charles_Darwin",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9711051/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Charles Darwin by Julia Margaret Cameron, c. 1868 - Original.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_by_Julia_Margaret_Cameron%2C_c._1868_-_Original.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Charles_Darwin_by_Julia_Margaret_Cameron%2C_c._1868_-_Original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Julia Margaret Cameron",
+   "date": "circa 1868date QS:P,+1868-00-00T00:00:00Z/9,P1480,Q5727902, ",
+   "depicts": "PHOTOGRAPH (carbon print), taken c.1868 (printed 1875), Julia Margaret Cameron: Charles Darwin in profile facing left, bald head, long white beard, dark coat, against a dark background. The unretouched scan (Art Institute of Chicago), not the restored copy.",
+   "orig_size": "2417x3000"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:HMS Beagle by Conrad Martens.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHMS_Beagle_by_Conrad_Martens.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/HMS_Beagle_by_Conrad_Martens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Conrad Martens  (1801 - 21 August 1878)",
+   "date": "between 1832 and 1836date QS:P,+1832-00-00T00:00:00Z/8,P1319",
+   "depicts": "WATERCOLOUR (reproduced in a book), painted during the voyage of the Beagle, between 1832 and 1836, Conrad Martens: HMS Beagle under sail in a calm channel of Tierra del Fuego, snowy mountains behind; in the foreground a canoe with Fuegian people, one man standing with raised arms. Martens sailed on",
+   "orig_size": "1235x821"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Charles Darwin by G. Richmond.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_by_G._Richmond.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Charles_Darwin_by_G._Richmond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "George Richmond",
+   "date": "1840date QS:P571,+1840-00-00T00:00:00Z/9",
+   "depicts": "WATERCOLOUR, 1840, George Richmond: the young Darwin, aged about 31, seated, brown hair and side-whiskers, dark coat, blue waistcoat and black stock, looking at the viewer. Painted four years after the voyage, around the time his long illness had begun; a portrait, not a photograph.",
+   "orig_size": "2126x2811"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Darwin's study 1930.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADarwin%27s_study_1930.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Darwin%27s_study_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "circa 1930date QS:P,+1930-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, c.1930, photographer unknown: Darwin's old study at Down House, Kent - a white marble fireplace, a mantel crowded with small bottles and jars, a mirror and framed pictures, a rope pull hanging down, pigeon-hole shelves, and his armchair with a writing board laid across it. Taken nearly f",
+   "orig_size": "2048x1536"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Darwins Thinking Path.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADarwins_Thinking_Path.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Darwins_Thinking_Path.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Tedgrant at English Wikipedia",
+   "date": "20 February 2008 (original upload date)",
+   "depicts": "PHOTOGRAPH (modern, 2008), Ted Grant: the gravel path through woodland in the grounds of Down House that Darwin walked daily for exercise and thought (his 'thinking path', the Sandwalk), spring trees, ivy and fallen logs. Modern photo: never give it a past year.",
+   "orig_size": "2560x1920"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}
