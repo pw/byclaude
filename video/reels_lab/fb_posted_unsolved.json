@@ -296,9 +296,17 @@
   "fb_published_at": "2026-11-26T21:45:34+00:00",
   "fb_video_id": "2113709199333966"
  },
+ "pdbutch": {
+  "fb_published_at": "2026-12-08T01:45:36+00:00",
+  "fb_video_id": "2346734749423897"
+ },
  "pdcrater": {
   "fb_published_at": "2026-12-05T21:47:50+00:00",
   "fb_video_id": "2143081366329242"
+ },
+ "pddrake": {
+  "fb_published_at": "2026-12-07T15:45:34+00:00",
+  "fb_video_id": "1148061591337541"
  },
  "pdearhart": {
   "fb_published_at": "2026-11-30T21:45:37+00:00",
@@ -316,6 +324,10 @@
   "fb_published_at": "2026-12-03T21:45:39+00:00",
   "fb_video_id": "1177329668093568"
  },
+ "pdhvalsey": {
+  "fb_published_at": "2026-12-08T15:45:54+00:00",
+  "fb_video_id": "1208030564914892"
+ },
  "pdironmask": {
   "fb_published_at": "2026-12-04T15:45:43+00:00",
   "fb_video_id": "1580542097427796"
@@ -328,9 +340,21 @@
   "fb_published_at": "2026-12-04T21:45:32+00:00",
   "fb_video_id": "1471003858563662"
  },
+ "pdmallory2": {
+  "fb_published_at": "2026-12-07T18:45:41+00:00",
+  "fb_video_id": "1175413402085396"
+ },
  "pdmozart": {
   "fb_published_at": "2026-12-06T15:45:37+00:00",
   "fb_video_id": "1536627478295202"
+ },
+ "pdnefertiti": {
+  "fb_published_at": "2026-12-07T21:45:51+00:00",
+  "fb_video_id": "29699982566298165"
+ },
+ "pdpocahontas": {
+  "fb_published_at": "2026-12-08T21:45:44+00:00",
+  "fb_video_id": "1476393043946964"
  },
  "pdpoe": {
   "fb_published_at": "2026-12-05T15:45:43+00:00",
@@ -343,6 +367,14 @@
  "pdraphael": {
   "fb_published_at": "2026-12-05T01:45:57+00:00",
   "fb_video_id": "1657320765860429"
+ },
+ "pdraphael2": {
+  "fb_published_at": "2026-12-08T18:45:35+00:00",
+  "fb_video_id": "1702821951441381"
+ },
+ "pdsantamaria": {
+  "fb_published_at": "2026-12-09T01:45:34+00:00",
+  "fb_video_id": "1031268139346727"
  },
  "pdscorpion": {
   "fb_published_at": "2026-11-28T21:45:37+00:00",
