@@ -1,0 +1,17 @@
+FILM pddrood
+WORDS VERDICT: FIX
+B05 vo "What became of him has never been known." -> "What became of him has never been settled." (Same length, same hush. "Never known" goes too far: Forster said Dickens told him the plan, the murder of a nephew by his uncle, and Fildes and Charles Dickens Jr. both reported Jasper as the culprit. Those accounts are disputed, and the book itself never says, so "settled" is the exact word. https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood ; https://www.thedailybeast.com/the-haunting-mystery-of-edwin-drood-that-charles-dickens-left-behind)
+Everything else checks out:
+- 12 monthly parts were planned and 6 were written, published April to September 1870, so the last three came out after his death (Wikipedia, above).
+- He worked on Drood at Gad's Hill on 8 June 1870, had a stroke at dinner that evening, and died on 9 June without regaining consciousness (https://www.smithsonianmag.com/history/untold-story-charles-dickens-death-and-burial-180974126/ ; https://victorianweb.org/victorian/authors/dickens/dickensbio2.html).
+- Edwin and Rosa's betrothal was arranged by their fathers. Edwin goes missing after the Christmas Eve dinner. Cloisterham is "a lightly disguised Rochester."
+- Unresolved as of Dec 2026: I found no 2025-26 news of an answer. The question has never been answered, so "Still unsolved." holds.
+- No violence verbs, and no living private people are named. Everyone in the film is fictional or historical. The post caption reads correctly as written.
+PICTURES VERDICT: CLEAN
+B01 File:Charles Dickens - NARA - 526411.jpg: Public domain ({{PD-USGov}}), Brady studio. OK. Commons/NARA dates it "c.1860-1865" (a series date; Dickens was most likely photographed on his 1867-68 US tour). Either way the caption's "1860s photograph" is true.
+B02 File:Drood serial cover.jpg: Public domain ({{PD-old}}), 1870 Chapman & Hall wrapper. OK. The cover design is by Charles Allston Collins, who died in 1873, so it is PD regardless.
+B03 File:Mystery of edwin drood 0043.jpg: Public domain ({{PD-old-70-1923}}). OK. This is Fildes's plate "Under the Trees" (signed SLF, April 1870 part), which shows Edwin and Rosa on a bench by the cathedral. It matches the narration exactly (https://collections.vam.ac.uk/item/O865281).
+B04 File:Samuel Luke Fildes - The Empty Chair.jpg: Public domain ({{PD-Art|PD-old-auto-1923|deathyear=1927}}), watercolour dated June 1870. OK. It is clearly a painting and is presented as one. The caption "HIS EMPTY CHAIR" is true to the work's title ("The Empty Chair, Gad's Hill - 9th of June 1870"). The VO never claims this is the desk he wrote at that day.
+B05 File:The cathedral, Rochester, England-LCCN2002708075.jpg: Public domain ({{PD-1923}}, LoC photochrom, 1890-1900). OK. Nothing in the film implies an 1870 date. The post caption's "about 1890-1900" is accurate, and Rochester is correctly given as the model for the town.
+Post caption image sentence and footer "archive images · public domain": both true.
+No image swaps needed.

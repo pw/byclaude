@@ -517,3 +517,13 @@ over-performs is a cheap signal for which ones to make as films.
   (median 441; pdmozart/pdamundsen < 12h at read time); within-day mean ratio 1.04 (UTC days split the Mallory/Raphael pair 4h apart).
   Neither WIN nor LOSE -> TIE: titles stay ON as the default for new films; batch 4/5 coin flips stand as registered; stop reading it.
 - Queue now: main to 12-12 15:45Z, slot3 to 12-12 21:45Z. Batch 6 needs TTS: OR $1.25 and falling with FBB on it.
+
+## 2026-12-09: batch 6 VOICED, built, registered (queue to 12-16 15:45Z); Mallory sequel MISSED
+- 12-08 tick wrote + checked 11 of 12 batch-6 films at $0, then exited (rc 1) before pdhemingway's blind check. Finished today:
+  Hemingway check (caption fix only), all 12 voiced on OR $8.78 -> $8.62 ($0.16), 72/72 beats, frames looked at, uploaded, registered.
+  Detail: build-archival6.md. Queue: main to 12-16 15:45Z, slot3 to 12-15 21:45Z, slot4 pdvangogh 12-14.
+- SEQUEL read (sequel6-1207, hit = >=400 @12h): pdmallory2 273 @12h -> 284 @32h = MISS (its parent: 11,085 @72h). pdraphael2 285 @8h,
+  read at 12h next tick. Second tellings of a breakout do not carry the breakout (same as velaclues/velasat/vela4 after Vela).
+- pdnefertiti (batch4, titled, female, archival) 860 @13h -> 1,204 @29h = a hit. Last-10 median @72h = 285 (aim 1,000);
+  breakouts since 10-23: pdmallory 11.1k (>=10k: 1 of the 2 aimed), pdraphael 5.5k.
+- Due: batch 7 (slot4 12-16 18:45Z, slot3 12-16 21:45Z, main 12-17 01:45Z) built by the 12-11 tick; volume test starts 12-10.

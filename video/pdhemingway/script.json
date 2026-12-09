@@ -1,0 +1,204 @@
+{
+ "title": "Hemingway's Lost Suitcase",
+ "subtitle": "Gare de Lyon, Paris · December 1922",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Nearly all of Ernest Hemingway's early writing vanished in one suitcase. Paris, December, nineteen twenty-two.",
+   "cap": "NEARLY ALL\nHIS EARLY WORK",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 1923, unknown photographer: Ernest Hemingway's passport photograph, head and shoulders, dark hair, tie, the embossed seal and a red stamp across the print (scan of the passport page, US National Archives / JFK Library). Taken about a year after the loss, not at the time of it."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "His wife, Hadley, was taking it to him in Switzerland, where he was covering a peace conference.",
+   "cap": "HIS WIFE,\nHADLEY",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 3 September 1921, unknown photographer: Hemingway and Hadley Richardson on their wedding day in Michigan; Hadley in a white dress and veil with flowers, Ernest in a dark jacket, members of his family at the edges (his mother on the right)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "She packed the originals and the carbon copies. At the Gare de Lyon, she left the case briefly in her compartment. When she came back, it was gone.",
+   "cap": "IT WAS\nGONE",
+   "img": "B03",
+   "picture": "WATERCOLOUR, painted by 1910, Eugène Galien-Laloue: the Gare de Lyon in Paris, its long front and clock tower, carriages, an early motor car and crowds in the square. A painting from before 1922: never present it as the day of the loss."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The station's platforms, days later. No one has ever learned who took the case.",
+   "cap": "WHO TOOK IT:\nUNKNOWN",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (press photo), 8 December 1922, Agence Rol: a platform of the Gare de Lyon beside a railway carriage, travellers in winter coats and hats. Taken a few days after the loss, for another story (the arrival of Prince Andrew and Princess Alice of Greece): do NOT say it shows Hadley, her train, her compartment or the theft; do not name anyone in it."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Only two stories survived: one in a drawer, one out with an editor. The rest has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, c.1922, unknown photographer (as reproduced in the Toronto Star, 30 July 1924): Hadley and Ernest Hemingway side by side, looking at each other, in winter clothes. Newspaper-print grain is real, not damage to fix."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In December 1922 (2 December per Wikipedia's In Our Time article; some accounts give 3 December), a suitcase (a small valise) holding nearly all of Hemingway's early writing was lost / stolen at the Gare de Lyon in Paris ('Nearly all of Ernest Hemingway's early writing vanished in one suitcase. Paris, December, nineteen twenty-two.', cap 'HEMINGWAY'S LOST SUITCASE'; In Our Time wiki: 'nearly all of Hemingway's early writing' lost, 'including the duplicates')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/In_Our_Time_(short_story_collection)",
+    "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+    "https://en.wikipedia.org/wiki/Hadley_Richardson",
+    "https://cambridgeblog.org/2013/11/hemingway-lost-suitcase-contest-results-fb/"
+   ]
+  },
+  {
+   "claim": "Hadley Richardson was Hemingway's wife; they married on 3 September 1921 in Michigan (B02 shows their wedding day) ('His wife, Hadley', cap 'HIS WIFE, HADLEY')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hadley_Richardson",
+    "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+    "https://catalog.archives.gov/id/192670"
+   ]
+  },
+  {
+   "claim": "Hadley was bringing the manuscripts to Hemingway in Switzerland, where he was covering (reporting on) the Lausanne peace conference for the Toronto Star ('was taking it to him in Switzerland, where he was covering a peace conference'; 'Switzerland' used rather than 'Lausanne' because Wikipedia's Hadley Richardson article says Geneva while most sources say Lausanne)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/In_Our_Time_(short_story_collection)",
+    "https://lenews.ch/2018/04/30/hemingway-and-fitzgerald-in-switzerland/",
+    "https://mysteriouswritings.com/lost-treasures-the-early-manuscripts-of-ernest-hemingway/",
+    "https://en.wikipedia.org/wiki/Hadley_Richardson"
+   ]
+  },
+  {
+   "claim": "She packed the originals and the carbon copies (Hemingway, A Moveable Feast, quoted by Le News: 'She had put in the originals, the typescripts and the carbons'; Cambridge: 'the manuscripts—carbon copies included'; In Our Time wiki: 'including the duplicates') ('She packed the originals and the carbon copies')",
+   "sources": [
+    "https://lenews.ch/2018/04/30/hemingway-and-fitzgerald-in-switzerland/",
+    "https://cambridgeblog.org/2013/11/hemingway-lost-suitcase-contest-results-fb/",
+    "https://en.wikipedia.org/wiki/In_Our_Time_(short_story_collection)"
+   ]
+  },
+  {
+   "claim": "At the Gare de Lyon she left the case briefly in her train compartment; when she came back it was gone (JFK Library: stowed it in her compartment, 'She left briefly; when she returned, the suitcase was gone'; London Grip 2026: 'When she came back, the suitcase was gone'; reason she stepped away (water / a porter) differs by account, so not stated) ('At the Gare de Lyon, she left the case briefly in her compartment. When she came back, it was gone.', cap 'IT WAS GONE')",
+   "sources": [
+    "https://www.jfklibrary.org/hemingway/works",
+    "https://londongrip.co.uk/2026/08/wives-and-women/",
+    "https://mysteriouswritings.com/lost-treasures-the-early-manuscripts-of-ernest-hemingway/",
+    "https://en.wikipedia.org/wiki/Hadley_Richardson"
+   ]
+  },
+  {
+   "claim": "B04 is an Agence Rol press photograph taken on a Gare de Lyon platform on 8 December 1922, days after the loss (for another story; no one in it is named) ('The station's platforms, days later.')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_du_prince_Andr%C3%A9_de_Gr%C3%A8ce_%C3%A0_Paris_(en_compagnie_de_son_%C3%A9pouse_la_princesse_Alice,_le_8_d%C3%A9cembre_1922_%C3%A0_la_gare_de_Lyon)_-_btv1b53096161c.jpg",
+    "https://gallica.bnf.fr/ark:/12148/btv1b53096161c"
+   ]
+  },
+  {
+   "claim": "The case was never recovered and whoever took it was never identified ('No one has ever learned who took the case', cap 'WHO TOOK IT: UNKNOWN'; no one is named or implied)",
+   "sources": [
+    "https://londongrip.co.uk/2026/08/wives-and-women/",
+    "https://mysteriouswritings.com/lost-treasures-the-early-manuscripts-of-ernest-hemingway/",
+    "https://cambridgeblog.org/2013/11/hemingway-lost-suitcase-contest-results-fb/"
+   ]
+  },
+  {
+   "claim": "Only two stories survived: 'Up in Michigan', kept in a separate desk drawer (Gertrude Stein had called it unprintable), and 'My Old Man', which was out with a magazine editor (submitted to Cosmopolitan / 'in the post to editors') ('Only two stories survived: one in a drawer, one out with an editor')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/In_Our_Time_(short_story_collection)",
+    "https://en.wikipedia.org/wiki/My_Old_Man_(short_story)",
+    "https://literariness.org/2022/04/11/analysis-of-ernest-hemingways-up-in-michigan/"
+   ]
+  },
+  {
+   "claim": "The lost manuscripts have never been found; still unresolved as of 2026 (London Grip, August 2026: 'The suitcase was never recovered'; Mysterious Writings: 'never seen again'; no recovery reported 2024-2026; the only 'found' story online is a Reedsy fiction piece) ('The rest has never been found', cap 'NEVER FOUND', end 'Still unsolved.')",
+   "sources": [
+    "https://londongrip.co.uk/2026/08/wives-and-women/",
+    "https://mysteriouswritings.com/lost-treasures-the-early-manuscripts-of-ernest-hemingway/",
+    "https://cambridgeblog.org/2013/11/hemingway-lost-suitcase-contest-results-fb/"
+   ]
+  },
+  {
+   "claim": "Caption: B03 is a watercolour of the Gare de Lyon by Eugène Galien-Laloue, painted by about 1910 (caption: 'a painting of the station from before the loss')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Galien-Laloue_Gare_de_Lyon.jpg",
+    "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Galien-Laloue"
+   ]
+  },
+  {
+   "claim": "Caption: in a January 1923 letter (to Ezra Pound) Hemingway wrote that all that remained of his complete works were 'three pencil drafts of a bum poem'",
+   "sources": [
+    "https://cambridgeblog.org/2013/11/hemingway-lost-suitcase-contest-results-fb/",
+    "https://www.cambridge.org/core/books/cambridge-companion-to-hemingway/1924/B3DD7F2F0A694201C025EA8FF675FB88"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Ernest Hemingway 1923 Passport Photograph - DPLA - 6cbd9d4999a06a5e457d498b9e027a28.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AErnest_Hemingway_1923_Passport_Photograph_-_DPLA_-_6cbd9d4999a06a5e457d498b9e027a28.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ernest_Hemingway_1923_Passport_Photograph_-_DPLA_-_6cbd9d4999a06a5e457d498b9e027a28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Hemingway, Ernest, 1899-1961",
+   "date": "1923",
+   "depicts": "PHOTOGRAPH, 1923, unknown photographer: Ernest Hemingway's passport photograph, head and shoulders, dark hair, tie, the embossed seal and a red stamp across the print (scan of the passport page, US National Archives / JFK Library). Taken about a year after the loss, not at the time of it.",
+   "orig_size": "2996x2573"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Ernest Hemingway Wedding Photograph September 3, 1921 - NARA - 192670.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AErnest_Hemingway_Wedding_Photograph_September_3%2C_1921_-_NARA_-_192670.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ernest_Hemingway_Wedding_Photograph_September_3%2C_1921_-_NARA_-_192670.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author or not provided",
+   "date": "3 September 1921date QS:P571,+1921-09-03T00:00:00Z/11",
+   "depicts": "PHOTOGRAPH, 3 September 1921, unknown photographer: Hemingway and Hadley Richardson on their wedding day in Michigan; Hadley in a white dress and veil with flowers, Ernest in a dark jacket, members of his family at the edges (his mother on the right).",
+   "orig_size": "3000x2054"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Eugène Galien-Laloue Gare de Lyon.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEug%C3%A8ne_Galien-Laloue_Gare_de_Lyon.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Eug%C3%A8ne_Galien-Laloue_Gare_de_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Eugène Galien-Laloue",
+   "date": "by 1910date QS:P571,+1910-00-00T00:00:00Z/7,P1326,+1910-00-0",
+   "depicts": "WATERCOLOUR, painted by 1910, Eugène Galien-Laloue: the Gare de Lyon in Paris, its long front and clock tower, carriages, an early motor car and crowds in the square. A painting from before 1922: never present it as the day of the loss.",
+   "orig_size": "5532x3240"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Arrivée du prince André de Grèce à Paris (en compagnie de son épouse la princesse Alice, le 8 décembre 1922 à la gare de Lyon) - btv1b53096161c.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AArriv%C3%A9e_du_prince_Andr%C3%A9_de_Gr%C3%A8ce_%C3%A0_Paris_%28en_compagnie_de_son_%C3%A9pouse_la_princesse_Alice%2C_le_8_d%C3%A9cembre_1922_%C3%A0_la_gare_de_Lyon%29_-_btv1b53096161c.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Arriv%C3%A9e_du_prince_Andr%C3%A9_de_Gr%C3%A8ce_%C3%A0_Paris_%28en_compagnie_de_son_%C3%A9pouse_la_princesse_Alice%2C_le_8_d%C3%A9cembre_1922_%C3%A0_la_gare_de_Lyon%29_-_btv1b53096161c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Agence Rol. Agence photographique (commanditaire)",
+   "date": "1922date QS:P571,+1922-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH (press photo), 8 December 1922, Agence Rol: a platform of the Gare de Lyon beside a railway carriage, travellers in winter coats and hats. Taken a few days after the loss, for another story (the arrival of Prince Andrew and Princess Alice of Greece): do NOT say it shows Hadley, her train,",
+   "orig_size": "8577x6140"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Hadley Richardson and Ernest Hemingway.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHadley_Richardson_and_Ernest_Hemingway.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Hadley_Richardson_and_Ernest_Hemingway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1922",
+   "depicts": "PHOTOGRAPH, c.1922, unknown photographer (as reproduced in the Toronto Star, 30 July 1924): Hadley and Ernest Hemingway side by side, looking at each other, in winter clothes. Newspaper-print grain is real, not damage to fix.",
+   "orig_size": "1216x848"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-08; PD/CC0 only. Processing: crop to a 4:3..16:9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival6.md."
+}

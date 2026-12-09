@@ -1,0 +1,17 @@
+FILM pddarwin
+WORDS VERDICT: CLEAN
+Checked hardest:
+- Symptoms "vomiting, trembling, a racing heart, skin trouble" + health diary 1 Jul 1849 - 16 Jan 1855: Darwin Correspondence Project (https://darwinproject.ac.uk/people/about-darwin/darwins-health); tremors, palpitations, eczema/boils listed at https://en.wikipedia.org/wiki/Health_of_Charles_Darwin (illness from Plymouth 1831 / 1837 on, so "ILL BY 1840" and "some forty years" hold; Richmond watercolour = 1840).
+- Still unsolved as of Dec 2026: no confirmed diagnosis. Heads-up: Wilkins & Hayman, "Darwin's Chronic Illness: Solving a 19th-Century Medical Mystery" (OUP, US Oct 2026) argues a maternally inherited mitochondrial variant, but it is an untested hypothesis (needs mtDNA from descendants) - https://johnwilkins.substack.com/p/darwins-disease. "None has been proven" stays true; expect commenters to cite the book.
+- Beagle 1831-36 (~5 yrs), Down House/Kent 1882 death, Malvern water cure, Origin 1859, Chagas/CVS/lactose/anxiety all check. No violence words, no living private people.
+
+PICTURES VERDICT: FIX
+B01 Cameron c.1868 (printed 1875): "Public domain", {{PD-old-auto-expired|deathyear=1879}} - OK.
+B02 Martens, Beagle in Tierra del Fuego, 1832-36: {{PD-Art|PD-old-100}} + {{PD-1996}} - OK (watercolour; Commons notes it may be mirror-flipped; harmless).
+B03 Richmond 1840 watercolour: {{PD-old-100}} - OK.
+B04 "Darwin's study 1930.jpg": LicenseShortName "Public domain", template {{PD-US-expired}} - PROBLEM. The PD basis is not sound: PD-US-expired requires PUBLICATION (in the US terms, before 1931); the page gives only "own scan of old photograph", author unknown, date "~1930" (a guess), no publication evidence at all; uploaded 2025-10-21. A British photograph c.1930 that is unpublished/anonymous is in UK copyright until end-2039; if c.1930 means 1931+, even the US claim fails. Also it most likely shows the 1929 museum arrangement of the study (memorial rooms opened 7 Jun 1929), not Darwin's working room - not fatal but adds to "period" ambiguity. Every Wellcome/Commons alternative of the study is CC BY 4.0 or "no known restrictions" (not allowed).
+B05 Thinking Path (modern, 2008): {{PD-user-en|Tedgrant}} - OK; caption calls it modern.
+
+Fixes:
+- B04: swap image -> File:Charles Darwin in 1855.jpg (Maull and Polyblank, 1855, {{PD-old}}; the year the health diary ends). Caption/VO unchanged ("A DIARY OF SYMPTOMS" / "At Down House, his letters...") still read true over a portrait.
+- Post caption: "The images are a photograph of Darwin from around 1868, two paintings made in his lifetime, an old photograph of his study and a modern photograph of the path he walked most days, all public domain." -> "The images are photographs of Darwin from around 1868 and from 1855, two paintings made in his lifetime and a modern photograph of the path he walked most days, all public domain."

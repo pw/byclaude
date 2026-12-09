@@ -90,84 +90,112 @@
    "film": "pdmayflower",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "The Mayflower carried the Pilgrims in 1620. No record of her after 1624 has been found."
   },
   {
    "slot": "2026-12-13T15:45Z",
    "film": "pddickinson",
    "voice": "female",
    "voice_value": "Ara",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "Emily Dickinson wrote three love letters to \"Master.\" Who it was has never been proved."
   },
   {
    "slot": "2026-12-13T21:45Z(slot3)",
    "film": "pddrood",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "Charles Dickens died halfway through Edwin Drood. He never wrote the ending."
   },
   {
    "slot": "2026-12-14T01:45Z",
    "film": "pditalia",
    "voice": "female",
    "voice_value": "Ara",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "In 1928 the airship Italia drifted off with six men still aboard. They were never found."
   },
   {
    "slot": "2026-12-14T15:45Z",
    "film": "pdgoya",
    "voice": "female",
    "voice_value": "Ara",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "When Goya's grave was opened in 1888, his skull was missing. It has never been found."
   },
   {
    "slot": "2026-12-14T18:45Z(slot4)",
    "film": "pdvangogh",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "Van Gogh painted himself on the road to Tarascon. It has been missing since 1945."
   },
   {
    "slot": "2026-12-14T21:45Z(slot3)",
    "film": "pdshakespeare",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "For seven years after 1585, William Shakespeare left almost no trace."
   },
   {
    "slot": "2026-12-15T01:45Z",
    "film": "pdbayeux",
    "voice": "female",
    "voice_value": "Ara",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "The Bayeux Tapestry is missing its ending. No one knows what it showed."
   },
   {
    "slot": "2026-12-15T15:45Z",
    "film": "pdhemingway",
    "voice": "female",
    "voice_value": "Ara",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "In 1922 nearly all of Hemingway's early writing vanished in one suitcase. It was never found."
   },
   {
    "slot": "2026-12-15T21:45Z(slot3)",
    "film": "pdvenus",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "The Venus de Milo was dug up on Melos in 1820. Her arms have never been found."
   },
   {
    "slot": "2026-12-16T01:45Z",
    "film": "pddiesel",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "Rudolf Diesel went to his cabin aboard a steamer in 1913. In the morning it was empty."
   },
   {
    "slot": "2026-12-16T15:45Z",
    "film": "pddarwin",
    "voice": "female",
    "voice_value": "Ara",
-   "title": "yes"
+   "title": "yes",
+   "title_text": "Charles Darwin was ill for some forty years. No cause has ever been proven."
   }
- ]
+ ],
+ "titles": {
+  "pdmayflower": "The Mayflower carried the Pilgrims in 1620. No record of her after 1624 has been found.",
+  "pddickinson": "Emily Dickinson wrote three love letters to \"Master.\" Who it was has never been proved.",
+  "pddrood": "Charles Dickens died halfway through Edwin Drood. He never wrote the ending.",
+  "pditalia": "In 1928 the airship Italia drifted off with six men still aboard. They were never found.",
+  "pdgoya": "When Goya's grave was opened in 1888, his skull was missing. It has never been found.",
+  "pdvangogh": "Van Gogh painted himself on the road to Tarascon. It has been missing since 1945.",
+  "pdshakespeare": "For seven years after 1585, William Shakespeare left almost no trace.",
+  "pdbayeux": "The Bayeux Tapestry is missing its ending. No one knows what it showed.",
+  "pdhemingway": "In 1922 nearly all of Hemingway's early writing vanished in one suitcase. It was never found.",
+  "pdvenus": "The Venus de Milo was dug up on Melos in 1820. Her arms have never been found.",
+  "pddiesel": "Rudolf Diesel went to his cabin aboard a steamer in 1913. In the morning it was empty.",
+  "pddarwin": "Charles Darwin was ill for some forty years. No cause has ever been proven."
+ },
+ "builder_note": "Built 2026-12-08 04:52Z-~07:00Z by the batch-6 builder seat (build-archival6.md): 12 subjects, images (Commons PD/CC0), words, blind FACT+IMAGE checks (analysis/batch6-checks/), fixes applied, eqcheck. NOT voiced/built/registered (OpenRouter TTS key nearly empty).",
+ "registered_films": "2026-12-09 reels-owner: voiced + built + registered: main ['pdmayflower', 'pddickinson', 'pditalia', 'pdgoya', 'pdbayeux', 'pdhemingway', 'pddiesel', 'pddarwin']; slot3 ['pddrood', 'pdshakespeare', 'pdvenus']; slot4 ['pdvangogh']"
 }

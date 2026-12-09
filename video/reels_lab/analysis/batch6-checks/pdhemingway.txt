@@ -1,0 +1,16 @@
+FILM pdhemingway
+WORDS VERDICT: FIX (one minor line in the post caption; the VO and on-screen captions are clean)
+- Caption: "A few weeks later Hemingway wrote that all that remained" -> "Weeks later Hemingway wrote that all that remained". The loss was in early December 1922. The letter to Pound is dated late January 1923 (Cambridge Letters vol. 2 lists 23 or 29 Jan), which is 7-8 weeks later, so "a few" is loose. Sources: https://www.theparisreview.org/letters-essays/362/yr-letters-are-life-preservers-the-correspondence-of-ezra-pound-and-ernest-hemingway-ernest-hemingway-ezra-pound and https://www.cambridge.org/core/books/letters-of-ernest-hemingway/to-ezra-pound-29-january-1923/B4EE3B066412153AE00C5A4131C3BA5B
+Claims I checked hardest, all verified:
+(a) Dec 1922, Gare de Lyon; originals AND carbons packed; case left briefly in the compartment and gone on return; he was covering the Lausanne conference. "Switzerland" in the VO is safe, though Wikipedia says Geneva. Sources: https://lostmanuscripts.com/2010/07/31/hemingways-lost-suitcase/ and https://en.wikipedia.org/wiki/Hadley_Richardson
+(b) Only "Up in Michigan" (in a drawer) and "My Old Man" (out with a magazine editor) survived; quote "three pencil drafts of a bum poem" (Paris Review URL above).
+(c) Still unresolved: no 2025-2026 report of recovery and no thief ever identified. The one "found" hit (Reedsy) is fiction.
+There are no violence words, no living private people, and no speculation stated as fact.
+
+PICTURES VERDICT: CLEAN
+- B01 passport photo 1923: "Public domain" via {{DPLA metadata}}; the structured data says PD, rights statement "No Copyright - United States"; NARA 192693 use: Unrestricted. OK. No date is implied on screen.
+- B02 wedding photo, 3 Sep 1921: "Public domain"; template {{PD-USGov}}. That template names the wrong basis (this is a private family photo, not a federal work), but the real basis holds: NARA 192670 use: Unrestricted, and the JFK Library released its Hemingway Collection photos to PD (Commons {{JFK Library Hemingway PD Image}}, ticket 2011070410000468). OK. The bride is Hadley, so the caption is honest. Optional upgrade: File:ErnestHemingwayHadley1922.jpg (Ernest + Hadley, Chamby, Switzerland, winter 1922; {{PD-US}} + the JFK PD release). It has a cleaner tag and is closer in time and place.
+- B03 Galien-Laloue watercolour "by 1910": {{PD-Art|PD-old-auto-expired|deathyear=1941}}. OK. Neither the VO nor the caption calls it a photo; the post caption says "a painting of the station from before the loss", which is consistent with "by 1910" and the Renault-era taxi in the picture.
+- B04 Agence Rol, Gare de Lyon platform, 8 Dec 1922 (arrival of Prince Andrew of Greece): {{PD-France}} {{PD-1996}} {{PD-US-expired}}. OK. "The station's platforms, days later" is exact (5-6 days after the loss). "Days later" also keeps the faces under "WHO TOOK IT: UNKNOWN" from reading as suspects.
+- B05 Ernest + Hadley c.1922, printed in the Toronto Star 30 Jul 1924: {{PD-US-expired}} (published before 1931). OK.
+- Post caption's image sentence and the footer "archive images · public domain": accurate.
