@@ -12,7 +12,7 @@
    "cap": "WHAT LIT\nTHE FIRE?",
    "amber": true,
    "img": "B01",
-   "picture": "PHOTOGRAPH, 6 May 1937, Gus Pasquarella (credited 'US NAVY' on Commons; the scan carries an AP file caption): the Hindenburg at Lakehurst in the first seconds of the fire, the hull still in the air, a ball of flame at the stern beside the steel mooring mast; two men are silhouetted on top of the mast. No one is shown burning. This IS the event (taken during it)."
+   "picture": "PHOTOGRAPH, 6 May 1937, Sam Shere (International News Photos): the Hindenburg at the Lakehurst mooring mast in the first seconds of the fire, the hull still in the air, flame bursting from the stern; ground crew small on the field. No one is shown burning. This IS the event (taken during it)."
   },
   {
    "id": "B02",
@@ -164,20 +164,20 @@
  "images_source": [
   {
    "img": "B01",
-   "commons_file": "File:Hindenburg burning, 1937.jpg",
-   "url": "https://commons.wikimedia.org/wiki/File%3AHindenburg_burning%2C_1937.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hindenburg_burning%2C_1937.jpg",
-   "licence": "Public domain ({{PD-USGov-Military-Navy}})",
+   "depicts": "PHOTOGRAPH, 6 May 1937, Sam Shere (International News Photos): the Hindenburg at the Lakehurst mooring mast in the first seconds of the fire, the hull still in the air, flame bursting from the stern; ground crew small on the field. No one is shown burning. This IS the event (taken during it).",
+   "commons_file": "File:Hindenburg disaster.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hindenburg_disaster.jpg",
+   "licence": "Public domain ({{PD-US-not renewed}}; US only)",
    "licence_url": "",
-   "author": "Gus Pasquarella (source: US NAVY)",
+   "author": "Sam Shere",
    "date": "1937-05-06",
-   "depicts": "PHOTOGRAPH, 6 May 1937, Gus Pasquarella (credited 'US NAVY' on Commons; the scan carries an AP file caption): the Hindenburg at Lakehurst in the first seconds of the fire, the hull still in the air, a ball of flame at the stern beside the steel mooring mast; two men are silhouetted on top of the mast. No one is shown burning. This IS the event (taken during it).",
-   "orig_size": "3810x2876",
+   "orig_size": "2560x2046",
    "crop": [
     0,
     0,
-    3810,
-    2876
+    2560,
+    2046
    ]
   },
   {
@@ -253,5 +253,8 @@
    ]
   }
  ],
- "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (US Navy, US Coast Guard, Harris & Ewing/LoC, and one Wide World press photo tagged PD-US-not-renewed). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B03/B04 cropped from Commons 3840-px thumbnails (crop given in source px). No picture shows anyone burning or any remains."
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (US Navy, US Coast Guard, Harris & Ewing/LoC, and one Wide World press photo tagged PD-US-not-renewed). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B03/B04 cropped from Commons 3840-px thumbnails (crop given in source px). No picture shows anyone burning or any remains.",
+ "fixes_1210": [
+  "B01: replaced/re-cropped after blind check 2026-12-10 (analysis/batch7-checks/pdhindenburg.txt)"
+ ]
 }

@@ -1,0 +1,8 @@
+VERDICT: FIX
+
+WORDS:
+- su vo (B05): "One scholar argues they stood at Nineveh instead, some three hundred miles north." -> "One scholar argues they stood not here but at Nineveh, some three hundred miles north." Reason: the picture under this line is Babylon's city walls (Matson 1932), so a viewer reads the ruins as Nineveh; "not here" ties the picture to Babylon. Source for the Dalley/Nineveh theory and "300 miles": https://www.history.com/articles/hanging-gardens-existed-but-not-in-babylon
+
+PICTURES: none. B01 is a crop of the gardens in the background of Galle/Heemskerck's 1572 "Babylonis Muri" (the Rijksmuseum record says "In de achtergrond de hangende tuinen van Babylon"), so "an artist's guess, from 1572" is true. B03-B05 are LOC Matson photos of Babylon, dated 1932. Licences: B01-B02 Rijksmuseum CC0; B03-B05 PD-Matson / PD-US-no notice, which is sound.
+
+Checked hardest: (1) the stamp. No 2025-2026 find has been reported; the location is still unestablished (Wikipedia: "only one of the Seven Wonders whose location has not been definitively established"; NatGeo 2020). (2) "No Babylonian text mentions them" and "none of their accounts was first-hand". Both are supported: Wikipedia says "No extant Babylonian texts mention the gardens"; History.com says "First-hand accounts did not exist." (3) The caption's Koldewey vaulted building / storehouse line matches Andrew George's reading of the ration archive (Iraq journal).

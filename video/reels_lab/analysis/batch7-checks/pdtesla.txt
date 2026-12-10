@@ -1,0 +1,11 @@
+VERDICT: CLEAN
+
+WORDS: none required.
+Checked hardest:
+1. Both quotes are Tesla's own words in "Talking with the Planets", Collier's Weekly, 9 Feb 1901: "I was alone in my laboratory at night", "with such a clear suggestion of number and order", and "the first to hear the greeting of one planet to another" (https://teslauniverse.com/nikola-tesla/articles/talking-planets). "One, two, three" comes from the later Red Cross letter of Dec 1900, and the 1899 date is backed by his letter to Hawthorne of 8 Dec 1899 (https://en.wikipedia.org/wiki/Tesla_Experimental_Station). The station was razed in 1904.
+2. The stamp holds. Both proposed explanations are real but unproven: Marconi's July 1899 tests (Wikipedia, above) and Jovian emissions (Corum & Corum, https://radiojove.gsfc.nasa.gov/education/educationalcd/Books/Tesla.pdf). No 2025-26 news claims the question is settled. One pop site (amusingplanet) says Io was "in fact" the cause, but it cites no source.
+
+PICTURES: no change required.
+- All five are PD-US: B01, B03 and B05 were published in Century Magazine in 1900, B02 in Scientific American Supplement by 1904, and the Sarony portrait was taken before Sarony died in 1896.
+- B01 is the staged Dickenson Alley multiple exposure, shown under "alone in his laboratory". The place and year are right, and caption.txt already says it is a double exposure.
+- B04 is the Sarony portrait, c.1893. It is a portrait of the writer and makes no claim about the moment. Fine.

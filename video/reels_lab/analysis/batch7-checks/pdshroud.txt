@@ -1,0 +1,8 @@
+VERDICT: FIX
+WORDS:
+caption: "but it does not say how the image was made, and it has been challenged." -> "but it does not show how the image was made, and it has been challenged." (Moraes did suggest a matrix that was pigmented or heated; he did not show either.) https://www.vaticannews.va/en/church/news/2026-02/shroud-turin-medieval-bas-relief-hypothesis-challenged.print.html
+Everything else verified: Pia photographed it on 28 May 1898; it is about 4.4 m (14 ft 5 in); it sat in Guarini's chapel 1694-1993; Oxford, Arizona and ETH dated it 1260-1390 (95%); the Church neither endorses nor rejects it. The stamp holds: Wikipedia says individual features of the image have been reproduced but no method reproduces them all, and the mechanism is still debated. The 2025 Moraes low-relief paper was rebutted in Archaeometry in Feb 2026. "Some still dispute" is fair, and no religious claim is stated as fact. https://en.wikipedia.org/wiki/Shroud_of_Turin
+PICTURES:
+B01: usable but the licence is soft. It is PD-Art on a flat cloth, which Commons accepts, but the left half is a modern colour photo (probably 1978) from a Russian website, wrongly filed under Pia. The narration does not claim Pia, so keep it. Swap it only if a CC0/PD positive-and-negative pair turns up (the Pia/Enrie pairs on Commons are CC-BY-SA, not allowed).
+B03: same soft basis ("own work" photo of a negative print at Saint-Sulpice, tagged PD-Art/PD-old-100). Acceptable for a flat reproduction; no swap needed.
+B02 (Pia, died 1941, PD-old), B04 (Brogi, Cappella della Sindone, CC0, the right chapel), B05 (cathedral with the Guarini dome, CC0): OK.

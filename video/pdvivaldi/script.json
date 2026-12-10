@@ -1,0 +1,268 @@
+{
+ "title": "Vivaldi's Lost Grave",
+ "subtitle": "Vienna · July 1741",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The composer of The Four Seasons has no grave. Antonio Vivaldi, engraved in seventeen twenty-five.",
+   "cap": "NO GRAVE",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1725, François Morellon la Cave (Rijksmuseum RP-P-2016-1496-1, titled on the plate 'Effigies Antonii Vivaldi'): Vivaldi half-length in a curled wig and loose gown, holding a sheet of music, quill and inkpot beside him. A portrait made in his lifetime; cropped to head and shoulders (the title line is cut off). Not a photograph; nothing about the grave."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "They called him the red priest. In seventeen forty, out of fashion at home, he left for Vienna, hoping for the emperor's favour.",
+   "cap": "THE RED\nPRIEST",
+   "img": "B02",
+   "picture": "PEN DRAWING (caricature), Pier Leone Ghezzi, Rome, inscribed with the year 1723 (Vatican Library, Ottob. lat. 3114, fol. 26; reproduction): Vivaldi in profile, wig and skullcap, big nose. The inscription below (cropped out here) calls him 'Il Prete Rosso', the red priest. A caricature, deliberately exaggerated: not a true likeness, not Vienna, not 1740."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Soon after he arrived, the emperor was dead. Vivaldi died in Vienna in July, seventeen forty-one, far from home.",
+   "cap": "VIENNA\n1741",
+   "img": "B03",
+   "picture": "OIL PAINTING, 1758-61, Bernardo Bellotto ('Vienna viewed from the Belvedere Palace', Kunsthistorisches Museum; detail): the domed Karlskirche among trees and roofs, the city walls and spires behind, hills beyond. Painted some 17-20 years after Vivaldi's death: Vienna in his era, not the day he arrived or died, not his house, not his grave."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He was buried in a simple grave in the hospital cemetery beside the Karlskirche, drawn here four years earlier.",
+   "cap": "A SIMPLE\nGRAVE",
+   "img": "B04",
+   "picture": "ENGRAVING, published 1737 (drawn by Salomon Kleiner, engraved by J. A. Corvinus, 'Florentis et neo-auctae Viennae Austriae', Augsburg, Pfeffel): the Bürgerspital cemetery ('Burger-Spitals-Gottes-Acker') outside the Kärntnertor with the chapel of St Roch (right) and the Karlskirche (left), wooden crosses and grave markers in the foreground, a few mourners. Made four years BEFORE Vivaldi's burial: none of these markers is his; never say it shows his grave or his funeral."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Decades later the cemetery was levelled and built over. A plaque marks the place. His remains have never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 4 August 2021, Bautsch (CC0): the stone plaque on the main building of the Vienna University of Technology: 'At this place until 1789 stood the Bürgerspital or Armensünder cemetery. Antonio Vivaldi, born 4 March 1678 in Venice, was buried here on 28 July 1741.' A modern photograph of a 1978 plaque; the plaque marks the former cemetery, not a known grave."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Antonio Vivaldi composed The Four Seasons (four violin concertos, published 1725 in his Op. 8, Il cimento dell'armonia e dell'inventione) ('The composer of The Four Seasons'; title 'Vivaldi, composer of The Four Seasons')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://www.nationalgeographic.com/premium/article/antonio-vivaldi-composer-four-seasons"
+   ]
+  },
+  {
+   "claim": "He has no grave today: his grave in the Bürgerspital cemetery was lost when the cemetery was closed and the ground built over; only a memorial plaque marks the site ('has no grave', cap 'NO GRAVE'; caption 'has no grave')",
+   "sources": [
+    "https://www.classicfm.com/composers/vivaldi/guides/vivaldi-facts-about-great-composer/grave/",
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://www.geschichtewiki.wien.gv.at/B%C3%BCrgerspital-Gottesacker",
+    "https://inmozartsfootsteps.com/vivaldi/"
+   ]
+  },
+  {
+   "claim": "B01 is an engraved portrait of Vivaldi by François Morellon la Cave dated 1725, titled 'Effigies Antonii Vivaldi' (Rijksmuseum RP-P-2016-1496-1) ('Antonio Vivaldi, engraved in seventeen twenty-five'; caption 'an engraved portrait of Vivaldi from 1725')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3APortret_van_de_Italiaanse_componist_Antonio_Vivaldi_Effigies_Antonii_Vivaldi_%28titel_op_object%29%2C_RP-P-2016-1496-1.jpg",
+    "https://www.rijksmuseum.nl/en/collection/RP-P-2016-1496-1",
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+   ]
+  },
+  {
+   "claim": "Vivaldi, a priest and virtuoso violinist from Venice, was nicknamed 'il Prete Rosso', the Red Priest (probably for his red hair); Ghezzi's caricature is inscribed 'Il Prete Rosso Compositor di Musica' ('They called him the red priest', cap 'THE RED PRIEST'; caption 'the Venetian priest and violinist')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://www.nationalgeographic.com/premium/article/antonio-vivaldi-composer-four-seasons",
+    "https://commons.wikimedia.org/wiki/File%3AAntonio_Vivaldi_%28by_Pier_Leone_Ghezzi%29_Rom%2C_Bibl_Vat_-_Codici_Ottoboniani_latini_3114%2C_fol26.jpg"
+   ]
+  },
+  {
+   "claim": "By the late 1730s his music was less esteemed in Venice as tastes changed (Wikipedia: 'no longer held in such high esteem as they had once been in Venice'; Nat Geo: 'Musical trends and tastes were shifting, and work became scarcer') ('out of fashion at home'; caption 'as tastes changed at home')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://www.nationalgeographic.com/premium/article/antonio-vivaldi-composer-four-seasons"
+   ]
+  },
+  {
+   "claim": "In 1740 he left Venice for Vienna (Wien Geschichte Wiki: left September 1740 via Graz) hoping for the patronage of Emperor Charles VI ('In seventeen forty ... he left for Vienna, hoping for the emperor's favour')",
+   "sources": [
+    "https://www.nationalgeographic.com/premium/article/antonio-vivaldi-composer-four-seasons",
+    "https://www.geschichtewiki.wien.gv.at/Antonio_Vivaldi",
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+   ]
+  },
+  {
+   "claim": "Charles VI died (20 October 1740) soon after Vivaldi arrived, leaving him without a patron ('Soon after he arrived, the emperor was dead'; caption 'who died soon after he arrived')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://interlude.hk/on-this-day-27-28-july-antonio-vivaldi-died/",
+    "https://www.geschichtewiki.wien.gv.at/Antonio_Vivaldi",
+    "https://www.nationalgeographic.com/premium/article/antonio-vivaldi-composer-four-seasons"
+   ]
+  },
+  {
+   "claim": "Vivaldi died in Vienna in July 1741 (night of 27/28 July; the plaque gives burial on 28 July), far from Venice ('Vivaldi died in Vienna in July, seventeen forty-one, far from home'; cap 'VIENNA 1741'; title 'buried in Vienna in 1741')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://interlude.hk/on-this-day-27-28-july-antonio-vivaldi-died/",
+    "https://www.geschichtewiki.wien.gv.at/Antonio_Vivaldi",
+    "https://commons.wikimedia.org/wiki/File%3AAntonio.Vivaldi.Buergerspitals-Gottesacker.Wien.P1093926.jpg"
+   ]
+  },
+  {
+   "claim": "He was given a simple burial in the Bürgerspital (civic hospital) cemetery next to the Karlskirche (St Charles Church) ('buried in a simple grave in the hospital cemetery beside the Karlskirche', cap 'A SIMPLE GRAVE'; caption 'a simple grave in the Bürgerspital cemetery beside the Karlskirche'; 'simple', not 'pauper's', per interlude.hk)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://interlude.hk/on-this-day-27-28-july-antonio-vivaldi-died/",
+    "https://www.geschichtewiki.wien.gv.at/B%C3%BCrgerspital-Gottesacker",
+    "https://commons.wikimedia.org/wiki/File%3AAntonio.Vivaldi.Buergerspitals-Gottesacker.Wien.P1093926.jpg"
+   ]
+  },
+  {
+   "claim": "B04 is Salomon Kleiner's view of the Bürgerspital-Gottesacker with the chapel of St Roch and the Karlskirche, published in 1737, four years before Vivaldi's burial ('drawn here four years earlier'; caption 'an engraving of the cemetery by Salomon Kleiner published in 1737')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3AFlorentis_et_neo-auctae_Viennae_Austriae_1737_%28122714304%29.jpg",
+    "https://www.geschichtewiki.wien.gv.at/B%C3%BCrgerspital-Gottesacker"
+   ]
+  },
+  {
+   "claim": "The cemetery took no more burials from 1784, the ground was levelled, the land was parcelled and auctioned in 1807, and the Vienna University of Technology was later built on it; the site is now part of the TU Wien campus ('Decades later the cemetery was levelled and built over'; caption 'the cemetery was closed and levelled, and the Vienna University of Technology now stands on the ground')",
+   "sources": [
+    "https://www.geschichtewiki.wien.gv.at/B%C3%BCrgerspital-Gottesacker",
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://www.classicfm.com/composers/vivaldi/guides/vivaldi-facts-about-great-composer/grave/",
+    "https://inmozartsfootsteps.com/vivaldi/"
+   ]
+  },
+  {
+   "claim": "A plaque on the TU Wien main building (dedicated 1978 by the Creditanstalt-Bankverein) marks the former cemetery and says Vivaldi was buried there on 28 July 1741 ('A plaque marks the place'; caption 'A plaque on the university's main building marks the place')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://www.geschichtewiki.wien.gv.at/B%C3%BCrgerspital-Gottesacker",
+    "https://commons.wikimedia.org/wiki/File%3AAntonio.Vivaldi.Buergerspitals-Gottesacker.Wien.P1093926.jpg"
+   ]
+  },
+  {
+   "claim": "Where his remains lie is not known; no one is sure where the grave was, and it is not even agreed whether anything of him survived the building works (de.wikipedia says his bones still lie under the TU main building; In Mozart's Footsteps says they are not believed to have been kept). No find or identification reported 2024-2026 (searches 2026-12-10 in English and German found none). ('His remains have never been found', cap 'NEVER FOUND'; caption 'Where his remains lie has never been known'; end 'Still unsolved.')",
+   "sources": [
+    "https://www.classicfm.com/composers/vivaldi/guides/vivaldi-facts-about-great-composer/grave/",
+    "https://inmozartsfootsteps.com/vivaldi/",
+    "https://de.wikipedia.org/wiki/Technische_Universit%C3%A4t_Wien"
+   ]
+  },
+  {
+   "claim": "Caption: B02 is a caricature of Vivaldi by Pier Leone Ghezzi (Rome, 1723)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "https://commons.wikimedia.org/wiki/File%3AAntonio_Vivaldi_%28by_Pier_Leone_Ghezzi%29_Rom%2C_Bibl_Vat_-_Codici_Ottoboniani_latini_3114%2C_fol26.jpg",
+    "https://en.wikipedia.org/wiki/Pier_Leone_Ghezzi"
+   ]
+  },
+  {
+   "claim": "Caption: B03 is a detail of Bernardo Bellotto's 'Vienna viewed from the Belvedere Palace', painted 1758-61 ('from about 1760'), showing the Karlskirche",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3ABernardo_Bellotto%2C_called_Canaletto_-_Vienna_Viewed_from_the_Belvedere_Palace_-_Google_Art_Project.jpg",
+    "https://en.wikipedia.org/wiki/Bernardo_Bellotto"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Portret van de Italiaanse componist Antonio Vivaldi Effigies Antonii Vivaldi (titel op object), RP-P-2016-1496-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APortret_van_de_Italiaanse_componist_Antonio_Vivaldi_Effigies_Antonii_Vivaldi_%28titel_op_object%29%2C_RP-P-2016-1496-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Portret_van_de_Italiaanse_componist_Antonio_Vivaldi_Effigies_Antonii_Vivaldi_%28titel_op_object%29%2C_RP-P-2016-1496-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "François Morellon la Cave (engraver); Rijksmuseum scan",
+   "date": "1725",
+   "depicts": "ENGRAVING, 1725, François Morellon la Cave (Rijksmuseum RP-P-2016-1496-1, titled on the plate 'Effigies Antonii Vivaldi'): Vivaldi half-length in a curled wig and loose gown, holding a sheet of music, quill and inkpot beside him. A portrait made in his lifetime; cropped to head and shoulders (the title line is cut off). Not a photograph; nothing about the grave.",
+   "orig_size": "1902x2500",
+   "crop": [
+    248,
+    337,
+    1635,
+    1724
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Antonio Vivaldi (by Pier Leone Ghezzi) Rom, Bibl Vat - Codici Ottoboniani latini 3114, fol26.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAntonio_Vivaldi_%28by_Pier_Leone_Ghezzi%29_Rom%2C_Bibl_Vat_-_Codici_Ottoboniani_latini_3114%2C_fol26.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Antonio_Vivaldi_%28by_Pier_Leone_Ghezzi%29_Rom%2C_Bibl_Vat_-_Codici_Ottoboniani_latini_3114%2C_fol26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Pier Leone Ghezzi",
+   "date": "inscribed 1723 (Commons field: 1730-1740?)",
+   "depicts": "PEN DRAWING (caricature), Pier Leone Ghezzi, Rome, inscribed with the year 1723 (Vatican Library, Ottob. lat. 3114, fol. 26; reproduction): Vivaldi in profile, wig and skullcap, big nose. The inscription below (cropped out here) calls him 'Il Prete Rosso', the red priest. A caricature, deliberately exaggerated: not a true likeness, not Vienna, not 1740.",
+   "orig_size": "1776x2730",
+   "crop": [
+    0,
+    102,
+    1776,
+    1878
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Bernardo Bellotto, called Canaletto - Vienna Viewed from the Belvedere Palace - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABernardo_Bellotto%2C_called_Canaletto_-_Vienna_Viewed_from_the_Belvedere_Palace_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bernardo_Bellotto%2C_called_Canaletto_-_Vienna_Viewed_from_the_Belvedere_Palace_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Bernardo Bellotto",
+   "date": "1758-1761",
+   "depicts": "OIL PAINTING, 1758-61, Bernardo Bellotto ('Vienna viewed from the Belvedere Palace', Kunsthistorisches Museum; detail): the domed Karlskirche among trees and roofs, the city walls and spires behind, hills beyond. Painted some 17-20 years after Vivaldi's death: Vienna in his era, not the day he arrived or died, not his house, not his grave.",
+   "orig_size": "7403x4663",
+   "crop": [
+    0,
+    1697,
+    2545,
+    3393
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Florentis et neo-auctae Viennae Austriae 1737 (122714304).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFlorentis_et_neo-auctae_Viennae_Austriae_1737_%28122714304%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Florentis_et_neo-auctae_Viennae_Austriae_1737_%28122714304%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Salomon Kleiner (drawing), Johann Andreas Corvinus (engraving); publ. J. A. Pfeffel, Augsburg",
+   "date": "1737",
+   "depicts": "ENGRAVING, published 1737 (drawn by Salomon Kleiner, engraved by J. A. Corvinus, 'Florentis et neo-auctae Viennae Austriae', Augsburg, Pfeffel): the Bürgerspital cemetery ('Burger-Spitals-Gottes-Acker') outside the Kärntnertor with the chapel of St Roch (right) and the Karlskirche (left), wooden crosses and grave markers in the foreground, a few mourners. Made four years BEFORE Vivaldi's burial: none of these markers is his; never say it shows his grave or his funeral.",
+   "orig_size": "11991x8538",
+   "crop": [
+    1599,
+    1780,
+    9143,
+    6414
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Antonio.Vivaldi.Buergerspitals-Gottesacker.Wien.P1093926.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAntonio.Vivaldi.Buergerspitals-Gottesacker.Wien.P1093926.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Antonio.Vivaldi.Buergerspitals-Gottesacker.Wien.P1093926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Bautsch",
+   "date": "2021-08-04",
+   "depicts": "PHOTOGRAPH, 4 August 2021, Bautsch (CC0): the stone plaque on the main building of the Vienna University of Technology: 'At this place until 1789 stood the Bürgerspital or Armensünder cemetery. Antonio Vivaldi, born 4 March 1678 in Venice, was buried here on 28 July 1741.' A modern photograph of a 1978 plaque; the plaque marks the former cemetery, not a known grave.",
+   "orig_size": "5184x3888",
+   "crop": [
+    810,
+    891,
+    4374,
+    3267
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-10; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching; B01 crop of 1387 px was Lanczos-enlarged to 1600). Crops in original px (B04/B05 were cut from Commons 3840-px thumbs and scaled to original coordinates). Build notes ~/byclaude/video/reels_lab/build-pdvivaldi.md."
+}

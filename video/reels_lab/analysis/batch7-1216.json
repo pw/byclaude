@@ -79,7 +79,7 @@
   "pdpiedpiper",
   "pdhindenburg",
   "pdludwig",
-  "pdflorentine",
+  "pdvivaldi",
   "pdtesla",
   "pdgardens",
   "pdstgermain"
@@ -145,10 +145,11 @@
   },
   {
    "slot": "2026-12-19T15:45Z",
-   "film": "pdflorentine",
+   "film": "pdvivaldi",
    "voice": "male",
    "voice_value": "onyx",
-   "title": "yes"
+   "title": "yes",
+   "substituted_for": "pdflorentine"
   },
   {
    "slot": "2026-12-19T18:45Z(slot4)",
@@ -170,6 +171,16 @@
    "voice": "male",
    "voice_value": "onyx",
    "title": "yes"
+  }
+ ],
+ "substitutions": [
+  {
+   "dropped": "pdflorentine",
+   "why": "Florentine Diamond revealed in a Quebec bank vault, Nov 2025 (Euronews 2025-11-06): 'Still unsolved' false. Builder stopped it at the status gate.",
+   "replacement": "pdvivaldi",
+   "slot": "2026-12-19T15:45Z",
+   "voice": "onyx",
+   "when": "2026-12-10T05:3xZ"
   }
  ]
 }

@@ -28,7 +28,7 @@
    "vo": "His last report from Budapest went out in December. In January nineteen forty-five, he set off for Soviet headquarters, unsure if he would be a guest, or a prisoner.",
    "cap": "GUEST OR\nPRISONER?",
    "img": "B03",
-   "picture": "DOCUMENT (typescript), Raoul Wallenberg's report of 8 December 1944 on the situation of the Hungarian Jews ('Rapport rörande de ungerska judarnas läge'), Royal Swedish Legation letterhead, Swedish National Archives; top of page 1 only. The '19.12.44' in the margin is a filing/distribution note, not the date of writing. A document from before his detention: never present it as written in January 1945 or in custody."
+   "picture": "DOCUMENT (typescript), Raoul Wallenberg's report of 8 December 1944 on the situation of the Hungarian Jews, Royal Swedish Legation letterhead, Swedish National Archives: the top strip of page 1 only (letterhead, the filing date '19.12.44', the title and the first sentence). Re-cropped 12-10 so no later lines (forced marches, deaths) are legible."
   },
   {
    "id": "B04",
@@ -36,7 +36,7 @@
    "vo": "He was taken to Moscow's Lubyanka prison. Moscow later said he died there in nineteen forty-seven. That has never been proved.",
    "cap": "NEVER\nPROVED",
    "img": "B04",
-   "picture": "PHOTOGRAPH, undated (he looks to be in his teens, so the 1920s), unknown photographer: studio portrait of the young Raoul Wallenberg, arms folded, open-collared shirt, plain dark background. A picture of him long before the war: never present it as taken in Budapest, in Moscow or in prison."
+   "picture": "PHOTOGRAPH, 1983, a Wikipedia user (released into the public domain): the Lubyanka building on Lubyanka Square in Moscow, then KGB headquarters, partly under scaffolding, cars in the wet square. Decades after 1945: never present it as 1945 or 1947; it shows the building he was taken to, nothing more."
   },
   {
    "id": "B05",
@@ -183,38 +183,38 @@
   },
   {
    "img": "B03",
+   "depicts": "DOCUMENT (typescript), Raoul Wallenberg's report of 8 December 1944 on the situation of the Hungarian Jews, Royal Swedish Legation letterhead, Swedish National Archives: the top strip of page 1 only (letterhead, the filing date '19.12.44', the title and the first sentence). Re-cropped 12-10 so no later lines (forced marches, deaths) are legible.",
    "commons_file": "File:Raoul Wallenbergs sista rapport 1944-12-08.pdf",
-   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenbergs_sista_rapport_1944-12-08.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Raoul_Wallenbergs_sista_rapport_1944-12-08.pdf",
    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Raoul_Wallenbergs_sista_rapport_1944-12-08.pdf",
-   "licence": "Public domain ({{PD-Sweden-URL9}}; Swedish National Archives)",
+   "licence": "Public domain",
    "licence_url": "",
-   "author": "Raoul Wallenberg",
+   "author": "Raoul Wallenberg / Royal Swedish Legation",
    "date": "1944-12-08",
-   "depicts": "DOCUMENT (typescript), Raoul Wallenberg's report of 8 December 1944 on the situation of the Hungarian Jews ('Rapport rörande de ungerska judarnas läge'), Royal Swedish Legation letterhead, Swedish National Archives; top of page 1 only. The '19.12.44' in the margin is a filing/distribution note, not the date of writing. A document from before his detention: never present it as written in January 1945 or in custody.",
-   "orig_size": "1235x1727 (page 1)",
+   "orig_size": "1238x1729 (page 1 at 150 dpi)",
    "crop": [
     0,
     0,
-    1235,
-    965
+    1238,
+    345
    ]
   },
   {
    "img": "B04",
-   "commons_file": "File:Raoul Wallenberg young.jpg",
-   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg_young.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Raoul_Wallenberg_young.jpg",
-   "licence": "Public domain ({{PD-Sweden-photo}} + {{PD-US-expired}})",
+   "depicts": "PHOTOGRAPH, 1983, a Wikipedia user (released into the public domain): the Lubyanka building on Lubyanka Square in Moscow, then KGB headquarters, partly under scaffolding, cars in the wet square. Decades after 1945: never present it as 1945 or 1947; it shows the building he was taken to, nothing more.",
+   "commons_file": "File:KGB-Lubyanka-1983.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:KGB-Lubyanka-1983.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/KGB-Lubyanka-1983.jpg",
+   "licence": "Public domain ({{PD-user-w}})",
    "licence_url": "",
-   "author": "unknown",
-   "date": "undated (1920s, as a teenager)",
-   "depicts": "PHOTOGRAPH, undated (he looks to be in his teens, so the 1920s), unknown photographer: studio portrait of the young Raoul Wallenberg, arms folded, open-collared shirt, plain dark background. A picture of him long before the war: never present it as taken in Budapest, in Moscow or in prison.",
-   "orig_size": "1920x2560",
+   "author": "en:User:Not home",
+   "date": "1983",
+   "orig_size": "1576x1040",
    "crop": [
     0,
-    120,
-    1920,
-    2000
+    0,
+    1576,
+    1040
    ]
   },
   {
@@ -236,5 +236,9 @@
    ]
   }
  ],
- "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (Swedish photos under PD-Sweden-photo, Swedish official documents, a PD-ineligible pass). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B03 cropped from Commons' page-1 render of the PDF (crop in page px). The famous 'at his desk' portrait (File:Raoul Wallenberg 214082a.jpg, tagged PD-Sweden-photo) was REJECTED: it is very likely Thomas Veres's 1944 Budapest photograph (USHMM), so the Swedish tag is doubtful."
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (Swedish photos under PD-Sweden-photo, Swedish official documents, a PD-ineligible pass). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B03 cropped from Commons' page-1 render of the PDF (crop in page px). The famous 'at his desk' portrait (File:Raoul Wallenberg 214082a.jpg, tagged PD-Sweden-photo) was REJECTED: it is very likely Thomas Veres's 1944 Budapest photograph (USHMM), so the Swedish tag is doubtful.",
+ "fixes_1210": [
+  "B03: replaced/re-cropped after blind check 2026-12-10 (analysis/batch7-checks/pdwallenberg.txt)",
+  "B04: replaced/re-cropped after blind check 2026-12-10 (analysis/batch7-checks/pdwallenberg.txt)"
+ ]
 }

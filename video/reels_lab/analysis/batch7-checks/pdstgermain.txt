@@ -1,0 +1,9 @@
+VERDICT: FIX
+WORDS:
+- su vo B04: "In a letter, Voltaire called him a man who never dies, and who knows everything." -> "In a letter, Voltaire joked that he was a man who never dies, and who knows everything." Voltaire meant it as sarcasm. In the same sentence he says Saint-Germain "supped with the Fathers of the Council of Trent" and will see Frederick "in fifty years". As written, the line reads as sincere testimony to immortality. The caption already says "he meant it with a smile". Source: Voltaire, Correspondance VIII (Garnier vol. 40), letter 4094 to Frederick II, 1760: https://archive.org/download/oeuvrescomplte40voltuoft/oeuvrescomplte40voltuoft_djvu.txt
+PICTURES: none. All five licences are clean: B01, B03 and B04 are CC0 museum releases (Carnavalet, Rijksmuseum), and B02 and B05 are pre-1900 prints, PD-old. On B02, the page header says "CONCERTO I / Pieno". IMSLP notes that this Walsh print of his six trio sonatas carries solo/tutti markings, and the volume's flyleaf reads "6 Trio pour M de St Germain", so the page is his work. Optional: re-crop below the header.
+Checked hardest:
+(1) Walpole's quote, verbatim in his Dec 1745 letter to Mann: "will not tell who he is, or whence ... plays on the violin wonderfully" (https://www.gutenberg.org/cache/epub/12073/pg12073.txt).
+(2) Chambord in 1758 and the diamond claims (Lange, Der Graf von Saint-Germain; Casanova).
+(3) The Eckernförde register: "der sich so nennende Graf von St. Germain ... weitere Nachrichten sind nicht bekannt worden" (https://www.gutenberg.org/cache/epub/68838/pg68838.txt).
+"So-called" is a fair translation. The stamp holds: no 2025 or 2026 identification was found.

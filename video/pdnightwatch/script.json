@@ -25,7 +25,7 @@
   {
    "id": "B03",
    "vtype": "still",
-   "vo": "A small copy, made in Rembrandt's lifetime, still shows the whole picture. The white lines show roughly where it was cut.",
+   "vo": "A small copy, probably made in Rembrandt's lifetime, still shows the whole picture. The white lines show roughly where it was cut.",
    "cap": "THE WHOLE\nPICTURE",
    "img": "B03",
    "picture": "OIL ON PANEL, a small COPY of the Night Watch, attributed to Gerrit Lundens, c.1642-1655 (National Gallery, London, NG289), showing the composition before the trimming. The thin WHITE LINES are a modern annotation added to this Commons scan (as used on Wikipedia) roughly marking where the original was cut in 1715; they are not on the panel. Always call it a copy; it is not Rembrandt's painting."
@@ -36,7 +36,7 @@
    "vo": "The biggest strip came off the left. On it were two men and a child.",
    "cap": "TWO MEN,\nA CHILD",
    "img": "B04",
-   "picture": "DETAIL of the same COPY (attributed to Gerrit Lundens, c.1642-1655, National Gallery NG289), its far LEFT side: two men and a small child behind a parapet (lower left; the child's face just above the parapet), next to a militiaman in a gold helmet. In Rembrandt's painting as it is today these three figures behind the parapet are missing (cut away with the left strip). Copy, not the original; plain crop of an unannotated scan."
+   "picture": "PAINTING (copy), 17th century, attributed to Gerrit Lundens (National Gallery, London): the far-left detail of the copy: two men behind a parapet and, below them, a child's face. These figures are missing from Rembrandt's cut canvas. Re-cropped 12-10 so the gold-helmeted man who survives on Rembrandt's canvas is out of frame."
   },
   {
    "id": "B05",
@@ -219,20 +219,20 @@
   },
   {
    "img": "B04",
+   "depicts": "PAINTING (copy), 17th century, attributed to Gerrit Lundens (National Gallery, London): the far-left detail of the copy: two men behind a parapet and, below them, a child's face. These figures are missing from Rembrandt's cut canvas. Re-cropped 12-10 so the gold-helmeted man who survives on Rembrandt's canvas is out of frame.",
    "commons_file": "File:Lundens - Nachtwache-Kopie.jpg",
    "url": "https://commons.wikimedia.org/wiki/File:Lundens_-_Nachtwache-Kopie.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lundens_-_Nachtwache-Kopie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lundens_-_Nachtwache-Kopie.jpg",
    "licence": "Public domain",
    "licence_url": "",
-   "author": "Attributed to Gerrit Lundens / After Rembrandt",
-   "date": "between 1642 and 1655date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1642-00-00T00:00:0",
-   "depicts": "DETAIL of the same COPY (attributed to Gerrit Lundens, c.1642-1655, National Gallery NG289), its far LEFT side: two men and a small child behind a parapet (lower left; the child's face just above the parapet), next to a militiaman in a gold helmet. In Rembrandt's painting as it is today these three figures behind the parapet are missing (cut away with the left strip). Copy, not the original; plain crop of an unannotated scan.",
+   "author": "Gerrit Lundens (attributed)",
+   "date": "after 1642",
    "orig_size": "6000x4701",
    "crop": [
     0,
-    2000,
-    1500,
-    3200
+    2400,
+    760,
+    3160
    ]
   },
   {
@@ -254,5 +254,8 @@
    ]
   }
  ],
- "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-10; PD only (PD-Art / PD-old-100; Berckheyde scan also CC0). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching). B03's white lines are a pre-existing annotation on that Commons file, not ours. The 2021 Rijksmuseum AI reconstruction is deliberately NOT used."
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-10; PD only (PD-Art / PD-old-100; Berckheyde scan also CC0). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching). B03's white lines are a pre-existing annotation on that Commons file, not ours. The 2021 Rijksmuseum AI reconstruction is deliberately NOT used.",
+ "fixes_1210": [
+  "B04: replaced/re-cropped after blind check 2026-12-10 (analysis/batch7-checks/pdnightwatch.txt)"
+ ]
 }

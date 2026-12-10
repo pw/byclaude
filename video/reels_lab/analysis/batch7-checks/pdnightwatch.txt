@@ -1,0 +1,8 @@
+VERDICT: FIX
+WORDS:
+- su vo B03: "A small copy, made in Rembrandt's lifetime, still shows the whole picture." -> "A small copy, probably made in Rembrandt's lifetime, still shows the whole picture." (Rijksmuseum: "probably painted by Gerrit Lundens in the period from 1642 to 1655"; National Gallery dates it only "after 1642") https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again ; https://www.nationalgallery.org.uk/paintings/NG289
+- caption: "A small copy made in Rembrandt's lifetime, attributed to Gerrit Lundens" -> "A small copy probably made in Rembrandt's lifetime, attributed to Gerrit Lundens" (same sources)
+PICTURES:
+- B04: the crop's biggest, brightest figure is the gold-helmeted man, who survives on Rembrandt's canvas (far left of B01); under "On it were two men and a child" a viewer counts him as lost, and the child is a faint face at the bottom. Re-crop to roughly the left 45% of the current frame (the two men behind the parapet + the child's face), so the picture shows only what was cut.
+- B03 (nit, no change required): the lines mark left, top and right only; the 11.3 cm bottom cut is unmarked. "roughly" covers it.
+Checked hardest: 1715 move + strips from all four sides, largest on the left (Rijksmuseum: 64.4/7/23.3/11.3 cm); "two men and a child behind a parapet" (National Gallery NG289); strips never found, fate "remains a great mystery" (Rijksmuseum), no 2025-26 find reported. Licences: all five are 2-D paintings, PD-old-100 / Rijksmuseum CC0, valid.

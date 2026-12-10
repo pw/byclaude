@@ -1,0 +1,9 @@
+VERDICT: FIX
+
+WORDS: none. Every line checks out: the "guest or prisoner" remark, January 1945; Lubyanka; Moscow's 1957 claim that he died in July 1947 of heart failure; Sweden's Tax Agency declaring him dead in Oct 2016 (https://www.cbsnews.com/news/sweden-declares-world-war-ii-hero-raoul-wallenberg-officially-dead); his last report, written 8 Dec 1944 (SOU 2003:18; Riksarkivet via Commons); and the family's 2025 court bid for the FSB files (https://themoscowtimes.com/2025/03/13/moscow-court-rejects-wallenberg-suit-against-fsb-to-declassify-files). The stamp holds: no 2025-2026 report settles his fate.
+
+PICTURES:
+- B03: the crop shows legible Swedish text that breaks the wall on killing and death detail: "dödsmarscher", "Många ha dött", "De marscherande skötos om de ej orkade ga" ("the marchers were shot if they could not walk"), "hugg och slag". Re-crop to the letterhead, the date "19.12.44" and the title "Rapport rörande de ungerska judarnas läge", plus at most the first sentence (stop above "Troligen cirka 40,000").
+- B04: weak licence. The teen portrait has an unknown author and an unknown source, and the PD-US-expired tag needs a pre-1931 publication that isn't shown. Replace it with File:Raoul Wallenberg 214082a.jpg (Pressensbild, before 1945, PD-Sweden). He is an adult in it, which fits the Lubyanka line better.
+- B02: weak basis but low risk; keep. The Schutzpass is tagged PD-ineligible, yet it contains an ID photo and a designed layout. A better basis is that it is an anonymous 1944 work more than 70 years old, and Wallenberg's formal death date is 1952.
+- B01: no author or source on Commons. It is the known 1944 Swedish passport photo, so PD-Sweden-photo is plausible.
