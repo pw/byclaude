@@ -1,0 +1,175 @@
+{
+ "name": "batch7-1216",
+ "registered": "2026-12-10T05:1xZ by reels-owner, before any batch-7 subject was ordered or built",
+ "why": "After the 12-09 outage (16:10Z-02:00Z) skipped slot3 12-09 21:45Z and main 12-10 01:45Z, every queue shifted one slot: main now runs to 12-17 01:45Z, slot3 to 12-16 21:45Z, slot4 has pdvermeer 12-12 + pdvangogh 12-14 and nothing for 12-16 onward. Batch 7 fills the next 12 slots. Built a day early because TTS rides the shared OpenRouter key ($5.34 at 05:10Z) and voicing while it has money is the supply hedge.",
+ "design": "12 archival films (Commons PD/CC0 images, $0), slots 12-16 18:45Z .. 12-20 01:45Z in queue order (an outage shifts them, the order holds). Subjects chosen BEFORE ordering; order = random.Random('order-batch7-1216').shuffle(sorted(names)); film i takes slot i and that slot's pre-drawn voice. Voice drawn random.Random('flags-batch7-1216') with each multi-slot day >=1 F and >=1 M. female='Ara', male='onyx'->Atlas. Titles ON for every film; title restates a fact in the blind-checked caption only.",
+ "subject_lean": "Same as batch 6: famous people/objects/places with a strong REAL first picture, one clear mystery a stranger gets in 2 seconds. Since 12-06: pdnefertiti 1.2k (hit), pdmallory 11k, pdraphael 5.5k all archival + famous. Second tellings of a breakout do NOT carry it (pdmallory2 289, pdraphael2 288): no sequels in this batch.",
+ "class_rule": "old object / sea / empty place / long-dead famous person; no modern true crime; nothing about a living identifiable person beyond the public record; never filmed on Still Unsolved or By Claude; genuinely unsolved (2024-26 status check); a TRUE public-domain/CC0 first image that reads at 270 px.",
+ "slot_order": [
+  "2026-12-16T18:45Z(slot4)",
+  "2026-12-17T15:45Z",
+  "2026-12-17T21:45Z(slot3)",
+  "2026-12-18T01:45Z",
+  "2026-12-18T15:45Z",
+  "2026-12-18T18:45Z(slot4)",
+  "2026-12-18T21:45Z(slot3)",
+  "2026-12-19T01:45Z",
+  "2026-12-19T15:45Z",
+  "2026-12-19T18:45Z(slot4)",
+  "2026-12-19T21:45Z(slot3)",
+  "2026-12-20T01:45Z"
+ ],
+ "slot_flags": {
+  "2026-12-16T18:45Z(slot4)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-17T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-17T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-18T01:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-18T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-18T18:45Z(slot4)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-18T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-19T01:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-19T15:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-19T18:45Z(slot4)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-19T21:45Z(slot3)": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-20T01:45Z": {
+   "voice": "male",
+   "title": "yes"
+  }
+ },
+ "read": "Pooled with the earlier archival batches for the voice arm (hit = >=400 at first snap >=12h). 12-16, 12-18, 12-19 are 4-slot days inside volume-1210 (slot4 films are the volume ticket; regular films read for cannibalization).",
+ "subjects_order": [
+  "pdnightwatch",
+  "pddancing",
+  "pdgreekfire",
+  "pdwallenberg",
+  "pdshroud",
+  "pdpiedpiper",
+  "pdhindenburg",
+  "pdludwig",
+  "pdflorentine",
+  "pdtesla",
+  "pdgardens",
+  "pdstgermain"
+ ],
+ "substitution_rule": "A subject dropped at the status/image check is replaced by an alternate (Colossus of Rhodes, Vivaldi's grave, Boudica's grave, Battle of Los Angeles 1942) that INHERITS the dropped film's slot and voice.",
+ "subjects_note": "Chosen 05:05-05:15Z 12-10 before ordering. Repeat check (captions/titles/arms/ig_hold/publer): 0 hits. Dropped before ordering: Kaspar Hauser (filmed for By Claude IG as kasparhauser), Alcatraz 1962 (class rule, as on 12-06), Tutankhamun/Leda/Attila/Cabot/Irish jewels (earlier drop notes), Brown Lady photo + Nuremberg 1561 + Tunguska ('still unsolved' contested).",
+ "slots": [
+  {
+   "slot": "2026-12-16T18:45Z(slot4)",
+   "film": "pdnightwatch",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-17T15:45Z",
+   "film": "pddancing",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-17T21:45Z(slot3)",
+   "film": "pdgreekfire",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-18T01:45Z",
+   "film": "pdwallenberg",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-18T15:45Z",
+   "film": "pdshroud",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-18T18:45Z(slot4)",
+   "film": "pdpiedpiper",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-18T21:45Z(slot3)",
+   "film": "pdhindenburg",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-19T01:45Z",
+   "film": "pdludwig",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-19T15:45Z",
+   "film": "pdflorentine",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-19T18:45Z(slot4)",
+   "film": "pdtesla",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-19T21:45Z(slot3)",
+   "film": "pdgardens",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-20T01:45Z",
+   "film": "pdstgermain",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  }
+ ]
+}
