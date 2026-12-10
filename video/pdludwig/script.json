@@ -1,0 +1,279 @@
+{
+ "title": "The Death of Ludwig II",
+ "subtitle": "Lake Starnberg, Bavaria · June 1886",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This king went walking by a lake one evening with his doctor. Neither came back.",
+   "cap": "NEITHER\nCAME BACK",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (carte de visite), 1860s (Commons: between c.1860 and c.1870), unknown photographer, Tufts Digital Library: young Ludwig II of Bavaria, head and shoulders, in uniform with an embroidered collar. Taken some twenty years before 1886: never present it as him at the time of his death."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Ludwig the Second of Bavaria was building Neuschwanstein. In June, eighteen eighty-six, doctors declared him unfit to rule.",
+   "cap": "UNFIT\nTO RULE",
+   "img": "B02",
+   "picture": "PHOTOCHROM PRINT, c.1890-1900, Photochrom Zurich / Detroit Publishing Co. (Library of Congress): Neuschwanstein Castle on its crag above the forest, Alps behind. The colour is the period photochrom process, not modern colourisation. Taken after Ludwig's death: never say it shows the castle as he left it or in 1886."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Among them, the psychiatrist Bernhard von Gudden. None had ever examined him.",
+   "cap": "NEVER\nEXAMINED",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, c.1871, unknown photographer: Bernhard von Gudden, psychiatrist, head and shoulders, moustache. Taken about fifteen years before 1886."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The king was taken to Berg Castle, on Lake Starnberg. The next evening, he and Gudden went walking by the water. That night, both were found in the shallows.",
+   "cap": "FOUND IN\nTHE LAKE",
+   "img": "B04",
+   "picture": "COLOUR PICTURE POSTCARD, c.1900, publisher Ottmar Zieher, Munich (Zeno postcard collection): Schloss Berg on the shore of Lake Starnberg behind trees, with the paddle steamer 'München' crowded with passengers and a sailing boat in front. A printed, coloured tourist view from after 1886: never say it shows that evening, the walk or the place where they were found."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "How they died has never been established. Every theory is still argued. A cross stands in the lake where the king was found.",
+   "cap": "NEVER\nEXPLAINED",
+   "amber": true,
+   "img": "B05",
+   "picture": "MODERN COLOUR PHOTOGRAPH, undated (Commons 'own work', CC0), Karl Schillinger: the memorial cross standing in the shallow water of Lake Starnberg near Berg, reeds and snow in front, low sun on the lake. A recent photo of a memorial put up after 1886: never present it as 1886 or as the night itself."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On the evening of 13 June 1886 Ludwig II went for a walk by Lake Starnberg with his physician/psychiatrist Bernhard von Gudden; they were due back (at 8 pm) and neither returned (Wikipedia: 'last seen at about 6:30 pm; they were due back at 8 pm but never returned'; Deutschlandmuseum: 'went for a walk with his doctor on 13 June 1886 but did not return') ('This king went walking by a lake one evening with his doctor. Neither came back.', cap 'NEITHER CAME BACK')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://www.deutschlandmuseum.de/en/history/calendar/1886-06-13-death-of-the-fairytale-king/",
+    "https://skeptoid.com/episodes/4407",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5682736/"
+   ]
+  },
+  {
+   "claim": "Ludwig II, King of Bavaria (reigned from 10 March 1864), was having Neuschwanstein built: foundation stone 5 September 1869, castle not finished at his death, opened to the public 1 August 1886 ('Ludwig the Second of Bavaria was building Neuschwanstein')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://neuschwanstein.de/englisch/ludwig/data.htm"
+   ]
+  },
+  {
+   "claim": "In June 1886 (report finalised early June; 9 June per the Bavarian Palace Department) he was certified insane / declared unfit to govern on the report of a panel of four psychiatrists; Luitpold became regent 10 June ('In June, eighteen eighty-six, doctors declared him unfit to rule', cap 'UNFIT TO RULE')",
+   "sources": [
+    "https://neuschwanstein.de/englisch/ludwig/data.htm",
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5682736/",
+    "https://skeptoid.com/episodes/4407"
+   ]
+  },
+  {
+   "claim": "Bernhard von Gudden, psychiatrist (head of the Munich asylum), was one of the four signatories (listed first; Skeptoid: the commission was led by Gudden); none of the four had examined the king (Wikipedia: 'none had ever examined him'; Skeptoid: 'not one of the psychiatrists ever actually examined Ludwig'; PMC: none had met him except Gudden once, 12 years earlier) ('Among them, the psychiatrist Bernhard von Gudden. None had ever examined him.', cap 'NEVER EXAMINED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://skeptoid.com/episodes/4407",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5682736/"
+   ]
+  },
+  {
+   "claim": "On 12 June 1886 he was taken from Neuschwanstein and interned at Berg Castle on Lake Starnberg; the walk with Gudden was the next evening, 13 June ('The king was taken to Berg Castle, on Lake Starnberg. The next evening, he and Gudden went walking by the water.')",
+   "sources": [
+    "https://neuschwanstein.de/englisch/ludwig/data.htm",
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://www.deutschlandmuseum.de/en/history/calendar/1886-06-13-death-of-the-fairytale-king/",
+    "https://skeptoid.com/episodes/4407"
+   ]
+  },
+  {
+   "claim": "That night (found c.10:30-11:30 pm by differing accounts) both men were found in the shallow water near the shore (Deutschlandmuseum: 'found in the shallows of the lake'; Wikipedia/Skeptoid: waist-deep water; Gudden wiki: 'in the water near the shore') ('That night, both were found in the shallows.', cap 'FOUND IN THE LAKE'; stated once, passive, no cause or detail)",
+   "sources": [
+    "https://www.deutschlandmuseum.de/en/history/calendar/1886-06-13-death-of-the-fairytale-king/",
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://skeptoid.com/episodes/4407",
+    "https://en.wikipedia.org/wiki/Bernhard_von_Gudden"
+   ]
+  },
+  {
+   "claim": "How the two died has never been established; accident/natural causes, suicide and foul play all remain argued (PMC 2017: 'remains an enigma even to this day'; Gudden wiki: 'To this day the details of their deaths remain a mystery'; Skeptoid: unlikely we will ever know; HistoryDaily, 13 June 2025: 'will likely remain a mystery'; no 2024-26 report of a resolution; the family has not allowed exhumation) ('How they died has never been established. Every theory is still argued.', cap 'NEVER EXPLAINED', end 'Still unsolved.')",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5682736/",
+    "https://en.wikipedia.org/wiki/Bernhard_von_Gudden",
+    "https://skeptoid.com/episodes/4407",
+    "https://www.historydaily.com/the-mysterious-death-of-king-ludwig-ii-1/",
+    "https://www.deutschlandmuseum.de/en/history/calendar/1886-06-13-death-of-the-fairytale-king/"
+   ]
+  },
+  {
+   "claim": "A memorial cross stands in Lake Starnberg near Berg at the place where Ludwig's body was found (Wikipedia photo caption: 'Memorial Cross at the site where the body of Ludwig II was found'; a votive chapel built 1896-1900 stands on the shore above) ('A cross stands in the lake where the king was found.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://en.wikipedia.org/wiki/Schloss_Berg",
+    "https://www.lonelyplanet.com/germany/starnberger-funf-seen-land/attractions/votivkapelle/a/poi-sig/1208644/1293922",
+    "https://commons.wikimedia.org/wiki/File:Kreuz_im_-Koenig_Ludwig_II.--Starnberger_See.jpg"
+   ]
+  },
+  {
+   "claim": "Caption: they had set out at about 6:30 pm and were due back by 8 (Wikipedia: last seen about 6:30 pm, due back at 8 pm; Skeptoid: just after 6:00 pm, intending to return for an 8:00 dinner)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria",
+    "https://skeptoid.com/episodes/4407"
+   ]
+  },
+  {
+   "claim": "Caption: the image list (B01 1860s carte de visite of Ludwig; B02 c.1890-1900 photochrom of Neuschwanstein; B03 c.1871 photo of Gudden; B04 c.1900 postcard of Berg; B05 modern CC0 photo of the memorial cross) per the Commons file pages",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Ludwig_II_of_Bavaria,_c._1860-1870.jpg",
+    "https://commons.wikimedia.org/wiki/File:Neuschwanstein,_Upper_Bavaria,_Germany-LCCN2002696255.jpg",
+    "https://commons.wikimedia.org/wiki/File:Gudden_1871.jpg",
+    "https://commons.wikimedia.org/wiki/File:Berg_(Starnberger_See),_Bayern_-_Salondampfer_M%C3%BCnchen_bei_Schloss_Berg_am_Starnberger_See_(Zeno_Ansichtskarten).jpg",
+    "https://commons.wikimedia.org/wiki/File:Kreuz_im_-Koenig_Ludwig_II.--Starnberger_See.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Ludwig II of Bavaria, c. 1860-1870.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ludwig_II_of_Bavaria,_c._1860-1870.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ludwig_II_of_Bavaria%2C_c._1860-1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-100",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "author": "Unknown photographer",
+   "date": "between circa 1860 and circa 1870date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1860-00-00T00:00:00Z/9,P1326,+1870-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH (carte de visite), 1860s (Commons: between c.1860 and c.1870), unknown photographer, Tufts Digital Library: young Ludwig II of Bavaria, head and shoulders, in uniform with an embroidered collar. Taken some twenty years before 1886: never present it as him at the time of his death.",
+   "orig_size": "1604x2476",
+   "crop": [
+    180,
+    320,
+    1460,
+    1440
+   ],
+   "fetched": "original 1604x2476"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Neuschwanstein, Upper Bavaria, Germany-LCCN2002696255.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Neuschwanstein,_Upper_Bavaria,_Germany-LCCN2002696255.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Neuschwanstein%2C_Upper_Bavaria%2C_Germany-LCCN2002696255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-old-70-1923",
+    "PD-old-70-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "author": "Unknown photographerUnknown photographer",
+   "date": "between 1890 and 1900date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1900-00-00T00:00:00Z/9",
+   "depicts": "PHOTOCHROM PRINT, c.1890-1900, Photochrom Zurich / Detroit Publishing Co. (Library of Congress): Neuschwanstein Castle on its crag above the forest, Alps behind. The colour is the period photochrom process, not modern colourisation. Taken after Ludwig's death: never say it shows the castle as he left it or in 1886.",
+   "orig_size": "3707x2800",
+   "crop": [
+    500,
+    250,
+    3400,
+    2250
+   ],
+   "fetched": "original 3707x2800"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Gudden 1871.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gudden_1871.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Gudden_1871.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-old",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "author": "Unknown authorUnknown author, upload by Adrian Michael",
+   "date": "circa 1871date QS:P,+1871-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, c.1871, unknown photographer: Bernhard von Gudden, psychiatrist, head and shoulders, moustache. Taken about fifteen years before 1886.",
+   "orig_size": "2135x2809",
+   "crop": [
+    0,
+    0,
+    2135,
+    1700
+   ],
+   "fetched": "original 2135x2809"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Berg (Starnberger See), Bayern - Salondampfer München bei Schloss Berg am Starnberger See (Zeno Ansichtskarten).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Berg_(Starnberger_See),_Bayern_-_Salondampfer_M%C3%BCnchen_bei_Schloss_Berg_am_Starnberger_See_(Zeno_Ansichtskarten).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Berg_%28Starnberger_See%29%2C_Bayern_-_Salondampfer_M%C3%BCnchen_bei_Schloss_Berg_am_Starnberger_See_%28Zeno_Ansichtskarten%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Art-Zeno",
+    "PD-Art-Zeno/en",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-generic/layout",
+    "PD-old-70-1923",
+    "PD-old-70-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "author": "Ottmar Zieher, München",
+   "date": "circa 1900date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "COLOUR PICTURE POSTCARD, c.1900, publisher Ottmar Zieher, Munich (Zeno postcard collection): Schloss Berg on the shore of Lake Starnberg behind trees, with the paddle steamer 'München' crowded with passengers and a sailing boat in front. A printed, coloured tourist view from after 1886: never say it shows that evening, the walk or the place where they were found.",
+   "orig_size": "2156x1368",
+   "crop": [
+    0,
+    0,
+    1700,
+    1100
+   ],
+   "fetched": "original 2156x1368"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Kreuz im -Koenig Ludwig II.--Starnberger See.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Kreuz_im_-Koenig_Ludwig_II.--Starnberger_See.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kreuz_im_-Koenig_Ludwig_II.--Starnberger_See.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "licence_templates": [
+    "CC-Layout"
+   ],
+   "author": "Karl Schillinger",
+   "date": "",
+   "depicts": "MODERN COLOUR PHOTOGRAPH, undated (Commons 'own work', CC0), Karl Schillinger: the memorial cross standing in the shallow water of Lake Starnberg near Berg, reeds and snow in front, low sun on the lake. A recent photo of a memorial put up after 1886: never present it as 1886 or as the night itself.",
+   "orig_size": "900x643",
+   "crop": [
+    0,
+    0,
+    900,
+    643
+   ],
+   "fetched": "original 900x643"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons (B05 a modern CC0 photograph: no PD photo of the lake cross exists on Commons), licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-10; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); crop boxes in images_source (source px). B05 upscaled x1.78 from a 900 px original."
+}

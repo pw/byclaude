@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdstgermain",
+ "kicker": "THE COUNT OF SAINT-GERMAIN",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdstgermain",
+   "img": "B01",
+   "vo": "He claimed he was centuries old. He called himself the Count of Saint-Germain, and no one has ever proved who he really was.",
+   "cap": "CENTURIES\nOLD",
+   "amber": true
+  },
+  {
+   "src": "pdstgermain",
+   "img": "B02",
+   "vo": "London, seventeen forty-five. Horace Walpole wrote that he played the violin wonderfully, and 'will not tell who he is, or whence.'",
+   "cap": "WOULD NOT SAY\nWHO HE WAS"
+  },
+  {
+   "src": "pdstgermain",
+   "img": "B03",
+   "vo": "Louis the Fifteenth gave him rooms at the Château de Chambord. He claimed he could make diamonds.",
+   "cap": "ROOMS AT\nCHAMBORD"
+  },
+  {
+   "src": "pdstgermain",
+   "img": "B04",
+   "vo": "In a letter, Voltaire called him a man who never dies, and who knows everything.",
+   "cap": "A MAN WHO\nNEVER DIES"
+  },
+  {
+   "src": "pdstgermain",
+   "img": "B05",
+   "vo": "In seventeen eighty-four, a church register in Eckernförde recorded the death of 'the so-called Count of Saint-Germain', adding: 'further information not known.'",
+   "cap": "ORIGIN\nUNKNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

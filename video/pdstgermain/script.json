@@ -1,0 +1,244 @@
+{
+ "title": "The Man Who Never Dies",
+ "subtitle": "The Count of Saint-Germain · 1745–1784",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "He claimed he was centuries old. He called himself the Count of Saint-Germain, and no one has ever proved who he really was.",
+   "cap": "CENTURIES\nOLD",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1783, by Nicolas Thomas (Musée Carnavalet G.22330): the Count of Saint-Germain, half-length, powdered wig, fur-trimmed embroidered coat; engraved after a painting then owned by the Marquise d'Urfé (Jeanne Camus de Pontcarré), now lost. The only surviving likeness; not drawn from life in 1783 and not a photograph. Lettering below the portrait cropped out."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "London, seventeen forty-five. Horace Walpole wrote that he played the violin wonderfully, and 'will not tell who he is, or whence.'",
+   "cap": "WOULD NOT SAY\nWHO HE WAS",
+   "img": "B02",
+   "picture": "PRINTED MUSIC, published by J. Walsh, London, c.1750 (BnF date 1750; BnF credits the Comte de Saint-Germain as composer): the first-violin part ('Violino Primo', 'Concerto I', Molto Adagio) of his Six Sonatas for two violins with a bass, with a library stamp. Printed a few years after Walpole's 1745 letter; not the letter itself and not in his hand."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Louis the Fifteenth gave him rooms at the Château de Chambord. He claimed he could make diamonds.",
+   "cap": "ROOMS AT\nCHAMBORD",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (albumen print), c.1880-1900, Médéric Mieusement for the Monuments Historiques (Rijksmuseum RP-F-F01210-BK): the Château de Chambord seen from the south-east, a gravel drive leading to the gate. Taken more than a century after his stay; it does not show his rooms or his laboratory."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In a letter, Voltaire called him a man who never dies, and who knows everything.",
+   "cap": "A MAN WHO\nNEVER DIES",
+   "img": "B04",
+   "picture": "PAINTING (oil), c.1718-1724, Nicolas de Largillière or his workshop (Musée Carnavalet P208): Voltaire as a young man, in an oval gilt frame. Painted some forty years before his 1760 letter; a portrait of Voltaire only, nothing to do with the Count."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In seventeen eighty-four, a church register in Eckernförde recorded the death of 'the so-called Count of Saint-Germain', adding: 'further information not known.'",
+   "cap": "ORIGIN\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "ENGRAVING (wood engraving), 1864, publisher J.J. Weber (from 'Illustrirte Kriegs-Berichte aus Schleswig-Holstein'): a view of the small port town of Eckernförde across the water, a church spire in the centre, sailing boats, figures on a hillside in the foreground. Eighty years after 1784; not the church register, and the spire is not named here."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "He claimed great age: Casanova (memoirs) says he would say 'in an easy, assured manner that he was three hundred years old'; Wikipedia: he is said to have made far-fetched claims such as being 500 years old; 1911 Britannica: claimed to have lived 2000 years ('He claimed he was centuries old.', cap 'CENTURIES OLD')",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/2961/pg2961.txt",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saint-Germain,_Comte_de"
+   ]
+  },
+  {
+   "claim": "He went by the name Count of Saint-Germain (one of several names/titles; Walpole: 'an odd man, who goes by the name of Count St. Germain' and 'professes that he does not go by his right name'); his real name and origins have never been established ('nothing is known with certainty of his origins'; 'Rätselhaft sind die Herkunft'); his late claim to be a son of Francis II Rákóczi was never proved ('He called himself the Count of Saint-Germain, and no one has ever proved who he really was.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://www.gutenberg.org/cache/epub/4609/pg4609.txt",
+    "https://de.wikipedia.org/wiki/Graf_von_Saint_Germain",
+    "https://www.chemie.de/lexikon/Graf_von_Saint_Germain.html",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saint-Germain,_Comte_de"
+   ]
+  },
+  {
+   "claim": "Horace Walpole, letter to Sir Horace Mann, Arlington Street, 9 December 1745 (London, during the Jacobite scare, when the Count was briefly detained): 'he has been here these two years, and will not tell who he is, or whence ... He sings, plays on the violin wonderfully, composes' ('London, seventeen forty-five. Horace Walpole wrote that he played the violin wonderfully, and \"will not tell who he is, or whence.\"', cap 'WOULD NOT SAY WHO HE WAS')",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/4609/pg4609.txt",
+    "https://www.gutenberg.org/cache/epub/12073/pg12073.txt",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain"
+   ]
+  },
+  {
+   "claim": "B02: Six Sonatas for two violins with a bass for the harpsichord or violoncello, published in London by J. Walsh, c.1750, credited by the BnF to the Comte de Saint-Germain; Sonata I in F major, Molto adagio, matches the page shown ('Violino Primo, Concerto I, Molto Adagio', one flat)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Six_Sonatas_for_two_violins_with_a_bass_for_the_harpsicord_or_violoncello_-_btv1b9057463r_(03_of_57).jpg",
+    "https://gallica.bnf.fr/ark:/12148/btv1b9057463r",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain"
+   ]
+  },
+  {
+   "claim": "He was at the French court from about 1748 (employed by Louis XV on diplomatic missions from 1749), won the favour of Madame de Pompadour, and the king gave him a suite of rooms at the Château de Chambord (1758 per chemie.de) and money for a laboratory for dyes ('In France, Louis the Fifteenth gave him rooms at the Château de Chambord.', cap 'ROOMS AT CHAMBORD'; the rooms rest on Casanova's memoirs, repeated by later accounts)",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/2961/pg2961.txt",
+    "https://www.gutenberg.org/cache/epub/2962/pg2962.txt",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://www.chemie.de/lexikon/Graf_von_Saint_Germain.html",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saint-Germain,_Comte_de"
+   ]
+  },
+  {
+   "claim": "He claimed he could make diamonds: Casanova, 'when I told him that the count professed to be able to make diamonds' and 'he could melt diamonds, professing himself capable of forming, out of ten or twelve small diamonds, one large one'; 1911 Britannica: claimed to remove flaws from diamonds ('He claimed he could make diamonds.')",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/2962/pg2962.txt",
+    "https://www.gutenberg.org/cache/epub/2961/pg2961.txt",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saint-Germain,_Comte_de"
+   ]
+  },
+  {
+   "claim": "Voltaire, letter to Frederick II of Prussia, 15 April 1760 (Garnier vol. 40, letter 4094): 'C'est un homme qui ne meurt point, et qui sait tout' = 'He is a man who never dies, and who knows everything' (said with irony: the same sentence has him dining with the Fathers of the Council of Trent) ('In a letter, Voltaire called him a man who never dies, and who knows everything.', cap 'A MAN WHO NEVER DIES')",
+   "sources": [
+    "https://archive.org/download/oeuvrescomplte40voltuoft/oeuvrescomplte40voltuoft_djvu.txt",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://fr.wikisource.org/wiki/Livre:Voltaire_-_%C5%92uvres_compl%C3%A8tes_Garnier_tome40.djvu"
+   ]
+  },
+  {
+   "claim": "He died at Eckernförde on 27 February 1784 and was buried in St. Nicolai church on 2 March; the church's register of deaths reads: 'Deceased on February 27th, buried on March 2nd, 1784 the so-called Comte de St. Germain and Weldon—further information not known—privately deposited in this church' (Cooper-Oakley 1912, p.135-136; German original in Volz 1923: 'der sich so nennende Graf von St. Germain und Welldone -- weitere Nachrichten sind nicht bekannt worden -- in hiesiger Kirche still beigesetzt') ('In seventeen eighty-four, a church register in Eckernförde recorded the death of \"the so-called Count of Saint-Germain\", adding: \"further information not known.\"', cap 'ORIGIN UNKNOWN', end 'Still unsolved.'; 'Weldon' omitted from the VO quote)",
+   "sources": [
+    "https://archive.org/details/comtedestgermain00coop",
+    "https://www.gutenberg.org/ebooks/68838",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://www.chemie.de/lexikon/Graf_von_Saint_Germain.html"
+   ]
+  },
+  {
+   "claim": "Caption: people claimed to see him after 1784 (1911 Britannica: 'reportedly seen in Paris in 1789'; chemie.de: many memoir writers claimed to have seen him well into the 19th century) — only as claims",
+   "sources": [
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saint-Germain,_Comte_de",
+    "https://www.chemie.de/lexikon/Graf_von_Saint_Germain.html"
+   ]
+  },
+  {
+   "claim": "Caption: late in life he told his patron Prince Charles of Hesse-Kassel (and earlier the Margrave of Ansbach) that he was a son of Prince Francis II Rákóczi of Transylvania; it was never proved",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://de.wikipedia.org/wiki/Graf_von_Saint_Germain",
+    "https://www.gutenberg.org/ebooks/68838"
+   ]
+  },
+  {
+   "claim": "Caption: B01 is an engraving made in 1783 by Nicolas Thomas after a painting then owned by the Marquise d'Urfé, now lost; it is the only surviving likeness",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Le_Comte_de_St._Germain,_c%C3%A9l%C3%A8bre_alchimiste._G.22330.jpg",
+    "https://en.wikipedia.org/wiki/Count_of_St._Germain",
+    "https://www.chemie.de/lexikon/Graf_von_Saint_Germain.html"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Le Comte de St. Germain, célèbre alchimiste. G.22330.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Le_Comte_de_St._Germain,_c%C3%A9l%C3%A8bre_alchimiste._G.22330.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Le_Comte_de_St._Germain%2C_c%C3%A9l%C3%A8bre_alchimiste._G.22330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Thomas, N. (vers 1750 - vers 1812), graveur",
+   "date": "1783",
+   "depicts": "ENGRAVING, 1783, by Nicolas Thomas (Musée Carnavalet G.22330): the Count of Saint-Germain, half-length, powdered wig, fur-trimmed embroidered coat; engraved after a painting then owned by the Marquise d'Urfé (Jeanne Camus de Pontcarré), now lost. The only surviving likeness; not drawn from life in 1783 and not a photograph. Lettering below the portrait cropped out.",
+   "orig_size": "3613x5213",
+   "crop": [
+    478,
+    565,
+    3112,
+    3011
+   ],
+   "processing": "downloaded at 3840x5541 (Commons thumbnailer), crop [508, 600, 3308, 3200] in that copy = [478, 565, 3112, 3011] in source px, Lanczos resize to 1800x1671"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Six Sonatas for two violins with a bass for the harpsicord or violoncello - btv1b9057463r (03 of 57).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Six_Sonatas_for_two_violins_with_a_bass_for_the_harpsicord_or_violoncello_-_btv1b9057463r_(03_of_57).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Six_Sonatas_for_two_violins_with_a_bass_for_the_harpsicord_or_violoncello_-_btv1b9057463r_%2803_of_57%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Saint-Germain (Le Comte de). Compositeur",
+   "date": "1750date QS:P571,+1750-00-00T00:00:00Z/9",
+   "depicts": "PRINTED MUSIC, published by J. Walsh, London, c.1750 (BnF date 1750; BnF credits the Comte de Saint-Germain as composer): the first-violin part ('Violino Primo', 'Concerto I', Molto Adagio) of his Six Sonatas for two violins with a bass, with a library stamp. Printed a few years after Walpole's 1745 letter; not the letter itself and not in his hand.",
+   "orig_size": "4445x6015",
+   "crop": [
+    174,
+    289,
+    4341,
+    2836
+   ],
+   "processing": "downloaded at 3840x5196 (Commons thumbnailer), crop [150, 250, 3750, 2450] in that copy = [174, 289, 4341, 2836] in source px, Lanczos resize to 1800x1100"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Kasteel van Chambord gezien vanuit het zuidoosten Château de Chambord (titel op object), RP-F-F01210-BK.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Kasteel_van_Chambord_gezien_vanuit_het_zuidoosten_Ch%C3%A2teau_de_Chambord_(titel_op_object),_RP-F-F01210-BK.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kasteel_van_Chambord_gezien_vanuit_het_zuidoosten_Ch%C3%A2teau_de_Chambord_%28titel_op_object%29%2C_RP-F-F01210-BK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "ca. 1880 - ca. 1900",
+   "depicts": "PHOTOGRAPH (albumen print), c.1880-1900, Médéric Mieusement for the Monuments Historiques (Rijksmuseum RP-F-F01210-BK): the Château de Chambord seen from the south-east, a gravel drive leading to the gate. Taken more than a century after his stay; it does not show his rooms or his laboratory.",
+   "orig_size": "7037x5073",
+   "crop": [
+    1613,
+    990,
+    5864,
+    3683
+   ],
+   "processing": "downloaded at 3840x2768 (Commons thumbnailer), crop [880, 540, 3200, 2010] in that copy = [1613, 990, 5864, 3683] in source px, Lanczos resize to 1800x1141"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Nicolas de Largillière - Portrait de Voltaire (1694-1778) en 1718 - P208 - musée Carnavalet.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_%281694-1778%29_en_1718_-_P208_-_mus%C3%A9e_Carnavalet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Nicolas de Largillière",
+   "date": "from 1718 until 1724date QS:P,+1750-00-00T00:00:00Z/7,P580,+1718-00-00T00:00:00Z/9,P582,+1724-00-00T00:00:00Z/9",
+   "depicts": "PAINTING (oil), c.1718-1724, Nicolas de Largillière or his workshop (Musée Carnavalet P208): Voltaire as a young man, in an oval gilt frame. Painted some forty years before his 1760 letter; a portrait of Voltaire only, nothing to do with the Count.",
+   "orig_size": "3884x4828",
+   "crop": [
+    506,
+    303,
+    3439,
+    2933
+   ],
+   "processing": "downloaded at 3840x4773 (Commons thumbnailer), crop [500, 300, 3400, 2900] in that copy = [506, 303, 3439, 2933] in source px, Lanczos resize to 1800x1614"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Ansicht-Eckernfoerde-1864.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ansicht-Eckernfoerde-1864.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ansicht-Eckernfoerde-1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Verlag J.J. Weber",
+   "date": "1864",
+   "depicts": "ENGRAVING (wood engraving), 1864, publisher J.J. Weber (from 'Illustrirte Kriegs-Berichte aus Schleswig-Holstein'): a view of the small port town of Eckernförde across the water, a church spire in the centre, sailing boats, figures on a hillside in the foreground. Eighty years after 1784; not the church register, and the spire is not named here.",
+   "orig_size": "1856x1180",
+   "crop": [
+    37,
+    35,
+    1819,
+    1144
+   ],
+   "processing": "downloaded at 3840x2441 (Commons thumbnailer), crop [76, 73, 3763, 2367] in that copy = [37, 35, 1819, 1144] in source px, Lanczos resize to 1800x1120"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-10; PD/CC0 only. Processing: plain crop to a 1.0..1.9 band + Lanczos resize only (no AI, no colourisation, no retouching, no upscaler model). Sources downloaded via the Commons thumbnailer (upload.wikimedia.org returned 429); where the thumbnailer served a copy larger than the original (B01, B05) the crop was mapped back to source px; crop boxes in each images_source entry."
+}

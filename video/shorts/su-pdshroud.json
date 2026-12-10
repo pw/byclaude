@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdshroud",
+ "kicker": "THE SHROUD OF TURIN",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdshroud",
+   "img": "B01",
+   "vo": "On the linen, it is a faint stain. In a photographic negative, it becomes a face.",
+   "cap": "A FACE IN\nTHE NEGATIVE",
+   "amber": true
+  },
+  {
+   "src": "pdshroud",
+   "img": "B02",
+   "vo": "Turin, May, eighteen ninety-eight. Secondo Pia took the first photograph of the Shroud of Turin. This is the face from his negative.",
+   "cap": "FIRST PHOTO\n1898"
+  },
+  {
+   "src": "pdshroud",
+   "img": "B03",
+   "vo": "Over fourteen feet of linen. In negative, it shows the front and back of a man.",
+   "cap": "14 FEET\nOF LINEN"
+  },
+  {
+   "src": "pdshroud",
+   "img": "B04",
+   "vo": "For three centuries it was kept in this chapel. In nineteen eighty-eight, three laboratories dated the linen to between twelve sixty and thirteen ninety. Some still dispute that date.",
+   "cap": "DATED\n1260–1390"
+  },
+  {
+   "src": "pdshroud",
+   "img": "B05",
+   "vo": "How the image was made has never been explained, or reproduced in every detail.",
+   "cap": "NEVER\nEXPLAINED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

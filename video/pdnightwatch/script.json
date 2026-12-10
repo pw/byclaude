@@ -1,0 +1,258 @@
+{
+ "title": "The Night Watch's Missing Strips",
+ "subtitle": "Amsterdam · cut down in 1715",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Rembrandt's most famous painting was cut down to fit a wall. The Night Watch, painted in sixteen forty-two.",
+   "cap": "CUT DOWN\nTO FIT",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1642, Rembrandt van Rijn: The Night Watch (Militia Company of District II under Captain Frans Banninck Cocq), Rijksmuseum SK-C-5, the whole canvas as it is today (i.e. AFTER the 1715 trimming): the captain in black with a red sash and his lieutenant in pale gold at the centre, militiamen, a girl in gold at left-centre, a drummer at right. Not a night scene (the darkness is old varnish/shadow); do not present it as uncut."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In seventeen fifteen it was moved to Amsterdam's town hall. Too big for its new place, it lost strips from all four sides.",
+   "cap": "ALL FOUR\nSIDES",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1672, Gerrit Adriaensz. Berckheyde: the Town Hall on Dam Square, Amsterdam (now the Royal Palace), with the Nieuwe Kerk at right and crowds, horses and goods in the square (Rijksmuseum SK-A-34). Painted 43 years before the Night Watch was moved there: never present it as the day of the move or the cutting."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "A small copy, made in Rembrandt's lifetime, still shows the whole picture. The white lines show roughly where it was cut.",
+   "cap": "THE WHOLE\nPICTURE",
+   "img": "B03",
+   "picture": "OIL ON PANEL, a small COPY of the Night Watch, attributed to Gerrit Lundens, c.1642-1655 (National Gallery, London, NG289), showing the composition before the trimming. The thin WHITE LINES are a modern annotation added to this Commons scan (as used on Wikipedia) roughly marking where the original was cut in 1715; they are not on the panel. Always call it a copy; it is not Rembrandt's painting."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The biggest strip came off the left. On it were two men and a child.",
+   "cap": "TWO MEN,\nA CHILD",
+   "img": "B04",
+   "picture": "DETAIL of the same COPY (attributed to Gerrit Lundens, c.1642-1655, National Gallery NG289), its far LEFT side: two men and a small child behind a parapet (lower left; the child's face just above the parapet), next to a militiaman in a gold helmet. In Rembrandt's painting as it is today these three figures behind the parapet are missing (cut away with the left strip). Copy, not the original; plain crop of an unannotated scan."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The strips cut away in seventeen fifteen have never been found. What became of them is still a mystery.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "DETAIL of Rembrandt's Night Watch (1642, Rijksmuseum SK-C-5) as it is today: its LEFT EDGE, where the canvas now ends: the militiaman in the gold helmet at the very edge, the man in red with a musket, a girl in gold at lower right. The edge here is the 1715 cut line; nothing beyond it survives."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Night Watch is Rembrandt's most famous painting (Rijksmuseum text on Google Arts & Culture: 'Rembrandt's largest and most famous painting'; Wikipedia: 'one of the most famous Dutch Golden Age paintings', displayed 'as the best-known painting in its collection') ('Rembrandt's most famous painting')",
+   "sources": [
+    "https://artsandculture.google.com/asset/the-night-watch-rijn-rembrandt-van/eQEojRwTdypUKA",
+    "https://en.wikipedia.org/wiki/The_Night_Watch"
+   ]
+  },
+  {
+   "claim": "It was painted/completed in 1642 ('The Night Watch, painted in sixteen forty-two'; title/caption '1642')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://artsandculture.google.com/asset/the-night-watch-rijn-rembrandt-van/eQEojRwTdypUKA",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Nachtwacht_-_SK-C-5.jpg"
+   ]
+  },
+  {
+   "claim": "In 1715 it was moved to Amsterdam's town hall (City Hall on the Dam, now the Royal Palace) ('In seventeen fifteen it was moved to Amsterdam's town hall'; National Gallery says 'probably' 1715, Rijksmuseum and Wikipedia state 1715)",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch",
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch"
+   ]
+  },
+  {
+   "claim": "It was too large for its new place and was cut down to fit (Rijksmuseum: 'too large for its new location, so it was reduced in size'; 'To fit the painting between two doors in the Town Hall, four pieces were cut off'; Irish Times: 'so that it could hang neatly between two doors'; Wikipedia: 'presumably, to fit the painting between two columns') ('cut down to fit a wall', cap 'CUT DOWN TO FIT'; 'Too big for its new place') (History Blog: 'trimmed to fit a smaller wall')",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch",
+    "https://www.irishtimes.com/news/world/europe/rembrandt-s-damaged-the-night-watch-made-whole-again-1.4602606",
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://www.thehistoryblog.com/archives/date/2021/06/24"
+   ]
+  },
+  {
+   "claim": "Strips were cut from all four sides ('it lost strips from all four sides', cap 'ALL FOUR SIDES'; Rijksmuseum: 'Strips were cut from all four sides')",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://www.codart.nl/art-works/the-night-watch-reconstructed/"
+   ]
+  },
+  {
+   "claim": "A small copy attributed to Gerrit Lundens, dated c.1642-c.1655 (National Gallery: 'after 1642'; 66.8 x 85.4 cm, 'an early, small-scale copy'), i.e. made in Rembrandt's lifetime (Rembrandt died 1669), shows the original, uncut composition ('A small copy, made in Rembrandt's lifetime, still shows the whole picture', cap 'THE WHOLE PICTURE')",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch",
+    "https://www.codart.nl/art-works/the-night-watch-reconstructed/",
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://www.rijksmuseum.nl/nl/collectie/SK-C-1453"
+   ]
+  },
+  {
+   "claim": "The white lines in B03 are a modern annotation on the Commons scan marking (roughly) the areas cut down in 1715 (Wikipedia caption of this exact file: 'lines added indicating the areas cut down from the original painting in 1715') ('The white lines show roughly where it was cut')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://commons.wikimedia.org/wiki/File:Nachtwacht-kopie-van-voor-1712.jpg"
+   ]
+  },
+  {
+   "claim": "The largest strip was removed from the left side (Rijksmuseum: 'the largest section being removed from the left side'; strip widths left 64.4 cm, right 7 cm, top 23.3 cm, bottom 11.3 cm) ('The biggest strip came off the left')",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch",
+    "https://www.thehistoryblog.com/archives/date/2021/06/24"
+   ]
+  },
+  {
+   "claim": "On the left of the uncut composition were two men and a child, now missing from Rembrandt's painting (National Gallery: two men and a child behind a parapet on the extreme left of the copy do not appear in the Night Watch; Rijksmuseum/CODART: on the left 'three figures on a bridge: two militiamen and a young child'; Wikipedia: loss of 'two characters on the left side'; Dibbits: the left-hand side 'contained three figures') ('On it were two men and a child', cap 'TWO MEN, A CHILD')",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch",
+    "https://www.codart.nl/art-works/the-night-watch-reconstructed/",
+    "https://en.wikipedia.org/wiki/The_Night_Watch"
+   ]
+  },
+  {
+   "claim": "The cut-off pieces have never been found and their fate is unknown (Rijksmuseum: 'These pieces have never been found.' 'The fate of the missing pieces of The Night Watch remains a great mystery.'; Irish Times: 'have never been found'; no source establishes they were discarded, so that is not said) ('The strips cut away in seventeen fifteen have never been found. What became of them is still a mystery.', cap 'NEVER FOUND')",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+    "https://www.rijksmuseum.nl/en/stories/operation-night-watch/story/missing-pieces",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch",
+    "https://www.irishtimes.com/news/world/europe/rembrandt-s-damaged-the-night-watch-made-whole-again-1.4602606"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: still unfound. The 2021 'Operation Night Watch' AI reconstruction (not used as a picture) recreated the strips from the Lundens copy; no recovery of the original strips has been reported since (Wikipedia: 'The missing portions have not been found'; Rijksmuseum missing-pieces story: 'These have never been found') (end stamp 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "https://www.rijksmuseum.nl/en/stories/operation-night-watch/story/missing-pieces",
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again"
+   ]
+  },
+  {
+   "claim": "Caption: B02 is a painting of the town hall by Gerrit Berckheyde dated 1672 (before the move)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Het_stadhuis_op_de_Dam_in_Amsterdam_Rijksmuseum_SK-A-34.jpeg",
+    "https://www.rijksmuseum.nl/en/collection/SK-A-34"
+   ]
+  },
+  {
+   "claim": "Caption: the town hall on the Dam is now the Royal Palace",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+    "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch"
+   ]
+  },
+  {
+   "claim": "Caption: the copy is in the National Gallery, London (on long loan to the Rijksmuseum, 2026-2028)",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch",
+    "https://en.wikipedia.org/wiki/The_Night_Watch"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Rembrandt - Nachtwacht - SK-C-5.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Nachtwacht_-_SK-C-5.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rembrandt_-_Nachtwacht_-_SK-C-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1642",
+   "depicts": "OIL PAINTING, 1642, Rembrandt van Rijn: The Night Watch (Militia Company of District II under Captain Frans Banninck Cocq), Rijksmuseum SK-C-5, the whole canvas as it is today (i.e. AFTER the 1715 trimming): the captain in black with a red sash and his lieutenant in pale gold at the centre, militiamen, a girl in gold at left-centre, a drummer at right. Not a night scene (the darkness is old varnish/shadow); do not present it as uncut.",
+   "orig_size": "7133x5922",
+   "crop": [
+    0,
+    0,
+    7133,
+    5922
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Het stadhuis op de Dam in Amsterdam Rijksmuseum SK-A-34.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Het_stadhuis_op_de_Dam_in_Amsterdam_Rijksmuseum_SK-A-34.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Het_stadhuis_op_de_Dam_in_Amsterdam_Rijksmuseum_SK-A-34.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Gerrit Adriaenszoon Berckheyde",
+   "date": "1672",
+   "depicts": "OIL PAINTING, 1672, Gerrit Adriaensz. Berckheyde: the Town Hall on Dam Square, Amsterdam (now the Royal Palace), with the Nieuwe Kerk at right and crowds, horses and goods in the square (Rijksmuseum SK-A-34). Painted 43 years before the Night Watch was moved there: never present it as the day of the move or the cutting.",
+   "orig_size": "5276x4322",
+   "crop": [
+    0,
+    0,
+    5276,
+    4322
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Nachtwacht-kopie-van-voor-1712.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nachtwacht-kopie-van-voor-1712.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nachtwacht-kopie-van-voor-1712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Attributed to Gerrit Lundens / After Rembrandt",
+   "date": "1712date QS:P571,+1712-00-00T00:00:00Z/9",
+   "depicts": "OIL ON PANEL, a small COPY of the Night Watch, attributed to Gerrit Lundens, c.1642-1655 (National Gallery, London, NG289), showing the composition before the trimming. The thin WHITE LINES are a modern annotation added to this Commons scan (as used on Wikipedia) roughly marking where the original was cut in 1715; they are not on the panel. Always call it a copy; it is not Rembrandt's painting.",
+   "orig_size": "5400x4227",
+   "crop": [
+    0,
+    0,
+    5400,
+    4227
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Lundens - Nachtwache-Kopie.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lundens_-_Nachtwache-Kopie.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lundens_-_Nachtwache-Kopie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Attributed to Gerrit Lundens / After Rembrandt",
+   "date": "between 1642 and 1655date QS:P,+1650-00-00T00:00:00Z/7,P1319,+1642-00-00T00:00:0",
+   "depicts": "DETAIL of the same COPY (attributed to Gerrit Lundens, c.1642-1655, National Gallery NG289), its far LEFT side: two men and a small child behind a parapet (lower left; the child's face just above the parapet), next to a militiaman in a gold helmet. In Rembrandt's painting as it is today these three figures behind the parapet are missing (cut away with the left strip). Copy, not the original; plain crop of an unannotated scan.",
+   "orig_size": "6000x4701",
+   "crop": [
+    0,
+    2000,
+    1500,
+    3200
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Rembrandt - Nachtwacht - SK-C-5.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Nachtwacht_-_SK-C-5.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rembrandt_-_Nachtwacht_-_SK-C-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1642",
+   "depicts": "DETAIL of Rembrandt's Night Watch (1642, Rijksmuseum SK-C-5) as it is today: its LEFT EDGE, where the canvas now ends: the militiaman in the gold helmet at the very edge, the man in red with a musket, a girl in gold at lower right. The edge here is the 1715 cut line; nothing beyond it survives.",
+   "orig_size": "7133x5922",
+   "crop": [
+    0,
+    1579,
+    2972,
+    4180
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-10; PD only (PD-Art / PD-old-100; Berckheyde scan also CC0). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching). B03's white lines are a pre-existing annotation on that Commons file, not ours. The 2021 Rijksmuseum AI reconstruction is deliberately NOT used."
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdwallenberg",
+ "kicker": "RAOUL WALLENBERG",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdwallenberg",
+   "img": "B01",
+   "vo": "Raoul Wallenberg helped save thousands of Jews in Budapest. Then he vanished into Soviet custody.",
+   "cap": "THEN HE\nVANISHED",
+   "amber": true
+  },
+  {
+   "src": "pdwallenberg",
+   "img": "B02",
+   "vo": "In nineteen forty-four, as a Swedish diplomat, he gave out passes like this, putting the holder under Sweden's protection.",
+   "cap": "UNDER SWEDEN'S\nPROTECTION"
+  },
+  {
+   "src": "pdwallenberg",
+   "img": "B03",
+   "vo": "His last report from Budapest went out in December. In January nineteen forty-five, he set off for Soviet headquarters, unsure if he would be a guest, or a prisoner.",
+   "cap": "GUEST OR\nPRISONER?"
+  },
+  {
+   "src": "pdwallenberg",
+   "img": "B04",
+   "vo": "He was taken to Moscow's Lubyanka prison. Moscow later said he died there in nineteen forty-seven. That has never been proved.",
+   "cap": "NEVER\nPROVED"
+  },
+  {
+   "src": "pdwallenberg",
+   "img": "B05",
+   "vo": "Sweden declared him dead in twenty sixteen. What happened to him has never been established.",
+   "cap": "FATE\nUNKNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

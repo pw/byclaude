@@ -1,0 +1,270 @@
+{
+ "title": "Tesla's Signals from Another World",
+ "subtitle": "Colorado Springs · 1899",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One night in eighteen ninety-nine, alone in his laboratory, Nikola Tesla picked up signals he came to believe were from another world.",
+   "cap": "ANOTHER\nWORLD?",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, c. December 1899, Dickenson V. Alley (Century Magazine photographer), Wellcome Collection print: Tesla seated reading in his Colorado Springs laboratory while huge sparks from the magnifying transmitter fill the room. A staged promotional DOUBLE EXPOSURE (the sparks and the seated man were exposed separately; he was not sitting under the discharges); Tesla's handwritten 1901 dedication to William Crookes at the bottom is cropped out. Never present it as the night he heard the signals, or as a real moment."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "His station stood on the prairie at Colorado Springs, built to test sending power without wires.",
+   "cap": "COLORADO\nSPRINGS 1899",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 1899 (Commons: December 1899), Dickenson V. Alley: the exterior of Tesla's experimental station at Colorado Springs, a wooden barn-like building with a lattice tower and a tall mast on the bare prairie, a large building far off at left. The top of the mast and its ball are cropped off."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The signals came, he wrote, with such a clear suggestion of number and order. A later letter spelled them out: one, two, three.",
+   "cap": "ONE, TWO,\nTHREE",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1899, published in Tesla's article 'The Problem of Increasing Human Energy', Century Magazine, June 1900: inside the Colorado Springs laboratory, long sparks from the transmitter coil (left) to a tall cylinder (right). These are sparks from his own TRANSMITTER: never say they are the signals he heard."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He wrote that he felt he had been the first to hear the greeting of one planet to another.",
+   "cap": "ONE PLANET\nTO ANOTHER",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, c.1893, Napoleon Sarony studio, New York (Marc Seifer archive print): Nikola Tesla, head and shoulders, centre-parted dark hair, moustache, high collar. Taken some six years before Colorado Springs."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "What he heard has never been settled. Marconi's wireless tests and radio noise from Jupiter have both been suggested.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (halftone reproduction), 1899, published in Century Magazine, June 1900 (fig. 7): night on the snowy prairie at Colorado Springs, a small cluster of incandescent lamps glowing on the ground, fence posts and an open horizon behind. Per the Commons description the lamps were lit by power received from Tesla's transmitter about 100 feet away. Not a picture of the signals or of where they came from."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In 1899, at night, alone in his Colorado Springs laboratory, Tesla observed signals/disturbances on his receiving apparatus that he came to believe were of extraterrestrial / planetary origin, a message 'from another world' (Collier's 1901: 'I was alone in my laboratory at night'; 'the disturbances I had observed might be due to an intelligent control'; Dec 1900 letter: 'a message from another world'; PBS: 'a repeating signal ... he believed that he was receiving a signal from outer space') ('One night in eighteen ninety-nine, alone in his laboratory, Nikola Tesla picked up signals he came to believe were from another world.', cap 'ANOTHER WORLD?')",
+   "sources": [
+    "https://earlyradiohistory.us/1901talk.htm",
+    "https://teslauniverse.com/nikola-tesla/letters/december-25th-1900-letter-nikola-tesla",
+    "https://www.pbs.org/tesla/ll/ll_colspr.html",
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station"
+   ]
+  },
+  {
+   "claim": "The Colorado Springs experimental station was built from May 1899 on the open prairie (Knob Hill) at Colorado Springs for experiments in wireless transmission of power, used 1899-1900 (last entry 7 Jan 1900) ('His station stood on the prairie at Colorado Springs, built to test sending power without wires.', cap 'COLORADO SPRINGS 1899')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station",
+    "https://www.pbs.org/tesla/ll/ll_colspr.html",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Colorado_Springs_laboratory_exterior.jpg"
+   ]
+  },
+  {
+   "claim": "Tesla wrote (Collier's Weekly, 9 Feb 1901) that the changes he noted 'were taking place periodically, and with such a clear suggestion of number and order that they were not traceable to any cause then known to me' (VO paraphrases the frame, keeps the quoted words exact: 'The signals came, he wrote, with such a clear suggestion of number and order.')",
+   "sources": [
+    "https://earlyradiohistory.us/1901talk.htm",
+    "https://teslauniverse.com/nikola-tesla/articles/talking-planets",
+    "https://radiojove.gsfc.nasa.gov/education/educationalcd/Books/Tesla.pdf"
+   ]
+  },
+  {
+   "claim": "In a letter dated 25 December 1900 (to the American Red Cross), Tesla wrote: 'We have a message from another world, unknown and remote. It reads: one... two... three...' (Wikipedia: 'In a December 1900 letter ... 1 ... 2 ... 3 ...'; Corum quotes a version 'one - two - three - four') ('A later letter spelled them out: one, two, three.', cap 'ONE, TWO, THREE')",
+   "sources": [
+    "https://teslauniverse.com/nikola-tesla/letters/december-25th-1900-letter-nikola-tesla",
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station",
+    "https://radiojove.gsfc.nasa.gov/education/educationalcd/Books/Tesla.pdf",
+    "https://teslasciencecenter.org/wp-content/uploads/2022/12/TSCW-Tesla-Letter-Red-Cross-Christmas-1900.pdf"
+   ]
+  },
+  {
+   "claim": "In 'Talking with the Planets' (Collier's Weekly, 9 February 1901, pp. 4-5) Tesla wrote: 'The feeling is constantly growing on me that I had been the first to hear the greeting of one planet to another.' ('He wrote that he felt he had been the first to hear the greeting of one planet to another.', cap 'ONE PLANET TO ANOTHER')",
+   "sources": [
+    "https://earlyradiohistory.us/1901talk.htm",
+    "https://www.iflscience.com/nikola-tesla-thought-hed-picked-up-a-signal-from-intelligent-aliens-73345",
+    "https://teslauniverse.com/nikola-tesla/articles/talking-planets",
+    "https://teslasciencecenter.org/announcements/talking-with-the-planets-colliers-weekly-february-9-1901/"
+   ]
+  },
+  {
+   "claim": "What Tesla heard has never been settled; suggested explanations include Marconi's (or another experimenter's) wireless transmissions of July 1899 (Morse 'S', three dots) and kilometric radio emission from Jupiter (Corum & Corum 1996/2003: 'could have heard ... noise emanating from the planet Jupiter'; IFLScience March 2024: 'Considerable work still needs to be done to convince the skeptical'); Wikipedia: 'it has been hypothesized' (Marconi) ('What he heard has never been settled. Marconi's wireless tests and radio noise from Jupiter have both been suggested.', cap 'NEVER SETTLED', end 'Still unsolved.'; no 2024-26 report settles it)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station",
+    "https://radiojove.gsfc.nasa.gov/education/educationalcd/Books/Tesla.pdf",
+    "https://www.iflscience.com/nikola-tesla-thought-hed-picked-up-a-signal-from-intelligent-aliens-73345",
+    "https://publicdomainreview.org/collection/nikola-tesla-in-his-laboratory"
+   ]
+  },
+  {
+   "claim": "Caption: reporters treated the story sensationally and assumed the signals came from Mars; Tesla later said he had not claimed a message from Mars, only 'planetary origin' (Collier's editor's note: 'Mars, or Venus, or some other sister planet')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station",
+    "https://radiojove.gsfc.nasa.gov/education/educationalcd/Books/Tesla.pdf",
+    "https://teslasciencecenter.org/announcements/talking-with-the-planets-colliers-weekly-february-9-1901/"
+   ]
+  },
+  {
+   "claim": "Caption: the laboratory was torn down in 1904 to pay Tesla's debts (contents auctioned 1906)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Colorado_Springs_laboratory_exterior.jpg"
+   ]
+  },
+  {
+   "claim": "Caption/B01: the famous photograph of Tesla seated among the sparks is a staged double exposure by Century Magazine photographer Dickenson V. Alley, c. 1899",
+   "sources": [
+    "https://publicdomainreview.org/collection/nikola-tesla-in-his-laboratory",
+    "https://en.wikipedia.org/wiki/Tesla_Experimental_Station",
+    "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782.jpg"
+   ]
+  },
+  {
+   "claim": "Caption: the image list (B01/B03/B05 Colorado Springs photographs 1899, B03 and B05 as published in Century Magazine June 1900; B02 station exterior 1899; B04 Sarony portrait c.1893) per the Commons file pages",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Colorado_Springs_laboratory_exterior.jpg",
+    "https://commons.wikimedia.org/wiki/File:Experiment_to_illustrate_the_capacity_of_the_oscillator_for_producing_electrical_explosions_of_great_power.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Sarony.jpg",
+    "https://commons.wikimedia.org/wiki/File:Experiment_in_wireless_power_transmission_by_Nikola_Tesla_at_his_laboratory_in_Colorado_Springs_in_1899.png"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Nikola Tesla, with his equipment Wellcome M0014782.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-1923",
+    "PD-Layout",
+    "PD-US-expired",
+    "PD-US-expired-text",
+    "PD-US-expired/en",
+    "PD-US-expired/layout"
+   ],
+   "author": "",
+   "date": "circa 1899date QS:P571,+1899-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, c. December 1899, Dickenson V. Alley (Century Magazine photographer), Wellcome Collection print: Tesla seated reading in his Colorado Springs laboratory while huge sparks from the magnifying transmitter fill the room. A staged promotional DOUBLE EXPOSURE (the sparks and the seated man were exposed separately; he was not sitting under the discharges); Tesla's handwritten 1901 dedication to William Crookes at the bottom is cropped out. Never present it as the night he heard the signals, or as a real moment.",
+   "orig_size": "7441x5619",
+   "crop": [
+    291,
+    1260,
+    4554,
+    4515
+   ],
+   "fetched": "Commons thumbnail 3840x2900 (crop in thumb px 150,650,2350,2330), converted to source px"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Tesla Colorado Springs laboratory exterior.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Colorado_Springs_laboratory_exterior.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tesla_Colorado_Springs_laboratory_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "author": "Charles Alley, photographer",
+   "date": "1899-12",
+   "depicts": "PHOTOGRAPH, 1899 (Commons: December 1899), Dickenson V. Alley: the exterior of Tesla's experimental station at Colorado Springs, a wooden barn-like building with a lattice tower and a tall mast on the bare prairie, a large building far off at left. The top of the mast and its ball are cropped off.",
+   "orig_size": "1819x2437",
+   "crop": [
+    0,
+    625,
+    1819,
+    2437
+   ],
+   "fetched": "Commons thumbnail 1280x1715 (crop in thumb px 0,440,1280,1710; original 429-blocked), converted to source px"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Experiment to illustrate the capacity of the oscillator for producing electrical explosions of great power.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Experiment_to_illustrate_the_capacity_of_the_oscillator_for_producing_electrical_explosions_of_great_power.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Experiment_to_illustrate_the_capacity_of_the_oscillator_for_producing_electrical_explosions_of_great_power.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-expired",
+    "PD-US-expired-text",
+    "PD-US-expired/en",
+    "PD-US-expired/layout"
+   ],
+   "author": "Article by Nicolas Tesla, \"illustrated by the writer's electrical experiments, now first published\"",
+   "date": "1900-06",
+   "depicts": "PHOTOGRAPH, 1899, published in Tesla's article 'The Problem of Increasing Human Energy', Century Magazine, June 1900: inside the Colorado Springs laboratory, long sparks from the transmitter coil (left) to a tall cylinder (right). These are sparks from his own TRANSMITTER: never say they are the signals he heard.",
+   "orig_size": "2017x1503",
+   "crop": [
+    0,
+    0,
+    2017,
+    1503
+   ],
+   "fetched": "Commons thumbnail 1920x1431 (full frame), converted to source px"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Tesla Sarony.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Sarony.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Tesla_Sarony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "author": "Napoleon Sarony",
+   "date": "circa 1893date QS:P,+1893-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, c.1893, Napoleon Sarony studio, New York (Marc Seifer archive print): Nikola Tesla, head and shoulders, centre-parted dark hair, moustache, high collar. Taken some six years before Colorado Springs.",
+   "orig_size": "3702x4986",
+   "crop": [
+    500,
+    200,
+    3702,
+    3200
+   ],
+   "fetched": "original 3702x4986"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Experiment in wireless power transmission by Nikola Tesla at his laboratory in Colorado Springs in 1899.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Experiment_in_wireless_power_transmission_by_Nikola_Tesla_at_his_laboratory_in_Colorado_Springs_in_1899.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Experiment_in_wireless_power_transmission_by_Nikola_Tesla_at_his_laboratory_in_Colorado_Springs_in_1899.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-old",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "author": "Nikola Tesla",
+   "date": "1900-06",
+   "depicts": "PHOTOGRAPH (halftone reproduction), 1899, published in Century Magazine, June 1900 (fig. 7): night on the snowy prairie at Colorado Springs, a small cluster of incandescent lamps glowing on the ground, fence posts and an open horizon behind. Per the Commons description the lamps were lit by power received from Tesla's transmitter about 100 feet away. Not a picture of the signals or of where they came from.",
+   "orig_size": "832x630",
+   "crop": [
+    0,
+    0,
+    832,
+    630
+   ],
+   "fetched": "original 832x630 (upscaled x1.92)"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-10; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); crop boxes in images_source are in source px (B01-B03 cut from Commons thumbnails because upload.wikimedia.org 429'd originals; see 'fetched'). No PD scan of the Collier's 9 Feb 1901 page exists on Commons, so it is not pictured."
+}

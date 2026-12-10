@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdludwig",
+ "kicker": "KING LUDWIG'S LAST WALK",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdludwig",
+   "img": "B01",
+   "vo": "This king went walking by a lake one evening with his doctor. Neither came back.",
+   "cap": "NEITHER\nCAME BACK",
+   "amber": true
+  },
+  {
+   "src": "pdludwig",
+   "img": "B02",
+   "vo": "Ludwig the Second of Bavaria was building Neuschwanstein. In June, eighteen eighty-six, doctors declared him unfit to rule.",
+   "cap": "UNFIT\nTO RULE"
+  },
+  {
+   "src": "pdludwig",
+   "img": "B03",
+   "vo": "Among them, the psychiatrist Bernhard von Gudden. None had ever examined him.",
+   "cap": "NEVER\nEXAMINED"
+  },
+  {
+   "src": "pdludwig",
+   "img": "B04",
+   "vo": "The king was taken to Berg Castle, on Lake Starnberg. The next evening, he and Gudden went walking by the water. That night, both were found in the shallows.",
+   "cap": "FOUND IN\nTHE LAKE"
+  },
+  {
+   "src": "pdludwig",
+   "img": "B05",
+   "vo": "How they died has never been established. Every theory is still argued. A cross stands in the lake where the king was found.",
+   "cap": "NEVER\nEXPLAINED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

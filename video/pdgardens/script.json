@@ -1,0 +1,244 @@
+{
+ "title": "The Hanging Gardens of Babylon",
+ "subtitle": "Babylon · the lost Wonder",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One of the Seven Wonders has never been found: the Hanging Gardens of Babylon. This is an artist's guess, from fifteen seventy-two.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1572, Philips Galle after a design by Maarten van Heemskerck, detail of 'Babylonis Muri' (The Walls of Babylon), plate 7 of The Eight Wonders of the World (Rijksmuseum impression): a three-storey arcaded building with trees and a palm growing on its roof, the artist's imagining of the Hanging Gardens in the background of his Babylon. An imagining made some 2,000 years later: never present it as a record of what the gardens looked like."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Greek and Roman writers described terraces of trees, raised high and watered from the river. None of their accounts was first-hand.",
+   "cap": "TERRACES\nOF TREES",
+   "img": "B02",
+   "picture": "ETCHING, between 1688 and 1727, Johannes van den Aveele, 'Horti Pensiles Babylonii' (Rijksmuseum, from the series Magesyn der Italiaense gebouwen): an imagined Baroque arcaded palace by a river, with formal gardens and small trees on its terraced roofs, ships on the water, small figures in the foreground. Another later imagining in European architecture: never present it as evidence or as what the ancient writers saw."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "This is Babylon in nineteen thirty-two. Archaeologists had spent years digging here.",
+   "cap": "BABYLON\n1932",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (negative), 1932, American Colony / Matson Photo Service (G. Eric and Edith Matson Photograph Collection, Library of Congress): 'General view of the present remains' of Babylon, Iraq: a wide field of excavated mud-brick walls and rooms, a line of palm trees on the horizon. Taken years after the German excavations: shows no garden and should not be called the site of the gardens."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "They found palaces, great walls and the Ishtar Gate, but no sure trace of the gardens. No Babylonian text mentions them.",
+   "cap": "NO SURE\nTRACE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (negative), 1932, Matson Photo Service (Library of Congress): excavated mud-brick walls 'among the great palaces' of Babylon, a man in Arab dress (unnamed) standing against a tall brick wall for scale. Not the Ishtar Gate (the gate's glazed front was taken to Berlin) and not the vaulted building Koldewey proposed: do not name what building this is."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "One scholar argues they stood at Nineveh instead, some three hundred miles north. Whether, and where, they ever existed has never been settled.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (negative), 1932, Matson Photo Service (Library of Congress): a trench through Babylon's ruins, eroded earth banks and mud-brick walls, palm groves beyond (Matson's title: 'Remains of the city walls'). This is Babylon, NOT Nineveh: the VO's 'instead' marks Nineveh as elsewhere; never caption it as Nineveh."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Hanging Gardens of Babylon were one of the Seven Wonders of the ancient world and are the only one whose location has never been established; no sure physical trace has been found ('One of the Seven Wonders has never been found: the Hanging Gardens of Babylon', cap 'NEVER FOUND'; Wikipedia: 'the only one of the Seven Wonders whose location has not been definitively established'; NatGeo: 'The true location ... remains an unsolved mystery'; History.com (updated 28 Oct 2026): 'no traces of the Hanging Gardens have ever been found in Babylon'; IFLScience 2025: 'the location of one has eluded them for centuries')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon",
+    "https://www.nationalgeographic.com/history/history-magazine/article/know-where-7-wonders-ancient-world-except-one-hanging-gardens-babylon",
+    "https://www.history.com/articles/hanging-gardens-existed-but-not-in-babylon",
+    "https://www.iflscience.com/only-one-of-the-seven-wonders-of-the-ancient-world-has-never-been-found-77907"
+   ]
+  },
+  {
+   "claim": "B01 is a detail of 'Babylonis Muri' (The Walls of Babylon), engraved in 1572 by Philips Galle after Maarten van Heemskerck, plate 7 of The Eight Wonders of the World; the print is also catalogued under the title 'Hanging Gardens of Babylon', which appear in its background ('This is an artist's guess, from fifteen seventy-two')",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/631767",
+    "https://art.nelson-atkins.org/objects/3018/walls-of-babylon",
+    "https://commons.wikimedia.org/wiki/File:Muren_van_Babylon_Babylonis_Mvri_(titel_op_object)_De_acht_wereldwonderen_(serietitel),_RP-P-1904-3304.jpg",
+    "https://commons.wikimedia.org/wiki/File:Heemskerck-hanginggardens.jpg"
+   ]
+  },
+  {
+   "claim": "Later Greek and Roman writers (Berossus via Josephus, Diodorus, Strabo, Curtius Rufus, Philo) described tiered/terraced gardens with trees, raised high and irrigated from the Euphrates ('Greek and Roman writers described terraces of trees, raised high and watered from the river', cap 'TERRACES OF TREES'; Wikipedia: Diodorus 'The garden was tiered', 'irrigated from the nearby Euphrates', Strabo 'watered by means of an Archimedes' screw' from the Euphrates, Philo on soil 'so far above the natural grade')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon",
+    "https://www.history.com/articles/hanging-gardens-existed-but-not-in-babylon",
+    "https://www.nationalgeographic.com/history/history-magazine/article/know-where-7-wonders-ancient-world-except-one-hanging-gardens-babylon"
+   ]
+  },
+  {
+   "claim": "None of the Greek and Roman accounts was first-hand ('None of their accounts was first-hand'; History.com: 'The multiple Greek and Roman accounts of the Hanging Gardens, however, were second-hand ... First-hand accounts did not exist'; NatGeo: Greco-Roman sources 'interwoven with myth and legend', and Herodotus, who described Babylon, never mentions them)",
+   "sources": [
+    "https://www.history.com/articles/hanging-gardens-existed-but-not-in-babylon",
+    "https://www.nationalgeographic.com/history/history-magazine/article/know-where-7-wonders-ancient-world-except-one-hanging-gardens-babylon",
+    "https://www.iflscience.com/only-one-of-the-seven-wonders-of-the-ancient-world-has-never-been-found-77907"
+   ]
+  },
+  {
+   "claim": "B02 is an etching by Johannes van den Aveele, 1688-1727, titled 'Horti Pensiles Babylonii' (the Hanging Gardens of Babylon) (caption: 'a c.1700 etching imagining the gardens')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Hangende_tuinen_van_Babylon_Horti_Pensiles_Babylonii_(titel_op_object)_Magesyn_der_Italiaense_gebouwen_(serietitel),_RP-P-1957-653-98-3.jpg",
+    "http://hdl.handle.net/10934/RM0001.COLLECT.616094"
+   ]
+  },
+  {
+   "claim": "B03-B05 are photographs of the ruins of Babylon taken in 1932 by the American Colony / Matson Photo Service ('This is Babylon in nineteen thirty-two', cap 'BABYLON 1932')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._General_view_of_the_present_remains_LOC_matpc.16069.jpg",
+    "https://www.loc.gov/pictures/collection/matpc/"
+   ]
+  },
+  {
+   "claim": "German archaeologists under Robert Koldewey had excavated Babylon for years before 1932 (from 1899 to 1914/1917; exact end year differs by source, so no number is spoken) and found Nebuchadnezzar's palaces, walls and the Ishtar Gate ('Archaeologists had spent years digging here'; 'They found palaces, great walls and the Ishtar Gate'; Koldewey wiki: excavation 'from 1899 through 1914', 'revealed ... the Ishtar Gate', 'unearthed Nebuchadnezzar's palaces'; IFLScience: excavated Babylon 1899-1917)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Robert_Koldewey",
+    "https://www.iflscience.com/only-one-of-the-seven-wonders-of-the-ancient-world-has-never-been-found-77907",
+    "https://en.wikipedia.org/wiki/Ishtar_Gate"
+   ]
+  },
+  {
+   "claim": "No sure trace of the gardens was found: Koldewey believed a vaulted building in the Southern Palace was their base, but most scholars now think it was a storehouse (ration tablets found there) ('but no sure trace of the gardens', cap 'NO SURE TRACE'; NatGeo: 'most scholars agree that the building was probably a warehouse'; Koldewey wiki: arched rooms 'most likely a storeroom'; IFLScience: most researchers now think it was a warehouse)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/know-where-7-wonders-ancient-world-except-one-hanging-gardens-babylon",
+    "https://en.wikipedia.org/wiki/Robert_Koldewey",
+    "https://www.iflscience.com/only-one-of-the-seven-wonders-of-the-ancient-world-has-never-been-found-77907",
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
+   ]
+  },
+  {
+   "claim": "No surviving Babylonian text mentions the gardens, including Nebuchadnezzar's own inscriptions ('No Babylonian text mentions them'; Wikipedia: 'No extant Babylonian texts mention the gardens' and his 'long and complete inscriptions do not mention any garden'; NatGeo: texts from Nebuchadrezzar's reign 'contain no mention at all')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon",
+    "https://www.nationalgeographic.com/history/history-magazine/article/know-where-7-wonders-ancient-world-except-one-hanging-gardens-babylon"
+   ]
+  },
+  {
+   "claim": "Assyriologist Stephanie Dalley argues the gardens were at Nineveh, built by the Assyrian king Sennacherib, about 300 miles north of Babylon; a theory, not settled ('One scholar argues they stood at Nineveh instead, some three hundred miles north'; History.com: 'constructed 300 miles to the north of Babylon in Nineveh'; Archaeology 2013: Nineveh some 300 miles north; NatGeo 2013 gives ~340 miles, hence 'some')",
+   "sources": [
+    "https://www.history.com/articles/hanging-gardens-existed-but-not-in-babylon",
+    "https://archaeology.org/news/2013/05/07/130507-hanging-garden-ninevah-assyrian/",
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon",
+    "https://www.nationalgeographic.com/science/article/130531-babylon-hanging-gardens-nineveh-seven-wonders"
+   ]
+  },
+  {
+   "claim": "Whether the gardens existed at all, and where, has never been settled; still open in 2025-26 ('Whether, and where, they ever existed has never been settled', cap 'NEVER SETTLED', end 'Still unsolved.'; Wikipedia: 'It is unclear whether the Hanging Gardens were an actual construction or a poetic creation'; NatGeo asks 'whether they even existed at all'; History.com Oct 2026 and Archaeology Nov/Dec 2025 report no find; no 2024-26 discovery found in a news search on 2026-12-10)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon",
+    "https://www.nationalgeographic.com/history/history-magazine/article/know-where-7-wonders-ancient-world-except-one-hanging-gardens-babylon",
+    "https://www.history.com/articles/hanging-gardens-existed-but-not-in-babylon",
+    "https://archaeology.org/issues/november-december-2025/collection/hanging-garden/secrets-of-the-seven-wonders/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Muren van Babylon Babylonis Mvri (titel op object) De acht wereldwonderen (serietitel), RP-P-1904-3304.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AMuren_van_Babylon_Babylonis_Mvri_%28titel_op_object%29_De_acht_wereldwonderen_%28serietitel%29%2C_RP-P-1904-3304.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Muren_van_Babylon_Babylonis_Mvri_%28titel_op_object%29_De_acht_wereldwonderen_%28serietitel%29%2C_RP-P-1904-3304.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0 (CC-zero, Cc-zero)",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "1572",
+   "depicts": "ENGRAVING, 1572, Philips Galle after a design by Maarten van Heemskerck, detail of 'Babylonis Muri' (The Walls of Babylon), plate 7 of The Eight Wonders of the World (Rijksmuseum impression): a three-storey arcaded building with trees and a palm growing on its roof, the artist's imagining of the Hanging Gardens in the background of his Babylon. An imagining made some 2,000 years later: never present it as a record of what the gardens looked like.",
+   "orig_size": "4802x3838",
+   "crop": [
+    3376,
+    900,
+    4477,
+    1663
+   ],
+   "fetched": "3840px Commons thumbnail (original 4802 px); crop given in original px (thumb crop 2700,720,3580,1330)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Hangende tuinen van Babylon Horti Pensiles Babylonii (titel op object) Magesyn der Italiaense gebouwen (serietitel), RP-P-1957-653-98-3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHangende_tuinen_van_Babylon_Horti_Pensiles_Babylonii_%28titel_op_object%29_Magesyn_der_Italiaense_gebouwen_%28serietitel%29%2C_RP-P-1957-653-98-3.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hangende_tuinen_van_Babylon_Horti_Pensiles_Babylonii_%28titel_op_object%29_Magesyn_der_Italiaense_gebouwen_%28serietitel%29%2C_RP-P-1957-653-98-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0 (CC-zero, Cc-zero)",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "between 1688 and 1727date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1688-00-00T00:00:00Z/9,P1326,+1727-00-00T00:00:00Z/9",
+   "depicts": "ETCHING, between 1688 and 1727, Johannes van den Aveele, 'Horti Pensiles Babylonii' (Rijksmuseum, from the series Magesyn der Italiaense gebouwen): an imagined Baroque arcaded palace by a river, with formal gardens and small trees on its terraced roofs, ships on the water, small figures in the foreground. Another later imagining in European architecture: never present it as evidence or as what the ancient writers saw.",
+   "orig_size": "2700x2262",
+   "crop": [
+    90,
+    120,
+    2580,
+    2136
+   ],
+   "fetched": "1920px Commons thumbnail (original 2700 px); crop given in original px (thumb crop 64,85,1835,1519)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Iraq. Babylon 'the great.' Various views of the crumbling ruins. General view of the present remains LOC matpc.16069.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AIraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._General_view_of_the_present_remains_LOC_matpc.16069.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._General_view_of_the_present_remains_LOC_matpc.16069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Matson, PD-US-no notice)",
+   "licence_url": "",
+   "author": "Matson Collection",
+   "date": "1932",
+   "depicts": "PHOTOGRAPH (negative), 1932, American Colony / Matson Photo Service (G. Eric and Edith Matson Photograph Collection, Library of Congress): 'General view of the present remains' of Babylon, Iraq: a wide field of excavated mud-brick walls and rooms, a line of palm trees on the horizon. Taken years after the German excavations: shows no garden and should not be called the site of the gardens.",
+   "orig_size": "4544x3354",
+   "crop": [
+    303,
+    252,
+    4241,
+    3130
+   ],
+   "fetched": "3840px Commons thumbnail (original 4544 px); crop removes the negative border and handwritten numbers",
+   "licence_basis": "PD-Matson + PD-US-no notice; LoC rights page (archived 2009): 'Photographs in the G. Eric and Edith Matson Photograph Collection are in the public domain' (rights dedicated to the American public in 2003 by the collection's beneficiary), https://webarchive.library.unt.edu/eot2008/20090109131338/http:/www.loc.gov/rr/print/res/258_mats.html"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Iraq. Babylon 'the great.' Various views of the crumbling ruins. Among the great palaces LOC matpc.16073.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AIraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Among_the_great_palaces_LOC_matpc.16073.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Among_the_great_palaces_LOC_matpc.16073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Matson, PD-US-no notice)",
+   "licence_url": "",
+   "author": "Matson Collection",
+   "date": "1932",
+   "depicts": "PHOTOGRAPH (negative), 1932, Matson Photo Service (Library of Congress): excavated mud-brick walls 'among the great palaces' of Babylon, a man in Arab dress (unnamed) standing against a tall brick wall for scale. Not the Ishtar Gate (the gate's glazed front was taken to Berlin) and not the vaulted building Koldewey proposed: do not name what building this is.",
+   "orig_size": "4582x3399",
+   "crop": [
+    265,
+    265,
+    4251,
+    3207
+   ],
+   "fetched": "3840px Commons thumbnail (original 4582 px); crop removes the negative border and handwritten numbers",
+   "licence_basis": "PD-Matson + PD-US-no notice; LoC rights page (archived 2009): 'Photographs in the G. Eric and Edith Matson Photograph Collection are in the public domain' (rights dedicated to the American public in 2003 by the collection's beneficiary), https://webarchive.library.unt.edu/eot2008/20090109131338/http:/www.loc.gov/rr/print/res/258_mats.html"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Iraq. Babylon 'the great.' Various views of the crumbling ruins. Remains of the city walls LOC matpc.16070.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AIraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Remains_of_the_city_walls_LOC_matpc.16070.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Remains_of_the_city_walls_LOC_matpc.16070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Matson, PD-US-no notice)",
+   "licence_url": "",
+   "author": "Matson Collection",
+   "date": "1932",
+   "depicts": "PHOTOGRAPH (negative), 1932, Matson Photo Service (Library of Congress): a trench through Babylon's ruins, eroded earth banks and mud-brick walls, palm groves beyond (Matson's title: 'Remains of the city walls'). This is Babylon, NOT Nineveh: the VO's 'instead' marks Nineveh as elsewhere; never caption it as Nineveh.",
+   "orig_size": "4527x3342",
+   "crop": [
+    291,
+    226,
+    4251,
+    3144
+   ],
+   "fetched": "3840px Commons thumbnail (original 4527 px); crop removes the negative border and handwritten numbers",
+   "licence_basis": "PD-Matson + PD-US-no notice; LoC rights page (archived 2009): 'Photographs in the G. Eric and Edith Matson Photograph Collection are in the public domain' (rights dedicated to the American public in 2003 by the collection's beneficiary), https://webarchive.library.unt.edu/eot2008/20090109131338/http:/www.loc.gov/rr/print/res/258_mats.html"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10: B01/B02 CC0 (Rijksmuseum), B03-B05 Public domain (PD-Matson / PD-US-no notice; the LoC 'no known restrictions' tag is NOT the basis: LoC's Matson rights page states the collection is public domain). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); only B01 is upscaled (x1.82 of the thumbnail). Crop boxes (original px) in images_source[].crop."
+}

@@ -1,0 +1,222 @@
+{
+ "title": "The Dancing Plague",
+ "subtitle": "Strasbourg · July 1518",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "They danced, and could not stop. Pieter Brueghel drew pilgrims like these near Brussels, in fifteen sixty-four.",
+   "cap": "THEY COULD\nNOT STOP",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1642, Hendrik Hondius, after Pieter Bruegel the Elder's drawing of 1564: detail of 'Epileptics Walking to the Left', from the Pilgrimage of the Epileptics to the Church at Molenbeek (now Molenbeek-Saint-Jean, Brussels; then in the Duchy of Brabant): women held up and steered by men as they go to the church, a bridge and more pilgrims behind (Metropolitan Museum impression, CC0). This is the MOLENBEEK dancing pilgrimage, 46 years after and far from Strasbourg: never present it as Strasbourg or 1518; the VO names Brueghel, 'near Brussels' and 1564 over it."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Decades earlier, in Strasbourg, in July fifteen eighteen, a woman began to dance in the street. She danced for days.",
+   "cap": "STRASBOURG\nJULY 1518",
+   "img": "B02",
+   "picture": "WOODCUT, published 1493 (drawn c.1490), Michael Wolgemut / Wilhelm Pleydenwurff workshop, Nuremberg Chronicle (Schedel): view of Strasbourg ('ARGENTINA' / 'Straszburg') with the cathedral spire, walls and gate. The city 25 years before 1518: it shows no dancer and no event; never say it shows the woman or the street."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Within a week, more than thirty had joined her. The council hired musicians and built a stage, to let them dance it out.",
+   "cap": "THE COUNCIL\nHIRED MUSICIANS",
+   "img": "B03",
+   "picture": "HAND-COLOURED COPPER ENGRAVING, 1572, Georg Braun and Frans Hogenberg, Civitates Orbis Terrarum vol. I: bird's-eye plan of Strasbourg ('ARGENTORATUM'), the cathedral at the centre, two figures in period dress at lower right, the book's centre fold visible (real, not damage). Made 54 years after 1518: it shows the city, not the stage, the musicians or any dancer."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Then it banned dancing, and sent them to a shrine of Saint Vitus, near Saverne.",
+   "cap": "DANCING\nBANNED",
+   "img": "B04",
+   "picture": "COPPER ENGRAVING, 1644 (Matthäus Merian's workshop; text Martin Zeiller), Topographia Alsatiae: view of Zabern (Saverne) in Alsace with its walls and the hills behind, the castle 'Hochen Barr' on a summit, a key of letters along the bottom. The town near whose hills the St Vitus grotto chapel stood; the chapel itself is NOT identified in the print: never say 'this is the shrine'. Made 126 years after 1518."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Paracelsus wrote about it. Mouldy grain, or a panic spreading from mind to mind? Why it happened has never been settled.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING, 17th century, copy after a portrait by Quentin Matsys (Louvre): a heavy-set man in a red head-cloth under a fur hat, a landscape with a bridge and a castle behind; the panel's foot (cropped out here) is lettered 'FAMOSO DOCTOR PARESELSUS'. The identification as Paracelsus is the painting's own label and the museum's traditional one ('presumed'); a copy, not painted from life, and nothing to do with Strasbourg in the picture itself."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Dancing mania: people danced uncontrollably and could not stop ('They danced, and could not stop', cap 'THEY COULD NOT STOP'); the Hondius 1642 engraving after Bruegel's 1564 drawing shows the dancing pilgrimage to the church at (Sint-Jans-)Molenbeek near Brussels, a dancing-mania pilgrimage (Wikipedia caption: 'Dancing mania on a pilgrimage to the church at Sint-Jans-Molenbeek'; PDR: 'Breughel's 1564 drawing of sufferers of a dance epidemic in Molenbeek'). 'Brueghel drew pilgrims like these near Brussels, in 1564' (Molenbeek-Saint-Jean is a municipality of Brussels) (VO says 'like these' because the picture is Hondius's 1642 engraving after that drawing).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dancing_mania",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+    "https://en.wikipedia.org/wiki/Molenbeek-Saint-Jean",
+    "https://commons.wikimedia.org/wiki/File:Epileptics_Walking_to_the_Left_from_Pilgrimage_of_the_Epileptics_to_the_Church_at_Molenbeeck_MET_DP825760.jpg"
+   ]
+  },
+  {
+   "claim": "The Strasbourg outbreak was earlier ('Decades earlier', 1518 vs 1564 = 46 years) and began in July 1518 (14 July in most accounts) when a woman (named Frau Troffea in the accounts; name NOT used, the historian Élisabeth Clementz calls it improbable) began to dance in the street ('in July fifteen eighteen, a woman began to dance in the street', cap 'STRASBOURG JULY 1518').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+    "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518"
+   ]
+  },
+  {
+   "claim": "She danced for days (History.com: 'kept up her solo dance-a-thon for nearly a week'; Wikipedia: 'for a week'; French Wikipedia: four to six days) ('She danced for days').",
+   "sources": [
+    "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+    "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518"
+   ]
+  },
+  {
+   "claim": "Within a week more than thirty had joined her (NatGeo: 'Over 30 people had joined her by week's end'; PDR: 'Within days more than thirty choreomaniacs were in motion'; French Wikipedia: 34 within a week). Total numbers vary by source (50 to 400 on en-Wikipedia; 400 'within a month' per a chronicle quoted by PDR/NatGeo; 50-200 per fr-Wikipedia) so the VO gives no total.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+    "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518"
+   ]
+  },
+  {
+   "claim": "The council treated it as a natural disease from 'overheated blood' and believed the cure was more dancing: it hired musicians and had a stage / platforms built (and guild halls cleared) so the dancers could dance it out ('The council hired musicians and built a stage, to let them dance it out', cap 'THE COUNCIL HIRED MUSICIANS'). PDR: platforms 'in the horse market and in the grain market', 'dozens of musicians were paid'; History.com: 'A stage was constructed', 'The town even hired a band'; fr-Wikipedia: 'une scène en bois', 'embauche de musiciens', because the authorities thought the sick would stop only from exhaustion.",
+   "sources": [
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+    "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+    "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518"
+   ]
+  },
+  {
+   "claim": "Then the council banned (public) dancing and sent the dancers to a shrine of Saint Vitus, the grotto chapel of Saint-Vit near Saverne (Zabern) ('Then it banned dancing, and sent them to a shrine of Saint Vitus, near Saverne', cap 'DANCING BANNED').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+    "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518",
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+   ]
+  },
+  {
+   "claim": "The physician Paracelsus wrote about the Strasbourg outbreak (he visited the city some years later and described the first dancer; his account is one of the sources for the numbers) ('Paracelsus wrote about it').",
+   "sources": [
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+    "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518",
+    "https://hekint.org/2026/08/10/the-choreography-of-madness/"
+   ]
+  },
+  {
+   "claim": "Theories (one line, framed as a question): ergot, a mould on rye/grain ('Mouldy grain'), and mass psychogenic illness / mass hysteria ('a panic spreading from mind to mind'). Why it happened has never been settled: NatGeo 'none are definitive ... we still don't know why it happened'; en-Wikipedia (Dancing mania) 'no consensus among modern-day scholars as to the cause'; fr-Wikipedia 'aucune hypothèse moderne ne fait consensus'; Hektoen International (Aug 2026) 'The medical mystery remains'. ('Why it happened has never been settled', cap 'NEVER SETTLED'; stamp 'Still unsolved.' = the cause.)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+    "https://en.wikipedia.org/wiki/Dancing_mania",
+    "https://www.discovermagazine.com/dancing-till-death-the-mystery-behind-dancing-manias-42954",
+    "https://hekint.org/2026/08/10/the-choreography-of-madness/"
+   ]
+  },
+  {
+   "claim": "CAPTION/TITLE only: Strasbourg was then a city of the Holy Roman Empire (now France); the episode subsided by early September 1518 (en-Wikipedia 'By early September, the outbreak began to subside'; NatGeo: dancers taken to the shrine in September).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Epileptics Walking to the Left from Pilgrimage of the Epileptics to the Church at Molenbeeck MET DP825760.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Epileptics_Walking_to_the_Left_from_Pilgrimage_of_the_Epileptics_to_the_Church_at_Molenbeeck_MET_DP825760.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Epileptics_Walking_to_the_Left_from_Pilgrimage_of_the_Epileptics_to_the_Church_at_Molenbeeck_MET_DP825760.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Hendrik Hondius I, after Pieter Bruegel the Elder (Metropolitan Museum of Art)",
+   "date": "1642 (after a drawing of 1564)",
+   "depicts": "ENGRAVING, 1642, Hendrik Hondius, after Pieter Bruegel the Elder's drawing of 1564: detail of 'Epileptics Walking to the Left', from the Pilgrimage of the Epileptics to the Church at Molenbeek (now Molenbeek-Saint-Jean, Brussels; then in the Duchy of Brabant): women held up and steered by men as they go to the church, a bridge and more pilgrims behind (Metropolitan Museum impression, CC0). This is the MOLENBEEK dancing pilgrimage, 46 years after and far from Strasbourg: never present it as Strasbourg or 1518; the VO names Brueghel, 'near Brussels' and 1564 over it.",
+   "orig_size": "2562x3413",
+   "crop": [
+    160,
+    1308,
+    2482,
+    3016
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Strasbourg, woodcut from Schedel's Weltchronik (1493).png",
+   "url": "https://commons.wikimedia.org/wiki/File:Strasbourg,_woodcut_from_Schedel%27s_Weltchronik_(1493).png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Strasbourg%2C_woodcut_from_Schedel%27s_Weltchronik_%281493%29.png",
+   "licence": "Public domain (PD-old-100, PD-scan)",
+   "licence_url": "",
+   "author": "Michael Wolgemut, Wilhelm Pleydenwurff (text: Hartmann Schedel)",
+   "date": "drawn c.1490, published 1493",
+   "depicts": "WOODCUT, published 1493 (drawn c.1490), Michael Wolgemut / Wilhelm Pleydenwurff workshop, Nuremberg Chronicle (Schedel): view of Strasbourg ('ARGENTINA' / 'Straszburg') with the cathedral spire, walls and gate. The city 25 years before 1518: it shows no dancer and no event; never say it shows the woman or the street.",
+   "orig_size": "5019x3142",
+   "crop": [
+    0,
+    0,
+    5019,
+    3142
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Braun Strasbourg UBHD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Braun_Strasbourg_UBHD.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Braun_Strasbourg_UBHD.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "",
+   "author": "Georg Braun; Frans Hogenberg (Civitates Orbis Terrarum, vol. 1; scan Universitätsbibliothek Heidelberg)",
+   "date": "1572",
+   "depicts": "HAND-COLOURED COPPER ENGRAVING, 1572, Georg Braun and Frans Hogenberg, Civitates Orbis Terrarum vol. I: bird's-eye plan of Strasbourg ('ARGENTORATUM'), the cathedral at the centre, two figures in period dress at lower right, the book's centre fold visible (real, not damage). Made 54 years after 1518: it shows the city, not the stage, the musicians or any dancer.",
+   "orig_size": "1826x1495",
+   "crop": [
+    43,
+    21,
+    1783,
+    1469
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Zabern (Elsaß).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Zabern_(Elsa%C3%9F).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Zabern_%28Elsa%C3%9F%29.jpg",
+   "licence": "Public domain (PD-old-100-expired, PD-US-expired)",
+   "licence_url": "",
+   "author": "Matthäus Merian workshop, text Martin Zeiller (Topographia Alsatiae; scan Herzogin Anna Amalia Bibliothek)",
+   "date": "1644 (Topographia Alsatiae; Commons gives no date, the BnF/BNU copy of the same plate is dated 1644)",
+   "depicts": "COPPER ENGRAVING, 1644 (Matthäus Merian's workshop; text Martin Zeiller), Topographia Alsatiae: view of Zabern (Saverne) in Alsace with its walls and the hills behind, the castle 'Hochen Barr' on a summit, a key of letters along the bottom. The town near whose hills the St Vitus grotto chapel stood; the chapel itself is NOT identified in the print: never say 'this is the shrine'. Made 126 years after 1518.",
+   "orig_size": "3009x1245",
+   "crop": [
+    0,
+    0,
+    2359,
+    1245
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Paracelsus.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Paracelsus.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Paracelsus.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "After Quentin Matsys (Quinten Massijs), 17th-century copy (Louvre)",
+   "date": "17th century",
+   "depicts": "OIL PAINTING, 17th century, copy after a portrait by Quentin Matsys (Louvre): a heavy-set man in a red head-cloth under a fur hat, a landscape with a bridge and a castle behind; the panel's foot (cropped out here) is lettered 'FAMOSO DOCTOR PARESELSUS'. The identification as Paracelsus is the painting's own label and the museum's traditional one ('presumed'); a copy, not painted from life, and nothing to do with Strasbourg in the picture itself.",
+   "orig_size": "2802x3737",
+   "crop": [
+    0,
+    730,
+    2802,
+    2598
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-10; PD/CC0 only (the Wellcome Hondius copies are CC BY and were NOT used). Originals were rate-limited (HTTP 429), so Commons standard thumbnails were fetched (B01/B05 1920 px, B02 3840 px, B03 1280 px, B04 1920 px wide); crop boxes are given in ORIGINAL source px. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model). B01 is the Molenbeek pilgrimage (near Brussels, 1564/1642), NOT Strasbourg."
+}

@@ -1,0 +1,257 @@
+{
+ "title": "The Hindenburg Fire",
+ "subtitle": "Lakehurst, New Jersey · 6 May 1937",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "No one has ever proved what set the Hindenburg on fire. Lakehurst, New Jersey, May the sixth, nineteen thirty-seven.",
+   "cap": "WHAT LIT\nTHE FIRE?",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 6 May 1937, Gus Pasquarella (credited 'US NAVY' on Commons; the scan carries an AP file caption): the Hindenburg at Lakehurst in the first seconds of the fire, the hull still in the air, a ball of flame at the stern beside the steel mooring mast; two men are silhouetted on top of the mast. No one is shown burning. This IS the event (taken during it)."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "It was the largest airship in the world, lifted by hydrogen. A year earlier, it had first landed here.",
+   "cap": "LIFTED BY\nHYDROGEN",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 9 May 1936, U.S. Coast Guard: aerial view of Naval Air Station Lakehurst on the morning of the Hindenburg's first arrival in America; the Hindenburg (upper left) is escorted by the Coast Guard flying boat RD-4 'Spica'; below is Hangar No. 1; the airship at far right is the retired US Navy airship USS Los Angeles, NOT the Hindenburg. A year BEFORE the fire: never present it as 6 May 1937. (Small tail-fin markings of the period are visible on the Hindenburg.)"
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "That evening, coming in to land, it caught fire near the tail. Within about half a minute, it was down. Thirty-six people died.",
+   "cap": "ABOUT\n30 SECONDS",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 6 May 1937, US Navy (Naval History and Heritage Command NH 57973): the Hindenburg falling at Lakehurst, its stern already on the ground in flame and smoke, the bow tilted up; ground crew are small dark silhouettes along the field at the bottom. No bodies, no one shown burning. Original white print border cropped."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Investigators, American and German, named the same most probable cause: static electricity, igniting leaking hydrogen. Sabotage was looked into, and never shown.",
+   "cap": "MOST\nPROBABLE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (glass negative), 25 May 1937, Harris & Ewing, Washington D.C.: Dr. Hugo Eckener (seated left), head of the Zeppelin company, who sat on the German inquiry, with US Secretary of Commerce Daniel Roper (seated right), whose department held the American inquiry, and Assistant Secretary J. Monroe Johnson (standing). It shows a meeting about helium for German airships, NOT an inquiry hearing: never say it shows the inquiry deciding the cause."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "By morning, only the frame was left. What lit the fire has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (aerial), 7 May 1937, Wide World Photos: the burnt-out metal framework of the Hindenburg lying on the field at Lakehurst the morning after; cars, tyre tracks and small figures of people walking on the sand. No remains are visible. Cropped to a square from a taller print."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 6 May 1937 (about 7:25 p.m.) at Naval Air Station Lakehurst, New Jersey, the German airship Hindenburg caught fire while coming in to land ('Lakehurst, New Jersey, May the sixth, nineteen thirty-seven'; 'That evening, coming in to land, it caught fire')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://www.history.com/articles/hindenburg-disaster-zeppelin-crash-why"
+   ]
+  },
+  {
+   "claim": "The precise ignition source has never been proved: both inquiries settled on a 'most probable' cause; Wikipedia notes the static conclusion depended on events 'for which no direct evidence was found' (Rosendahl: 'no direct or conclusive evidence'); airships.net calls the spark 'most likely' and the cause of the leak 'a mystery'; History.com (updated 27 April 2026): 'exactly what—or who—destroyed the Hindenburg may never be known with absolute certainty'; NASM: 'there are many other theories' ('No one has ever proved what set the Hindenburg on fire', cap 'WHAT LIT THE FIRE?', 'What lit the fire has never been proved', cap 'NEVER PROVED', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://www.history.com/articles/hindenburg-disaster-zeppelin-crash-why",
+    "https://airandspace.si.edu/stories/editorial/following-hindenburg"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: no source reports the cause as established; History.com's article (last updated 27 April 2026) says it may never be known with certainty; the 'helps solve' headlines (Stansfield 2013, Caltech/NOVA 2021) present a plausible static mechanism, not proof (Caltech page: the evidence 'burned up' and the explanation is introduced with 'I believe')",
+   "sources": [
+    "https://www.history.com/articles/hindenburg-disaster-zeppelin-crash-why",
+    "https://www.caltech.edu/about/news/historys-mysteries-caltech-professor-helps-solve-hindenburg-disaster",
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+   ]
+  },
+  {
+   "claim": "The Hindenburg was the largest airship in the world (largest airship by envelope volume; NASM: 'the longest aircraft of any type' at 245 m; its sister ship of the same size flew only from 1938) ('It was the largest airship in the world')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/LZ_129_Hindenburg",
+    "https://airandspace.si.edu/stories/editorial/following-hindenburg",
+    "https://en.wikipedia.org/wiki/Hindenburg-class_airship"
+   ]
+  },
+  {
+   "claim": "It was lifted by hydrogen (about 200,000 cubic metres / 7 million cubic feet in 16 gas cells; helium had been the designers' choice but the US did not export it) ('lifted by hydrogen', cap 'LIFTED BY HYDROGEN'; caption 'about seven million cubic feet of hydrogen')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/LZ_129_Hindenburg",
+    "https://airandspace.si.edu/stories/editorial/following-hindenburg",
+    "https://www.airships.net/hindenburg/disaster/"
+   ]
+  },
+  {
+   "claim": "A year earlier, on 9 May 1936, the Hindenburg first arrived in America, landing at Lakehurst after its first North Atlantic passenger crossing (B02 is the US Coast Guard photo of that arrival) ('A year earlier, it had first landed here.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/LZ_129_Hindenburg",
+    "https://commons.wikimedia.org/wiki/File:LZ_129_Hindenburg_with_RD-4_over_Lakehurst_May_1936.jpg"
+   ]
+  },
+  {
+   "claim": "The first flames were seen near the tail (top of the hull just forward of the upper fin, or between the rear port engine and the port fin) ('it caught fire near the tail')",
+   "sources": [
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+   ]
+  },
+  {
+   "claim": "The ship was on the ground within about half a minute (airships.net: settled 'less than 30 seconds after the first flames' / consumed in 32 seconds; Wikipedia: reports of 32, 34 or 37 seconds) ('Within about half a minute, it was down', cap 'ABOUT 30 SECONDS')",
+   "sources": [
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+   ]
+  },
+  {
+   "claim": "Thirty-six people died: 13 passengers, 22 crew and one member of the ground crew; 62 of the 97 aboard survived ('Thirty-six people died'; caption '36 people died, and 62 survived')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://airandspace.si.edu/stories/editorial/following-hindenburg"
+   ]
+  },
+  {
+   "claim": "The American (Commerce Department) and German inquiries named the same most probable cause: static electricity (an electrostatic / 'brush' discharge) igniting leaking hydrogen ('Investigators, American and German, named the same most probable cause: static electricity, igniting leaking hydrogen', cap 'MOST PROBABLE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://www.history.com/articles/hindenburg-disaster-zeppelin-crash-why"
+   ]
+  },
+  {
+   "claim": "Sabotage was investigated (the FBI assisted the Commerce Department inquiry) but never established: 'No evidence of sabotage was ever found' (airships.net); neither inquiry endorsed it, 'no solid evidence was ever presented' (Wikipedia); neither inquiry 'totally wrote off' the possibility (History.com) ('Sabotage was looked into, and never shown'; caption 'no evidence of it was ever found')",
+   "sources": [
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://www.history.com/articles/hindenburg-disaster-zeppelin-crash-why"
+   ]
+  },
+  {
+   "claim": "B04: Hugo Eckener, head of the Zeppelin company, was a member of the German Board of Inquiry at Lakehurst; on 25 May 1937 he met US Commerce Secretary Daniel Roper (whose department held the US inquiry) in Washington about helium (Library of Congress caption) (picture text only; not said in VO beyond 'Investigators, American and German')",
+   "sources": [
+    "https://www.airships.net/hindenburg/disaster/",
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://www.loc.gov/pictures/item/2016871742/",
+    "https://commons.wikimedia.org/wiki/File:Eckener_asks_that_helium_gas_be_made_available_to_Germany._Washington,_D.C.,_May_25._A_plan_whereby_American_helium_could_be_made_available_to_Germany_for_commercial_purposes_was_discussed_LCCN2016871742.jpg"
+   ]
+  },
+  {
+   "claim": "By the next morning only the burnt metal framework was left on the field (B05 is the Wide World aerial photo of 7 May 1937, 'the morning after the crash'; the fabric covering burned away, leaving the duralumin girders, fragments of which NASM holds) ('By morning, only the frame was left.')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Hindenburg_wreckage_1937.jpg",
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://airandspace.si.edu/stories/editorial/following-hindenburg"
+   ]
+  },
+  {
+   "claim": "Caption: other theories are still argued (lightning/St Elmo's fire, engine sparks, structural failure, incendiary paint; 'still much controversy' over the initial fuel) ('other theories are still argued')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "https://airandspace.si.edu/stories/editorial/following-hindenburg",
+    "https://www.airships.net/hindenburg/disaster/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Hindenburg burning, 1937.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHindenburg_burning%2C_1937.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hindenburg_burning%2C_1937.jpg",
+   "licence": "Public domain ({{PD-USGov-Military-Navy}})",
+   "licence_url": "",
+   "author": "Gus Pasquarella (source: US NAVY)",
+   "date": "1937-05-06",
+   "depicts": "PHOTOGRAPH, 6 May 1937, Gus Pasquarella (credited 'US NAVY' on Commons; the scan carries an AP file caption): the Hindenburg at Lakehurst in the first seconds of the fire, the hull still in the air, a ball of flame at the stern beside the steel mooring mast; two men are silhouetted on top of the mast. No one is shown burning. This IS the event (taken during it).",
+   "orig_size": "3810x2876",
+   "crop": [
+    0,
+    0,
+    3810,
+    2876
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:LZ 129 Hindenburg with RD-4 over Lakehurst May 1936.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALZ_129_Hindenburg_with_RD-4_over_Lakehurst_May_1936.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/LZ_129_Hindenburg_with_RD-4_over_Lakehurst_May_1936.jpg",
+   "licence": "Public domain ({{PD-USCG}})",
+   "licence_url": "",
+   "author": "U.S. Coast Guard",
+   "date": "1936-05-09",
+   "depicts": "PHOTOGRAPH, 9 May 1936, U.S. Coast Guard: aerial view of Naval Air Station Lakehurst on the morning of the Hindenburg's first arrival in America; the Hindenburg (upper left) is escorted by the Coast Guard flying boat RD-4 'Spica'; below is Hangar No. 1; the airship at far right is the retired US Navy airship USS Los Angeles, NOT the Hindenburg. A year BEFORE the fire: never present it as 6 May 1937. (Small tail-fin markings of the period are visible on the Hindenburg.)",
+   "orig_size": "2805x1821",
+   "crop": [
+    0,
+    0,
+    2805,
+    1821
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:NH 57973 Airship HINDENBURG Disaster, 6 May 1937.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3ANH_57973_Airship_HINDENBURG_Disaster%2C_6_May_1937.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/NH_57973_Airship_HINDENBURG_Disaster%2C_6_May_1937.png",
+   "licence": "Public domain ({{PD-USGov-Military-Navy}})",
+   "licence_url": "",
+   "author": "USN (Naval History and Heritage Command NH 57973)",
+   "date": "1937-05-06",
+   "depicts": "PHOTOGRAPH, 6 May 1937, US Navy (Naval History and Heritage Command NH 57973): the Hindenburg falling at Lakehurst, its stern already on the ground in flame and smoke, the bow tilted up; ground crew are small dark silhouettes along the field at the bottom. No bodies, no one shown burning. Original white print border cropped.",
+   "orig_size": "5884x4740",
+   "crop": [
+    107,
+    153,
+    5777,
+    4490
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Eckener asks that helium gas be made available to Germany. Washington, D.C., May 25. A plan whereby American helium could be made available to Germany for commercial purposes was discussed LCCN2016871742.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEckener_asks_that_helium_gas_be_made_available_to_Germany._Washington%2C_D.C.%2C_May_25._A_plan_whereby_American_helium_could_be_made_available_to_Germany_for_commercial_purposes_was_discussed_LCCN2016871742.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Eckener_asks_that_helium_gas_be_made_available_to_Germany._Washington%2C_D.C.%2C_May_25._A_plan_whereby_American_helium_could_be_made_available_to_Germany_for_commercial_purposes_was_discussed_LCCN2016871742.jpg",
+   "licence": "Public domain ({{PD-Harris-Ewing}}, {{PD-US-no notice}}; LoC: no known restrictions)",
+   "licence_url": "",
+   "author": "Harris & Ewing, photographer (Library of Congress)",
+   "date": "1937-05-25",
+   "depicts": "PHOTOGRAPH (glass negative), 25 May 1937, Harris & Ewing, Washington D.C.: Dr. Hugo Eckener (seated left), head of the Zeppelin company, who sat on the German inquiry, with US Secretary of Commerce Daniel Roper (seated right), whose department held the American inquiry, and Assistant Secretary J. Monroe Johnson (standing). It shows a meeting about helium for German airships, NOT an inquiry hearing: never say it shows the inquiry deciding the cause.",
+   "orig_size": "8129x10165",
+   "crop": [
+    227,
+    339,
+    7902,
+    6323
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Hindenburg wreckage 1937.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHindenburg_wreckage_1937.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hindenburg_wreckage_1937.jpg",
+   "licence": "Public domain ({{PD-US-not renewed}})",
+   "licence_url": "",
+   "author": "Wide World Photos",
+   "date": "1937-05-07",
+   "depicts": "PHOTOGRAPH (aerial), 7 May 1937, Wide World Photos: the burnt-out metal framework of the Hindenburg lying on the field at Lakehurst the morning after; cars, tyre tracks and small figures of people walking on the sand. No remains are visible. Cropped to a square from a taller print.",
+   "orig_size": "1070x1441",
+   "crop": [
+    0,
+    176,
+    1070,
+    1246
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (US Navy, US Coast Guard, Harris & Ewing/LoC, and one Wide World press photo tagged PD-US-not-renewed). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B03/B04 cropped from Commons 3840-px thumbnails (crop given in source px). No picture shows anyone burning or any remains."
+}

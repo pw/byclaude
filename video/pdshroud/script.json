@@ -1,0 +1,237 @@
+{
+ "title": "The Face in the Negative",
+ "subtitle": "The Shroud of Turin · photographed May 1898",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "On the linen, it is a faint stain. In a photographic negative, it becomes a face.",
+   "cap": "A FACE IN\nTHE NEGATIVE",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (colour), photographer and date not recorded on Commons (a modern colour reproduction, certainly later than 1898; Commons source: turinskaya.ru): two views of the face area of the Shroud of Turin side by side; LEFT as the linen looks to the eye (faint brownish stain), RIGHT the same area as a photographic negative, where light and dark reverse and a face appears. Not Pia's 1898 photograph; do not present it as his."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Turin, May, eighteen ninety-eight. Secondo Pia took the first photograph of the Shroud of Turin. This is the face from his negative.",
+   "cap": "FIRST PHOTO\n1898",
+   "img": "B02",
+   "picture": "PHOTOGRAPHIC PRINT, Secondo Pia (1855-1941): enlargement of the face from his original 1898 negative of the Shroud of Turin (handwritten label below the image, cropped out: 'Torino - S.S. Sindone - ingrandimento Sacro Volto dal negativo originale'); tones as on the negative, so the face reads as a positive. Print date not recorded on Commons; the negative is May 1898."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Over fourteen feet of linen. In negative, it shows the front and back of a man.",
+   "cap": "14 FEET\nOF LINEN",
+   "img": "B03",
+   "picture": "PHOTOGRAPH of a displayed reproduction (photographed at Saint-Sulpice, Paris; original photographer and date not recorded on Commons): the full length of the Shroud as a photographic NEGATIVE, shown in two halves side by side, the front image on the left and the back image on the right; the dark triangles and lines are the burn marks and patches from the 1532 fire. A negative, not how the cloth looks to the eye."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "For three centuries it was kept in this chapel. In nineteen eighty-eight, three laboratories dated the linen to between twelve sixty and thirteen ninety. Some still dispute that date.",
+   "cap": "DATED\n1260–1390",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (albumen print), c.1860-1890, attributed to Giacomo Brogi (Rijksmuseum RP-F-00-412): the Chapel of the Holy Shroud (Guarini's chapel) at Turin Cathedral, the raised altar at its centre where the Shroud was kept in its casket from 1694 to 1993. The cloth itself is not visible. Not a laboratory and not 1988."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "How the image was made has never been explained, or reproduced in every detail.",
+   "cap": "NEVER\nEXPLAINED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (albumen print), c.1860-1890, attributed to Giacomo Brogi (Rijksmuseum RP-F-00-413): Turin Cathedral (San Giovanni Battista) and its bell tower, with Guarini's dome of the Chapel of the Holy Shroud rising behind; an empty square. A 19th-century view, not the present day."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On the cloth the image is faint; in a photographic negative light and dark reverse and the image reads as a lifelike, positive-looking face; Secondo Pia noticed this when developing his plates in 1898 ('On the linen, it is a faint stain. In a photographic negative, it becomes a face.', cap 'A FACE IN THE NEGATIVE'; B01 shows the same area as the eye sees it and as a negative)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Secondo_Pia",
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "https://shroud.com/vanhels4.htm"
+   ]
+  },
+  {
+   "claim": "Secondo Pia, an amateur photographer in Turin, took the first photographs of the Shroud of Turin; his decisive exposures were made on the evening of 28 May 1898 in Turin Cathedral, on glass plates, during the 1898 exhibition ('Turin, May, eighteen ninety-eight. Secondo Pia took the first photograph of the Shroud of Turin.', cap 'FIRST PHOTO 1898'; first trials 25 May, so only the month is said)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Secondo_Pia",
+    "https://shroud.com/vanhels4.htm",
+    "https://www.shroud.com/colleg10.htm"
+   ]
+  },
+  {
+   "claim": "B02 is an enlargement of the face printed from Pia's original negative (label on the print: 'ingrandimento Sacro Volto dal negativo originale'; Pia made only one usable negative and the face is an enlargement of it) ('This is the face from his negative.')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Secundo_Pia_Turinske_platno_1898.jpg",
+    "https://www.shroud.com/colleg10.htm"
+   ]
+  },
+  {
+   "claim": "The Shroud is a linen cloth about 4.4 m by 1.1 m (14 ft 5 in; Di Lazzaro & Murra 2026: 4.42 m) bearing the faint front and back images of a man, head to head ('Over fourteen feet of linen. In negative, it shows the front and back of a man.', cap '14 FEET OF LINEN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "https://www.zmescience.com/science/archaeology/a-digital-artist-rebuilt-the-shroud-of-turin-and-what-he-found-challenges-centuries-of-belief",
+    "https://apcz.umk.pl/SetF/article/download/63989/46188/232169"
+   ]
+  },
+  {
+   "claim": "The Shroud was kept in the Chapel of the Holy Shroud (Guarini's chapel, completed 1694, built to house it) from 1694 until 1993; B04 shows that chapel's altar ('For three centuries it was kept in this chapel.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Shroud",
+    "https://commons.wikimedia.org/wiki/File:Kapel_in_de_kathedraal_S._Giovanni_Battista_van_Turijn_8143a)._TORINO_(serietitel),_RP-F-00-412.jpg"
+   ]
+  },
+  {
+   "claim": "In 1988 (samples cut 21 April 1988) three laboratories, Oxford, the University of Arizona and ETH Zurich, radiocarbon-dated the linen to AD 1260-1390 with 95% confidence; announced 13 October 1988 and published in Nature in 1989 (Damon et al., Nature 337:611) ('In nineteen eighty-eight, three laboratories dated the linen to between twelve sixty and thirteen ninety.', cap 'DATED 1260–1390')",
+   "sources": [
+    "https://www.nature.com/articles/337611a0",
+    "https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin"
+   ]
+  },
+  {
+   "claim": "The 1988 date is still disputed by some researchers: statistical reanalyses of the raw data found it inhomogeneous (Casabianca et al., Archaeometry 2019), and a 2022 X-ray (WAXS) study by De Caro et al. argued for a much older date; most scientists accept the medieval date, and contamination/repair hypotheses have been called refuted ('Some still dispute that date.' — worded as 'some', not as a verdict)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
+    "https://www.mdpi.com/2571-9408/5/2/47",
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin"
+   ]
+  },
+  {
+   "claim": "How the image was formed has never been explained, and no method has reproduced all of its properties: Wikipedia, 'No method has yet been shown to replicate all of its macroscopic and microscopic properties simultaneously'; Di Lazzaro & Murra (Scientia et Fides 14(1), 2026): 'we do not know of any fabric imprints with characteristics similar to those of the ST, which are as rare as they are difficult to reproduce'; the 2025 Moraes Archaeometry modelling study (image matches a low-relief sculpture better than a body) does not claim to know how the image was made (ZME Science 2025) and was rebutted in Archaeometry 2026 (Vatican News) ('How the image was made has never been explained, or reproduced in every detail.', cap 'NEVER EXPLAINED', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "https://apcz.umk.pl/SetF/article/download/63989/46188/232169",
+    "https://www.zmescience.com/science/archaeology/a-digital-artist-rebuilt-the-shroud-of-turin-and-what-he-found-challenges-centuries-of-belief",
+    "https://www.vaticannews.va/en/church/news/2026-02/shroud-turin-medieval-bas-relief-hypothesis-challenged.print.html"
+   ]
+  },
+  {
+   "claim": "Caption: the Shroud's documented history begins in Lirey, France, in the 1350s; it has been in Turin since 1578; it is kept in Turin Cathedral today (moved from the Guarini chapel in 1993)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Shroud"
+   ]
+  },
+  {
+   "claim": "Caption: many venerate it as the burial cloth of Jesus; the Catholic Church neither endorses nor rejects its authenticity ('Currently, the Catholic Church neither endorses nor rejects the authenticity of the shroud as a relic of Jesus')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "https://apcz.umk.pl/SetF/article/download/63989/46188/232169"
+   ]
+  },
+  {
+   "claim": "Caption: a 2025 digital study (Cicero Moraes, Archaeometry) argued the image fits a low-relief sculpture better than a human body; it does not say how the image was made, and it was disputed in the same journal in 2026",
+   "sources": [
+    "https://www.zmescience.com/science/archaeology/a-digital-artist-rebuilt-the-shroud-of-turin-and-what-he-found-challenges-centuries-of-belief",
+    "https://www.vaticannews.va/en/church/news/2026-02/shroud-turin-medieval-bas-relief-hypothesis-challenged.print.html",
+    "https://en.wikipedia.org/wiki/Shroud_of_Turin"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Shroud of Turin 001.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Shroud_of_Turin_001.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Shroud_of_Turin_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "",
+   "date": "",
+   "depicts": "PHOTOGRAPH (colour), photographer and date not recorded on Commons (a modern colour reproduction, certainly later than 1898; Commons source: turinskaya.ru): two views of the face area of the Shroud of Turin side by side; LEFT as the linen looks to the eye (faint brownish stain), RIGHT the same area as a photographic negative, where light and dark reverse and a face appears. Not Pia's 1898 photograph; do not present it as his.",
+   "orig_size": "960x632",
+   "crop": [
+    0,
+    0,
+    960,
+    632
+   ],
+   "processing": "downloaded at 960x632 (Commons thumbnailer), crop [0, 0, 960, 632] in that copy = [0, 0, 960, 632] in source px, Lanczos resize to 1600x1053"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Secundo Pia Turinske platno 1898.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Secundo_Pia_Turinske_platno_1898.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Secundo_Pia_Turinske_platno_1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Secondo Pia",
+   "date": "2008-01-22 10:23:09",
+   "depicts": "PHOTOGRAPHIC PRINT, Secondo Pia (1855-1941): enlargement of the face from his original 1898 negative of the Shroud of Turin (handwritten label below the image, cropped out: 'Torino - S.S. Sindone - ingrandimento Sacro Volto dal negativo originale'); tones as on the negative, so the face reads as a positive. Print date not recorded on Commons; the negative is May 1898.",
+   "orig_size": "2461x3286",
+   "crop": [
+    295,
+    427,
+    2165,
+    2127
+   ],
+   "processing": "downloaded at 2461x3286 (Commons thumbnailer), crop [295, 427, 2165, 2127] in that copy = [295, 427, 2165, 2127] in source px, Lanczos resize to 1600x1455"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Full length negatives of the shroud of Turin.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Full_length_negatives_of_the_shroud_of_Turin.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Full_length_negatives_of_the_shroud_of_Turin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1st-14th century",
+   "depicts": "PHOTOGRAPH of a displayed reproduction (photographed at Saint-Sulpice, Paris; original photographer and date not recorded on Commons): the full length of the Shroud as a photographic NEGATIVE, shown in two halves side by side, the front image on the left and the back image on the right; the dark triangles and lines are the burn marks and patches from the 1532 fire. A negative, not how the cloth looks to the eye.",
+   "orig_size": "2370x2321",
+   "crop": [
+    0,
+    60,
+    2370,
+    2210
+   ],
+   "processing": "downloaded at 2370x2321 (Commons thumbnailer), crop [0, 60, 2370, 2210] in that copy = [0, 60, 2370, 2210] in source px, Lanczos resize to 1800x1633"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Kapel in de kathedraal S. Giovanni Battista van Turijn 8143a). TORINO (serietitel), RP-F-00-412.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Kapel_in_de_kathedraal_S._Giovanni_Battista_van_Turijn_8143a)._TORINO_(serietitel),_RP-F-00-412.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kapel_in_de_kathedraal_S._Giovanni_Battista_van_Turijn_8143a%29._TORINO_%28serietitel%29%2C_RP-F-00-412.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "ca. 1860 - ca. 1890",
+   "depicts": "PHOTOGRAPH (albumen print), c.1860-1890, attributed to Giacomo Brogi (Rijksmuseum RP-F-00-412): the Chapel of the Holy Shroud (Guarini's chapel) at Turin Cathedral, the raised altar at its centre where the Shroud was kept in its casket from 1694 to 1993. The cloth itself is not visible. Not a laboratory and not 1988.",
+   "orig_size": "4126x5740",
+   "crop": [
+    845,
+    1612,
+    3281,
+    4049
+   ],
+   "processing": "downloaded at 3840x5342 (Commons thumbnailer), crop [786, 1500, 3054, 3768] in that copy = [845, 1612, 3281, 4049] in source px, Lanczos resize to 1600x1600"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Kathedraal S. Giovanni Battista te Turijn 3758bis. TORINO (serietitel), RP-F-00-413.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Kathedraal_S._Giovanni_Battista_te_Turijn_3758bis._TORINO_(serietitel),_RP-F-00-413.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kathedraal_S._Giovanni_Battista_te_Turijn_3758bis._TORINO_%28serietitel%29%2C_RP-F-00-413.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "ca. 1860 - ca. 1890",
+   "depicts": "PHOTOGRAPH (albumen print), c.1860-1890, attributed to Giacomo Brogi (Rijksmuseum RP-F-00-413): Turin Cathedral (San Giovanni Battista) and its bell tower, with Guarini's dome of the Chapel of the Holy Shroud rising behind; an empty square. A 19th-century view, not the present day.",
+   "orig_size": "5742x4130",
+   "crop": [
+    1271,
+    819,
+    4441,
+    3215
+   ],
+   "processing": "downloaded at 3840x2762 (Commons thumbnailer), crop [850, 548, 2970, 2150] in that copy = [1271, 819, 4441, 3215] in source px, Lanczos resize to 1800x1360"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-10; PD/PD-Art/CC0 only. Processing: plain crop to a 1.0..1.9 band + Lanczos resize only (no AI, no colourisation, no retouching, no upscaler model). Sources downloaded via the Commons thumbnailer where upload.wikimedia.org rate-limited (429); crop boxes in source px are in each images_source entry. Giuseppe Enrie's 1931 photographs were deliberately NOT used (Enrie d. 1961; Commons tags PD-Art but the Met lists his print as not public domain)."
+}

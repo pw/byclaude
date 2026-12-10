@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdgreekfire",
+ "kicker": "THE SECRET OF GREEK FIRE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdgreekfire",
+   "img": "B01",
+   "vo": "This fire was said to keep burning even on water. Its exact recipe is still unknown.",
+   "cap": "IT BURNED\nON WATER",
+   "amber": true
+  },
+  {
+   "src": "pdgreekfire",
+   "img": "B02",
+   "vo": "Constantinople, around six seventy-two. A refugee architect from Syria, Kallinikos, is said to have brought the secret.",
+   "cap": "CONSTANTINOPLE\nC. 672"
+  },
+  {
+   "src": "pdgreekfire",
+   "img": "B03",
+   "vo": "The Byzantines called it sea fire, or liquid fire. It was sprayed from tubes called siphons, even by hand.",
+   "cap": "SPRAYED FROM\nSIPHONS"
+  },
+  {
+   "src": "pdgreekfire",
+   "img": "B04",
+   "vo": "It was a state secret. In a book written for his son, an emperor warned never to share it with foreigners.",
+   "cap": "A STATE\nSECRET"
+  },
+  {
+   "src": "pdgreekfire",
+   "img": "B05",
+   "vo": "It was guarded so closely that it was lost. Most scholars think petroleum was its base. The recipe has never been recovered.",
+   "cap": "NEVER\nRECOVERED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

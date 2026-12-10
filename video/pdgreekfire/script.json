@@ -1,0 +1,247 @@
+{
+ "title": "The Secret of Greek Fire",
+ "subtitle": "Constantinople · c. 672",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This fire was said to keep burning even on water. Its exact recipe is still unknown.",
+   "cap": "IT BURNED\nON WATER",
+   "amber": true,
+   "img": "B01",
+   "picture": "MANUSCRIPT PAINTING (miniature), 12th century, unknown Byzantine-style illuminator, Madrid Skylitzes (Biblioteca Nacional de España, fol. 34v): a Byzantine ship on the left spraying a jet of flame from a tube at its bow toward a rebel ship on the right (the fleet of Thomas the Slav, AD 821-23). Painted some 300 years after the event and about 500 years after Greek fire's first use: never present it as an eyewitness picture or as the first use in the 670s."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Constantinople, around six seventy-two. A refugee architect from Syria, Kallinikos, is said to have brought the secret.",
+   "cap": "CONSTANTINOPLE\nC. 672",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (albumen print), c.1880, Abdullah Frères: the land walls of Constantinople (the Theodosian walls, 5th century), ruined towers along a dry moat, trees growing from the masonry. Taken about 1,200 years after Kallinikos: never present it as the city in 672, and it does not show Kallinikos or Greek fire."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The Byzantines called it sea fire, or liquid fire. It was sprayed from tubes called siphons, even by hand.",
+   "cap": "SPRAYED FROM\nSIPHONS",
+   "img": "B03",
+   "picture": "MANUSCRIPT DRAWING, medieval (Commons: 9th or 11th century), Codex Vaticanus Graecus 1605 (a Byzantine siege manual): a man on a wooden siege bridge holding a hand-siphon, a short tube with a flame coming from its mouth; the corner of a fortified tower at lower right (cropped; no defenders in frame). A later drawing of the device: never present it as a picture of a ship's siphon or of a real event."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "It was a state secret. In a book written for his son, an emperor warned never to share it with foreigners.",
+   "cap": "A STATE\nSECRET",
+   "img": "B04",
+   "picture": "MANUSCRIPT PAGE (black-and-white reproduction), late 11th century, copyist Michael: a page of Greek text from Parisinus graecus 2009 (Bibliothèque nationale de France), the oldest surviving copy of Constantine VII's De Administrando Imperio, the book he wrote for his son Romanos II. This page is from the chapter on the Serbs, NOT the passage about Greek fire, and it is a later copy, not the emperor's own manuscript: never say 'this page' warns about the fire."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "It was guarded so closely that it was lost. Most scholars think petroleum was its base. The recipe has never been recovered.",
+   "cap": "NEVER\nRECOVERED",
+   "amber": true,
+   "img": "B05",
+   "picture": "LITHOGRAPH, 1853, Eugène Flandin (L'Orient, plate 27, 'Les murailles de mer & le phare'): the sea walls of Constantinople on the Sea of Marmara, a lighthouse tower, Ottoman mosque domes and minarets above, rowing boats on the water. A 19th-century view of the Ottoman city: never present it as Byzantine Constantinople or as Greek fire in use."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Greek fire was said to keep burning even on water ('This fire was said to keep burning even on water', cap 'IT BURNED ON WATER'; Wikipedia: 'It burned on water'; History UK: 'it kept burning even where it landed on the surface of the sea'; The Conversation/SCU 2026: stuck to whatever it was sprayed on, 'including water, and couldn't be extinguished')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked",
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/",
+    "https://allthatsinteresting.com/greek-fire"
+   ]
+  },
+  {
+   "claim": "Its exact recipe/composition is unknown as of 2026 and has never been recovered ('Its exact recipe is still unknown', 'The recipe has never been recovered', cap 'NEVER RECOVERED', end 'Still unsolved.'; The Conversation, 20 July 2026: 'To this day, we are unsure of the precise ingredients used to make Greek fire'; History UK: 'No reconstruction has ever fully explained how it behaved'; Wikipedia: composition 'lost forever and remains a source of speculation'; no 2024-26 report of a recovered recipe found in a news search on 2026-12-10)",
+   "sources": [
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/",
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked",
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://journals.le.ac.uk/index.php/pst/article/download/5115/5004/19969"
+   ]
+  },
+  {
+   "claim": "Greek fire was developed around 672 and the chronicler Theophanes credits Kallinikos, an architect from Heliopolis in Syria who came to Constantinople as a refugee ('Constantinople, around six seventy-two. A refugee architect from Syria, Kallinikos, is said to have brought the secret.', cap 'CONSTANTINOPLE C. 672'; 'is said to' because some scholars think he improved an existing weapon; Wikipedia: 'developed in c. 672 and is ascribed by ... Theophanes the Confessor to Kallinikos'; SCU 2026: 'Kallinikos, a Jewish architect from Heliopolis in Syria', siphon ships 671-672; History UK: 'In the 670s, a refugee arrived at Constantinople having fled the Arab conquest of Syria')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/",
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked",
+    "https://allthatsinteresting.com/greek-fire"
+   ]
+  },
+  {
+   "claim": "The Byzantines called it 'sea fire' and 'liquid fire' (among other names, incl. 'Roman fire') ('The Byzantines called it sea fire, or liquid fire')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://allthatsinteresting.com/greek-fire"
+   ]
+  },
+  {
+   "claim": "It was sprayed through tubes called siphons (siphōn), mounted on the bows of ships, and hand-held siphons also existed (B03 shows one from Codex Vaticanus Graecus 1605) ('It was sprayed from tubes called siphons, even by hand', cap 'SPRAYED FROM SIPHONS'; SCU 2026: 'sprayed onto enemy fleets through a brass or bronze tube (siphōn) mounted on the bows'; Wikipedia: 'projection through a tube (siphōn)', hand-held siphon illustration from Vat. gr. 1605)",
+   "sources": [
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/",
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked",
+    "https://commons.wikimedia.org/wiki/File:Hand-siphon_for_Greek_fire,_medieval_illumination.jpg"
+   ]
+  },
+  {
+   "claim": "Its recipe was a closely guarded state secret ('It was a state secret', cap 'A STATE SECRET'; History UK: 'one of the empire's most closely guarded secrets'; Wikipedia: closely guarded state secret; ATI: known only to the Kallinikos family and the emperors)",
+   "sources": [
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked",
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://allthatsinteresting.com/greek-fire"
+   ]
+  },
+  {
+   "claim": "Emperor Constantine VII, in De Administrando Imperio (written c. 948-959 for his son Romanos II), warned that the secret of Greek fire must never be revealed or given to foreigners ('In a book written for his son, an emperor warned never to share it with foreigners'; Wikipedia Greek fire: he 'admonishes his son and heir, Romanos II ... never to reveal the secrets of its composition'; SCU 2026: his manual 'warns foreigners about seeking to learn the secret recipe' and says it 'should be manufactured among the Christians only'; Wikipedia DAI: written for 'his own son Romanos')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/",
+    "https://en.wikipedia.org/wiki/De_Administrando_Imperio"
+   ]
+  },
+  {
+   "claim": "B04 is a page of Parisinus gr. 2009, the oldest surviving manuscript of De Administrando Imperio, copied in the late 11th century by Michael, secretary of John Doukas; the page is from chapter 32 (on the Serbs), not the Greek-fire passage (no VO claim that this page is the warning; caption: 'a page from a medieval copy of the emperor's book')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/De_Administrando_Imperio",
+    "https://commons.wikimedia.org/wiki/File:Paris,_BnF_Ms_Grec_2009_fol_93r-93v_De_Administrando_Imperio_-_Chapter_XXXII_Of_the_Serbs.jpg"
+   ]
+  },
+  {
+   "claim": "The secret was kept so closely that the recipe was lost ('It was guarded so closely that it was lost'; Wikipedia: 'So strict was the secrecy that the composition of Greek fire was lost forever'; SCU 2026: 'So secret was the recipe ... that it died with the Byzantine Empire'; ATI: 'the reason why the secret of making Greek fire was ultimately lost to history'; History UK: 'The people who knew how to make it took that knowledge to their graves')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/",
+    "https://allthatsinteresting.com/greek-fire",
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked"
+   ]
+  },
+  {
+   "claim": "Most modern scholars think it was based on petroleum (crude oil/naphtha), a theory not a proof ('Most scholars think petroleum was its base'; Wikipedia: 'most modern scholars agree that it was based on petroleum mixed with resins'; History UK: 'Historians' best guess today points to a mixture built around naphtha or crude petroleum')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://www.history.co.uk/articles/greek-fire-nobody-knows-how-it-worked",
+    "https://www.scu.edu.au/news/2026/conversation-greek-fire-was-weapon-in-eastern-roman-empire/"
+   ]
+  },
+  {
+   "claim": "B01 is the Madrid Skylitzes miniature (12th century) showing Greek fire used against the fleet of the rebel Thomas the Slav (821-823) (caption: 'a 12th-century manuscript painting of Greek fire')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_fire",
+    "https://commons.wikimedia.org/wiki/File:Greekfire-madridskylitzes1.jpg",
+    "https://en.wikipedia.org/wiki/Madrid_Skylitzes"
+   ]
+  },
+  {
+   "claim": "B02 is an Abdullah Frères photograph (c.1880) of the walls of Constantinople; B05 is Eugène Flandin's 1853 lithograph of the city's sea walls (caption image line)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Les_Murs_-_Abdullah_Fr%C3%A8res._LCCN2003677076.jpg",
+    "https://www.loc.gov/pictures/item/2003677076/",
+    "https://commons.wikimedia.org/wiki/File:Les_murailles_de_mer_et_le_Phare_-_Flandin_Eug%C3%A8ne_-_1853.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Greekfire-madridskylitzes1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGreekfire-madridskylitzes1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greekfire-madridskylitzes1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100-1923, PD-old-100-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "12th centurydate QS:P,+1150-00-00T00:00:00Z/7",
+   "depicts": "MANUSCRIPT PAINTING (miniature), 12th century, unknown Byzantine-style illuminator, Madrid Skylitzes (Biblioteca Nacional de España, fol. 34v): a Byzantine ship on the left spraying a jet of flame from a tube at its bow toward a rebel ship on the right (the fleet of Thomas the Slav, AD 821-23). Painted some 300 years after the event and about 500 years after Greek fire's first use: never present it as an eyewitness picture or as the first use in the 670s.",
+   "orig_size": "3013x1543",
+   "crop": [
+    40,
+    0,
+    2972,
+    1543
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Les Murs - Abdullah Frères. LCCN2003677076.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALes_Murs_-_Abdullah_Fr%C3%A8res._LCCN2003677076.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Les_Murs_-_Abdullah_Fr%C3%A8res._LCCN2003677076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-old-100-1923, PD-old-100-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "Abdullah frères",
+   "date": "1880",
+   "depicts": "PHOTOGRAPH (albumen print), c.1880, Abdullah Frères: the land walls of Constantinople (the Theodosian walls, 5th century), ruined towers along a dry moat, trees growing from the masonry. Taken about 1,200 years after Kallinikos: never present it as the city in 672, and it does not show Kallinikos or Greek fire.",
+   "orig_size": "1024x793",
+   "crop": [
+    23,
+    43,
+    997,
+    683
+   ],
+   "fetched": "960px Commons thumbnail (original 1024 px; upload.wikimedia.org 429 on originals); crop given in original px (thumb crop 22,40,935,640)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Hand-siphon for Greek fire, medieval illumination.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHand-siphon_for_Greek_fire%2C_medieval_illumination.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hand-siphon_for_Greek_fire%2C_medieval_illumination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100-1923, PD-old-100-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "9th or 11th century AD",
+   "depicts": "MANUSCRIPT DRAWING, medieval (Commons: 9th or 11th century), Codex Vaticanus Graecus 1605 (a Byzantine siege manual): a man on a wooden siege bridge holding a hand-siphon, a short tube with a flame coming from its mouth; the corner of a fortified tower at lower right (cropped; no defenders in frame). A later drawing of the device: never present it as a picture of a ship's siphon or of a real event.",
+   "orig_size": "2000x1392",
+   "crop": [
+    170,
+    90,
+    1250,
+    740
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Paris, BnF Ms Grec 2009 fol 93r-93v De Administrando Imperio - Chapter XXXII Of the Serbs.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AParis%2C_BnF_Ms_Grec_2009_fol_93r-93v_De_Administrando_Imperio_-_Chapter_XXXII_Of_the_Serbs.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Paris%2C_BnF_Ms_Grec_2009_fol_93r-93v_De_Administrando_Imperio_-_Chapter_XXXII_Of_the_Serbs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-US-expired, PD-old-70)",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "12th centurydate QS:P,+1150-00-00T00:00:00Z/7",
+   "depicts": "MANUSCRIPT PAGE (black-and-white reproduction), late 11th century, copyist Michael: a page of Greek text from Parisinus graecus 2009 (Bibliothèque nationale de France), the oldest surviving copy of Constantine VII's De Administrando Imperio, the book he wrote for his son Romanos II. This page is from the chapter on the Serbs, NOT the passage about Greek fire, and it is a later copy, not the emperor's own manuscript: never say 'this page' warns about the fire.",
+   "orig_size": "2288x4413",
+   "crop": [
+    240,
+    1440,
+    2288,
+    2960
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Les murailles de mer et le Phare - Flandin Eugène - 1853.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALes_murailles_de_mer_et_le_Phare_-_Flandin_Eug%C3%A8ne_-_1853.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Les_murailles_de_mer_et_le_Phare_-_Flandin_Eug%C3%A8ne_-_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-1996, PD-Art, PD-art, PD-old)",
+   "licence_url": "",
+   "author": "Eugène Flandin",
+   "date": "1853",
+   "depicts": "LITHOGRAPH, 1853, Eugène Flandin (L'Orient, plate 27, 'Les murailles de mer & le phare'): the sea walls of Constantinople on the Sea of Marmara, a lighthouse tower, Ottoman mosque domes and minarets above, rowing boats on the water. A 19th-century view of the Ottoman city: never present it as Byzantine Constantinople or as Greek fire in use.",
+   "orig_size": "1500x1136",
+   "crop": [
+    84,
+    89,
+    1411,
+    972
+   ],
+   "fetched": "1280px Commons thumbnail (original 1500 px); crop given in original px (thumb crop 72,76,1204,830)"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (PD-Art/PD-old-100, PD-old-100-expired, PD-US-expired/PD-old-70, PD-1996). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B02 x1.75, B05 x1.41, B03 x1.48 upscales. Crop boxes (source px) in images_source[].crop."
+}

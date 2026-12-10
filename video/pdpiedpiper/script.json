@@ -1,0 +1,212 @@
+{
+ "title": "The Children of Hamelin",
+ "subtitle": "Hamelin, Lower Saxony · June 1284",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A hundred and thirty children of Hamelin were lost in a single day. June, twelve eighty-four. This copy of a lost church window is the oldest picture of it.",
+   "cap": "130 CHILDREN\nLOST",
+   "amber": true,
+   "img": "B01",
+   "picture": "WATERCOLOUR COPY, 1592 (attributed on Commons to Augustin von Moersperg), of a lost stained-glass window of the Market Church (Marktkirche) in Hamelin: a piper in a striped, many-coloured costume playing a shawm; behind him the walled town ('Die Statt Hamelen'), the river Weser, and a line of small figures going up a hill labelled 'mons calvarie'; a German inscription at top naming the year 1284. A COPY made about three centuries after 1284 of a window whose own date is disputed (c.1300 in en-Wikipedia; 1572 in de-Wikipedia): never call it a picture from 1284 or an eyewitness record. Source scan is small (620 px), enlarged by plain Lanczos resize only."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The early accounts tell of a piper dressed in many colours. The children followed him out of the east gate, and were gone.",
+   "cap": "OUT THE\nEAST GATE",
+   "img": "B02",
+   "picture": "COPPER ENGRAVING, 1654, Caspar Merian ('Casp. Merian fecit'), Topographia of Braunschweig-Lüneburg: view of Hamelin ('Hamelen An der Weser') from across the Weser, walls, church spires, a bridge, a round tower in the foreground and a lettered key (which lists 'I. Oster Thor', the east gate). The town 370 years after 1284: it shows no piper and no children; never say the event is shown."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "On this house's side, an old inscription still gives the date, and the number.",
+   "cap": "THE DATE,\nTHE NUMBER",
+   "img": "B03",
+   "picture": "PHOTOCHROM PRINT (colour-tinted photograph), between 1890 and 1900, Photochrom print collection, Library of Congress no. 6080: the Rattenfängerhaus (Pied Piper's House) in Hamelin, its Renaissance stone front of c.1602, a cart in the street; on its right-hand side wall, the long band of the inscription about 1284 and the 130 children (not legible at this size). A photograph of the house c.1890-1900, not of anything in 1284."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Beside it runs the lane they are said to have taken. By custom, no music is played there.",
+   "cap": "NO MUSIC\nIS PLAYED",
+   "img": "B04",
+   "picture": "DETAIL of the same photochrom print (B03), c.1890-1900, Library of Congress: the narrow cobbled lane running along the side of the Rattenfängerhaus (the Bungelosenstraße, the 'street without drums'), the inscription band on the house's side wall at top left. A photograph from about 1900; no people or event."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The rats came into the story much later. Where the children went has never been established.",
+   "cap": "WHERE DID\nTHEY GO?",
+   "amber": true,
+   "img": "B05",
+   "picture": "COLOUR-PRINTED BOOK ILLUSTRATION, 1888, Kate Greenaway for Robert Browning's poem 'The Pied Piper of Hamelin', engraved and printed by Edmund Evans (this scan from the 1910 Warne edition): the piper in a long red coat and pointed cap playing a pipe, a crowd of children in old-fashioned dress following him. A Victorian illustration of the LEGEND, six centuries after 1284: never present it as a record of the event."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "130 children of Hamelin were lost on one day, 26 June 1284 (the feast of Saints John and Paul): the Lüneburg manuscript (c.1430/50) gives 1284, the feast of John and Paul, and about 130 children; the inscription on the Rattenfängerhaus gives '1284 ... 26 June 130 children born in Hamelin ... lost' ('A hundred and thirty children of Hamelin were lost in a single day. June, twelve eighty-four.', cap '130 CHILDREN LOST').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://de.wikipedia.org/wiki/Rattenf%C3%A4nger_von_Hameln",
+    "https://www.medievalists.net/2026/07/medieval-mystery-pied-piper/"
+   ]
+  },
+  {
+   "claim": "The oldest surviving picture of the story is a copy made in 1592 of a stained-glass window in Hamelin's Market Church; the window itself is lost (en-Wikipedia: window placed c.1300, destroyed 1660; de-Wikipedia: window donated 1572 by mayor Poppendieck, preserved in a drawing of 1592 = 'Älteste Rattenfängerdarstellung von 1592 ... Kopie einer Glasmalerei in der Marktkirche'). The window's own date is disputed, so the VO gives none ('This copy of a lost church window is the oldest picture of it').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://de.wikipedia.org/wiki/Rattenf%C3%A4nger_von_Hameln",
+    "https://www.medievalists.net/2026/07/medieval-mystery-pied-piper/",
+    "https://commons.wikimedia.org/wiki/File:Pied_piper.jpg"
+   ]
+  },
+  {
+   "claim": "The early accounts (Lüneburg manuscript c.1430/50) tell of a piper in many-coloured clothes whom the children followed out through the east gate (Latin 'extra valvam orientalem', the Ostertor) to a place called Calvary, where they vanished ('The early accounts tell of a piper dressed in many colours. The children followed him out of the east gate, and were gone.', cap 'OUT THE EAST GATE').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://de.wikipedia.org/wiki/Rattenf%C3%A4nger_von_Hameln",
+    "https://www.medievalists.net/2026/07/medieval-mystery-pied-piper/"
+   ]
+  },
+  {
+   "claim": "The Rattenfängerhaus (Pied Piper's House; stone front 1602-03 per the city flyer, the building itself older per en-Wikipedia) carries an inscription on its side giving the date (1284, 26 June) and the number (130 children) ('On this house's side, an old inscription still gives the date, and the number', cap 'THE DATE, THE NUMBER').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper%27s_House",
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://www.hameln.de/fileadmin/media/Hameln_Fotos/Tourist-Info_Stadtfuehrungen/Flyer_Historischer_Stadtrundgang.pdf"
+   ]
+  },
+  {
+   "claim": "Beside the house (it stands at the corner of Osterstraße and Bungelosenstraße; the inscription is on the house's side in the Bungelosenstraße, per the city flyer) runs the Bungelosenstraße ('bunge' = drum: the 'street without drums'), the lane the children are said to have taken out of town (en-Wikipedia: 'supposedly the last place that the children were seen'; city flyer: 'Über diese Gasse, die zum Ostertor führte, sollen die Kinder Hameln 1284 in Richtung Osten verlassen haben'), where by custom no music is played and no dancing is allowed (en-Wikipedia: 'music or dancing has not been allowed on this street'; city flyer: 'kein Tanz geschehen noch Saitenspiel gerührt werden'; Wikivoyage: a tradition taken seriously, not a law) ('Beside it runs the lane they are said to have taken. By custom, no music is played there.', cap 'NO MUSIC IS PLAYED').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://en.wikipedia.org/wiki/Pied_Piper%27s_House",
+    "https://www.hameln.de/fileadmin/media/Hameln_Fotos/Tourist-Info_Stadtfuehrungen/Flyer_Historischer_Stadtrundgang.pdf",
+    "https://de.wikivoyage.org/wiki/Hameln",
+    "https://commons.wikimedia.org/wiki/File:Corner_of_the_Pied_Piper%27s_House_(Rattenf%C3%A4ngerhaus)_and_Bungelosenstra%C3%9Fe_street_sign,_Hameln.JPG"
+   ]
+  },
+  {
+   "claim": "The rats came into the story much later: absent from the early accounts, first added c.1559 (en-Wikipedia) / 1565 Zimmern Chronicle (de-Wikipedia, medievalists) ('The rats came into the story much later').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://de.wikipedia.org/wiki/Rattenf%C3%A4nger_von_Hameln",
+    "https://www.medievalists.net/2026/07/medieval-mystery-pied-piper/"
+   ]
+  },
+  {
+   "claim": "What happened to the children / where they went has never been established: en-Wikipedia 'no explanation for the historical event is universally accepted as true'; de-Wikipedia 'lassen sich nicht mit letzter Sicherheit ermitteln' (eastern emigration the likeliest reading, Children's Crusade unlikely); medievalists.net (July 2026): the origin 'will probably never be known'. Theories (caption only): emigration east, a children's crusade, disease or disaster. ('Where the children went has never been established', cap 'WHERE DID THEY GO?'; stamp 'Still unsolved.' = what happened to them.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://de.wikipedia.org/wiki/Rattenf%C3%A4nger_von_Hameln",
+    "https://www.medievalists.net/2026/07/medieval-mystery-pied-piper/"
+   ]
+  },
+  {
+   "claim": "CAPTION only: a town record of 1384, known from secondary discussions, is said to note 'It is 100 years since our children left'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://www.medievalists.net/2026/07/medieval-mystery-pied-piper/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Pied piper.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pied_piper.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Pied_piper.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100)",
+   "licence_url": "",
+   "author": "Augustin von Moersperg (Commons creator attribution); copy of a lost window of the Marktkirche, Hamelin",
+   "date": "1592",
+   "depicts": "WATERCOLOUR COPY, 1592 (attributed on Commons to Augustin von Moersperg), of a lost stained-glass window of the Market Church (Marktkirche) in Hamelin: a piper in a striped, many-coloured costume playing a shawm; behind him the walled town ('Die Statt Hamelen'), the river Weser, and a line of small figures going up a hill labelled 'mons calvarie'; a German inscription at top naming the year 1284. A COPY made about three centuries after 1284 of a window whose own date is disputed (c.1300 in en-Wikipedia; 1572 in de-Wikipedia): never call it a picture from 1284 or an eyewitness record. Source scan is small (620 px), enlarged by plain Lanczos resize only.",
+   "orig_size": "620x490",
+   "crop": [
+    0,
+    0,
+    620,
+    490
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Hameln-1654-Merian.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hameln-1654-Merian.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Hameln-1654-Merian.jpg",
+   "licence": "Public domain (PD-old-100-expired, PD-US-expired)",
+   "licence_url": "",
+   "author": "Caspar Merian ('Casp. Merian fecit'), Topographia (Merian), Braunschweig-Lüneburg volume",
+   "date": "1654",
+   "depicts": "COPPER ENGRAVING, 1654, Caspar Merian ('Casp. Merian fecit'), Topographia of Braunschweig-Lüneburg: view of Hamelin ('Hamelen An der Weser') from across the Weser, walls, church spires, a bridge, a round tower in the foreground and a lettered key (which lists 'I. Oster Thor', the east gate). The town 370 years after 1284: it shows no piper and no children; never say the event is shown.",
+   "orig_size": "3200x2127",
+   "crop": [
+    0,
+    167,
+    3200,
+    2127
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Das Rattenfangerhaus, Hameln, Hanover, Germany-LCCN2002713757.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Das_Rattenfangerhaus,_Hameln,_Hanover,_Germany-LCCN2002713757.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Das_Rattenfangerhaus%2C_Hameln%2C_Hanover%2C_Germany-LCCN2002713757.jpg",
+   "licence": "Public domain (PD-old-70-expired, PD-US-expired)",
+   "licence_url": "",
+   "author": "Photochrom Print Collection, Library of Congress",
+   "date": "between 1890 and 1900",
+   "depicts": "PHOTOCHROM PRINT (colour-tinted photograph), between 1890 and 1900, Photochrom print collection, Library of Congress no. 6080: the Rattenfängerhaus (Pied Piper's House) in Hamelin, its Renaissance stone front of c.1602, a cart in the street; on its right-hand side wall, the long band of the inscription about 1284 and the 130 children (not legible at this size). A photograph of the house c.1890-1900, not of anything in 1284.",
+   "orig_size": "2738x3644",
+   "crop": [
+    57,
+    613,
+    2738,
+    3294
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Das Rattenfangerhaus, Hameln, Hanover, Germany-LCCN2002713757.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Das_Rattenfangerhaus,_Hameln,_Hanover,_Germany-LCCN2002713757.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Das_Rattenfangerhaus%2C_Hameln%2C_Hanover%2C_Germany-LCCN2002713757.jpg",
+   "licence": "Public domain (PD-old-70-expired, PD-US-expired)",
+   "licence_url": "",
+   "author": "Photochrom Print Collection, Library of Congress",
+   "date": "between 1890 and 1900",
+   "depicts": "DETAIL of the same photochrom print (B03), c.1890-1900, Library of Congress: the narrow cobbled lane running along the side of the Rattenfängerhaus (the Bungelosenstraße, the 'street without drums'), the inscription band on the house's side wall at top left. A photograph from about 1900; no people or event.",
+   "orig_size": "2738x3644",
+   "crop": [
+    1583,
+    1783,
+    2667,
+    2866
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Pied Piper2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pied_Piper2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Pied_Piper2.jpg",
+   "licence": "Public domain (PD-old-100-expired, PD-US-expired, PD-scan)",
+   "licence_url": "",
+   "author": "Kate Greenaway (illustrator); engraved and printed by Edmund Evans (Commons lists Evans as author)",
+   "date": "1888 (scan from the 1910 Frederick Warne edition)",
+   "depicts": "COLOUR-PRINTED BOOK ILLUSTRATION, 1888, Kate Greenaway for Robert Browning's poem 'The Pied Piper of Hamelin', engraved and printed by Edmund Evans (this scan from the 1910 Warne edition): the piper in a long red coat and pointed cap playing a pipe, a crowd of children in old-fashioned dress following him. A Victorian illustration of the LEGEND, six centuries after 1284: never present it as a record of the event.",
+   "orig_size": "1365x1105",
+   "crop": [
+    0,
+    0,
+    1365,
+    1105
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-10; PD/CC0 only (the CC BY-SA modern photo of the Bungelosenstraße sign was NOT used). Originals were rate-limited (HTTP 429), so Commons standard thumbnails were fetched where needed (B02/B03/B04 1920 px, B05 1280 px; B01 is the 620-px original); crop boxes are given in ORIGINAL source px. B03 and B04 are two crops of one photochrom. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model); B01 is enlarged 2.6x by Lanczos because no larger PD scan exists on Commons."
+}

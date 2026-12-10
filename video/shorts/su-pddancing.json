@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pddancing",
+ "kicker": "THE DANCING PLAGUE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pddancing",
+   "img": "B01",
+   "vo": "They danced, and could not stop. Pieter Brueghel drew pilgrims like these near Brussels, in fifteen sixty-four.",
+   "cap": "THEY COULD\nNOT STOP",
+   "amber": true
+  },
+  {
+   "src": "pddancing",
+   "img": "B02",
+   "vo": "Decades earlier, in Strasbourg, in July fifteen eighteen, a woman began to dance in the street. She danced for days.",
+   "cap": "STRASBOURG\nJULY 1518"
+  },
+  {
+   "src": "pddancing",
+   "img": "B03",
+   "vo": "Within a week, more than thirty had joined her. The council hired musicians and built a stage, to let them dance it out.",
+   "cap": "THE COUNCIL\nHIRED MUSICIANS"
+  },
+  {
+   "src": "pddancing",
+   "img": "B04",
+   "vo": "Then it banned dancing, and sent them to a shrine of Saint Vitus, near Saverne.",
+   "cap": "DANCING\nBANNED"
+  },
+  {
+   "src": "pddancing",
+   "img": "B05",
+   "vo": "Paracelsus wrote about it. Mouldy grain, or a panic spreading from mind to mind? Why it happened has never been settled.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

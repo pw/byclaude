@@ -1,0 +1,240 @@
+{
+ "title": "The Disappearance of Raoul Wallenberg",
+ "subtitle": "Budapest · January 1945",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Raoul Wallenberg helped save thousands of Jews in Budapest. Then he vanished into Soviet custody.",
+   "cap": "THEN HE\nVANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, c.1944, unknown Swedish photographer: head-and-shoulders portrait of Raoul Wallenberg in a dark suit and tie, facing the camera (widely published as his passport photograph of 1944; Commons gives no date; source USHMM Photo Archives / Hagströmer & Qviberg). A small original (552 px) enlarged with Lanczos only: softness is real, not damage to fix. Not taken in Budapest or in custody."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In nineteen forty-four, as a Swedish diplomat, he gave out passes like this, putting the holder under Sweden's protection.",
+   "cap": "UNDER SWEDEN'S\nPROTECTION",
+   "img": "B02",
+   "picture": "DOCUMENT (scan), dated 29 September 1944, Budapest: the upper half of a Swedish 'SCHUTZ-PASS' (protective passport) from the Royal Swedish Legation, with the holder's details and her small photo, and the words 'SCHWEDEN / SVÉDORSZÁG' with three crowns. This pass was signed by Minister Carl Ivan Danielsson and initialled by Wallenberg (initials are on the lower half, cropped out): call it 'a pass like this', never 'his signature'; do not name the holder."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His last report from Budapest went out in December. In January nineteen forty-five, he set off for Soviet headquarters, unsure if he would be a guest, or a prisoner.",
+   "cap": "GUEST OR\nPRISONER?",
+   "img": "B03",
+   "picture": "DOCUMENT (typescript), Raoul Wallenberg's report of 8 December 1944 on the situation of the Hungarian Jews ('Rapport rörande de ungerska judarnas läge'), Royal Swedish Legation letterhead, Swedish National Archives; top of page 1 only. The '19.12.44' in the margin is a filing/distribution note, not the date of writing. A document from before his detention: never present it as written in January 1945 or in custody."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He was taken to Moscow's Lubyanka prison. Moscow later said he died there in nineteen forty-seven. That has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, undated (he looks to be in his teens, so the 1920s), unknown photographer: studio portrait of the young Raoul Wallenberg, arms folded, open-collared shirt, plain dark background. A picture of him long before the war: never present it as taken in Budapest, in Moscow or in prison."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Sweden declared him dead in twenty sixteen. What happened to him has never been established.",
+   "cap": "FATE\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, May 1930, Berit Wallenberg (Swedish National Heritage Board collection): Raoul Wallenberg, aged about seventeen, on his school graduation day in Stockholm (Nya Elementar), in a white student cap, holding armfuls of flowers and balloons; on the right his mother, Maj von Dardel (1891-1979), also in a student cap and a fur-trimmed coat. Cropped to a square. A happy day long before the war: never present it as anything later."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Raoul Wallenberg, a Swedish diplomat (first secretary at the Swedish legation; arrived in Budapest 9 July 1944), helped save thousands of Jews in Budapest (USHMM: his work 'saved thousands of Hungarian Jews'; estimates range from about 4,500 holders of his protective papers (Yad Vashem / Bauer) to 7,000-9,000 (Braham); claims of 100,000 are called exaggerated) ('helped save thousands of Jews in Budapest'; 'In nineteen forty-four, as a Swedish diplomat')",
+   "sources": [
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest",
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+   ]
+  },
+  {
+   "claim": "In January 1945 he was taken into Soviet custody and never returned (USHMM: 'last seen in the company of Soviet officials on January 17, 1945'; Wikipedia: called to Malinovsky's headquarters, then taken to Moscow; ToI: 'summoned by the Soviets in January 1945 ... never seen again'; exact day differs by source, 13/14/17 January, so no day is spoken) ('Then he vanished into Soviet custody', cap 'THEN HE VANISHED'; 'In January nineteen forty-five')",
+   "sources": [
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest",
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "https://www.timesofisrael.com/raoul-wallenbergs-family-demands-sweden-press-russia-for-news-of-his-fate/"
+   ]
+  },
+  {
+   "claim": "He and the Swedish legation issued protective passes (Schutz-Pass) that identified bearers as Swedish subjects awaiting repatriation, placing them under Swedish protection and preventing their deportation; B02 is one such pass, dated 29 September 1944 ('he gave out passes like this, putting the holder under Sweden's protection', cap 'UNDER SWEDEN'S PROTECTION')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest",
+    "https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg_Schutzpass_29._September_1944.jpg"
+   ]
+  },
+  {
+   "claim": "His report of 8 December 1944 on the situation of the Hungarian Jews turned out to be his last report from Budapest (SOU 2003:18, ch. 6: 'I sin rapport av den 8 december 1944 (som för övrigt skulle bli hans sista)', followed by the same opening lines visible in B03; Swedish National Archives copy on Commons titled 'Raoul Wallenbergs sista rapport') ('His last report from Budapest went out in December.')",
+   "sources": [
+    "https://regeringen.se/contentassets/9b05bbdc5ad24cf184e4999bee027b3e/kapitel-till-och-med-10",
+    "https://commons.wikimedia.org/wiki/File:Raoul_Wallenbergs_sista_rapport_1944-12-08.pdf"
+   ]
+  },
+  {
+   "claim": "He set off for the Soviet (Malinovsky's) headquarters saying he did not know whether he would be a guest or a prisoner (Wikipedia: 'I'm going to Malinovsky's ... whether as a guest or prisoner I do not know yet'; TIME: did not yet know whether as a guest or a prisoner, the last words heard from him; Spectator 1975 the same) (paraphrase, not quoted: 'he set off for Soviet headquarters, unsure if he would be a guest, or a prisoner', cap 'GUEST OR PRISONER?')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "https://time.com/archive/6611441/foreign-news-well-taken-care-of",
+    "https://archive.spectator.co.uk/article/18th-january-1975/12/international-6"
+   ]
+  },
+  {
+   "claim": "He was taken to Moscow and held in the Lubyanka prison (Wikipedia: transferred to Lubyanka prison, 21 January 1945; USHMM: 'imprisoned by Soviet authorities at the infamous Lubyanka Prison in Moscow') ('He was taken to Moscow's Lubyanka prison.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest",
+    "https://www.timesofisrael.com/raoul-wallenbergs-family-demands-sweden-press-russia-for-news-of-his-fate/"
+   ]
+  },
+  {
+   "claim": "The Soviet government later said he had died there on 17 July 1947 (in his cell, 'probably' of a heart attack / heart failure; document released 6 February 1957 per Wikipedia, '1956 report' per USHMM, so the year of the statement is not spoken) ('Moscow later said he died there in nineteen forty-seven'; caption 'Years later, Moscow said he had died there in July 1947, of heart failure')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "https://www.timesofisrael.com/raoul-wallenbergs-family-demands-sweden-press-russia-for-news-of-his-fate/",
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest"
+   ]
+  },
+  {
+   "claim": "The Soviet account has never been proved: the Swedish-Russian working group (1991-2001) found 'no fully reliable proof of what happened'; USHMM: 'The exact date and circumstances of Wallenberg's death are unknown and may never be clarified'; the family and historians never accepted the official account; documents show a 'prisoner no. 7' questioned six days after the stated death date ('That has never been proved', cap 'NEVER PROVED')",
+   "sources": [
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest",
+    "https://www.timesofisrael.com/raoul-wallenbergs-family-demands-sweden-press-russia-for-news-of-his-fate/",
+    "https://government.se/contentassets/fcff80f3361f446da8d240e777c894f2/raoul-wallenberg--report-of-the-swedish-russian-working-group.pdf",
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+   ]
+  },
+  {
+   "claim": "Sweden formally declared him dead in 2016 (Swedish Tax Agency, October 2016; formal date of death 31 July 1952) ('Sweden declared him dead in twenty sixteen')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "https://www.timesofisrael.com/raoul-wallenbergs-family-demands-sweden-press-russia-for-news-of-his-fate/"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: still unresolved; in an open letter dated 10 April 2025 his family asked the Swedish Prime Minister for a full overview of the Swedish records and said the FSB archive holds thousands of pages never made available; no new answer from Russia reported 2025-26 ('What happened to him has never been established', cap 'FATE UNKNOWN', end 'Still unsolved.'; caption 'in 2025 his family was still asking for the records')",
+   "sources": [
+    "https://susanneberger.substack.com/p/the-raoul-wallenberg-research-initiative-464",
+    "https://www.israelreport.org/en/?p=3478",
+    "https://encyclopedia.ushmm.org/content/en/article/raoul-wallenberg-and-the-rescue-of-jews-in-budapest"
+   ]
+  },
+  {
+   "claim": "Caption: researchers have long said Russian archives hold Wallenberg files that were never released (2011: FSB officials confirmed withheld pages; 2025 letter: thousands of pages in the FSB archive never made available)",
+   "sources": [
+    "https://www.themoscowtimes.com/2011/10/10/the-fsb-should-open-up-the-wallenberg-files",
+    "https://susanneberger.substack.com/p/the-raoul-wallenberg-research-initiative-464",
+    "https://carnegieendowment.org/middle-east/posts/2017/09/the-lubyanka-keeps-its-secrets-russia-and-the-wallenberg-case"
+   ]
+  },
+  {
+   "claim": "B05: Wallenberg's school graduation day at Nya Elementar, Stockholm, May 1930, photographed by Berit Wallenberg, with his mother Maj von Dardel (picture text / caption 'at his school graduation in 1930 with his mother')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg,_Stockholm,_Sweden.jpg",
+    "https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg_and_students,_Stockholm,_Sweden.jpg",
+    "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Raoul Wallenberg.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Raoul_Wallenberg.jpg",
+   "licence": "Public domain ({{PD-Sweden-photo}}; Swedish photo before 1969, so PD-1996 for the US per the template)",
+   "licence_url": "",
+   "author": "unknown (source: Hagströmer & Qviberg Fondkommission AB / USHMM Photo Archives)",
+   "date": "c.1944 (undated on Commons)",
+   "depicts": "PHOTOGRAPH, c.1944, unknown Swedish photographer: head-and-shoulders portrait of Raoul Wallenberg in a dark suit and tie, facing the camera (widely published as his passport photograph of 1944; Commons gives no date; source USHMM Photo Archives / Hagströmer & Qviberg). A small original (552 px) enlarged with Lanczos only: softness is real, not damage to fix. Not taken in Budapest or in custody.",
+   "orig_size": "552x736",
+   "crop": [
+    0,
+    20,
+    552,
+    572
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Raoul Wallenberg Schutzpass 29. September 1944.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg_Schutzpass_29._September_1944.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Raoul_Wallenberg_Schutzpass_29._September_1944.jpg",
+   "licence": "Public domain ({{PD-ineligible}})",
+   "licence_url": "",
+   "author": "Royal Swedish Legation, Budapest (Commons: 'diverse')",
+   "date": "1944-09-29",
+   "depicts": "DOCUMENT (scan), dated 29 September 1944, Budapest: the upper half of a Swedish 'SCHUTZ-PASS' (protective passport) from the Royal Swedish Legation, with the holder's details and her small photo, and the words 'SCHWEDEN / SVÉDORSZÁG' with three crowns. This pass was signed by Minister Carl Ivan Danielsson and initialled by Wallenberg (initials are on the lower half, cropped out): call it 'a pass like this', never 'his signature'; do not name the holder.",
+   "orig_size": "1565x2408",
+   "crop": [
+    0,
+    0,
+    1565,
+    1250
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Raoul Wallenbergs sista rapport 1944-12-08.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenbergs_sista_rapport_1944-12-08.pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Raoul_Wallenbergs_sista_rapport_1944-12-08.pdf",
+   "licence": "Public domain ({{PD-Sweden-URL9}}; Swedish National Archives)",
+   "licence_url": "",
+   "author": "Raoul Wallenberg",
+   "date": "1944-12-08",
+   "depicts": "DOCUMENT (typescript), Raoul Wallenberg's report of 8 December 1944 on the situation of the Hungarian Jews ('Rapport rörande de ungerska judarnas läge'), Royal Swedish Legation letterhead, Swedish National Archives; top of page 1 only. The '19.12.44' in the margin is a filing/distribution note, not the date of writing. A document from before his detention: never present it as written in January 1945 or in custody.",
+   "orig_size": "1235x1727 (page 1)",
+   "crop": [
+    0,
+    0,
+    1235,
+    965
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Raoul Wallenberg young.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg_young.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Raoul_Wallenberg_young.jpg",
+   "licence": "Public domain ({{PD-Sweden-photo}} + {{PD-US-expired}})",
+   "licence_url": "",
+   "author": "unknown",
+   "date": "undated (1920s, as a teenager)",
+   "depicts": "PHOTOGRAPH, undated (he looks to be in his teens, so the 1920s), unknown photographer: studio portrait of the young Raoul Wallenberg, arms folded, open-collared shirt, plain dark background. A picture of him long before the war: never present it as taken in Budapest, in Moscow or in prison.",
+   "orig_size": "1920x2560",
+   "crop": [
+    0,
+    120,
+    1920,
+    2000
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Raoul Wallenberg, Stockholm, Sweden.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg%2C_Stockholm%2C_Sweden.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Raoul_Wallenberg%2C_Stockholm%2C_Sweden.jpg",
+   "licence": "Public domain ({{PD-Sweden-photo}})",
+   "licence_url": "",
+   "author": "Berit Wallenberg",
+   "date": "1930-05",
+   "depicts": "PHOTOGRAPH, May 1930, Berit Wallenberg (Swedish National Heritage Board collection): Raoul Wallenberg, aged about seventeen, on his school graduation day in Stockholm (Nya Elementar), in a white student cap, holding armfuls of flowers and balloons; on the right his mother, Maj von Dardel (1891-1979), also in a student cap and a fur-trimmed coat. Cropped to a square. A happy day long before the war: never present it as anything later.",
+   "orig_size": "702x1024",
+   "crop": [
+    0,
+    150,
+    702,
+    852
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-10; PD only (Swedish photos under PD-Sweden-photo, Swedish official documents, a PD-ineligible pass). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching); B03 cropped from Commons' page-1 render of the PDF (crop in page px). The famous 'at his desk' portrait (File:Raoul Wallenberg 214082a.jpg, tagged PD-Sweden-photo) was REJECTED: it is very likely Thomas Veres's 1944 Budapest photograph (USHMM), so the Swedish tag is doubtful."
+}

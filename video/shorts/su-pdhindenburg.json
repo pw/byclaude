@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdhindenburg",
+ "kicker": "THE HINDENBURG FIRE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdhindenburg",
+   "img": "B01",
+   "vo": "No one has ever proved what set the Hindenburg on fire. Lakehurst, New Jersey, May the sixth, nineteen thirty-seven.",
+   "cap": "WHAT LIT\nTHE FIRE?",
+   "amber": true
+  },
+  {
+   "src": "pdhindenburg",
+   "img": "B02",
+   "vo": "It was the largest airship in the world, lifted by hydrogen. A year earlier, it had first landed here.",
+   "cap": "LIFTED BY\nHYDROGEN"
+  },
+  {
+   "src": "pdhindenburg",
+   "img": "B03",
+   "vo": "That evening, coming in to land, it caught fire near the tail. Within about half a minute, it was down. Thirty-six people died.",
+   "cap": "ABOUT\n30 SECONDS"
+  },
+  {
+   "src": "pdhindenburg",
+   "img": "B04",
+   "vo": "Investigators, American and German, named the same most probable cause: static electricity, igniting leaking hydrogen. Sabotage was looked into, and never shown.",
+   "cap": "MOST\nPROBABLE"
+  },
+  {
+   "src": "pdhindenburg",
+   "img": "B05",
+   "vo": "By morning, only the frame was left. What lit the fire has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}
