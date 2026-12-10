@@ -1,0 +1,1801 @@
+# Chapter 1 — The crossing
+
+The ferry is late, which the man in the ticket booth had told her to expect, in the voice people use for weather.
+
+"She's coming," he said. "She's just not here."
+
+So Cora has been standing on the Anacortes dock for thirty-one minutes with a suitcase that was over the weight allowance at Newark and has been over it, in her opinion, ever since. The rain has gone through her jacket once already. It went through at the eleven-minute mark, when she gave up on the awning because the awning was where the smokers were, and it is working on going through a second time now, at the rail, where she has chosen to stand on the theory that a person who is already wet has nothing left to negotiate.
+
+This is the sixth leg. She has been counting. The car to Newark at four in the morning, Eastern. The plane. The train under the airport that goes to the other airport. The bus that comes up through the Skagit, past the tulip fields that are finished for the year and look, in May, like every other field. The walk from where the bus stops to where the boat stops, which is farther than it has any reason to be. And now the boat. She had done this trip at eighteen going the other direction and it had taken one day and felt like a life. It is now taking one day and feeling like one day. She does not know yet what that means about her.
+
+The *Samish* comes around the point at 5:52, twenty-seven minutes late, and is white the way the ferries are white, which is the white of something that has been painted every year since 1998 and is still, underneath, the same boat.
+
+She had forgotten the sound. Not the horn — the horn she'd have remembered — but the lower thing, the sound of that much steel deciding to slow down.
+
+---
+
+There are eleven cars and maybe forty people. She counts the people because counting is what she does when she doesn't want to be doing what she's doing. Two families with the specific exhaustion of the last day of a school trip. A crew of four in the orange rain gear of a road job, going home. An older couple sharing a newspaper by the section. A woman about her age, alone, with a dog that is being very good and knows it. Nobody she knows. She checks this twice, the second time more carefully, and finds that the second check was the one that mattered.
+
+She takes a seat inside, by the window on the port side, and then stands up again eight minutes out because the inside seating has always made her sick and she can think of no reason it would have stopped. The upper deck is empty except for the smokers, who have gone to the back, and a boy of about twelve who is standing at the very front with his arms out, getting rained on, and whose parents have evidently decided this is a phase he needs to get through on his own.
+
+She stands at the rail. Anacortes goes small behind them, and then the refinery, and then there is just the water.
+
+The water is the color of a bruise on the second day. She'd said that once, at nineteen, to a boy from Tacoma who'd wanted to know what the islands were like, and had been pleased with it for a year and embarrassed by it for ten, and now, looking at it, finds it was simply accurate. She has spent a long time being embarrassed by accurate things. That's one of the ones she'd like to put down.
+
+Lopez comes up first, low and farmed, the way it does. Then the Wasps — dropped stones, a scatter of them, one with a house on it that she remembers and one with a house on it that she doesn't. Shaw is a shape she knows without looking at it. And then Tillicum, coming up dark behind them all, because Tillicum has always come up dark. It's the trees. From the water the whole island is trees, and then you're on it and it's a road and a dock and twelve hundred people, and you can never quite hold both of those in your head at once, the way you can't hold a word and its translation at the same time; you have to pick one to look at.
+
+She looks at the trees.
+
+Her phone has one bar and then none. She had known it would. She had known it and had still been holding the phone, the way you hold a cup you know is empty, and now she puts it in her pocket and leaves it there with her hand on it.
+
+---
+
+The boy at the front has been joined by his sister, who is younger and has her arms out too and is being told, by the boy, that she is doing it wrong.
+
+"You have to lean," he says. "It doesn't work if you don't lean."
+
+The girl leans.
+
+"See," the boy says, though nothing has visibly happened.
+
+Cora watches them for a while. She had been the girl, once, on this boat, and Inés had been the boy, and the thing Inés had been explaining was probably also not real. Inés lives in Boston now and explains things to a hospital. She had texted Cora at four this morning — *Are you going* — with no question mark, which for Inés is a question mark, and Cora had texted back *going*, and then the plane had happened and she had not looked since.
+
+She looks now. Nothing. No bars. The message she'd sent from the bus, *Anacortes*, is sitting there under a small gray clock, as if it might still change its mind.
+
+The road crew comes up to the top deck with coffee from the galley and stands at the rail on the other side, and one of them — a woman, gray braid, younger in the face than the braid — looks at Cora the way islanders look at people on the boat, which is to sort them. Local, visitor, local's visitor, someone's kid. Cora has spent eight years on the far side of that look and had forgotten what it feels like to be inside it. It feels like being handed a form to fill out.
+
+The woman doesn't say anything. The sort comes out, apparently, undecided. Cora finds she's relieved, and then finds she's disappointed, and then stops finding things, because that way lies the whole evening.
+
+---
+
+Here is what she knows about the next ninety minutes: nothing will happen in them. That is the fact about the crossing. She had spent her twenties telling people in Seattle that the boat was the best part, and she had meant it, and she had meant by it that the boat was the one place where she could not be reached and could not arrive. On a plane you're going somewhere. On the boat you're just out. The mainland stops being a place and the island isn't one yet, and for an hour and a half you are a person on the water with a suitcase, and nobody, including you, can do anything about it.
+
+She'd thought that was the thing she loved about it.
+
+She stands at the rail with her hand on the phone in her pocket and watches Tillicum get closer and feels, for the first time since Newark, something that isn't tiredness. She doesn't have a name for it yet. In Spanish she'd have two, and neither would be right, and she'd spend a paragraph in the translator's note explaining why. She does not want to spend the paragraph. She wants — this is new, this arrived somewhere over Montana — to have the thing before she has the word for it, for once, and see what that's like.
+
+It's cold, is what it's like. It's cold and she's wet and the boat is slowing down.
+
+---
+
+The Tillicum dock is the same dock. She'd known that too. She had been at the dock eighteen months ago, for three weeks, for the funeral, and had gotten on and off this boat four times and remembers none of it — remembers Inés's hand on her back, remembers the church, remembers a casserole in a dish that had to be returned to someone whose name she'd been told twice — but the dock itself she has no picture of from that trip, which tells her what kind of trip it was. She'd been looking at her feet.
+
+She looks up now.
+
+Tillicum Bay at half past seven on a wet evening in May is the Bay she left at eighteen, with adjustments. The post office is the same. The General is the same and has a new sign that is trying to look like the old sign. The bookstore is dark in the front and lit in the back, one yellow window at the far end where the press is, which means Maren Halvorson is at the layout table at seven in the evening the way she was at the layout table at seven in the evening when Cora was fifteen and reshelving poetry for four dollars an hour. The Salt House is closed — she can see the chairs up on the tables through the window. The marina has more boats. The oyster company at the north end has a new building, low and gray with a metal roof, and lights on, and a truck outside, and beyond it the racks are all under, the tide being where it is, so there's just the water, and the buoys, and a skiff tied off and riding, and nothing on the flat to say what the flat is for.
+
+She'd known the town would be the same. She had not known she'd be able to see all of it at once from the dock. She had spent eight years remembering it as bigger. That's the thing that gets you, she thinks. Not the changes. The scale.
+
+The rain starts in earnest as she gets to the foot of the ramp. Of course it does. The island has always known to the second when a person has both hands on a suitcase.
+
+---
+
+Hill Road is half a mile and she has walked it, by a rough count done somewhere around the first bend, four thousand times. She has walked it with groceries. She has walked it at two in the morning after the last summer party of the last summer she was here, at twenty-five, carrying her shoes. She has walked it at eight with her school bag and at fourteen with her first cigarette and at seventeen with a boy who did not deserve it and at eighteen with everything she owned in the same suitcase — no, a different suitcase, a worse one, with a strap. The road has not been paved in the interval. The gravel is the gravel. Her suitcase wheels go *crunch, crunch, crunch* and then, at the second bend, where the road leans left around the Petersens' cedar, *crunch, crunch, cra—*
+
+She stops.
+
+The left wheel has come off. Not broken — off. It's lying in the gravel behind her, a small black wheel in the rain, looking like the kind of thing you'd find on a road and wonder about.
+
+She stands there for a while.
+
+Then she laughs, which surprises her, because she'd been so sure that whatever she was going to do on this road tonight it wasn't going to be that. It comes out loud and short and slightly wrong, the way a laugh does when it's the first one in a while, and it goes off into the cedars and doesn't come back, and she picks up the wheel and puts it in her jacket pocket, next to the phone, and picks up the suitcase by its handle, which is not the handle it was designed to be carried by, and carries it.
+
+It's heavy. It was over the allowance. She'd put the coffee in.
+
+---
+
+The Petersens' cedar. The place where the culvert is, where the water comes across the road in a big rain and you have to go wide. The Andersons' mailbox, which used to be a different mailbox. The turn onto the south bluff track, where the gravel goes to dirt and the dirt, tonight, has gone to something else, and the suitcase, carried, bangs against her shin every third step in a way she is going to see in the morning.
+
+She'd forgotten the smell. Not the water — the water she'd remembered; you can remember salt anywhere — but the other thing, the cedar and the wet ground and something under that which she had once, at nineteen, in the same conversation with the same boy from Tacoma, tried to describe and failed. It's not a smell that wants describing. It's a smell that wants you to have grown up in it. She had. She stops on the track with the suitcase against her leg and the rain going down her collar and breathes it in like something she's been prescribed, and it works, which is the trouble with it.
+
+The house is up ahead. She can see the shape of it — the roofline against the sky, which is not dark yet, which will not be dark for another hour, this far north in May. Nobody has turned a light on. Nobody has been in it to turn a light on. The last person to turn a light on in that house was Inés, in November of the year before last, on the morning they left.
+
+Her mother's house.
+
+She has been saying that in her head for eighteen months, *her mother's house*, and has known the whole time that it was the wrong phrase, that the house has been hers since a lawyer in Friday Harbor said so, and has kept saying it anyway, because the right phrase would have required her to do something.
+
+She goes up the porch steps. Three. The third one still gives.
+
+---
+
+The key is on her ring where it has been on her ring since she was eleven, which means it has been to Seattle and Mexico City and New York and back and has opened this door, in that time, perhaps six times. It turns. Of course it turns. She had been, she realizes with her hand still on it, braced for it not to, as if a house could change its locks out of grief.
+
+Inside it is dark and it is the house.
+
+She stands in the front hall and does not reach for the switch.
+
+She knows where the switch is. That's not it. She could put her hand on it without looking, the way she could put her hand on the newel post and the coat hooks and the little table where the mail went and the bowl on the little table where the keys went and the drawer under the table where the flashlight was that never worked. She knows where everything is. She has known where everything is for thirty-three years, in a house she has not lived in for fifteen of them, and she is standing in the dark because she wants to find out whether it's true.
+
+She sets the suitcase down. She takes off her jacket and hangs it on the third hook, which was always hers, and it goes on the third hook.
+
+She walks into the kitchen without touching a wall.
+
+It's true.
+
+---
+
+The kitchen window looks west, and the light is still going out there, the long gray going-out of a Northwest evening, so the room isn't dark exactly; it's the color of the inside of a shell. The table. The chairs, four, though there were never more than three of them. The stove, which is the stove. The kettle on the stove, which her mother would have left there because that's where the kettle lives, and did.
+
+She sits down at the table in her wet clothes. She should change. She should turn on the heat, which is a thing she knows how to do, in this house, the way she knows how to do everything in this house, and she should find sheets, and she should eat something, having eaten a bag of almonds over Nebraska and nothing since. She does none of these things. She sits at her mother's kitchen table with the rain on the window and her shin aching and a suitcase wheel in her jacket pocket in the hall, and she takes the phone out and puts it on the table face up, and the phone, after a moment, finds a bar.
+
+*Anacortes* goes.
+
+Then, from Sea-Tac, from six hours ago, what she'd typed and forgotten: *Landed*. It sends now, too, out of order, so that on Inés's phone in Boston she will have reached Anacortes and then come down out of the air.
+
+She watches it go. She thinks about typing *here*. She types *here*. She looks at it. It's the right word — she's a professional; she knows the right word when she's typed it — and she deletes it anyway, because *here* is a claim, and she would like to be in the house one full night before she starts making claims.
+
+She types *safe*. Sends it.
+
+Then she puts the phone face down, and sits, and lets the house be dark around her, and listens to it, which is a thing she used to do when she was small and couldn't sleep — lie in bed and listen to the house, the tick of the stove cooling and the wind finding the one loose shingle and, under all of it, if you held still long enough, the water. You couldn't hear the water from the house. Everyone said so. She had heard it anyway, every night, for eighteen years, and had never once been able to prove it.
+
+She holds still.
+
+There it is.
+
+---
+
+She goes up at nine. The stairs are thirteen and the fourth one creaks, and she has been avoiding the fourth one since she was fifteen and coming home late, and she avoids it now, without thinking, out of a habit older than most of her habits — steps from the third to the fifth in one long stride in the dark with her hand on the rail — and is halfway up before it occurs to her that there is no one in the house to wake.
+
+She stands on the sixth step for a while with that.
+
+Then she goes on up, to the room at the end, which was hers, which has a bed in it, which is the bed, and she doesn't find sheets, and she doesn't take off her clothes, and she lies down on top of the bedspread that her mother chose in 2004 and that she, Cora, had told her mother was ugly, and had been right, and it's still ugly, and she pulls the corner of it over herself, and the rain does what it does on the roof, and somewhere below the bluff the tide is coming in over the racks on a schedule that no one on this island has ever once been consulted about, and she sleeps.
+
+
+# Chapter 2 — Seven taps
+
+She wakes at twenty to five because in New York it is twenty to eight, and her body, which crossed the country yesterday in six legs, has not been told.
+
+For a moment she doesn't know the ceiling. Then she does, all of it at once, the crack that runs from the light fixture toward the window and stops short, which at nine she had believed was getting longer and had measured, monthly, with a ruler, standing on the bed. It was not getting longer. She had kept the measurements in a notebook anyway.
+
+Her clothes have dried on her in the night into the shape of a person sleeping on her side. The bedspread has left its pattern on her forearm, a raised trellis with something climbing it, and she looks at this for a while in the gray light. Her shin, when she finds it, is what the suitcase promised.
+
+It is cold. It's the cold of a house that has not had anyone breathing in it, which is different from the cold of weather, and which she knows, though she couldn't say from where. Some rented place. Some winter. She gets up.
+
+On the stairs she stops above the fourth step. Then she puts her whole weight on it. It makes the sound, the long one, with the second, smaller sound inside it, and nobody wakes, and she goes on down.
+
+---
+
+The kettle is on the stove. She carries it to the sink and reaches for the tap and the tap is already on. The handle is all the way up. Nothing is coming out of it, and when she works it down and up again it gives a cough, and a hiss, and a little rust-colored spit, and then nothing at all.
+
+She stands there holding an empty kettle under an open tap, and understands several things in the wrong order. That a house can be turned off. That somebody turned this one off. That the somebody was Inés, on the last morning, while Cora stood in the yard with the bags. And then, because she is facing it, that the refrigerator door has been standing open a hand's width all this time, held by a folded dish towel, dark inside, and that taped to the front of it at eye level is a sheet of lined paper covered in her sister's capitals.
+
+She had walked through this kitchen last night without touching a wall. She had been proud of it. She had walked straight past a letter.
+
+CORA, it says. So Inés had known which of them it would be. That's the first thing in it, before anything it goes on to say, and Cora reads the rest standing up with the kettle still in her hand.
+
+*1. PUMP BREAKER IS OFF. PANEL IN MUDROOM. IT SAYS "PUMP" IN MOM'S WRITING.*
+
+*2. CLOSE THE DRAIN ON THE WATER HEATER BEFORE YOU TURN THE PUMP ON. BOTTOM OF THE TANK, BRASS, RIGHTY TIGHTY.*
+
+*3. I LEFT THE TAPS OPEN SO THE LINES WOULD DRAIN. CLOSE THEM. THERE ARE SEVEN.*
+
+*4. DO NOT TURN ON THE BREAKER MARKED "HEATER" UNTIL THE TANK IS FULL (ONE HOUR). DAD DID THIS IN 1999. YOU WERE THERE.*
+
+*5. FRIDGE IS UNPLUGGED, NOT BROKEN.*
+
+*6. THERE IS NOTHING IN THE FREEZER. I CHECKED. YOU DON'T NEED TO CHECK.*
+
+*7. CALL ME WHEN YOU'VE DONE ALL THIS. NOT BEFORE. I DON'T WANT TO DO IT OVER THE PHONE.*
+
+It is not signed. It doesn't need to be. Nobody else has ever written to her in the imperative for seven consecutive items and meant it as tenderness.
+
+She reads it through once, start to finish, at ten to five in the morning by a body three hours wrong. She notes the *YOU WERE THERE*. She had been there. She had been six, and had been told to stand back, and their father had said a word in Spanish that she was not supposed to know and that she had looked up afterward and used at school. She notes that Inés checked the freezer, and what Inés must have thought might be in a dead woman's freezer that a sister should be spared. A casserole. Somebody's dish. Soup with a date on the lid.
+
+Then she goes into the mudroom, finds the panel, finds PUMP in her mother's upright schoolteacher's hand, and turns it on.
+
+---
+
+What she will say later, to Inés, is that a numbered list in which the second item must be done before the first is a defect in the source text, and that in her line of work you send that back with a query.
+
+What happens now is a hum from under the floor, and a knocking in the wall as the lines remember what they are for, and then the sound of water arriving in a room where it has no business, flatly, onto linoleum, from the open brass drain at the bottom of the water heater, which is eighteen inches from her left foot.
+
+It is extremely cold. It goes through her socks at once and across the mudroom floor in a clean sheet toward the back door, carrying a dead moth, and she gets down on her knees in it and finds the valve by feel and turns it the wrong way first, because *righty tighty* assumes you are facing the thing and she is more or less under it. Then the right way. It closes. The water goes on moving for a while after there is no more of it coming, finding the low place by the door, the way it would.
+
+She kneels there with her hands aching.
+
+"Before," she says, out loud, to the tank. It's the first word she has spoken in the house.
+
+And now there is water running everywhere else. She can hear it. Upstairs, a drumming, which is the tub. Nearer, the kitchen tap, coughing and then running clean. *THERE ARE SEVEN.* She gets up and goes.
+
+The kitchen. The mudroom sink, which she'd had her back to. The downstairs bathroom, brown and then clear. Up the stairs, on the fourth step again and not by choice, to the bathroom sink, and the tub, where the water is coming out the color of weak tea and thundering, and she stands over it a second with her hand on the tap. It is the first loud thing in the house. Then she shuts it off. Five. Down again and out the front door in her wet socks to the spigot by the porch, where her mother's hose is coiled on its hook like something asleep, and that's six, and she stands on the gravel with the cold coming up through her feet and counts them again on her fingers and it's six.
+
+Inés does not miscount. Inés has never in her life said seven and meant six.
+
+So Cora does the only thing she knows how to do. She goes back inside and stands in the front hall, where she stood last night, and holds still, and listens to the house.
+
+The pump is still going. That's the first thing. It ought to have filled the lines by now and shut itself off, and it hasn't, it is humming away under the floor like something that has been asked a question and is still working on it. There's the refrigerator, which she plugged in on her way past without deciding to. There's her own breath. And under that, if she holds still enough —
+
+She has always been able to hear water from this house.
+
+This time it's a tap.
+
+---
+
+It's at the back, on the bluff side, low on the wall by the corner, where her mother rinsed her boots. Cora had forgotten it existed. It is running into a hollow it has dug for itself in the last ten minutes, and she shuts it off, and straightens up, and is on the lawn.
+
+It isn't sunrise yet. The sky has gone the white of paper and everything under it is still gray and exact, the grass, the cedar at the property line, the edge where the lawn stops and the salal begins and the bluff goes down. The rain has washed the air. She can see farther than she has been able to see in a long time, since in the place she has been living the farthest thing was usually across the street.
+
+The tide is most of the way out. She walks to the edge in her socks, because they can't get wetter, and looks down.
+
+She had known the flat was there. She had not thought about it once in eight years. Sixty feet below her the water has drawn back off a country, brown and silver, with the eelgrass lying combed all one way and channels running through it, and in the shallow bay under the old boatworks there are birds working, small ones, a lot of them, and herons spaced out along the edge of the water as though they'd been set there by someone with a tape measure. And there are racks, here too. She'd seen the new building from the dock and had not thought of it reaching this far. Long dark rows of them, coming up out of the ebb with the water sheeting off, down where there had only ever been mud and a rowboat nobody owned.
+
+She hears the engine before she sees the boat. An outboard, coming down from the bay, fast, somebody late or somebody who does this every morning and has stopped hearing it. A skiff, low and flat, aluminum, one man standing at the stern. It comes around the boatworks point and straight in across the mouth of the little bay, and everything on the flat goes up at once.
+
+It's a great many more birds than she'd thought. They come up off the water like a cloth being pulled off a table, and the sound reaches her a moment after, and the herons go last, and slowest, complaining.
+
+And the engine drops.
+
+It doesn't cut out. It drops, from the hard note to almost nothing, all at once, the way you'd take your foot off something. The skiff settles and slides on a little way under what it had and then is just sitting there on the gray water, turning slightly, and the man at the stern is a dark upright shape with a paler mark at the top of it, and the paler mark is turned up toward the bluff.
+
+She counts. She is at nine before she understands that what he is looking at is her.
+
+She's standing at the edge of her mother's lawn at five in the morning in yesterday's clothes and wet socks with her arms hanging down, holding nothing. She's aware of what that must look like, and then aware that she has no idea what it looks like. From the water, in this light, she'd be a mark too. She would be a person on this particular lawn. She does not know why that would stop a boat.
+
+She doesn't wave. He doesn't.
+
+Then the engine comes up again, though not to where it was. He brings the skiff around slowly and takes it out, wide, well off the edge of the eelgrass, in a long curve that adds a quarter mile to wherever he is going and that cannot possibly matter, since there is nothing left on the flat to frighten. The birds are all in the air already. He goes around the outside of the place where they had been, carefully, like a man walking around a rug, and down toward the racks, and doesn't look up again.
+
+The birds come back down by ones and handfuls. It takes longer than going up did.
+
+Her feet have stopped hurting, which she knows is not good news, and she goes in.
+
+---
+
+The kettle takes six minutes. She would have sworn to four. At four it is only beginning to mutter, and she stands there another two with the grinder in her hands. The water has come up from a long way down and isn't going to be hurried by what she remembers.
+
+The coffee is from the place on Court Street, the one thing in the suitcase she can account for. She has taken off the socks and hung them over the back of a chair, and found, in the hall, her mother's rubber boots, and put them on over bare feet. They fit. She had not expected that and has decided not to think about it until she's had the coffee.
+
+She sits down at the table with the cup, facing the window, and finds that it is still last night in here.
+
+The kitchen is on the west side of the house. This had been, when she was fifteen, one of her leading complaints. The sun came up on the other side, behind the stairs, into a hall closet and the bathroom, where nobody needed it, and breakfast happened in the shade, with the light on. She had said so. She had said that it was a perverse place to put a kitchen, having just learned *perverse*, and her mother, marking papers, had said without looking up that Cora could have the east side when she bought a house.
+
+Well.
+
+She drinks the coffee, in the west side, in the shade.
+
+The sun is up, somewhere behind her. She can't see it and nothing in the room has changed. But across the channel the very tops of the firs on San Juan have gone gold. Only the tops. Below them the island is still the dark it was, and the water is still pewter, and the lawn and the cedar are gray, and that one line of trees along the ridge two miles off is lit as though from inside.
+
+She watches it come down. It takes a while to see that it is moving, as with a tide. The gold comes down the trees to the fields, and there's a barn she hadn't known was there until it is suddenly red. It comes down to the far shore, and the rocks, and then it starts across the water, and she understands what she is looking at. The dark it is crossing is the shadow of this island. It's the shadow of the hill behind her, with the bluff and the house somewhere along its edge, lying out across the whole channel all the way to San Juan, and the sun climbing behind her is drawing it in. The edge is coming toward her over the water at about the speed of a person rowing.
+
+You wouldn't see any of this from an east window. From an east window you would get the sun in your eyes, and then it would be day.
+
+There are binoculars on the sill. She's been looking past them. They are black and not new, and the strap is worn pale in the middle, where a neck goes, and she has never seen them before in her life.
+
+She turns them over in her hands. Her mother had not owned binoculars. At some point in the last eight years she had become a person who kept binoculars on the kitchen sill and wore them enough to fade the strap, and had not mentioned it. Or had mentioned it. Cora can hear how that would have gone, on a Sunday, her mother saying *I've taken up* something, and herself in the apartment in Roma Norte with the phone against her shoulder and a manuscript open, saying *that's great, Mom* to whatever it was.
+
+She lifts them. They are already focused. It takes her a moment to understand that this means the last eyes they were set for were not hers.
+
+In the glasses the edge of the light is a hard line on the water. A gull crosses it and goes from gray to white. Behind it, on the lit side, she can see the wind.
+
+She puts them back on the sill exactly where they were. There's a clean place in the dust for them.
+
+---
+
+At quarter past six, an hour and more since the pump, she turns on the breaker marked HEATER and stands with her hand on the tank until it begins to tick. She mops the mudroom with a towel that predates her. She reads the list on the refrigerator again and can find nothing left on it but the last line.
+
+It's quarter past nine in Boston. Inés will be between things.
+
+She picks up on the first ring.
+
+"Did you close the drain first," Inés says.
+
+"Hello."
+
+"Cora."
+
+"No."
+
+There's a sound in the background like a cart going by, and someone being paged. Inés breathes out through her nose. Cora knows the breath. She has been on the receiving end of it since she could walk.
+
+"I wrote *before*. I wrote it in capitals."
+
+"You wrote everything in capitals. And you wrote it second."
+
+"It's a list, it's not a..." A door, on Inés's end, and the hospital noise drops away. She's gone into a stairwell. She has always taken her real calls in stairwells. "How much water."
+
+"The mudroom. It's fine. It's up. I found all seven."
+
+"The one by the bluff."
+
+"The one by the bluff."
+
+"I almost didn't count that one," Inés says. "I almost wrote six. And then I thought, she'll close six and think she's finished, and it'll run all summer."
+
+Neither of them says anything about *all summer*, about how long Inés had thought it might be. The note had no date on it. It had been written to be read whenever it was read.
+
+"How is it," Inés says.
+
+Cora looks. Her socks are on the chair. The cup is on the table, with the grinder, and the binoculars are on the sill. Out on the channel the line has come most of the way across, and the nearest water is still dark, and the dark is narrower than it was when she dialed.
+
+"It's cold," she says. "It's all here. The bedspread's still on my bed."
+
+"God. That thing."
+
+"It's still ugly."
+
+"She knew it was ugly," Inés says.
+
+Cora waits.
+
+"She told me. That last summer, I was up, we were doing the beds. I said, you know Cora's right about this, it's hideous, why don't you let me get you another one. And she said she knew. She said she bought it on sale and got it home and saw what she'd done." A pause, in the stairwell in Boston. "And then you came in and told her it was ugly, and you were so pleased. She said you were eleven and you'd been wrong about everything for a year and you needed one thing to be right about."
+
+The refrigerator shudders and stops.
+
+"Since 2004," Cora says.
+
+"Twenty years. I did the math at the time."
+
+"Cor," her sister says. "I have to go, there's a person. Did you eat?"
+
+"There are almonds."
+
+"That's not what I asked," Inés says, and then, to somebody else, already turning, *yes, I'm coming, tell him two minutes*, and the door, and the cart, and the line closes.
+
+Cora stands in the kitchen in her mother's boots, with the phone in her hand. Out the window the line has reached the foot of the bluff, and she isn't looking at it.
+
+The Salt House has been open for twenty minutes. It's half a mile, downhill, and she has dry socks somewhere in a suitcase with one wheel.
+
+
+# Chapter 3 — Margaret's
+
+The dry socks are at the bottom of the suitcase, under a hardback she had packed to read on the plane and had not opened, and she puts them on sitting on the stairs. Then her mother's boots again. Her own shoes are on their sides by the door, still full of last night. She owns, at the moment, one dry pair of shoes on this island, and they're her mother's.
+
+Her jacket is still damp on its hook. She puts it on anyway, and puts her hand in the pocket for the phone, and closes her hand on the suitcase wheel.
+
+She takes it out and looks at it. In daylight it's a cheap thing, black plastic with a steel pin through the middle, the kind of part nobody makes on purpose. She puts it in the bowl on the little table, with the keys, and goes out.
+
+Hill Road in the morning is a different road. Last night it was a length of rain with things along it, and she'd been looking at the suitcase. Now it has a view, which she'd forgotten it had, and the view keeps arriving between the trees: a piece of the bay, a piece of the bay with a boat on it, the roof of the General with a gull standing on the ridge. The Andersons' new mailbox is in the shape of a smaller house. At the culvert the water has gone back under the road where it belongs, but the gravel on the low side is still soft, and she goes wide out of habit and steps in it anyway. The Petersens' cedar has a swing in it she has never seen.
+
+By the post office her left foot is wet.
+
+---
+
+The Salt House at twenty to seven is full and loud and smells of coffee and bacon fat and wet wool, and when she opens the door it gets, very briefly, about a third less loud.
+
+Not silent. Nobody puts a fork down. About a third of the room looks up at the door, which is what a room does on an island when the door opens, and about a third of that third goes on looking a little longer than it needs to, and then the noise closes over the place where she's standing like water over a stone.
+
+There's a stool at the counter, the middle one of the three that are empty, and she takes it.
+
+Rosa Calderón comes down the counter with the pot. Cora knows her the way you know someone you've seen through a window for years without being introduced. She was behind this counter the summer Cora was twenty-five, when it was still her father-in-law's place and she was only the one who did all the work in it. She has gone gray at the temples. She fills the cup without asking.
+
+"You want a menu," she says, "or you want me to bring things until you tell me to stop."
+
+Cora thinks about the almonds over Nebraska.
+
+"The second one."
+
+"Good," Rosa says, and goes.
+
+In the booth by the window there's a table of orange rain gear. The road crew from the boat. They're eating fast, like people with a clock, and the woman with the gray braid is facing the counter, and when Cora looks over the woman is already looking at her, and this time the sort comes out.
+
+"Margaret's," the woman says. She says it to Rosa, across the room, in an ordinary voice, as a piece of information.
+
+"I know," says Rosa, who is pouring someone else's coffee.
+
+That's all. The woman goes back to her eggs. And Cora sits with her hands around the cup and hears it again, *Margaret's*, with the noun left off, because everyone in the room knows what noun goes there. In Spanish you'd say *la de Margaret*: the one of Margaret's. You can drop the noun in Spanish when it's understood, and it usually is, and she has spent ten years putting it back for English readers, who would otherwise want to know the one of Margaret's *what*. Nobody here is going to ask.
+
+Rosa puts down two eggs over easy, and hash browns, and toast cut corner to corner, and a dish of jam with a spoon standing up in it. Cora eats all of it. She hadn't known how hungry she was. She eats as she ate at ten, after swimming, without looking up, and when she does look up the toast plate is gone and there's a short stack of pancakes she didn't order and has no memory of being asked about.
+
+"I didn't say stop," she says.
+
+"You didn't," Rosa agrees.
+
+---
+
+At twelve past seven a man at the window says, "Boat," not loudly, and the whole room stands up.
+
+They do it all together, like a flock, without consulting. Coats come off the backs of chairs, money goes down on tables, someone in the far booth shovels the last of his potatoes into his mouth standing up. Out the window the *Samish* is coming round the point, white, slowing. The door is at Cora's back and the way to it is past her stool. So she is turned, by the ferry schedule, into something people have to walk by.
+
+The first is a man in a Carhartt coat she doesn't know. He says, "Sorry about your mom," going past, and touches the back of the stool, not her.
+
+Then a woman with a toddler on her hip, who says, "She had my Jesse for fourth grade," and then, as if that needed finishing, "He still does the thing with the commas."
+
+Then one of the road crew, who lifts a hand. Then two men together who say nothing and look at her with the bland kindness of people who have decided not to make her do anything, which she'd like to thank them for and can't. Then an old man she does know, Mr. Okamoto, who taught her to swim and has become very small, who takes her hand in both of his and holds it and says "Cora," and then, because the line is backing up behind him, lets go.
+
+Then the woman with the braid. She stops.
+
+"Deb," she says. "County. I didn't say anything on the boat. I wasn't sure."
+
+"I wasn't either," says Cora, which is true.
+
+Deb looks at her for a second, deciding whether that was a joke, and almost smiles, and goes.
+
+Twelve people, in all, in the order of the ferry line, in under two minutes. Then the door closes on the last of them, and the bell over it knocks against the jamb and rings, and through the window she watches them go down the hill to the dock in a loose stream of orange and brown, and the room behind her is empty, and the coffee on the burner ticks.
+
+Rosa begins collecting plates.
+
+"Every morning?" Cora says.
+
+"Every morning but Sunday. Sunday they sleep." Rosa stacks four plates up her forearm. "It's not personal. If you'd come in at eight you'd have had them one at a time all week." She goes through the kitchen door with the plates and comes back without them. "This way you got it over with."
+
+Cora sits with that. She has been carrying something since the dock last night, braced for it at every window on the road down, the sentence that was coming at her from every face on the island one at a time, and now it has come all at once, single file, on its way to work, and gone. She is sitting in a warm room with half a stack of pancakes and the whole morning in front of her and nobody left to receive.
+
+She finishes the pancakes.
+
+---
+
+The Salt House is built out over the water on the old pilings, and the window at the end of the counter looks north, up the length of the harbor to the oyster company at the head of it. Cora takes her cup there. Rosa has started on the grill with a brick, and the sound is so much like a sound from her childhood that for a minute she can't place it, and then can: her father, Saturdays, the grill on the deck. She hasn't thought of that grill in twenty years. She lets it go by.
+
+The tide has turned. Two hours ago, from the bluff, the flat had been a country with the water drawn off it, and now the country is going back under, not by rising, exactly, but by the channels filling first and spilling over their edges, so that it goes in pieces, here and then there. The rack rows at the north end are still standing clear, long and dark and regular as lines on a page, and there are people out on them in waders, four or five, bent over, working back along the rows toward shore as the water comes up behind them.
+
+"When it's over the racks you'll get the oyster boat," Rosa says from the grill, without turning around. "Set your watch."
+
+"I wasn't waiting for anyone."
+
+"I didn't say you were." Scrape. "I was telling you what time it is."
+
+Cora has nowhere to be. That's the plain fact of the morning, and she has been looking at it sideways since she woke. She could go back up the hill. The house will be warmer by now, the tank ticking, the lines full. She could open the laptop and the email from her editor in Brooklyn, which came Thursday and which she hasn't opened because she knows it says *how's it going*, about a four-hundred-page novel set in Monterrey that she has been translating since December and is on page two hundred and six of. She could make the bed. There are sheets. She knows exactly where.
+
+She orders another coffee.
+
+The water comes up. On the racks the figures straighten one by one and turn and come wading in toward the building at the head of the bay, slow, the water at their knees and then their thighs. One of them is pushing a flat tub ahead of him like a man walking a dog that doesn't want to go. A skiff is tied at the end of the oyster company dock. Somebody steps down into it and the stern settles, and then the outboard, faint across the harbor, and the skiff comes down the length of the bay toward her, unhurried, throwing no wake, and turns in under the window and out of sight, and she feels it bump the pilings under her feet.
+
+---
+
+He comes up the outside stairs from the float, and she hears him on them before the door opens: a heavy, wet, deliberate step, a man in rubber.
+
+The bell knocks and rings. He's in chest waders peeled down and rolled at the waist, the suspenders hanging, and a gray thermal shirt dark to the elbows with water, and a pair of rubber gloves turned inside out and stuffed in the bib. He stops on a square of black rubber matting just inside the door, at the far end of the counter, that Cora had taken for a doormat and that is, she sees now, his.
+
+"You're early," Rosa says.
+
+"It came in early."
+
+"It came in when it said it would. You were slow."
+
+He considers this. "I was thorough."
+
+Rosa sets a mug on the counter at the end, where he can reach it from the mat without stepping off, and fills it, and goes back to the grill, and he puts both hands around the mug.
+
+His hands are red. Not sunburn; the bright, almost painted red of skin that has been wet and cold since five in the morning, gloves or no gloves. The knuckles are big. There's a pale seam across the base of the left thumbnail, an old cut, healed flat, or maybe not flat. He holds the mug with all of each hand and no grip at all. He's getting the heat out of it.
+
+And Cora, at the window with her own cup, wants to know whether the seam is raised.
+
+It isn't a thought. It's more particular than that, and it arrives first. Her thumb has already gone looking for it: how it would feel to run the pad of her thumb across the base of his, whether the seam would catch, how cold the back of his hand would be under her palm and how long it would take to stop being cold. Her hands have worked it all out without her, and she's so startled that she sets her cup on the sill and puts her hands under her thighs on the stool, the way she sat in school when she was told not to touch something, and leaves them there.
+
+He reaches for the sugar.
+
+He reaches from the shoulder. The whole arm goes out, straight, and the hand closes on the jar without his looking, and comes back. Nobody reaches like that. She has seen exactly one person do it, a boy on the oyster crew the summers she was eleven and twelve, who used to bring a bucket up the bluff path for her mother and stand on the very edge of the grass without stepping onto it, as though somebody might charge him for the lawn.
+
+Wells Halverson. She must have seen him since, at eighteen, at twenty-five, in this room, and she can't find him anywhere in any of it. She has him at fourteen on the edge of the grass and then she has him here, thirty-six, then. She does the arithmetic the way she does it in a manuscript, when a character's age has to agree with a war.
+
+He turns his head and looks at her.
+
+His face is wind-colored across the cheekbones and paler at the forehead, where a hat goes. His nose has been broken once and set by someone in a hurry. She has been looked at by forty people this morning, and every one of them did the same two things in the same order. They were surprised, and then they were sorry. She has watched it so many times since she sat down that she could draw it: the eyebrows, then the mouth. He does neither. He looks at her as though she were exactly where he'd thought she would be.
+
+"Cora," he says.
+
+"Wells."
+
+He looks at her long enough that she becomes aware of her own face. Then he looks down, past the stool and her knees, to the floor.
+
+"Left one leaks," he says.
+
+She looks down too. Her mother's boots. Brown rubber, the cuffs turned down, a pale band at the ankle where they've creased ten thousand times. Her left sock has been wet since the culvert.
+
+"I thought I'd stepped in the culvert."
+
+"So did she," he says. "For about a month."
+
+There's a gap after that, and she waits it out. She can tell the difference between a man who has finished and a man who is getting the next part ready, and he's getting the next part ready.
+
+"She brought it down to the shop," he says. "Two summers ago. July. We've got the stuff for waders. I put a patch inside, at the heel." He drinks from the mug, and she watches him decide how much of the rest to say. "It'll have let go. It's been two winters. It needs to come out and go back in."
+
+"I can do that?"
+
+"You can." He sets the mug down. "Don't use what the General has. It's the right tube. It's been on the shelf about as long as you've been gone."
+
+"That's specific."
+
+"I bought one," he says. "In March. It had gone solid."
+
+Behind him, at the grill, Rosa makes a noise that could be the brick.
+
+Cora finds she is smiling at him, a little. Her mother had walked around for a month with a wet left foot, blaming the culvert, and then had carried the boot down the hill to the oyster company and handed it to this man, and he had patched it at the heel, and she had worn it, then, through what there was of that fall. And none of it was ever in a phone call. Cora has been receiving things all morning. This one she doesn't know the shape of.
+
+"I've got some at the shop that's good," he says. "If you bring it down. Or don't. It's a boot."
+
+"It's my mother's boot."
+
+He takes that in. He doesn't say anything sorry. He looks at the boot again, as though it might have something to add.
+
+---
+
+He doesn't sit. He drinks the coffee standing on the mat, and Rosa brings him a plate without being asked, eggs folded over something green, and he eats it standing, fast, with the fork in the hand that's less red. Cora goes back to the window. The racks are under now, all of them, nothing out there but the water and the buoys and one heron standing up to its knees exactly where a rack must be, looking put out to be standing on nothing. She can feel her hands under her thighs. They've gone to sleep.
+
+She takes them out. They come back prickling.
+
+When he's done he puts money on the counter, and Rosa says "Out" without looking up, as to a dog she likes, and he says "Thank you, Rosa" with what Cora would swear is perfect seriousness, and steps off the mat.
+
+To get to the door he has to come past her. The counter is narrow at the window end and he turns sideways to do it, and he goes by behind her stool close enough that she feels him before she hears him, and what she feels is cold. He's carrying the bay on him. It comes off the wet shirt and the rolled waders like the air out of an open refrigerator, and it reaches the back of her neck, and she leans back into it an inch.
+
+He has the door open. The bell is in the middle of its knock. He looks back at her, and there's a gap, and for once she can't tell what's being got ready in it.
+
+"Low water's ten to six tomorrow," he says. "If you're up."
+
+And goes, before she has to decide what to say, and the bell rings, and the door shuts on the wet step and the morning.
+
+---
+
+Rosa scrapes the grill to the end and puts the brick down and comes and stands across the counter from her, wiping her hands, and doesn't say anything, at length.
+
+"Don't," Cora says.
+
+"I'm not." Rosa fills the cup and puts it back a little to the left of where it was, and goes to collect his plate.
+
+Out the window the skiff is going back up the harbor toward the shop, slow, the man standing at the stern, and Cora watches it the whole way up, which is a long way, past the marina and the buoys and the racks under the water, until it turns in at the dock and he steps off it and is one more figure on the float, and then she can't tell which.
+
+She pays, and leaves too much, and goes out into the morning, where it isn't raining, and the left boot squelches on the step, and she goes along the front and up to the General to look at the tube for herself.
+
+
+# Chapter 4 — Low water
+
+Inside, the General is what it was, whatever the sign says. The floor is the same fir, worn pale down the middle of each aisle. Hardware is at the back, past the bread. The bell over the door is a different bell, which she minds more than she has any right to.
+
+The boy at the register is about nineteen and has a Petersen face. He says "Hey" in a way that commits to nothing. She says hey back, and goes past the bread.
+
+The wader patch is on the pegboard between the fishing line and the stove black. There is one. Its card has faded from whatever blue it started as to the blue of a vein, and the price sticker says $4.29 in the purple ink of a price gun she'd have bet money no longer existed. She takes it down and presses the tube through the plastic with her thumb, and her thumb stops.
+
+He was right. She had walked up here to check, which is what you do with a source, even one you believe.
+
+She hangs it back on its peg, and buys bread and butter and a dozen eggs and a jar of the jam Rosa had, which is made on Lopez by a woman whose name is on the lid, and on the way out she reads the corkboard by the door, because everyone does. A lost cat, from what she hopes is some time ago. A potluck at the Grange. A woodstove, *works great, too big for us now*. And side by side under one red pin, as if somebody had wanted to save a pin, a card for a Thursday reading at Halvorson Books in Maren's lettering, and a sheet torn off a pad that says TILLICUM BAY OYSTER, SHUCKERS WANTED, SEE WELLS OR ASK AT SHOP. The Halvorsons have the press and the Halversons have the oysters. Nobody has ever been able to prove a relation on paper, though it has been tried, at this counter, by people with time.
+
+---
+
+The house has warmed while she was gone, by a few degrees, and smells for the first time of somebody being in it: coffee, wet wool, the mudroom drying. She puts the eggs in the refrigerator, which is cold now, and hums at her.
+
+She makes the bed. The sheets are in the hall closet, second shelf, under the towels, and she takes the top set without looking and does the corners the way her mother did corners, which she had refused to learn and has apparently learned. Then the bedspread. She shakes it out and lays it square, the trellis and the thing climbing it, and tucks it under the pillows and stands back.
+
+It's very ugly. It's on top, where it goes.
+
+Then the boot. She sits on the back step with the left one between her knees and her arm in it to the elbow, and finds the patch with her fingers, at the heel, where he said. It has let go along one side. She works a nail under the loose edge and the rest comes away all at once, and she draws it out into the light.
+
+It's a piece of gray wader cloth about the size of a playing card, gone stiff, with the old glue on the back of it like a dried lake. The corners have been cut round. All four, with scissors, carefully, by someone who had a reason to.
+
+She takes it in and puts it in the bowl on the hall table, with the keys and the wheel.
+
+At the kitchen table she opens the laptop and, finally, the email from Brooklyn. It says *how's it going*. It also says *no pressure at all*, which is how she knows the date has moved. She writes back *Going. Page 206.* and looks at it, and adds *Slowly*, and takes it out, and sends it.
+
+Then she works. The novel is set in Monterrey and is about two brothers who haven't spoken since their father's funeral, and she had thought, in December, when she signed for it, that this was a coincidence she could manage. It's a good book. She does three pages before lunch, which is her rate, and they're clean. After lunch she does half of one.
+
+Around four she notices that she has been looking at one sentence for some time, and that the sentence isn't on the screen.
+
+*Low water's ten to six tomorrow. If you're up.*
+
+Nine words. She has spent whole afternoons on fewer. Every word in it is plain and the sentence isn't, so she does what she does with a hard line: she pulls the legal pad over and writes it out at the top and tries it every way it can go.
+
+It could be a tide table. Some people here give you the tide the way people in New York give you the train, because it's what there is to give.
+
+It could be manners. She had brought him a boot, more or less, and a man raised on this island would want to give something back, and what he had on him was the time of low water.
+
+It could be *come down*.
+
+It could be *I'll be there*, which she writes underneath and looks at and crosses out, because it's the one she wants, and that is exactly the reading a translator is paid not to choose.
+
+*If you're up* is the hard part. It's either the politest thing a person can say or a door left open on purpose, and in English those are one sentence. The only way to find out which this one is, it occurs to her, is to be up.
+
+She writes *5:50* at the bottom of the pad, and underlines it twice, and goes back to Monterrey, where the younger brother is opening his mouth to lie to the older one about a truck.
+
+---
+
+At ten she sets an alarm on her phone for ten past five, and sits on the edge of the made bed and looks at it.
+
+Her body is going to wake her before five regardless. It did today. It'll be days yet before it agrees to be on the island. So the alarm isn't for waking. The alarm is so that it will have been decided, by a phone, the night before, and in the morning she will only have to do as she's told.
+
+She turns it off. She turns it on. She puts the phone face down on the floor across the room, which is the oldest trick she has, and gets into the bed this time, under the sheets and the bedspread, and is asleep before she can listen for anything.
+
+She wakes at 4:31, in a gray room, and lies there knowing exactly where she is. At 5:09 she gets up and crosses the cold floor and turns it off a minute before it can go.
+
+---
+
+She's on the lawn at twenty past five with a cup of coffee and both boots on.
+
+The sun isn't up. Behind her, over the roof, there's a moon she didn't expect: the last thin paring of one, low in the east and nearly gone into the light, the kind of moon you only see if you're up for some other reason. She doesn't know what it means for the tide. She suspects he would.
+
+And the tide is out. It's out farther than she has ever seen it. Yesterday the flat was a country. This morning there's more country. The water has gone back past the racks below the bluff, past the far edge of the eelgrass, past a bar of pale sand she didn't know was there, almost to the channel, and things are lying in the open that she'd have said lived underwater for good. A long rope of kelp. A tire grown over with barnacles. Rocks with their weed hanging off them, combed flat. The whole floor of the bay is showing, steaming a little where the air is colder than the mud, and in the little bay under the boatworks the birds are working, and it is very quiet.
+
+She hears the engine first, and then it isn't like yesterday.
+
+The boat comes around the boatworks point already slow. It doesn't cut across the mouth of the little bay at all. It's out wide from the start, at the very edge of the water where the channel begins, and it goes around the outside of the eelgrass in a long, unhurried curve, keeping to it like a road, and not one bird goes up.
+
+It's the same boat. She knows it before she has a reason to, and then she has the reason: a man at the end of the counter who looked at her as though she were exactly where he'd thought she would be. She had been. He'd seen her here at five in the morning in her socks.
+
+She stands with the cup and feels her face go hot in the cold air, on an empty lawn, where nobody can see it but a man who isn't looking.
+
+There's no water to bring the skiff in on. He runs it as far as there is, out by the sandbar, and drops something heavy over the bow, and steps out and comes in across the flat on foot, toward the racks below her, not hurrying, not watching his feet. At the first rack he bends and starts down it, working, and doesn't look up.
+
+She waits for him to. He doesn't. He comes to the end of the row and starts the next, and doesn't, and somewhere in the second row she understands that he isn't going to, and it leaves the whole of it on her.
+
+She puts the cup down on the grass.
+
+The path goes down through the salal at the corner of the lawn, where it always went. She hasn't been down it since she was seventeen. It's wider than she remembers and worn to bare dirt in the middle, and at the steep turn, where she used to go down on her backside, there are steps now: short lengths of driftwood laid across the path and pegged into the bank, gray, and not old. Somebody has been using this path. Somebody has been using it a great deal. She stands at the top with her hand in the salal and looks at the steps for a while, and then she's on them, going down.
+
+---
+
+At the bottom the flat isn't the country it was from the lawn. It's a floor, and it's alive, and it's making a noise.
+
+She couldn't hear it from up there. Down here the whole flat is ticking, a small, wet, steady sound coming from every yard of it at once, like something just about to boil. When she looks for it she can see where it comes from: holes in the mud letting go of a bead of water each, the eelgrass settling where it lies, and a foot from her boot something under the surface sends a thin jet of water straight up into the air and stops.
+
+The mud takes her weight and then keeps some of it. She goes carefully. The left boot does what it does.
+
+He's three rows over. He looks up when she's halfway to him and doesn't look surprised, which she is starting to understand is not a thing his face does.
+
+"You didn't bring the boot," he says.
+
+"I'm wearing it."
+
+He looks at the boot, and at her, and at the boot again. "So you are."
+
+"That was you," she says. "Yesterday. In the boat."
+
+"That was me."
+
+Yesterday he had put every bird on the flat into the air and then gone the long way around the place where they'd been, as if they were still there. This morning he didn't put them up at all. She has a question about that, and it's right there, and she doesn't ask it. She isn't sure yet what language the answer would come in.
+
+"Is it always this far out?"
+
+"No." He turns a bag. "It's a minus tide. Two feet under, about. You get them this time of year, mornings, three or four days either side of a new moon. Winter they come in the middle of the night and you work them by headlamp." He looks out at it, the whole bared floor of the bay going away toward the channel. "It's the best it gets. Tomorrow's lower."
+
+She thinks of the moon over the roof, nearly gone. So that's what it was for.
+
+The racks are low iron frames, knee high, in long rows, and clipped along them are black mesh bags about the size of a pillowcase with oysters in them. He takes each bag by its near edge and flips it over on the rack in one motion, and it lands with the sound of a bag of gravel being set down, and he's already reaching for the next. The side that comes up is green-gray and furred with something, and wet.
+
+"Things grow on the mesh," he says. "Weed. Little mussels. Everything wants to live on it. You turn them, and the side that was down gets a day in the air and dies off, and the water gets through to the oysters again. And they knock around a little in the bag when you turn it. It makes them cup." He turns one. "That's all it is. Turning bags."
+
+"Every one?"
+
+"Every one, every low water I can get."
+
+She looks down the rows. There are hundreds.
+
+He takes a second pair of gloves out of the bib of his waders and holds them out to her at the end of his arm, the way he'd reached for the sugar. Orange rubber, lined, enormous. He doesn't say anything to go with them.
+
+She takes them.
+
+The first bag is heavier than it looks and she lifts it with her back and feels it all the way down.
+
+"From the shoulder," he says, not stopping. "Keep the elbow in. Let the bag come to you." He does one slowly so she can see it: the arm going out straight, the hand closing, the arm coming back with the elbow tight to his side and all the work in the shoulder. And there's the reach. That's where it comes from. Twenty years of this, and now he can't pass anyone the sugar any other way.
+
+She does the next one his way, and it goes over.
+
+They work down the row, him on one side of the rack and her on the other, and they don't talk, and nobody has to manage it. The bags go over. The sound they make is most of the sound there is, that and the ticking, and the birds in the little bay. The sun is up behind the bluff. She can't see it, but she can see the light come down the far shore and start across the water toward them, and when it reaches the racks it reaches both of them at once, and she feels it land on the back of her neck.
+
+By the end of the row her hands have gone past cold into the other thing. She pulls the gloves off to wipe her nose on her wrist and her hands are the color his were at the counter. That exact red. She holds them out and looks at them.
+
+He's looking at them too.
+
+"Put them in your armpits," he says. "It's faster than anything."
+
+She does. She stands at the end of an oyster rack on the floor of the bay with her hands jammed in her armpits and one wet foot, and he moves to the next row and bends to the first bag on it, and the sun is on the back of his neck where his collar has pulled down. It's the only part of him that isn't wet. The skin there is weathered red and paler in the creases, and her hands, which have been doing their own thinking since yesterday, work out before she does that it is the warmest thing on the flat. That if she came up behind him and laid both of them flat on it, he'd yell. She would like to know what he'd yell. She would like the other thing, too, the one that comes after the yell, and she stands very still with her hands where they are.
+
+The phrase comes without being sent for. It comes in her father's language, in the voice of a bus stop in the Roma, two girls in school sweaters talking about a boy: *le traigo ganas*. I bring him wants. I've been carrying a want for him around. It's also, depending on the voice, what you'd say about a man you're itching to have it out with, and there's a little of that in it too, if she's honest. She's been up since half past four on his account.
+
+In a manuscript she would have to pick one. Except she finds the English that keeps both in about four seconds, standing there. *I've been wanting to get my hands on him.* Of course it's about hands.
+
+So now she knows. She stands eight feet from him with her hands in her armpits, knowing it, and he flips another bag.
+
+"They'll hurt coming back," he says from the next rack, without looking up. "That's normal."
+
+---
+
+They do. She puts the gloves on over the hurting and starts down the next row from the other end, and they meet in the middle, and do another.
+
+The water turned at ten to six, while she was learning to lift a bag, and she didn't see it go. What she sees, some while after, is that the sandbar is smaller than it was, and that the edge of the water, which has been going away all morning, is coming back.
+
+"That's it," he says. He has been watching it the whole time without seeming to. "It comes back faster than it goes. It'll be at the racks inside an hour." He flips the last bag in his row and straightens and pulls his gloves off with his teeth, one and then the other.
+
+She gives him his back. He puts them in the bib with his own and looks down at her left foot.
+
+"Bring it by the shop," he says. "Any day, after two. It wants a bigger patch."
+
+"I pulled the old one out."
+
+"Bring that too," he says. "I want to see how it went."
+
+---
+
+She goes back across the flat with the ticking all around her. At the foot of the path she looks back. He's walking out toward the skiff, and the water is coming in across the sand to meet him, and he doesn't look up, and she'd have been disappointed if he had. She goes up the driftwood steps two at a time, and at the top she picks her cup up off the grass and drinks what's in it cold, and crosses the lawn, and on the porch she stops, and stands on one foot, and takes off the left boot and turns it over and pours a little of the bay out onto the step.
+
+
+# Chapter 5 — Thursday
+
+The boot goes upside down on the post at the foot of the porch rail. The card on the tube at the General had said *clean, dry surface* in three languages, the Spanish by someone in a hurry, and the inside of the boot is neither.
+
+It isn't much of a reason. He has a building full of wet rubber and would know how to dry a boot. But it's a reason, and she notices that she had it ready before she was up the path.
+
+She sleeps. She hadn't planned to. She sits down on the bed to take off the other sock and wakes with the sun on the wrong wall and her phone saying ten to two.
+
+Her hands have come back the wrong size. They're tight and hot, the knuckles chapped, and when she makes a fist it stops halfway. Her forearms ache down to the wrist. And there's a place at the point of her right shoulder, between the collarbone and the blade, that she has never before had occasion to know was a place. She puts her thumb on it. It's exact, a line as long as a finger, and it's where the bag came to her when she did it his way. She presses it again, harder, lying there, to see if it's still his, and it is.
+
+Then she gets up, like somebody older.
+
+Her own shoes have dried by the door, stiff as bark. She works them soft and puts them on, and they feel like a visitor's shoes, with thin city soles that tell her about every stone of Hill Road on the way down.
+
+After two, he'd said. At the foot of the hill the oyster company is to the left, up at the head of the harbor, with the truck outside. She turns right.
+
+---
+
+Halvorson Books has both doors open to the afternoon and a folding chair standing in the front one to hold it.
+
+Maren is coming up the middle aisle with four more, two under each arm. She has one pair of glasses on her face and another pushed up into her hair, and paste dried white in the creases of her knuckles, and she looks at Cora over the first pair, as she did over a stack of returns in 2008.
+
+"There are eleven," she says. "Horseshoe, open end to the door. You know this."
+
+Cora takes two chairs from under her left arm. They're the same chairs, gray steel, stenciled on the back TILLICUM GRANGE in paint that has been wearing off since before she was born and still isn't gone. She opens one. Her forearms have something to say about it.
+
+"I hear you dawned at Rosa's yesterday and ate like a crew," Maren says.
+
+"I had some pancakes."
+
+"Two eggs, potatoes, toast and a short stack. I had it from the Petersen boy, who had it from Rosa."
+
+Cora sets the chair down and opens the next. *Dawned.* She knows what that is. It's *amanecer*, which in Spanish a person can do: you dawn somewhere, you dawn tired, you dawn with a headache. Her father asks it on the phone, any call before noon, *¿cómo amaneciste?*, how did you dawn, and she has said *bien, Papá* to it all her life without once answering the question. She put it in a book once, in English. A copyeditor took it out and she put it back.
+
+And here it is on the front street of Tillicum Bay, in the mouth of a woman with no Spanish at all.
+
+Her father lived on this island for eleven years. He'd have said it up and down the front to anyone who would stand still, and gone, and left it behind with two daughters and one word they weren't supposed to know. So she hadn't made it. She'd had it in her ear from here since before she could read, and had fought a stranger in Brooklyn for the right to something people said over eggs at Rosa's.
+
+It's a little deflating. She opens another chair.
+
+"I can use you Tuesdays and Fridays," Maren says, going by with the last three. "There's an inventory nobody's done. I'll pay what I paid you."
+
+"You paid me four dollars an hour."
+
+"I paid you what you were worth at fifteen. How long are you here."
+
+"I don't have a return ticket."
+
+Maren looks at her through the right glasses this time. Then she goes to the register and takes a pencil out of her hair, the side without the glasses, and writes in the daybook that lies open there. Cora can read upside down in two languages. It says *C.V., Tu/Fr, 10–2*, and under it, after some thought, *$18*.
+
+---
+
+The translation section is where it was, four shelves by the side window, in order of the language the book started in. She hadn't meant to look. She's carrying a chair past it and there they are on the top shelf, above SPANISH, three spines with a red dot on each, and a red dot in this shop has always meant the same thing: not for sale, don't ask.
+
+There's paper standing out of the tops of them. Slips, dozens, torn from the off-cuts that come off Maren's cutter. The first book is thick with them, like a comb.
+
+She puts the chair down.
+
+"What are those?"
+
+"Her pages," Maren says, from the horseshoe, and tells it in order, with the facts first and who was present.
+
+"First Thursday of the month she did you. She'd come in on the Wednesday and stand where you're standing and pick her page and mark it up. There was an objection, the first time. Sully said it was family. You don't read your own, that's the rule, and he said a daughter was near enough. And somebody said it wasn't even yours, it was the Mexican woman's book and you'd put it into English. So it went to a vote. Whether a translation is the translator's own writing."
+
+"You voted on that. Here."
+
+"March of 2019. Six to five that it isn't."
+
+Cora has sat on panels about this. She has been on a stage in Guadalajara with a microphone, saying that it is. She has signed a letter.
+
+"Who were the five?"
+
+"I was one. Your mother was one. She moved it. She said every word in that book was a word you'd picked and she'd like to see anyone in the room pick three hundred pages of them. She got quite loud." Maren squares the last chair to its neighbor with her foot. "Then she lost. And if it wasn't yours it certainly wasn't hers, so there was nothing to object to, and she read it the next week. So you can read one tonight. It's been established."
+
+She goes through the curtain to the press, and in a moment the cutter comes down, once, like a door.
+
+Cora reaches the first book down. *The Counted Hours*, the American edition, with her name on the front under the author's in the small type she'd had to ask for twice. It opens at a slip.
+
+It's a page about a woman defrosting a refrigerator with a pan of hot water and a butter knife. It isn't the page the *Times* quoted. She turns to the next slip. Two people in a car, failing to agree about a turn. The next is most of a page about a dog. Her mother had gone through three novels with a pencil and passed over every paragraph a reviewer ever lifted, and chosen these.
+
+They're marked. Every slipped page is scored down its length in pencil: a short slash between words, here and there a double one, a faint line under a syllable. Cora knows the hand and knows the system. Slash, breathe. Two, stop. Lean on this. She had been taught it in that hand at nine, for a poem about fog, and had stood up at the school assembly and breathed where she'd been told to.
+
+She goes looking for page sixty-one.
+
+She doesn't expect a slip there. She only wants to see it, because it's the one she fought for. The copyeditor had changed a word on it, in red, in the file, to *reached Saltillo at dawn*, with a comment that said *not a verb for people?* The copyeditor had been right by every rule there is. And Cora, at twenty-five, with her first book, had put the word back and typed STET in the comment box in capitals, as if it were paper and she could press.
+
+There's a slip. It's gray along the top and gone soft as cloth, and the book falls open to it before she gets there.
+
+*They left after the nine o'clock news / with the dog and the good knives / and drove all night, and / dawned in Saltillo // with nothing decided.*
+
+One slash before the word, to get up to it. Two after.
+
+And beside the line, in the margin, where the paper ought to be smooth, there's a rough place the size of a fingertip. She tilts the book to the window. In the roughness is a dent, a small hook with a dot under it.
+
+Her mother had stopped at the word too. She'd put a question mark against it, and at some later time had come back with the other end of the pencil and taken it out.
+
+Cora stands with the book tilted to the light and does the arithmetic. A woman who was married to that man for eleven years, and had lived on this island for forty, stopped at *dawned* in the spring of 2019 and reached for her pencil. So nobody on the front was saying it then. Nobody had ever said it over eggs. It wasn't here.
+
+Through the curtain the cutter comes down again. She doesn't go and ask.
+
+She sits on the kick stool under the window with the book and starts at the first slip, and reads her mother's pages in her mother's order, at her mother's pace, a slash at a time. The window looks north up the harbor. After two, he'd said. At ten past four a truck comes down the front from the oyster company and goes by the glass, and she doesn't see who's driving it, since she is giving her whole attention to page one hundred and eighteen.
+
+---
+
+Thursday starts when the boat's in. That was true when she set the chairs at fifteen, and at five past seven the *Samish* is at the dock, and at ten past, the people who have been standing around the shelves pretending to look for something sit down, and Deb from the county comes through the open door in her orange with a long cardboard box under her arm and takes the chair nearest it.
+
+There are nine. Cora makes ten. Mr. Okamoto is in the middle of the horseshoe, where he has apparently always been. There's the woman with the toddler, without the toddler. There's a woman Cora doesn't know, forty or so, in a man's cardigan, with a sheaf of very large paper on her knees. And at the back, on the stool behind the register, outside the horseshoe altogether, there's a man with a length of pale wood across his lap, and for one second her whole body turns toward him, and then it's Hank.
+
+It's the forehead. It's the shoulders, set a little forward. But Hank Halverson is the younger one, and was in her class from kindergarten, one of nine, and his face has been indoors. He lifts two fingers off the wood. "Vance," he says.
+
+"Halverson."
+
+She watches him pick a pencil up off the counter. He picks it up like anybody. Her hands have no opinion about him at all.
+
+She looks around the room once more, door to curtain, and then makes herself stop.
+
+"Mr. Okamoto," Maren says.
+
+He doesn't stand. He takes one folded sheet from his shirt pocket and opens it on his knee and reads from it in Japanese, for about a minute, in a light, level voice, with his eyes mostly closed. The room is perfectly easy. It has the look of a congregation in the part it knows. When he's done he folds the sheet on its old lines and puts it back.
+
+"Thank you," says Maren.
+
+"It's the same page," the woman beside Cora says, low, kindly, since Cora has been away. "Every week. Somebody asked him once what it was about and he said, 'A road.'"
+
+"A road where?"
+
+The woman thinks. "I don't believe anybody asked him that."
+
+The woman in the cardigan goes next. What she has is the last page of a symphony, and she doesn't hum it. She reads out what the composer wrote over the notes to tell the players what he wanted, in German and then in English. "Very slowly. Still slower. With the most inward feeling." A long rest, which she counts with one finger on her knee. "Dying away."
+
+"What's it sound like?" Deb says.
+
+"Like that."
+
+"Thank you," says Maren.
+
+Deb has opened her box. There's a chainsaw in it, orange, and she leaves that where it is and takes out the booklet and finds the page headed LIMITED WARRANTY and reads from the top, at the pace of a person reading aloud to a road crew. She gets as far as *This warranty gives you specific legal rights, and you may also have other rights which vary from state to state*, and reads that sentence a second time, because, she says, she likes it. Somebody says, "Which ones?" and Deb says that's the thing, it doesn't tell you.
+
+"Thank you. Cora."
+
+She hasn't read aloud to a room since Guadalajara, and that was a statement. She stands, which nobody else has done, and regrets it, and it's too late to sit. Page sixty-one. The window is behind her and the light comes over her shoulder onto the pencil.
+
+She reads it by the marks. She hadn't decided to. But the slashes are there and her eye takes them like commas, and she is breathing where a schoolteacher wanted a breath: after the news, after the knives. It's slower than she'd have taken it. It's much slower. There is room in it, at this pace, for the dog and the good knives to be two separate things a woman carries to a car at night, and she had not known she'd written that.
+
+*And drove all night, and.* Slash. She takes it.
+
+*Dawned in Saltillo.*
+
+Nobody stirs. It goes by them like a word they have always had. She takes the two slashes after it, the full stop her mother wanted, and in it she can hear the little refrigerator under the counter and somebody's chair. Then *with nothing decided*, and the bakery with its shutter down, and the smell of bread from behind the metal before anything is open, and the end of the page.
+
+She sits.
+
+"Thank you," says Maren, exactly as she said it to the chainsaw.
+
+Mr. Okamoto has opened his eyes.
+
+"Longer," he says. "After Saltillo."
+
+It's the voice from the float at the swimming beach, telling her she'd come up early. Cora holds the book up and out toward him, open, though nobody could see pencil from there.
+
+"It's marked two."
+
+"She marked two," Mr. Okamoto says. "She took four."
+
+---
+
+The chairs go back the way they came. Maren has gone through the curtain with the cash box, and the room is emptying out the front door into the evening by ones and twos, and Cora folds chairs because she is standing next to them.
+
+She takes each one by its near edge, arm out straight, and lets it come to her, and carries it to the stack against the poetry.
+
+Hank has come out from behind the register with the wood under his arm. It's a guitar neck, or will be, still square at one end, with pencil lines on it. The nails on his right hand are long and the nails on his left are short. He stands by the door and watches her do two chairs.
+
+"Huh," he says.
+
+"What."
+
+"Nothing." He shifts the neck to his other arm. "He doesn't come to these, if you were wondering. Not this week. He's up at four on these tides and asleep by eight."
+
+"I wasn't wondering."
+
+"All right."
+
+She does another chair. Outside the light is coming in low and flat along the front, and someone is laughing down by the dock, and a truck starts.
+
+"He said somebody dawned on the south lease this morning," Hank says. "He wouldn't say who."
+
+She stops with the chair half folded.
+
+"What else did he say?"
+
+"That whoever it was had it by the second bag." He steps around the chair that's holding the door. "That's all I got. It took me most of lunch."
+
+
+# Chapter 6 — After two
+
+The bedspread is green. That's the first thing wrong. For two mornings she has woken in this room to a gray you could have poured, and now the trellis is green and what's climbing it is a pink she had forgotten, and there are colors on the spines in the bookcase.
+
+The second thing is that she feels wonderful.
+
+She lies there one more second inside that. Then she is across the floor with the phone in her hand, and it says 7:51.
+
+She hadn't set it. She had sat on the edge of the bed last night with her thumb over the little clock and thought it through. He hadn't said *if you get up*. He'd said *if you're up*, and a person an alarm has hauled out of bed has only been fetched. Her body had woken her at twenty to five on Wednesday and at 4:31 on Thursday, ahead of the phone. It would do it again. And then she would simply be someone who was awake at that hour, on a lawn, and what she did next would be her own idea.
+
+It was an argument about a verb, and she had liked it very much. It had left out that the same body slept yesterday from eight in the morning until two in the afternoon, and might have plans.
+
+At 7:51 it is ten to eleven in New York. Her body has stopped keeping track of New York. Some time in the night, without notifying her, it arrived.
+
+---
+
+She goes out anyway, barefoot, across the wet grass to the edge.
+
+The water is at the racks. It has come in over the sandbar, which is gone, and across the pale ground beyond the eelgrass, and it's standing in the lower rows with the tops of the bags showing through it, dark and square. The upper rows are still clear. There's an hour of flat left, maybe, brown and shining, and nobody on it.
+
+No skiff. He'd have walked out to it some time ago with the water coming in to meet him.
+
+She can see where it was low. That's the worst of it. There's a line, well out, where the wet sand changes color, and beyond the line everything is back under and blue with a small chop on it. *Tomorrow's lower*, he had said. She looks for how much lower and there is nothing out there to measure against. It's the same water as any day.
+
+She stands there until her feet hurt, and watches it take another row.
+
+On the porch the left boot is where she put it, upside down on the post, with the sun on it. She puts her hand inside. It's dry to the toe.
+
+---
+
+In the daybook her line has a tick beside it already, in pencil, and it is one minute to ten.
+
+"Poetry," Maren says. "It's the smallest. They're by poet, never mind what they wrote in. You count what's on the shelf and I'll tell you what the book says ought to be." She has the ledger open on the register, a tall green one with a red spine. "Aiken."
+
+"One."
+
+"Akhmatova."
+
+"Two. No. One, and one that's Ammons."
+
+"That's where he went."
+
+It's a job for a person with her mind somewhere else. She counts spines and says numbers, and under the numbers she works on the sentence.
+
+*I overslept.* It's true and it's two words. But you oversleep something. It says there was an hour she meant to be awake by, and she might as well write *I'll be there* on the pad again and hand him the pad.
+
+Or she says nothing, and has a boot repaired. He won't ask. She has learned that much about him in three days.
+
+"Bishop," says Maren.
+
+"Three."
+
+"Three. Somebody on this island is honest about Elizabeth Bishop."
+
+And he hadn't asked her to come. She stops with her finger on a spine and goes back over it, word by word. Wednesday he'd said *if you're up*, and that was about Thursday, and she had been up. On Thursday he'd said *tomorrow's lower*. That's a fact about a tide. Nobody was expected anywhere this morning. She's spent four hours drafting an apology to a man for missing something he never mentioned.
+
+It ought to be a relief, and she waits for it to be one.
+
+But a woman had turned a hundred bags with him on Thursday and wasn't there on Friday. He hadn't asked, and he would have seen the lawn all the same. Not coming down had been a sentence, and she'd sent it without reading it over.
+
+"Clifton."
+
+She has lost count. She goes back to the start of the C's.
+
+At two Maren closes the ledger on a pencil to hold the place and says, "Tuesday." There's a paper bag under the kick stool with its top folded over, and a boot in it, and an old patch in an envelope. It has been there since ten. Maren has looked at it, on and off, for four hours, over one pair of glasses and then the other, and she watches Cora pick it up now, and goes through the curtain.
+
+---
+
+The truck passes her on the front, going down to the boat, with white totes strapped in the back and water running out from under the tailgate. By the time she gets to the head of the harbor the yard is empty and wet.
+
+She has never been inside. In her time it was a shed, and you stood at the door and somebody's father brought out what you'd come for. The new building has a roll door standing open the width of a truck, and a concrete floor with a drain down the middle, and everything in it has just been hosed. A long steel table. Stacks of the black mesh bags, empty and flat. A steel drum as long as a canoe, on a slant, full of holes, and under its low end a heap of shell chips like the leavings of a very large pencil sharpener. It's colder than outside. It smells of the flat at half past five yesterday morning.
+
+There's a woman at the steel table with a hose, sixty or so, in an apron that comes to her boots, and a wool hat. She looks at Cora, and at the bag.
+
+"Es la bota," she calls, toward the back of the building. Nothing comes back. She turns the hose off at the nozzle and looks at Cora again, and this time she's in no hurry about it.
+
+"You have Spanish," she says, in Spanish. It's from the coast, Sinaloa or near it, with the ends of the words let go.
+
+"Yes, señora."
+
+"Whose is that? That's not from here."
+
+"My father's. The capital."
+
+"And where is he?"
+
+"There."
+
+"And you're here." The woman thinks it over. Nobody on the island has asked Cora a question since she got off the boat. They have all known already. "Lupe," the woman says. "Twenty years at this table. Your mother wrote my citizenship letter and corrected my daughter's. Go on back. He heard me."
+
+---
+
+The back is a room with a door, and a window that looks down the length of the harbor, and a bench.
+
+He's at the bench with his back to her, dry, which she has not seen before. He has on a flannel shirt with the sleeves pushed up and ordinary trousers, and he is less wide out of the waders. His hair is flat on one side where a hat was. On the wall over the bench there's a tide calendar the size of a road map, the whole month, a blue curve going up and down across it. On the bench there's a clamp lamp and a tube and a pair of shears and nothing else. She can see the clean places on it where other things usually are.
+
+"Lupe says it's the boot," he says.
+
+"You have Spanish."
+
+"I have that much." He turns around. He looks at her face first, this time, and he takes long enough over it that she has to decide what to do with her mouth. "Let's see."
+
+She takes it out of the bag and gives it to him, and gives him the envelope.
+
+He does the boot first. He turns the cuff down and pulls the lamp over and puts his arm in to the elbow, and looks at nothing while his fingers go around the heel. It's what she did on the back step, and it takes him four times as long. Then he holds the boot up to the lamp and looks down into it with one eye.
+
+Then the envelope. He shakes the patch out into his palm and turns it glue side up, and tips it to get the light across it. He runs the edge of his thumbnail very slowly along the top of it, where it had been lifted when she found it, and then down the other three sides. He puts it down on the bench. He picks it up again.
+
+She has watched people read. She's been filmed reading, once, for a festival, and was appalled afterward at her own face. He doesn't have that face. He looks like a man listening for something in another room.
+
+"Well," he says.
+
+She waits.
+
+"It held."
+
+He says it to the patch. Then he breathes out through his nose, not much, and his shoulders come down an inch. She hadn't seen that they were up.
+
+"It's been two winters," she says. "You said it would have let go."
+
+"I said that. I was wrong." He holds it out to her under the lamp, and she comes and stands next to him to see. He smells of soap and, under the soap, the flat. "When one goes slowly, it lifts at an edge and the water gets under, and then the dirt. You get a line, like a ring in a tub. Every time it lifts a little more you get another." He tilts it. The dried glue is gray and clear right out to the edge, all the way around. "There's nothing under here. This was stuck down on Tuesday."
+
+"It came out in one piece. I hardly pulled."
+
+"It would. That stuff never did love rubber. Another winter in the cold and it'd have gone by itself." He turns the patch over. "It hadn't yet."
+
+On the cloth side, along the top edge, there's a scuffed place as wide as two fingers, where the nap has been flattened all one way.
+
+"That's a heel," he says. "Coming down on it from above. Hard." He considers the patch. "She'd have sat down to put them on. Eased in. Somebody else stood in the hall and stamped."
+
+Cora looks at the scuff. Wednesday, five in the morning, her socks hung over a chair. Bare feet, standing on one leg at the foot of the stairs with her hand on the newel post.
+
+"That's not in the patch," she says. "The hall. You can't get the hall out of that."
+
+"No. That's a guess." He almost smiles. It's the first time she has seen where it would go. "Was it the hall?"
+
+"It was the hall."
+
+"Well."
+
+So she had done it. It had kept the water out through her mother's last fall, and then it sat on the floor of a cold house for eighteen months with nobody in it, holding, and it lasted until the first morning there was a live foot to put in.
+
+"The corners," she says. "You cut them round."
+
+"A corner's where it starts. Anything square, it gets a fingernail under the corner first. So you don't give it one." He puts the old patch down on the bench, on a clean place, squarely. "Doesn't help if someone jumps on it."
+
+"I didn't jump."
+
+"Stamped."
+
+"I hadn't had coffee."
+
+He nods slowly, and reaches for the brown bottle.
+
+---
+
+It takes him twenty minutes and she watches all of it.
+
+He scrubs the inside of the heel with a rag and something she can smell from where she is. He roughs it with a square of sandpaper wrapped around two fingers. He cuts the new patch from the leg of a dead pair of waders that hangs on a nail by the window with a dozen holes in it already, every one with round corners, so that it looks like something moths with a compass have been at. The new one is half again the size of the old. He rounds the corners last, four small turns of the shears, and each one drops a gray chip on the bench.
+
+He doesn't talk. On the flat there had been the work for both of them, and the ticking. Here there's a small room with a door, and his back, and she can stand it for exactly as long as his hands are busy.
+
+When he has the patch seated he reaches down into the boot and holds it there, pressing, looking out the window down the harbor, and there is nothing for either of them to do until he lets go.
+
+"I slept through it," she says.
+
+She hadn't picked it.
+
+He doesn't turn around. His arm is in her mother's boot.
+
+"I figured," he says. "You'd been up since New York."
+
+That's all. The water under the window is right up under the planks of the dock, bright, and she watches a gull walk the rail.
+
+"Was it lower?"
+
+"Six inches." He takes his arm out and looks into the boot, and lays it on the bench under the lamp, on its side, with a brick in the heel. "You get the bottom row of the old racks at that. My grandfather's. They're just stubs now. I go and look at them every year and they're still there."
+
+She looks up at the calendar. The blue curve dips each day a little farther than the day before, all this week, and the bottom of each dip has a time printed at it, and a number, and somebody's pencil dot.
+
+"When's tomorrow's?" she says.
+
+He does turn around then.
+
+She doesn't know what goes on in his gaps. She had thought on Wednesday that she did. She holds still for this one the way she holds still in the hall, for the water.
+
+"Ten past seven," he says. "It's forty minutes later every day. They keep getting lower till Sunday, and then they start to give it back." He glances at the calendar, though she's fairly sure he hasn't needed to in years. "Ten past seven, a person could about do it without an alarm."
+
+"I didn't set one."
+
+He looks at her. She watches that go in, and can't follow it down. Then he looks at the boot.
+
+"That wants till morning. Twelve hours, and it's cold in here, so more." He frowns at her feet. She is in the city shoes, and one of them has a tide line on it from the yard. "You can't go down in those."
+
+"I've got the right one."
+
+"You've got the right one."
+
+He goes past her and out into the big room, and she hears Lupe say something, and him not answer it. He comes back with a boot. Just one. It's black, with a red sole, a left, old but sound, with TBO painted on the cuff in white and under that an 8.
+
+"There's a shelf of these," he says. "One splits and you can't throw the other out, it's a good boot." He holds it out, at the end of his arm. "That's an eight. Hers were eights."
+
+She takes it. It weighs what the other one weighs.
+
+"It doesn't match."
+
+"Nobody's going to see it but me," he says.
+
+---
+
+Lupe is coiling the hose when she comes out through the big room with a paper bag under one arm and a boot in the other hand. Lupe looks at the boot, the sole and the cuff and the number.
+
+"Only one?"
+
+"He's keeping the other one overnight."
+
+"Ah," Lupe says. "A hostage."
+
+Cora laughs. It goes up into the metal roof and comes back down, and in the room behind her something is set on a bench, carefully.
+
+
+# Chapter 7 — The bottom row
+
+She had set them side by side on the porch last night, to see. The right one is brown, her mother's, with the cuff turned down and the pale crease at the ankle. The left is black and half an inch taller, and somebody has painted TBO on it with a brush meant for a house. They look like two boots that have been asked to wait together.
+
+She puts them on. She had held the black one in the shop and thought it weighed the same. On her foot it's a different thing, stiff at the ankle and wide across the toes, and when she walks to the end of the porch and back the heel lifts at every step and comes down a little after she does.
+
+It's ten to six. She woke at twenty past five, by herself, in a room that was already green.
+
+On the lawn she looks over the roof for Thursday's moon, and there isn't one. It was a paring then. It will have gone the rest of the way by now, into the sun.
+
+The tide isn't out yet. It's going. The flat is bare to the far edge of the eelgrass and the water is still on the sandbar, a paler place with a ripple working over it. Beyond that there's the channel, and nothing she can see that the lowest water of the year would be any different from this.
+
+He's on the upper racks already, bent, working down a row. The skiff is a long way out and still afloat. He doesn't look up. She goes down.
+
+---
+
+He looks at her feet first.
+
+"How is it?"
+
+"It's loose."
+
+"It would be. Whoever had it wore two pair of socks." He has the orange gloves on top of the bib this morning, where he can get at them. "Yours wasn't ready. It was cold in there last night. It wants till tonight."
+
+"All right."
+
+"Go easy in the soft places."
+
+They work down the flat behind the water. Each row has been out a shorter time than the one above it, and is wetter, and heavier, and green underneath. By the fourth her shoulder has found the place again. He's across the rack from her. Neither of them says anything, and the bags go over.
+
+At the last of his rows the water is around her ankles and still leaving. He turns the end bag and straightens up, and pulls his gloves off with his teeth, and stands looking out past the bar.
+
+She looks where he's looking. There's a strip of ground out there now that wasn't there at six, the color of slate, at the very lip of the channel. Along it something is standing in the water. A row of small dark things, evenly spaced.
+
+He looks at her.
+
+"It's soft past here," he says. "Walk where I walk."
+
+He goes. His first print is filling with water when she puts her foot in it.
+
+---
+
+His stride is longer than hers and she has to reach for each one. The ground keeps changing. There's sand first, hard and ribbed, and she can feel the ribs through her mother's sole and not through the other. Then he turns, for no reason she can see, and takes her south along the edge of the eelgrass, where it lies flat and all one way, and around the end of it. It's sixty yards he didn't need to walk. She walks it behind him.
+
+Somewhere on the bar they come out of the shadow of the island. The back of her jacket goes warm.
+
+On the far side the ground is a gray silt as fine as flour. It takes her to the ankle and lets go each time with a small rude sound, the brown boot first and then, later, the black.
+
+Halfway across it she looks back. She has never seen the house from here. The bluff is a dark bank with a pale line of grass along the top of it. The house is a roof and a chimney, and the kitchen window is a square of sky. At the corner of the lawn there's a notch in the salal, and that's the path.
+
+When she turns around he is two prints on, standing, with his back to her.
+
+The dark things are posts. They were. There are two rows, forty yards long, and every post has been eaten down to within a hand of the mud and worn round on top, so that what's left is a line of gray knuckles in four inches of water. The water is still, and clear to the bottom, with the sun in it. Each stub has a cap of barnacles and a skirt of small pale anemones, shut.
+
+"They don't come all the way out," he says. "Nothing down here does."
+
+He wades along the first row slowly, bent over, his hands on his knees. At the third post he stops. There's a star wrapped around it, orange, as big as his hand. He gets his fingers under one arm of it and peels. It doesn't want to come, and he goes an arm at a time, and when he has it he turns and throws it sidearm, flat, a long way out into the channel.
+
+"They eat them," he says.
+
+He crouches. She comes up beside him and gets down too, with the water an inch from the top of her mother's boot, and he lifts the weed away from the shoreward side of the post with the back of one finger.
+
+There are six or seven under it, set on the wood and on each other. They're flat and nearly round, gray going to violet at the edge, and none of them is bigger than the face of a watch. One is open, a dark line the width of a thread. His hand comes between it and the sky, and the line is gone.
+
+"Those aren't yours," she says.
+
+"No." He lets the weed down. "Those are natives. That's what an oyster was, here. Mine come out of a hatchery by the million. His came from Japan in a crate."
+
+"Whose?"
+
+"My grandfather's." He nods along the row. "These were his racks."
+
+"Who put those on them?"
+
+"Nobody."
+
+She looks down the two lines of stubs to where they end in open water.
+
+"Why would anyone build down here? You said you can get to it a few mornings a year."
+
+He doesn't answer at once. She knows by now what that is, and waits.
+
+"He started in sixty-two, up where we just were. It wasn't bags then. You bought your seed already set on old shell, and you strung the shell on wire and hung it off a rack. He had six years in. Then the end of December in sixty-eight it went down under ten degrees and stayed there, and there was a night tide in it. Not even a big one. It had them out of the water maybe three hours, in the dark, in that."
+
+He's talking to the post.
+
+"He went out in the morning and they were open. Every one, all down the wire. That's how you know. A dead one lets go."
+
+A gull comes over low and has a look at them.
+
+"So that spring he pulled every post he had and drove them again down here. As low as there was any bottom to drive them into. The water never gets much under forty-five. He figured if they never came out of it, the cold couldn't find them. And it couldn't. He never lost another one to a freeze." He turns his hand over on his knee and looks into it. "He could get to them maybe fifteen mornings a year. The rest of his lows were winter, at night, with a lantern, for an hour. You can't farm that. He farmed it eleven years.
+
+"My dad brought it all back up the year it was his, up high, where a person can work. He got froze out in eighty-nine and again in ninety and lost about half both times, and said it was still cheaper. He left these. They're cedar. You'd have to dig them."
+
+He stands, with a hand on his thigh.
+
+"I never looked at them till nineteen. The spring after his stroke I came down on a tide like this to see what we actually had."
+
+There's a thing to say there. She was handed it twelve times on Wednesday, by people going past a stool. She lets it go by.
+
+"I wasn't looking for those," he says. "There were nine."
+
+He takes a sandwich bag out of the bib. There's a tide book in it, the kind the General gives away at the register, gone fat with damp, and two inches of pencil. He goes down the first row and back up the second, a post at a time, and at each one he lifts the weed and his lips move.
+
+She goes behind him, lifting the weed where he has just let it down. By the fifth post she has a number going too.
+
+It takes ten minutes. Her knees are wet and her hands have gone the red they went on Thursday. At the end of the second row he opens the book against his chest.
+
+"Fifty-three."
+
+"Fifty-one."
+
+"There's two up under the lip on the fourth post. You have to know they're there." He writes it down, and looks at it a moment, and closes the book on the pencil.
+
+"What was last year?"
+
+"Forty-one."
+
+She thinks about nine.
+
+"Have you ever eaten one?"
+
+He puts the bag back in the bib, and takes some time over the flap.
+
+"There were ten," he says.
+
+---
+
+The water around the posts has been lying like water in a dish. Now there's a thread on it, fine drift and one small feather, going past the stubs the wrong way.
+
+"That's it," he says. "It's slow to start. Then it isn't."
+
+He starts back and she gets in behind him. His prints from the way out are in front of her, with hers inside them.
+
+On the gray silt her left foot goes down into one of them and keeps going. It's in to the shin before it stops. She gets the right foot forward onto the next print and pulls, and her foot comes. The boot doesn't. She is standing on one leg with a wet sock in the air, and behind her the black boot is standing up in the mud without her, full to the ankle with gray water.
+
+Her arms have gone out. On Wednesday there had been a newel post.
+
+She puts her hand on him.
+
+It's his shoulder, from behind, and under the wet shirt and the strap of the waders her palm has come down on the exact place. It stops moving the instant she touches it.
+
+"Don't put it down," he says. He hasn't turned his head.
+
+"I wasn't going to."
+
+"There's old shell in this. It's like glass."
+
+"I'm not putting it down."
+
+"All right. I'm coming around."
+
+He turns under her hand, slowly, and takes one step back past her on the left, and her hand goes over the top of his shoulder with him because the other choice is the mud. Then he crouches to the boot. That takes the shoulder down. Her weight is on it and her hand goes down with him, and slides, off the strap and across the wet wool of his collar, and stops on the next thing there is.
+
+The back of his neck. Bare, above the collar, where the sun has been on it since the bar.
+
+Her hand was in the weed for ten minutes and is as cold as anything on the flat. She feels him go still under it, with both arms stopped halfway to the boot.
+
+It is the warmest thing out here. Her hands had said so on Thursday from eight feet away.
+
+"Your hand's cold," he says.
+
+"Yes."
+
+The collar is two inches off. She could move to it. She has her balance now, more or less, by the grip of her other boot.
+
+She leaves it where it is.
+
+He lets a breath go. Then he takes the boot by its top in both hands and doesn't pull. He leans it over toward the heel until the mud lets some air in under the sole, and it comes up easy. He tips the water out and stands it on his own last print, and holds it there by the cuff.
+
+She puts her foot in, and her weight on it. Now she is standing on two legs, with her hand on the back of a man's neck. Under her palm she can feel where his hair stops, and how fast the cold is going out of her and into him.
+
+Then she takes it back.
+
+He stands up. There's gray to the knee on his waders. He looks at the water coming, and it's a second or two before he looks at her, and when he does his face is doing something she hasn't seen it do. It has been surprised.
+
+"Heel first," he says. "When it grabs. You pulled straight up."
+
+She looks down. Her mother's boot has been holding her up all this time, and has gone in past the ankle.
+
+She leans it back toward the heel. It comes on the second try.
+
+---
+
+At the racks he stops, and she comes up level with him. The water is across the bar behind them in a bright sheet an inch deep.
+
+"Tomorrow's the bottom of it," he says. "Ten to eight."
+
+"I saw. On your wall."
+
+He nods, and goes out along the row toward the skiff.
+
+She climbs the path. All the way across the flat she had waited for a word to come, the way one came on Thursday out of a bus stop in the Roma, and she has reached the top without it. It hasn't come in either language. She notices that she has stopped listening for it. One hand is still warm.
+
+From the lawn there is nothing out past the bar. She knows where to look and it's only water, with the light on it.
+
+Below her an engine starts. It goes out wide, around the end of the eelgrass, the long way.
+
+
+# Chapter 8 — The long way
+
+She doesn't go down for the boot.
+
+*It wants till tonight*, he'd said. Somewhere in her second page she does the arithmetic. Hank had told her, folding chairs: asleep by eight. Tonight the glue will finish what it's doing in a shut building at the head of the harbor, and nobody will be awake for it.
+
+So she works. She hasn't opened Monterrey since Wednesday. She does her three pages by noon, and then three more, which hasn't happened since February. She types with both hands and looks at neither.
+
+She forgets to eat until late. A little before eight she's at the kitchen table with a plate of eggs when the sun gets down under the top of the window.
+
+It comes in level, the whole width of the glass. It crosses the table and her plate and goes on through the door behind her, and she turns in the chair to see how far. It's on the coat hooks. It's in the bowl on the hall table, on the keys and the wheel and a square of gray cloth. It has reached the newel post and the foot of the stairs, in the east side of the house, where at fifteen she'd said the morning was wasted.
+
+Her mother had been marking papers when she answered that. Cora looks at the table.
+
+She eats the eggs with the light in her face, and sits on in it after the plate is empty.
+
+It's on the sill, too. The binoculars are standing in it, and around them she can see every grain of the dust. This morning, from the lawn, there had been nothing out past the bar but water.
+
+She takes them off the sill and hangs them by the strap on the hook in the hall, over her jacket.
+
+---
+
+On Sunday they sleep, Rosa had said, and Hill Road is asleep behind her. She's on the lawn at six in a brown boot and a black one, with coffee, and the strap lies across the back of her neck in the place it has worn pale for somebody else.
+
+The tide is on its way out, with the grass bare and the bar not yet.
+
+She puts the cup down in the grass and lifts the glasses, and the first thing she finds out is that you can't find anything in them. At the window on Wednesday she'd had a whole channel to hit. She knows where the boatworks is. She gets sky. She gets water, going by very fast, and then a great deal of salal from extremely close. It takes her some minutes to work out that it goes the other way round. You look at the thing first, with your own eyes, and hold still, and bring the glasses up into the look.
+
+She looks at the little bay, and brings them up.
+
+There's a wheel under her finger. She turns it, and the mud comes up hard and wet in her left eye. The right stays a little soft whatever she does, like a window somebody has breathed on. She wipes that side with her cuff. She shuts the right eye and the bay is exact. She opens it and something very thin is laid over everything again. She decides it's her, and goes on looking.
+
+The small ones are not one kind. She had thought they were. Most of them are the brown of the mud, and run, and stop, and put their faces in it. But some have black on their bellies, and a few are bigger and grayer and keep to the edge, and there is one bird by itself, all black, with a bill the orange of a road cone, walking about and levering at things. A heron she has. *Garza.* She has that one twice. For the rest she has *brown* and *small*.
+
+She hears the engine and doesn't swing round for it. She watches the water off the point, and when he's on it she brings them up.
+
+He comes into the circle from the right, standing at the stern, slow, well outside the grass. At this power he's a man across a street. He has a wool cap on. One hand is behind him on the tiller, and he's watching the water ahead of the bow like someone driving a road he knows. She can see the strap of the waders over his shoulder.
+
+She follows him across. Nothing in the little bay lifts its head.
+
+Somewhere off the middle of the eelgrass he looks up.
+
+He looks straight into the glass. His mouth is a little open, like a man in the middle of a sum.
+
+She takes them down. They knock against her chest on the strap. The boat is small again, a long way below, going on around at exactly the note it had, and whether the man in it is still looking she now can't tell.
+
+---
+
+He runs in to the edge of the water and puts the anchor over, and walks in around the end of the grass, and starts at the top rack. He doesn't look up again.
+
+She could go down. She went down in these boots yesterday, and came back in them, in the end.
+
+She brings the glasses up.
+
+At eight feet she can't look at him for longer than a sentence takes. The bag goes over. The sound of it comes up to her a little after, small, like something happening next door. He takes each one by the near edge. She watches the shoulder do it, and the elbow stay in, and sixty feet above him her own shoulder answers in the place.
+
+There are two pairs of gloves. One is on his hands. The other is on top of the bib where he can get at it, a cuff of orange standing up under his chin, and she watches it ride there down one row and up the next.
+
+At the end of this row, she thinks. She thinks it at the end of four of them.
+
+The water goes down the flat ahead of him and he follows it. Somewhere in the lower rows he straightens, and pulls a glove off with his teeth, and puts his bare hand on the back of his neck. He leaves it there. He's looking out at the bar. Then the glove goes back on and he bends to the next bag, and she finds she has been holding her breath, as if at this range he might hear her.
+
+By the time he turns the end bag of the last row the sun has cleared the roof behind her and is on the back of her jacket. The bar is out. Past the bar the ground she walked on yesterday is out, gray, to the lip of the channel.
+
+She looks there first. Then she brings them up, and turns the wheel a long way, and there they are.
+
+Two lines of dots. They're clear of the water this morning, or the water is too thin to see, and each of them has a round top with the sun on it. She can't see weed, or anything the size of a watch face. But there are the two rows, with the channel going by blue just behind them, and she knows what's up under the lip of the fourth post.
+
+When she finds him again he's walking out. He goes south along the grass and around the end of it and across the bar toward them, and she rides along in the circle behind his shoulder.
+
+He stops at the skiff. It's sitting flat on the sand, high and dry, with the anchor line lying slack. He leans in over the side and comes up with something in one hand, and stands a moment. The posts are a short walk past him, across the silt. He has his back to her and she can't see where he's looking.
+
+Then he turns round and comes in.
+
+She has him the whole way, full in the face, and he doesn't look up once. It's a boot. He's carrying it by the cuff, brown, hanging straight down at his side. He goes around the end of the grass. He goes up through his racks without touching one. He comes in under the edge of the bluff, where the glasses can't follow, and she lets them down, and a little after that she can hear him on the steps.
+
+---
+
+First the cap, then the shoulders. He stops at the head of the path, where the salal ends, with the grass beginning at the toes of his waders, and stands there breathing.
+
+"It's ready," he says.
+
+He holds it out across the edge of the lawn at the end of his arm, and she comes over and takes it. It smells of the brown bottle. She puts her hand in. At the heel there's a place smoother than the rest, half as big again as the old one. She runs her finger round the edge of it and there isn't a corner.
+
+"You didn't have to bring it up."
+
+"You weren't getting down in that." He nods at the black one. "Not after yesterday."
+
+That stands there. He looks at the boot in her hands, and she looks at it too.
+
+Then he looks at the front of her jacket.
+
+"Those are Mrs. Vance's," he says.
+
+She had to say it herself for a year, at nine, and walk home up Hill Road at three o'clock beside Mrs. Vance, and get her mother back somewhere around the Petersens' cedar.
+
+"I found them Wednesday. On the kitchen sill." She puts her hand flat on them. "I didn't know she had any. I don't know what she did with them."
+
+He takes that in. Then he turns half round, toward the water.
+
+"She stood about where you were. Most mornings I was down here, she was. Five years of it, or six. Early in the year it'd be hardly light and I'd see the coat. Some days she came down as far as the drift line and sat on a log."
+
+He's telling it to the little bay.
+
+"I used to come round that point wide open. I always had. My dad did. You've got racks to get to and the water's leaving. Everything in there goes up, every time, and I never gave it a thought. It comes back down.
+
+"And she'd take the glasses down. I'd come round, and it would all go up, and she'd take them off her face and stand with her arms hanging till it came back. It takes a while. She never waved me off. She never said one word at the General. She had me in the fourth grade. She could have.
+
+"Then one morning I had a fouled plug. I came round on about a third of what I had, and wide, because I didn't trust it over the grass. And nothing went up. And she kept them on her face. I went the whole way across in front of her and she never moved them. She was on something in there."
+
+He stops.
+
+"So after that I went round. It's a quarter mile. It isn't anything."
+
+"For how long?"
+
+"Till there wasn't anybody up here." He moves the cap on his head and settles it where it was. "Then I went back to cutting across. It didn't take me a week."
+
+"And Wednesday," she says.
+
+"Wednesday I came round wide open and there was somebody stood right there. Sun wasn't up. About her height." He is looking at the grass by her feet. "I had my hand off it before I knew I'd done it."
+
+She had got to nine.
+
+"How did you know?"
+
+"You weren't holding anything. She never came out here once without those." He's quiet a moment. "I'd already put up everything in the bay. There was nothing left to scare. I went round anyway."
+
+"And you've gone round since."
+
+"There's somebody in the house."
+
+The grass along the edge is long and wet and has gone to seed. Nobody has cut it in two springs. She's standing in it to the ankle.
+
+"What was she looking at?"
+
+"I never asked her."
+
+"In five years."
+
+"She never asked me what I was doing either. Birds, I always figured. The last year she had a camera. A long one, on a leg."
+
+She hasn't seen a camera.
+
+---
+
+"Have you seen it from up here?" she says.
+
+"Not since I carried buckets. I didn't look then. I was watching my feet."
+
+"Come and look."
+
+He looks down at himself. He's gray to the knee and wet to the elbow, and there's weed on him.
+
+"It's grass, Wells."
+
+It comes out in a voice she had a year of. He's on the lawn before she has finished hearing it.
+
+He stands beside her at the edge. The cold comes off him against her arm. He studies his lease.
+
+It takes him a long time. From down in it she had seen one rack, and the next bag. From here there are his rows, dark and ruled, and the eelgrass lying in its one long shape with the wet sand bright around the outside of it, and on the sand, plain as writing, his own prints, going around the end of it three times over.
+
+"Huh," he says.
+
+She lifts the strap over her head. He has begun wiping his hands down the bib, which does nothing, and he holds them up to show her, gray to the wrist.
+
+"Put your head down," she says.
+
+He does. She puts the strap over the cap and lets it down behind, onto his collar, with her knuckles an inch off his neck. He stays bent a second longer than the strap needs. Then he straightens, and lifts the glasses by their edges with his fingertips, and has them on the racks at once.
+
+"Right side's out."
+
+"I thought that was me."
+
+"No." His finger has gone under the right eyepiece and found something. "There's a ring here. It's for when your two eyes don't agree. You set it the one time and leave it." He hasn't turned it. "Hers is a long way over."
+
+"If you turned it, could you get it back?"
+
+"Not to where she had it."
+
+He takes his finger off. He shuts that eye, and looks with the other.
+
+Her own two eyes have the flat sharp all the way out, and small.
+
+He works down his rows and out across the bar. She can tell when he gets to the posts, because he stops moving.
+
+"They bend," he says.
+
+"What do?"
+
+"His rows. I thought he'd just driven them crooked. You're sighting off the last post down there, with a maul, standing in the water. I've said so to people." He takes the glasses down and squints, and puts them up again. "They go round something. There's a soft place this side of them, darker. You can see the color of it from here. He's kept just off it the whole way down."
+
+She waits.
+
+"He could get out there fifteen mornings a year. And he knew where it would hold a post." He lowers them, and holds them a moment against his chest. "Eight springs I've counted those. I never saw it."
+
+He ducks out of the strap himself and holds them out to her by the barrels. She puts it back over her head. The metal is cold now where his hands were.
+
+"That's about the bottom of it," he says.
+
+Out on the bar the skiff is sitting where it sat.
+
+"Of the year?"
+
+"There's June and July near as low. Then they go round into the night."
+
+---
+
+She sits down on the grass to do it. It's wet through her trousers at once. She pulls the black boot off by the heel and stands it beside her, and takes her mother's in both hands and puts her toe in, and lets her heel down into it slowly.
+
+She stands up.
+
+Nothing.
+
+"Give it a week before you do anything hard on it," he says, to the boot.
+
+She picks the black one up and hands it to him, and he takes it by the cuff.
+
+"I have to get out to the boat before it floats."
+
+He steps back off the grass onto the head of the path. Then he stops, and looks at where he was. There are two places in the long grass, pressed flat, and gray with silt.
+
+"I've got mud on it."
+
+"It'll rain," she says. "You don't need a boot to come up."
+
+He looks at her. It takes a moment, and she lets it.
+
+"All right," he says.
+
+He goes down.
+
+
+# Chapter 9 — The front door
+
+It rains on Monday. She had told him it would, on the lawn, and she hadn't known anything. It was a thing to say to a man about mud.
+
+She hears it on the roof before she's properly awake. The room has gone back to the gray it was the first two mornings, and for a second she has lost four days.
+
+Low water is half past eight. She has that off his wall, and the forty minutes. At seven she's at the kitchen window with the cup, and what the window has in it is rain, and the lawn, and the line where the lawn stops. You can't see the flat from the house. She has known that all her life and it has never been an inconvenience before.
+
+The engine comes a little after. It's out wide from the start, at yesterday's note, and it goes round behind the rain from right to left, in no hurry. Then it drops, and stops, and there's the roof again.
+
+She could put on the coat and go out to the edge. Her mother did, in worse than this. But she said the last thing that was said out there, and he said *all right*, and she doesn't want to be standing on the lawn when he looks up, like somebody who has come to collect.
+
+She puts the laptop on the table and sits down with her back to the hall.
+
+By nine the two flat places in the long grass have had the silt washed out of them. At noon she goes out between showers to look, and can't find where they were.
+
+She does her three pages. It's her rate, and it takes her until four, which isn't. In Monterrey the older brother has found out about the truck and is sitting across a kitchen from the younger one, not mentioning it. In two pages the author writes *no dijo nada* eleven times. He said nothing. It's a different nothing every time, and she has to find eleven of them in English.
+
+All day she has had an ear on the back of the house. The mudroom door, the lawn, the notch in the salal where the path comes up. She doesn't know she's doing it until the rain stops, around four, and the back of the house gets louder.
+
+A little before eight the sun comes out under the cloud and under the top of the window at once, level, and goes through the kitchen and on out the door behind her. She is sitting in it with a plate, the same as Saturday, when somebody knocks.
+
+It's the wrong end of the house. It takes her a second to know what the sound is. Nobody has knocked on that door since she came. Nobody did when she was a child, that she can remember. On Tillicum you come round the back and say the person's name.
+
+---
+
+She goes down the hall with the sun on her back and her own shadow climbing the door ahead of her. She opens it, and the light that has come through the whole house lands on him.
+
+He has a hand up against it. He's on the porch in a blue shirt with the sleeves down and buttoned, and no hat, and his hair is wet and combed and still has the line across it where the hat goes. Asleep by eight, Hank had said. It's five to.
+
+There's nothing in his other hand. She looks, and he sees her look.
+
+"That comes clear through your house," he says, into the sun.
+
+"For about half an hour. If it isn't raining."
+
+He nods. Then he turns and looks down behind him at the porch steps.
+
+"Your third one's going."
+
+"It's been going since I was eleven."
+
+"It's gone some more, then." He considers it. "I've got a piece of fir would do that."
+
+"I know you do."
+
+He looks at her. Then he bends, and starts on his laces.
+
+They're leather boots, brown, and they take some time. He stands them side by side against the wall of the porch. His socks are gray wool, and one heel has been mended in a darker gray, closely, by somebody who knew how. She has seen this man in rubber to the chest. She had not got as far as his feet.
+
+"Where's the truck?"
+
+"At the shop."
+
+"That's a mile."
+
+"About that." He straightens up. "The Andersons are in bed by seven."
+
+He comes in. He stands in her mother's front hall in his socks with the sun full on him and looks at it, the hooks and the stairs and the little table, the way he looked at his lease from the lawn. He has never been past the grass.
+
+His eye stops on the bowl. The keys are in it, and the wheel, and a square of gray cloth with round corners. He looks at that a moment and doesn't say anything about it.
+
+"What's the wheel off?"
+
+"My suitcase. It came off at the Petersens' cedar, the night I came."
+
+He picks it up and turns it over, and puts his thumbnail to the steel pin.
+
+"That'll go back on. That's only a pressed pin, it wants a—"
+
+"Wells."
+
+He puts the wheel back in the bowl.
+
+"Come and sit down," she says.
+
+---
+
+In the kitchen he stops again, by the table. There are four chairs.
+
+"Which is yours?"
+
+"They're all mine."
+
+It's out before she has looked at it. She said it to a lawyer in Friday Harbor a year and a half ago, more or less, by signing where he showed her. She has not said it in the house.
+
+He waits anyway. She takes the one facing the window, and then he takes the one at the end, side-on to the glass, and sits down in it carefully, as you'd sit in a boat that wasn't yours.
+
+"There's coffee," she says. "I brought it from New York. It's the only thing in the house I'd stand behind."
+
+"I'll have that."
+
+"It's eight o'clock at night."
+
+"Tide's late tomorrow. Ten past nine. I don't have to be on it till eight." He turns the salt cellar a quarter turn and turns it back. "That's about how other people live."
+
+She fills the kettle and lights the ring under it. It takes six minutes. She knows that now, and gets the grinder down, and doesn't stand over it.
+
+"Did you find it?" he says. "The camera."
+
+"I haven't looked."
+
+He nods.
+
+"There's a room I haven't been in," she says, to the grinder.
+
+"It'll keep."
+
+The grinder is loud and she's glad of it. When it stops he is looking out at the channel, where the light is lying flat along the water all the way to San Juan.
+
+"Hank says Maren's got you down for Tuesdays."
+
+"And Fridays. How does Hank know?"
+
+"He reads the book while she rings him up. He's read it upside down since he was twelve. She knows he does. She writes things in it for him."
+
+"Does she."
+
+"She had *H. owes for strings* in it most of last year."
+
+The kettle begins to mutter. She puts the cups out, two, and it's the first time she has taken down two of anything.
+
+"And no ticket back," he says. "That wasn't in the book. That was Maren."
+
+"To Hank."
+
+"To Hank."
+
+"No," she says. "No ticket back."
+
+She pours. He takes the cup from her by the handle and sets it down in front of him and puts both hands around it, and she sits, and neither of them has anything to do.
+
+"I had it sold once," he says.
+
+---
+
+"Had what sold?"
+
+"The company. The lease, the boat, the shed. There wasn't a building then." He frowns at the cup. "Spring of nineteen. No. I had it sold in the winter. Spring was when it didn't go."
+
+She doesn't say anything.
+
+"There was an outfit from down the Sound. They sent a man up on the boat with a clipboard, twice. They wanted a count. What was on the racks, what size, how many dozen. That's what I was doing down there, that tide. I told you I went to see what we had." He drinks some of the coffee, and looks at it, and drinks some more. "I went to see what they were getting."
+
+"And found the ten."
+
+"I found nine. I'd eaten one before I knew what it was. I thought it was one of ours that hadn't done anything. I thought, well, they're not paying for that." He shakes his head. "It tasted like a penny."
+
+"A penny."
+
+"Like you'd had one in your mouth. Ours don't. I had to go and ask Maren for a book."
+
+"So you didn't sell."
+
+"No, I'd have sold. That didn't have anything to do with it. I put them on the count. *Nine native, bottom row, no value.* The man crossed it out. He said it confused the sheet."
+
+She has the sentence ready, the one where a man finds something on his grandfather's posts and stays. She has had it ready since Saturday. She takes it back.
+
+"Then why didn't it go?"
+
+"It's state ground under those racks. You don't sell that. You sign it over, and the state wants to see who's signing. It was all in my dad's name. He couldn't hold a pen till about June."
+
+"And they wouldn't wait till June."
+
+"They'd have waited. It was the seed." He turns his hands over on the table and looks into them. "He'd ordered it in the fall, before. It was paid for. It comes on the boat in April in a box, wet, a couple hundred thousand of them, each one about like a lentil. You've got two days. You can't leave it in a box."
+
+"So you put it out."
+
+"I put it out. And then it's in the water, and it's a year and a half before it's anything, and they didn't want to buy a year and a half. They found somebody in Samish Bay with a signature."
+
+The sun has gone off the table. She didn't notice it leave. It's still on the far shore, and on the wall behind his head, high up.
+
+"Hank thinks I turned them down," he says. "I've let him."
+
+"Where were you going to go?"
+
+"I hadn't got to where."
+
+He says it to the window. He was twenty-nine that spring. She does the sum because it's there to be done.
+
+"It wanted a date," she says.
+
+He looks at her.
+
+"The airline. For the way back. There's a little calendar, and you can't get past it without touching a day. I had it open for about an hour." She turns her cup by the handle. "Then I shut it and bought the other kind. That's all that was. Maren wrote it down like I'd burned a boat."
+
+"Huh," he says.
+
+The refrigerator comes on. They both listen to it.
+
+---
+
+The light goes up the wall behind him and off the ceiling, and the kitchen is the color it was the night she came. She knows where the switch is.
+
+His hands are still on the table. She has only ever seen them red, or gray to the wrist. They're brown. The knuckles are the same knuckles. Across the base of the left thumbnail the seam is white.
+
+"What did that?"
+
+He looks where she's looking.
+
+"Hank."
+
+"Hank did."
+
+"He was five. He wanted to open one himself, so I held it for him. You hold it in your left, cup side down, and the knife goes in at the hinge. If the one with the knife is five it goes in and keeps going." He tips the thumb toward what's left in the window. "My mother sewed it. At the table. With what she had."
+
+"What did she have?"
+
+"It was blue."
+
+She laughs, and he lets her, and looks pleased with the thumb.
+
+"Did it heal flat? I can't tell from here."
+
+"Flat to look at." He runs the nail of his other thumb over it, slowly, as he went round the edge of the patch. "You can feel it."
+
+Then he puts the hand down on the table, palm down, a little past the middle. He takes the other one away, into his lap.
+
+It lies there on her mother's oilcloth.
+
+On Wednesday she sat on her hands.
+
+She reaches over and puts her thumb on it.
+
+There's nothing to see, and there is a ridge. It's as fine as a thread laid under the skin, and it catches. She goes across it, and back. Her fingers have had to come down somewhere and they have come down on the back of his hand, which is warm. It's only a hand, and dry, and the temperature of a hand, and she is more surprised by that than by anything he has told her.
+
+He's looking at the window.
+
+"There's the new one," he says.
+
+She has to lean to see past the frame. It's above where the sun went down and off to the left, higher than she'd have looked for it: a thin moon, lit along its lower edge, in a sky that hasn't gone dark.
+
+"I saw the last of the old one. Thursday morning. It was over the roof."
+
+"That's it. That's the same one, come round the front."
+
+"It's backwards."
+
+"It's pointing at the sun. It always is." His hand hasn't moved under hers. "You were on the other side of the house."
+
+She looks at it, with her thumb where it is.
+
+"What does it do to the water?"
+
+"Takes it back. Every night that's fatter, the low's a little less. By the time it's half there's nothing worth getting up for." He's quiet a moment. "Then it fills, and they come again. End of the month."
+
+"Two weeks."
+
+"About that."
+
+"What do you do for two weeks?"
+
+"Days, the same as anybody. There's a shop full of oysters wants sorting."
+
+The kitchen is going. She can still see his face, and the cups, and the white of the seam on either side of her thumb. The switch is by the door.
+
+"It's light till ten," he says.
