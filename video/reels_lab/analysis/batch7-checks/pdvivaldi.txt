@@ -1,0 +1,9 @@
+VERDICT: CLEAN
+
+Checked hardest: (1) the stamp: no 2025-2026 report of Vivaldi's remains being found or identified. The cemetery stopped taking burials in 1784, was levelled, and the plot was sold off in 1807; the TU Wien main building now stands on it. TU Wien's 2026 renovation news mentions no remains (https://www.geschichtewiki.wien.gv.at/Bürgerspitalfriedhof ; https://www.tuwien.at/tu-wien/aktuelles/news/news/future-fit-projekt-tu-wien-hauptgebaeude-fit-for-future). (2) B04's identity: the full plate's printed caption reads "Prospect des Burger Spitals Gottes-Acker nebst der Capelle S. Rochi vor dem Kärntner Thor, a. S. Caroli Borromaei Kirche" (Kleiner/Corvinus, Pfeffel 1737): the right cemetery. "Four years earlier" tells the viewer the picture predates him, so no marker reads as his grave. (3) Life facts: the La Cave engraving dates to 1725, "il Prete Rosso" is right, he left Venice in 1740 (Pietà resolution 29 Apr 1740), Charles VI died soon after he arrived (20 Oct 1740), he died 28 Jul 1741, and he was buried in a simple grave in the hospital-fund cemetery beside the Karlskirche (https://en.wikipedia.org/wiki/Antonio_Vivaldi; the plaque itself gives the burial as 28 Jul 1741).
+
+Licence: B01 CC0 (Rijksmuseum); B02 Ghezzi drawing (d.1755), a flat scan, PD-Art valid; B03 Bellotto PD; B04 PD-old (Polona); B05 CC0 own-work photo of a text plaque. All OK.
+
+Optional, not required:
+- su vo B04: "drawn here four years earlier" -> "pictured here four years earlier". 1737 is when the plate was published; the drawing date is unknown and may be earlier. Source: the plate caption, Commons File:Florentis et neo-auctae Viennae Austriae 1737 (122714304).jpg.
+- B03: the cap "VIENNA 1741" sits over a c.1758-61 Bellotto view. caption.txt dates it, so this is acceptable.

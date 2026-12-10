@@ -527,3 +527,28 @@ over-performs is a cheap signal for which ones to make as films.
 - pdnefertiti (batch4, titled, female, archival) 860 @13h -> 1,204 @29h = a hit. Last-10 median @72h = 285 (aim 1,000);
   breakouts since 10-23: pdmallory 11.1k (>=10k: 1 of the 2 aimed), pdraphael 5.5k.
 - Due: batch 7 (slot4 12-16 18:45Z, slot3 12-16 21:45Z, main 12-17 01:45Z) built by the 12-11 tick; volume test starts 12-10.
+
+## 2026-12-10: batch 7 (12 films) written, blind-checked, voiced, registered: queue to 12-20 01:45Z; Raphael sequel MISSED too
+- The 12-09 exe.dev outage (~16:10Z-02:00Z) missed slot3 12-09 21:45Z and main 12-10 01:45Z. Queues are order-based, so nothing
+  was lost: everything moved back one slot (main now ended 12-17 01:45Z, slot3 12-16 21:45Z before this batch).
+- SEQUEL read closes: pdraphael2 288 @35h, pdmallory2 289 @59h = both MISS. A second telling of a breakout does not carry it
+  (now N=5 with the Vela set). No more sequels unless the second telling is a genuinely different story.
+- pdnefertiti 1,209 @56h (hit). Batch-4 rest: pdboone 201, pdsantamaria 203, pdpocahontas 201. Last-10 fresh median @~72h = 316.
+- Batch 7 per analysis/batch7-1216.json (pre-registered seeds order-batch7-1216 / flags-batch7-1216; kinds person vs anomaly
+  recorded for a later read). Six Opus builder seats + one; blind FACT+IMAGE checks in analysis/batch7-checks/:
+  5 CLEAN, 8 FIX (all applied, see each script.json fixes_1210).
+  - pdflorentine STOPPED at the status gate: the Florentine Diamond was found in a Quebec vault in Nov 2025, so it is not
+    unsolved. pdvivaldi (Vivaldi's lost grave) took its slot (12-19 15:45Z, onyx) per the substitution rule in the design.
+  - Wallenberg: the checker offered the famous desk portrait as B04; rejected (likely Thomas Veres's photo, not safely PD).
+    Used File:KGB-Lubyanka-1983.jpg (PD-user-w). B03 re-cropped to the report letterhead (no death-march text in frame).
+  - Hindenburg B01 -> Sam Shere's photo (PD-US-not renewed). Night Watch B04 re-cropped from the Lundens copy.
+- Voiced on OR $5.18 -> $5.05 (~$0.13 upper bound, shared key). 12/12 builds rc 0; VERIFY flags were spelling only
+  (favor/favour, firsthand) + one end-beat 'Still unresolved' recovered on retry. Frame sheets looked at: clean.
+  Uploaded, served sha256 = local (spot-checked 4 fixed films), all 12 serve 206.
+- Registered with the new persistent tools/register_batch.py (backups /tmp/reg-batch7-1216): main pddancing pdwallenberg pdshroud
+  pdludwig pdvivaldi pdstgermain after pddarwin; slot3 += pdgreekfire pdhindenburg pdgardens; slot4 films pdnightwatch 12-16,
+  pdpiedpiper 12-18, pdtesla 12-19. Three ig.py dry runs read in order. slot4 days 12-20, 12-21 have no film yet (batch 8).
+- Helpers that used to live in /tmp now live in reels_lab: briefs/ARCHIVAL_BUILDER_BRIEF.md, briefs/VERIFY_ARCHIVAL_BRIEF.md,
+  tools/arch/{commons.py,fetch.sh}, tools/filmsheet.sh, tools/register_batch.py. Footer line in the builder brief corrected to the
+  house footer "archive images · public domain" (builders had used the right one).
+- Due: batch 8 for main 12-20 15:45Z on, slot3 12-20 21:45Z, slot4 12-20/12-21. Volume test reads begin (4-slot days 12-12/14/16).

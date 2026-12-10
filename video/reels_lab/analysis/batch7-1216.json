@@ -182,5 +182,19 @@
    "voice": "onyx",
    "when": "2026-12-10T05:3xZ"
   }
- ]
+ ],
+ "kinds": {
+  "pdwallenberg": "person",
+  "pdludwig": "person",
+  "pdstgermain": "person",
+  "pdvivaldi": "person",
+  "pdpiedpiper": "person",
+  "pdnightwatch": "anomaly",
+  "pddancing": "anomaly",
+  "pdgreekfire": "anomaly",
+  "pdshroud": "anomaly",
+  "pdhindenburg": "anomaly",
+  "pdtesla": "anomaly",
+  "pdgardens": "anomaly"
+ }
 }

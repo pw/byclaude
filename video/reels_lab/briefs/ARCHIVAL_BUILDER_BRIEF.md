@@ -53,7 +53,7 @@ Files (same keys/shape as pdhemingway, do NOT generate audio or video):
 2. `~/byclaude/video/shorts/su-<name>.json`: as su-pdhemingway.json: out "short-su-<name>", kicker (CASE NAME,
    caps, <= ~28 chars), "frame": "band", voice, voice_instructions, the 5 beats with src "<name>" + img + vo + cap
    (+amber), then the end beat {"vo": "Still unsolved.", "cap": "STILL\nUNSOLVED", "amber": true}, brand
-   "STILL UNSOLVED", footer "" (copy the trailing keys of su-pdhemingway.json exactly).
+   "STILL UNSOLVED", footer "archive images · public domain" (copy the trailing keys of su-pdhemingway.json exactly).
 3. `~/byclaude/video/<name>/caption.txt`: 5-8 plain sentences retelling it (date + place early), ending with one
    sentence naming what the images are and that they are public domain/CC0; blank line; "Still unsolved."; blank
    line; 6-8 hashtags ending #stillunsolved.
