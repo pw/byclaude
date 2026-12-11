@@ -1,0 +1,130 @@
+{
+ "name": "batch8-1223",
+ "registered": "2026-12-11T05:3xZ by reels-owner, before any batch-8 film was ordered or built",
+ "why": "Batch 7 ends main 12-20 01:45Z / slot3 12-19 21:45Z / slot4 12-19. Batch 8 fills the next 12 slots (12-20 15:45Z .. 12-23 15:45Z, incl. slot4 on the 4-slot days 12-20 and 12-21 of volume-1210). Built 9 days ahead so the 12-12 step-back stays a no-move tick and the Christmas week has a full queue.",
+ "design": "12 archival films (Commons PD/CC0 images, $0), same shape as batch 7. Subjects chosen BEFORE ordering; order = random.Random('order-batch8-1223').shuffle(sorted(names)); film i takes slot i and that slot's pre-drawn voice (rejection-sampled from random.Random('flags-batch8-1223') until each multi-slot day has >=1 F and >=1 M). female='Ara', male='onyx'->Atlas. Titles ON. Hook = detail (house default).",
+ "subject_lean": "Same as batches 6-7: famous person/object/place, a strong REAL first picture, one clear mystery a stranger gets in 2 seconds. Archival hits so far (>=400 @12h): pdmallory 11.1k, pdraphael 5.5k, pdnefertiti 1.2k, pdvelazquez 559@11h, pdglennmiller 531, pdpoe 441 = 6 of ~27 healthy (22%). Fame alone does not separate (pdearhart 213, pdbeethoven 195). This batch leans to vanishings (Christie, Slocum, Kingsford Smith, Every), identity (Hauser), lost things (Alexandria, Colossus), and unexplained events (sweating sickness, Battle of Los Angeles); no sequels; no tombs-as-subject (genghistomb/alexandertomb/alarictomb all ~200).",
+ "class_rule": "old object / sea / empty place / long-dead famous person; no modern true crime; nothing about a living identifiable person beyond the public record; never filmed on Still Unsolved or By Claude (grep of captions_unsolved.json + every caption.txt done 12-11); genuinely unsolved (2024-26 status check); a TRUE public-domain/CC0 first image that reads at 270 px.",
+ "subjects_note": {
+  "pdagatha": "Agatha Christie's eleven days, Dec 1926: found at Harrogate; why/what happened never explained by her (autobiography omits it).",
+  "pdslocum": "Joshua Slocum, first to sail alone round the world, left in the Spray Nov 1908, never seen again.",
+  "pdkingsford": "Charles Kingsford Smith, Lady Southern Cross, Nov 1935 over the Andaman Sea; a wheel found 1937; wreck never found.",
+  "pdhauser": "Kaspar Hauser, Nuremberg 1828 foundling; who he was never established (2024 DNA study ruled out the Baden prince claim). Death 1833 stated once, plain, never how.",
+  "pdevery": "Henry Every, pirate, 1695 Gunsway; never caught; fate unknown. No violence wording.",
+  "pdalexandria": "Library of Alexandria: how and when it ended has never been settled.",
+  "pdsweating": "English sweating sickness 1485-1551: cause never identified; it vanished.",
+  "pdschubert": "Schubert's Unfinished Symphony (1822): why he stopped after two movements has never been known.",
+  "pdausten": "Jane Austen died 1817 aged 41: what killed her has never been settled.",
+  "pdrembrandt": "Rembrandt buried 1669 in the Westerkerk in a rented grave: where his remains are is not known. (Night Watch posts 12-16; distinct mystery.)",
+  "pdcolossus": "Colossus of Rhodes: where it stood and what it looked like have never been established; its remains vanished.",
+  "pdlosangeles": "'Battle of Los Angeles', 25 Feb 1942: what set off the barrage was never established officially (no aircraft found). The LA Times photo was retouched: say so if used. Deaths that night: leave out or state once, plain."
+ },
+ "alternates": "A subject dropped at the status/image check is replaced, in this order, by: Boudica's grave, Archduke Johann Orth (1890 at sea), Paul Redfern (1927), Mozart-free composers only. The alternate INHERITS the dropped film's slot and voice.",
+ "slot_order": [
+  "2026-12-20T15:45Z",
+  "2026-12-20T18:45Z(slot4)",
+  "2026-12-20T21:45Z(slot3)",
+  "2026-12-21T01:45Z",
+  "2026-12-21T15:45Z",
+  "2026-12-21T18:45Z(slot4)",
+  "2026-12-21T21:45Z(slot3)",
+  "2026-12-22T01:45Z",
+  "2026-12-22T15:45Z",
+  "2026-12-22T21:45Z(slot3)",
+  "2026-12-23T01:45Z",
+  "2026-12-23T15:45Z"
+ ],
+ "slot_flags": {
+  "2026-12-20T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-20T18:45Z(slot4)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-20T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-21T01:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-21T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-21T18:45Z(slot4)": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-21T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-22T01:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-22T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  },
+  "2026-12-22T21:45Z(slot3)": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-23T01:45Z": {
+   "voice": "male",
+   "title": "yes"
+  },
+  "2026-12-23T15:45Z": {
+   "voice": "female",
+   "title": "yes"
+  }
+ },
+ "subjects_order": [
+  "pdagatha",
+  "pdrembrandt",
+  "pdsweating",
+  "pdslocum",
+  "pdalexandria",
+  "pdlosangeles",
+  "pdschubert",
+  "pdhauser",
+  "pdcolossus",
+  "pdkingsford",
+  "pdausten",
+  "pdevery"
+ ],
+ "slots": {
+  "2026-12-20T15:45Z": "pdagatha",
+  "2026-12-20T18:45Z(slot4)": "pdrembrandt",
+  "2026-12-20T21:45Z(slot3)": "pdsweating",
+  "2026-12-21T01:45Z": "pdslocum",
+  "2026-12-21T15:45Z": "pdalexandria",
+  "2026-12-21T18:45Z(slot4)": "pdlosangeles",
+  "2026-12-21T21:45Z(slot3)": "pdschubert",
+  "2026-12-22T01:45Z": "pdhauser",
+  "2026-12-22T15:45Z": "pdcolossus",
+  "2026-12-22T21:45Z(slot3)": "pdkingsford",
+  "2026-12-23T01:45Z": "pdausten",
+  "2026-12-23T15:45Z": "pdevery"
+ },
+ "kinds": {
+  "pdagatha": "person",
+  "pdslocum": "person",
+  "pdkingsford": "person",
+  "pdhauser": "person",
+  "pdevery": "person",
+  "pdausten": "person",
+  "pdrembrandt": "anomaly",
+  "pdschubert": "anomaly",
+  "pdalexandria": "anomaly",
+  "pdsweating": "anomaly",
+  "pdcolossus": "anomaly",
+  "pdlosangeles": "anomaly"
+ },
+ "read": "Pooled with earlier archival batches (hit = >=400 at first snap >=12h). 12-20 and 12-21 are 4-slot days inside volume-1210; slot4 films are the volume tickets."
+}
