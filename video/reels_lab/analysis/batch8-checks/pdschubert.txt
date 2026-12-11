@@ -1,0 +1,8 @@
+VERDICT: FIX
+WORDS:
+- su vo B03: "The rest exists only in sketch." -> "The rest of it survives only as a piano sketch, and the trio's is unfinished." (said after "the third", "the rest" sounds like the whole remaining symphony; no sketch for a finale exists, and the trio has only its first strain as a bare melody line) https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)
+- caption: "the rest of that movement survives only as a sketch for piano." -> "most of the rest of that movement survives only as a piano sketch, and its trio is incomplete." (same source)
+- su vo B05 (truer, optional but recommended): "This one he left as it was. Why has never been known." -> "This one never reached the world complete. Why has never been known." Musicologist Lorraine Byrne Bodley (2023) argues it may once have been finished and the rest lost in the Hüttenbrenner brothers' hands, so "he left it" is the majority view, not settled. https://opera-world.net/?p=7290
+- title (same reason): "Why he never finished it has never been known." -> "Why it was never finished has never been known."
+PICTURES: none. B03 is confirmed on Commons as the third movement (facsimile, 1885, from Herbeck's biography). It fits "the third begins in full score": tutti, Allegro, 3/4. B04 order checked: Jenger, Hüttenbrenner, Schubert, so "here in the centre" is correct. All five licences are PD-old or PD-Art on 2-D works and valid.
+Checked hardest: the date on the autograph, Wien 30 Oct 1822 (it is visible on B02); premiere 17 Dec 1865, Vienna, conducted by Herbeck; the stamp (no 2025-26 solution found; SCO Dec 2025 says still unproven, https://www.sco.org.uk/news/unfinished-symphonies).

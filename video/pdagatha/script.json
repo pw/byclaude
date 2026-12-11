@@ -1,0 +1,240 @@
+{
+ "title": "Agatha Christie's Eleven Days",
+ "subtitle": "Sunningdale to Harrogate · December 1926",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The best-selling novelist of all time once vanished for eleven days. Agatha Christie, December, nineteen twenty-six.",
+   "cap": "VANISHED\n11 DAYS",
+   "amber": true,
+   "img": "B01",
+   "picture": "NEWSPAPER PAGE (detail), Daily Herald, London, 15 December 1926, front page, unknown photographers: a halftone portrait photograph of Agatha Christie (captioned 'Mrs. Christie' on the page, just below this crop) beside the quoted line 'She does not know why she is here.' attributed to Col. Christie, her husband. A page printed the day after she was found: never present it as a picture taken during the eleven days, and the quote is his, not hers."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "She drove away from home one night. The next morning, her car was found abandoned above a chalk quarry in Surrey.",
+   "cap": "CAR\nABANDONED",
+   "img": "B02",
+   "picture": "NEWSPAPER ADVERTISEMENT PHOTOGRAPH (detail), 1927, unknown photographer: 'Styles', the Christies' house in Sunningdale, Berkshire, seen across its garden, from a property-sale advertisement printed the year after the disappearance. It shows the house she left from; it is NOT the car, Newlands Corner, or the night itself."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Police and thousands of volunteers searched for her. Arthur Conan Doyle took one of her gloves to a medium.",
+   "cap": "THOUSANDS\nSEARCHED",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, circa 1920, Bain News Service: Sir Arthur Conan Doyle, half-length, seated at a desk with a pen, looking at the camera (Library of Congress glass negative). A portrait from about six years before 1926: never present it as Doyle during the search or with the glove."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "On the fourteenth, she was found at a spa hotel in Harrogate, registered under another name. Doctors said she had lost her memory.",
+   "cap": "FOUND IN\nHARROGATE",
+   "img": "B04",
+   "picture": "NEWSPAPER PAGE (detail), Daily Herald, London, 15 December 1926, front page: the headlines 'MRS. CHRISTIE FOUND AT HARROGATE', 'Dramatic Re-union With Husband in Famous Hydro.', '\"HER MEMORY GONE\"', 'How Missing Novelist Spent Time While Police and Public Looked for Her'. A real page from the day after she was found. Newspaper grain is real."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "She lived nearly fifty more years. Her autobiography never mentions those days. Why she vanished has never been settled.",
+   "cap": "WHY SHE WENT:\nNEVER SETTLED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 17 September 1964, Joop van Bilsen for Anefo (Nationaal Archief, CC0): Agatha Christie, aged 73, seated, in a flowered hat, glasses and a fur stole, on arriving at Schiphol Airport, Amsterdam (people beside her cropped out). Taken 38 years after the disappearance: present it as her later life, never as 1926."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Agatha Christie is the best-selling novelist of all time / Guinness 'best-selling author for fiction' ('The best-selling novelist of all time')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://www.guinnessworldrecords.com/world-records/67383-best-selling-author-for-fiction"
+   ]
+  },
+  {
+   "claim": "She went missing late on 3 December 1926 and was found on 14 December 1926 (eleven days; 'vanished for eleven days. Agatha Christie, December, nineteen twenty-six'; cap 'VANISHED 11 DAYS'; 'On the fourteenth'). NatGeo gives 15 December (the day the press reported it); Wikipedia's two articles and the Daily Herald of 15 Dec ('traced last night') give the 14th.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories",
+    "https://commons.wikimedia.org/wiki/File:Christie_at_Hydro.jpg"
+   ]
+  },
+  {
+   "claim": "She left her home 'Styles' in Sunningdale (Berkshire) by car late that night ('She drove away from home one night'; NatGeo: left at 9:45 p.m. on 3 December in her Morris Cowley)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories",
+    "https://en.wikipedia.org/wiki/Agatha_Christie"
+   ]
+  },
+  {
+   "claim": "The next morning her car was found abandoned at Newlands Corner, Surrey, parked above / at the edge of a chalk quarry ('The next morning, her car was found abandoned above a chalk quarry in Surrey'; cap 'CAR ABANDONED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories"
+   ]
+  },
+  {
+   "claim": "Police and thousands of volunteers searched for her (Wikipedia Agatha Christie: more than 1,000 police and 15,000 volunteers; Disappearance article: several hundred police and up to 15,000 volunteers by the press's highest estimates; NatGeo: about 15,000 volunteers; so no police number is stated in VO) ('Police and thousands of volunteers searched for her'; cap 'THOUSANDS SEARCHED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories"
+   ]
+  },
+  {
+   "claim": "Arthur Conan Doyle took one of her gloves to a medium (the psychometrist Horace Leaf) ('Arthur Conan Doyle took one of her gloves to a medium')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://www.arthur-conan-doyle.com/wiki/The_Psychic_Gloves",
+    "https://www.arthur-conan-doyle.com/wiki/Sir_Arthur_Conan_Doyle%27s_Psychic_Sherlock_Holmes"
+   ]
+  },
+  {
+   "claim": "She was found at the Swan Hydropathic Hotel (a spa hotel, now the Old Swan) in Harrogate, Yorkshire, registered under another name ('Mrs Tressa/Teresa Neele' of Cape Town) ('found at a spa hotel in Harrogate, registered under another name'; cap 'FOUND IN HARROGATE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories"
+   ]
+  },
+  {
+   "claim": "Two doctors concluded she had lost her memory ('an unquestionable genuine loss of memory', Leeds Mercury 17 Dec 1926 as cited) ('Doctors said she had lost her memory'); the Daily Herald headline 'HER MEMORY GONE' quotes her husband",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie",
+    "https://commons.wikimedia.org/wiki/File:Christie_at_Hydro.jpg"
+   ]
+  },
+  {
+   "claim": "She lived nearly fifty more years (died 12 January 1976, 49 years later) ('She lived nearly fifty more years')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://www.britannica.com/biography/Agatha-Christie"
+   ]
+  },
+  {
+   "claim": "Her autobiography (published 1977) makes no reference to the disappearance ('Her autobiography never mentions those days'). NB she did give one Daily Mail interview in 1928 defending the amnesia account, so the film does NOT say she never explained it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie"
+   ]
+  },
+  {
+   "claim": "Why she vanished has never been settled: opinion remains divided (fugue state, nervous breakdown, a plan to embarrass her husband, publicity); NatGeo 2 Dec 2024: 'left her greatest mystery story ... forever unsolved' ('Why she vanished has never been settled'; cap 'WHY SHE WENT: NEVER SETTLED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie"
+   ]
+  },
+  {
+   "claim": "Caption context: in August 1926 her husband Archie Christie asked for a divorce ('Her husband had asked her for a divorce that August')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Christie at Hydro.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Christie_at_Hydro.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Christie_at_Hydro.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Unknown (Daily Herald, London, 15 December 1926, p. 1)",
+   "date": "1926-12-15",
+   "depicts": "NEWSPAPER PAGE (detail), Daily Herald, London, 15 December 1926, front page, unknown photographers: a halftone portrait photograph of Agatha Christie (captioned 'Mrs. Christie' on the page, just below this crop) beside the quoted line 'She does not know why she is here.' attributed to Col. Christie, her husband. A page printed the day after she was found: never present it as a picture taken during the eleven days, and the quote is his, not hers.",
+   "orig_size": "800x1253",
+   "crop": [
+    10,
+    800,
+    590,
+    1215
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Styles Sunningdale 1927.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Styles_Sunningdale_1927.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Styles_Sunningdale_1927.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Unknown (newspaper sale advertisement)",
+   "date": "1927",
+   "depicts": "NEWSPAPER ADVERTISEMENT PHOTOGRAPH (detail), 1927, unknown photographer: 'Styles', the Christies' house in Sunningdale, Berkshire, seen across its garden, from a property-sale advertisement printed the year after the disappearance. It shows the house she left from; it is NOT the car, Newlands Corner, or the night itself.",
+   "orig_size": "800x781",
+   "crop": [
+    38,
+    40,
+    745,
+    435
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Arthur Conan Doyle circa 1920.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_circa_1920.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Arthur_Conan_Doyle_circa_1920.jpg/1920px-Arthur_Conan_Doyle_circa_1920.jpg",
+   "licence": "Public domain (PD-US-expired, PD-1923)",
+   "licence_url": "",
+   "author": "Bain News Service",
+   "date": "circa 1920",
+   "depicts": "PHOTOGRAPH, circa 1920, Bain News Service: Sir Arthur Conan Doyle, half-length, seated at a desk with a pen, looking at the camera (Library of Congress glass negative). A portrait from about six years before 1926: never present it as Doyle during the search or with the glove.",
+   "orig_size": "4160x5760 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [89,236,1831,1979])",
+   "crop": [
+    193,
+    511,
+    3967,
+    4288
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Christie at Hydro.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Christie_at_Hydro.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Christie_at_Hydro.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Unknown (Daily Herald, London, 15 December 1926, p. 1)",
+   "date": "1926-12-15",
+   "depicts": "NEWSPAPER PAGE (detail), Daily Herald, London, 15 December 1926, front page: the headlines 'MRS. CHRISTIE FOUND AT HARROGATE', 'Dramatic Re-union With Husband in Famous Hydro.', '\"HER MEMORY GONE\"', 'How Missing Novelist Spent Time While Police and Public Looked for Her'. A real page from the day after she was found. Newspaper grain is real.",
+   "orig_size": "800x1253",
+   "crop": [
+    5,
+    35,
+    795,
+    575
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Agatha Christie in Nederland (detectiveschrijfster), bij aankomst op Schiphol me, Bestanddeelnr 916-8898.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898.jpg/1920px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Joop van Bilsen for Anefo (Nationaal Archief)",
+   "date": "1964-09-17",
+   "depicts": "PHOTOGRAPH, 17 September 1964, Joop van Bilsen for Anefo (Nationaal Archief, CC0): Agatha Christie, aged 73, seated, in a flowered hat, glasses and a fur stole, on arriving at Schiphol Airport, Amsterdam (people beside her cropped out). Taken 38 years after the disappearance: present it as her later life, never as 1926.",
+   "orig_size": "4116x3304 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [180,70,1580,1470])",
+   "crop": [
+    386,
+    150,
+    3387,
+    3151
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD/CC0 only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model); the two Daily Herald crops and the Styles advert are small newspaper scans, upscaled ~2-2.8x by Lanczos, newsprint grain left as is. B01 and B04 are two crops of the same front page."
+}

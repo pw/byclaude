@@ -1,0 +1,252 @@
+{
+ "title": "Jane Austen's Last Illness",
+ "subtitle": "Winchester · July 1817",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Jane Austen died at forty-one, of an illness that has never been identified. Her sister drew her around eighteen ten.",
+   "cap": "NEVER\nIDENTIFIED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PENCIL AND WATERCOLOUR SKETCH, c.1810, by Cassandra Austen (her sister), National Portrait Gallery, London: Jane Austen's head and shoulders in a white cap, dark curls, looking to the side. Drawn from life about seven years before her death; not a picture of her illness."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In March eighteen seventeen, she wrote that her looks had been 'black and white, and every wrong colour.'",
+   "cap": "EVERY WRONG\nCOLOUR",
+   "img": "B02",
+   "picture": "STEEL ENGRAVING, published 1869/1870 (frontispiece of J. E. Austen-Leigh's A Memoir of Jane Austen), engraved after a watercolour by James Andrews based on Cassandra Austen's sketch: an idealised, softened Jane Austen in a frilled cap. Made 52 years after her death; never present it as a likeness of her when ill or as her own colouring."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "That May she was taken to Winchester for treatment. She died there on July the eighteenth. Her last two novels came out that December.",
+   "cap": "JULY 18,\n1817",
+   "img": "B03",
+   "picture": "TITLE PAGE (photograph of a first-edition copy), printed December 1817 though dated 1818, John Murray, London: 'Northanger Abbey: and Persuasion. By the author of Pride and Prejudice, Mansfield-Park, &c. With a biographical notice of the author.' Vol. I. The book that came out after her death; not a manuscript or a letter."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Afterwards, her sister Cassandra is believed to have destroyed most of her letters. This one survived.",
+   "cap": "LETTERS\nDESTROYED",
+   "img": "B04",
+   "picture": "LETTER (scan), Jane Austen to her sister Cassandra, 13 Queen Square, Bath, Tuesday 11 June 1799, page 1, National Library of Australia: brown-ink handwriting, 'My dear Cassandra', with cross-written lines at the top. A surviving letter from 1799; NOT the March 1817 letter quoted in beat 2 and not about her illness."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "She lies in Winchester Cathedral. Addison's disease, lymphoma, lupus, even arsenic: each has been proposed. None has been proved.",
+   "cap": "NONE\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOCHROM PRINT, between 1890 and 1900, Detroit Publishing Co. / Photochrom Print Collection (Library of Congress): Winchester Cathedral's west front seen down a tree-lined avenue, lamp post and lawns. Taken some 75 years after her burial; it shows the building, not her grave or the funeral."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Jane Austen died on 18 July 1817 in Winchester, aged 41 ('Jane Austen died at forty-one'; 'She died there on July the eighteenth'; cap 'JULY 18, 1817'; caption/title)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jane_Austen",
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes",
+    "https://en.wikipedia.org/wiki/Causes_of_Jane_Austen%27s_death"
+   ]
+  },
+  {
+   "claim": "The illness that caused her death has never been identified/settled; all authors agree the sources are too limited for a certain diagnosis; NatGeo (July 2025): 'No one knows what exactly caused her death'; Hektoen (Oct 2026): 'the available historical record cannot provide a definitive answer' ('an illness that has never been identified', cap 'NEVER IDENTIFIED'; 'None has been proved', cap 'NONE PROVED'; end 'Still unsolved.'). Family/doctor terms of the day were only vague words ('decline'), so 'never been identified' rather than 'never been named'.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes",
+    "https://hekint.org/2026/10/26/what-killed-jane-austen/",
+    "https://en.wikipedia.org/wiki/Causes_of_Jane_Austen%27s_death",
+    "https://www.historyextra.com/period/georgian/jane-austen-death/"
+   ]
+  },
+  {
+   "claim": "B01 is a pencil-and-watercolour sketch of Jane Austen by her sister Cassandra, c.1810 (National Portrait Gallery, NPG 3630) ('Her sister drew her around eighteen ten')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+    "https://www.npg.org.uk/collections/search/portrait/mw00230/Jane-Austen",
+    "https://en.wikipedia.org/wiki/Jane_Austen"
+   ]
+  },
+  {
+   "claim": "In a letter of (23) March 1817 (to her niece Fanny Knight) she wrote: 'I am considerably better now and am recovering my looks a little, which have been bad enough, black and white and every wrong colour' ('In March eighteen seventeen, she wrote that her looks had been black and white, and every wrong colour', cap 'EVERY WRONG COLOUR')",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes",
+    "https://en.wikipedia.org/wiki/Causes_of_Jane_Austen%27s_death",
+    "https://www.historyextra.com/period/georgian/jane-austen-death/"
+   ]
+  },
+  {
+   "claim": "In May 1817 her family (Cassandra and Henry) took her to Winchester for (medical) treatment ('That May she was taken to Winchester for treatment')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jane_Austen",
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes"
+   ]
+  },
+  {
+   "claim": "Northanger Abbey and Persuasion were published together on 20 December 1817, about six months after her death, the title page dated 1818, with a biographical notice of the author by her brother Henry (B03) ('Her last two novels came out six months later')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Persuasion_(novel)",
+    "https://en.wikipedia.org/wiki/Northanger_Abbey",
+    "https://commons.wikimedia.org/wiki/File:NorthangerPersuasionTitlePage.jpg"
+   ]
+  },
+  {
+   "claim": "After her death, Cassandra Austen is believed to have destroyed the bulk of her sister's letters (about 160 of an estimated 3,000 survive), including the most informative ones about her illness ('Afterwards, her sister Cassandra is believed to have destroyed most of her letters', cap 'LETTERS DESTROYED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jane_Austen",
+    "https://en.wikipedia.org/wiki/Causes_of_Jane_Austen%27s_death",
+    "https://www.historyextra.com/period/georgian/jane-austen-death/"
+   ]
+  },
+  {
+   "claim": "B04 is a surviving letter from Jane Austen to Cassandra, 11 June 1799, held by the National Library of Australia ('This one survived')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Letter_from_Jane_Austen_to_her_sister_Cassandra,_1799_June_11._Page_1_(NLA).tiff",
+    "http://nla.gov.au/nla.cat-vn4193159"
+   ]
+  },
+  {
+   "claim": "She is buried in Winchester Cathedral (north aisle of the nave) ('She lies in Winchester Cathedral')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jane_Austen",
+    "https://en.wikipedia.org/wiki/Winchester_Cathedral",
+    "https://jasna.org/austen/austen-places/churches/"
+   ]
+  },
+  {
+   "claim": "Proposed causes include Addison's disease (Zachary Cope, BMJ 1964), Hodgkin's lymphoma (F. A. Bevan 1964; Annette Upfal 2005), lupus (Sanders & Graham 2021) and accidental arsenic poisoning (after 2017 British Library tests on spectacles thought to be hers); none is proved, arsenic is called the least credible ('Addison's disease, lymphoma, lupus, even arsenic: each has been proposed. None has been proved.')",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes",
+    "https://en.wikipedia.org/wiki/Causes_of_Jane_Austen%27s_death",
+    "https://www.historyextra.com/period/georgian/jane-austen-death/",
+    "https://hekint.org/2026/10/26/what-killed-jane-austen/"
+   ]
+  },
+  {
+   "claim": "Caption: her illness lasted about a year (onset generally placed in early 1816)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Causes_of_Jane_Austen%27s_death",
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes"
+   ]
+  },
+  {
+   "claim": "B02 is the 1869/1870 engraving from A Memoir of Jane Austen, after a watercolour by James Andrews based on Cassandra's sketch (an idealised likeness)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jane_Austen,_from_A_Memoir_of_Jane_Austen_(1870).jpg",
+    "https://en.wikipedia.org/wiki/Jane_Austen"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: no resolution; coverage around her 250th anniversary (2025) and Hektoen (Oct 2026) say the question remains open",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/jane-austen-death-causes",
+    "https://hekint.org/2026/10/26/what-killed-jane-austen/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:CassandraAusten-JaneAusten(c.1810) hires.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Cassandra Austen",
+   "date": "circa 1810",
+   "depicts": "PENCIL AND WATERCOLOUR SKETCH, c.1810, by Cassandra Austen (her sister), National Portrait Gallery, London: Jane Austen's head and shoulders in a white cap, dark curls, looking to the side. Drawn from life about seven years before her death; not a picture of her illness.",
+   "orig_size": "2400x3096",
+   "crop": [
+    365,
+    420,
+    1765,
+    1540
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Jane Austen, from A Memoir of Jane Austen (1870).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jane_Austen,_from_A_Memoir_of_Jane_Austen_(1870).jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Jane_Austen%2C_from_A_Memoir_of_Jane_Austen_%281870%29.jpg/3840px-Jane_Austen%2C_from_A_Memoir_of_Jane_Austen_%281870%29.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Engraving after a watercolour by James Andrews of Maidenhead, based on Cassandra Austen's sketch",
+   "date": "1870 (published December 1869)",
+   "depicts": "STEEL ENGRAVING, published 1869/1870 (frontispiece of J. E. Austen-Leigh's A Memoir of Jane Austen), engraved after a watercolour by James Andrews based on Cassandra Austen's sketch: an idealised, softened Jane Austen in a frilled cap. Made 52 years after her death; never present it as a likeness of her when ill or as her own colouring.",
+   "orig_size": "4862x8312 (fetched 3840x6565 thumb; crop in thumb px)",
+   "crop": [
+    845,
+    500,
+    2845,
+    2100
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:NorthangerPersuasionTitlePage.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:NorthangerPersuasionTitlePage.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/NorthangerPersuasionTitlePage.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "John Murray (publisher); unknown printer",
+   "date": "1818 (printed December 1817)",
+   "depicts": "TITLE PAGE (photograph of a first-edition copy), printed December 1817 though dated 1818, John Murray, London: 'Northanger Abbey: and Persuasion. By the author of Pride and Prejudice, Mansfield-Park, &c. With a biographical notice of the author.' Vol. I. The book that came out after her death; not a manuscript or a letter.",
+   "orig_size": "1000x1684",
+   "crop": [
+    0,
+    84,
+    1000,
+    925
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Letter from Jane Austen to her sister Cassandra, 1799 June 11. Page 1 (NLA).tiff",
+   "url": "https://commons.wikimedia.org/wiki/File:Letter_from_Jane_Austen_to_her_sister_Cassandra,_1799_June_11._Page_1_(NLA).tiff",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Letter_from_Jane_Austen_to_her_sister_Cassandra%2C_1799_June_11._Page_1_%28NLA%29.tiff/lossy-page1-3840px-Letter_from_Jane_Austen_to_her_sister_Cassandra%2C_1799_June_11._Page_1_%28NLA%29.tiff.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Jane Austen (National Library of Australia)",
+   "date": "1799-06-11",
+   "depicts": "LETTER (scan), Jane Austen to her sister Cassandra, 13 Queen Square, Bath, Tuesday 11 June 1799, page 1, National Library of Australia: brown-ink handwriting, 'My dear Cassandra', with cross-written lines at the top. A surviving letter from 1799; NOT the March 1817 letter quoted in beat 2 and not about her illness.",
+   "orig_size": "5424x6656 (fetched 3840x4712 thumb; crop in thumb px)",
+   "crop": [
+    0,
+    150,
+    3840,
+    3150
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Cathedral and avenue, Winchester, England-LCCN2002708270.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cathedral_and_avenue,_Winchester,_England-LCCN2002708270.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cathedral_and_avenue%2C_Winchester%2C_England-LCCN2002708270.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Photochrom Print Collection / Detroit Publishing Co. (Library of Congress)",
+   "date": "between 1890 and 1900",
+   "depicts": "PHOTOCHROM PRINT, between 1890 and 1900, Detroit Publishing Co. / Photochrom Print Collection (Library of Congress): Winchester Cathedral's west front seen down a tree-lined avenue, lamp post and lawns. Taken some 75 years after her burial; it shows the building, not her grave or the funeral.",
+   "orig_size": "3664x2738",
+   "crop": [
+    100,
+    80,
+    3590,
+    2560
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName = Public domain) on 2026-12-11; PD only (modern photos of her house and grave are CC BY/BY-SA and were rejected). Processing: crop to a 1.19..1.41 band + Lanczos resize only (no AI, no colourisation, no retouching); B03 is upscaled 1.6x from a 1000-px source. Crop boxes in each images_source entry.",
+ "fixes_1211": [
+  "vo B03: 'Her last two novels came out six months later.' -> 'Her last two novels came out that December.' (2)",
+  "caption: 'came out six months after her death' -> 'came out that December, five months after her death'",
+  "source: blind check analysis/batch8-checks/pdausten.txt"
+ ]
+}

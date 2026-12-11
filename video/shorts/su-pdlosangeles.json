@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdlosangeles",
+ "kicker": "BATTLE OF LOS ANGELES",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdlosangeles",
+   "img": "B01",
+   "vo": "More than fourteen hundred anti-aircraft shells went up over Los Angeles. No aircraft was ever found. This famous photo was retouched before it ran.",
+   "cap": "1,400 SHELLS\nNO AIRCRAFT",
+   "amber": true
+  },
+  {
+   "src": "pdlosangeles",
+   "img": "B02",
+   "vo": "February the twenty-fifth, nineteen forty-two. At two twenty-five a.m., sirens sounded and streets like this one went dark.",
+   "cap": "2:25 AM\nBLACKOUT"
+  },
+  {
+   "src": "pdlosangeles",
+   "img": "B03",
+   "vo": "Guns like these filled the sky for about an hour, as searchlights hunted for a target.",
+   "cap": "ABOUT\nAN HOUR"
+  },
+  {
+   "src": "pdlosangeles",
+   "img": "B04",
+   "vo": "The Navy Secretary called it a false alarm. The Secretary of War said as many as fifteen planes may have flown over.",
+   "cap": "FALSE ALARM?\nOR 15 PLANES"
+  },
+  {
+   "src": "pdlosangeles",
+   "img": "B05",
+   "vo": "Air Force historians later pointed to weather balloons like this one. What set it off has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

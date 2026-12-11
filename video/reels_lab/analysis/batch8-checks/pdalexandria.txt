@@ -1,0 +1,9 @@
+VERDICT: CLEAN
+Checked hardest: (1) the stamp. No 2025-26 find settles it; recent pieces (History.com Oct 2025, Nat Geo Aug 2026) still describe a gradual, uncertain end. (2) Caesar 48 BC "may have reached its books ... carried on": Wikipedia says it "seems to have either survived or been rebuilt". (3) Serapeum 391 "daughter library ... whether books remained is not recorded": Wikipedia uses almost the same words; Aurelian 272 Brucheion; al-Qifti story ~500+ years later. https://en.wikipedia.org/wiki/Destruction_of_the_Library_of_Alexandria
+WORDS (optional nits, not blocking):
+- caption: "a page of an ancient Alexandrian chronicle" -> "a 1905 facsimile page of an ancient Alexandrian chronicle" (B04 is the Bauer-Strzygowski 1905 plate with modern typeset Greek beside the papyrus; BSB bsb00002947).
+- caption: "on the order of Bishop Theophilus" matches Wikipedia ("under a decree issued by bishop Theophilus"); some sources credit Theodosius's rescript, so "under Bishop Theophilus" would be the safer wording.
+PICTURES:
+- All five read as later imaginings or real objects, and the narration or caption says so. B01 (Camuccini 1813, PD-old), B03 (MET CC0), B05 (Von Corven 19th c., PD-old) are fine.
+- B02: the hand-coloured Goll 1876 woodcut is sourced from Meisterdrucke, a print retailer. The same colouring appears in an independent Historia 2010 scan (File:Incendie Alexandrie by Hermann Goll 1876.jpg), which suggests old hand-colouring. PD plausible, OK.
+- B04: PD-Art for a 1905 facsimile of an ancient 2-D papyrus, OK.

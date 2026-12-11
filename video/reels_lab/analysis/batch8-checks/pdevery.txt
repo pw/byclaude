@@ -1,0 +1,9 @@
+VERDICT: FIX
+
+WORDS:
+- caption: after "Neither has ever been proved." add "A 2024 book argues a coded 1700 letter shows he became a government spy; that too is unproven." The Kingsley and Cowan claim (The Pirate King, 2024) was widely reported as "mystery solved" (https://inkl.com/news/explorers-unlock-the-mystery-of-pirate-king-henry-avery-who-vanished-after-huge-heist-at-sea). It rests on one coded letter that no one has independently confirmed, and even if real it does not show how his life ended. The stamp holds, but a commenter will raise it, and naming it is the more honest move. The vo can stay as it is.
+
+PICTURES:
+- B02: this is the hand-coloured copy credited "Peter Newark Historical Pictures, Bridgeman Images", scraped from a 2023 National Geographic page. Overend died in 1898, so the engraving is public domain. Who did the colouring, and when, is unknown, so the PD basis for this copy is weak. Replace it with an uncoloured scan of Overend's "Avery chasing the Great Mogul's ship" from The Sea: its stirring story, vol. 3 (archive.org), or with File:Every engaging the Great Mogul's Ship.jpg (Ellms, 1837, PD; only 767x730).
+
+Checked and correct: taken 7 Sept 1695, bound for Surat, Aurangzeb's ship; "first worldwide manhunt"; £500 reward, doubled to £1,000 by the East India Company; crew dispersed from New Providence in 1696; sailed for Ireland June 1696; Johnson's "cheated by Bristol merchants, died poor" tale; the alias Bridgeman (https://en.wikipedia.org/wiki/Henry_Every). 2026 news (Nassau wrecks, the Thomas Jones claim) says nothing about his fate. B04 is the Scottish Privy Council proclamation of 1696. B05 is Pyle's "Avary sells his Jewels" (1887), the right picture for the tale. No walls crossed: the torture of the passengers is left out. B01 is an imagined 18th-century likeness, and the caption says so.

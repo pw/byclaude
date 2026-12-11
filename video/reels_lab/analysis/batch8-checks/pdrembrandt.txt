@@ -1,0 +1,9 @@
+VERDICT: FIX
+WORDS:
+su vo B04: "Its number was lost, and the dead lay in layers beneath this floor." -> "Its number was lost, and graves like his were often cleared after twenty years." Sources say his remains were probably removed after ~20 years, as was customary; as written, viewers picture a body still under the floor (https://en.wikipedia.org/wiki/Westerkerk; https://webarchive.library.unt.edu/web/20130115130716/http://en.wikipedia.org/wiki/Rembrandt)
+su vo B05: "A stone says, here lies Rembrandt." -> "A stone placed in 1906 says, here lies Rembrandt." The previous beat says "no stone of his own", so without the date this reads as his original marker (https://beeldbank.amsterdam.nl/afbeelding/ANWO00136000001)
+su vo B05: "Where he rests has never been found." -> "Where his grave lay has never been found." (same sources)
+title: "Where he lies has never been found." -> "Where his grave lay has never been found."
+caption: "Where Rembrandt rests has never been found." -> "Where Rembrandt's grave lay has never been found; his remains were likely cleared about twenty years after burial."
+PICTURES: none. Licences sound (PD-Art 2-D paintings, CC0, PD-anon-70).
+Checked and true: died 4 Oct 1669, buried 8 Oct in a rented grave with no stone. Outlived Hendrickje (1663) and Titus (1668). The 1669 self-portrait. The 1906 memorial. The 1989 dig at Titus's grave, where the architect said a skeleton "definitely is not Rembrandt" (https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands). No 2025-26 report says the grave was found, so "still unsolved" stands for the grave's location.

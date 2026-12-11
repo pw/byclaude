@@ -1,0 +1,269 @@
+{
+ "title": "The Lost Colossus of Rhodes",
+ "subtitle": "Rhodes · c. 280 BC to AD 653",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Not one piece of this giant has ever been identified. The Colossus of Rhodes, as imagined in fifteen seventy-two.",
+   "cap": "NOT ONE PIECE\nIDENTIFIED",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1572, Philips Galle after a design by Maarten van Heemskerck, 'Colossus Solis', plate 4 of The Eight Wonders of the World (Rijksmuseum impression RP-P-1904-3301), detail: an imagined bronze Helios standing astride a harbour with ships sailing between his legs, torch raised. An artist's invention made some 1,800 years after the statue fell: never present it as what the Colossus looked like or where it stood."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "It was the sun god Helios, cast in bronze around two hundred and eighty BC. This coin of the time shows the god; the statue's face is lost.",
+   "cap": "SUN GOD\nHELIOS",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (modern, 2025) of an ancient SILVER didrachm of Rhodes, struck c.305-275 BC: the obverse only, the facing head of the sun god Helios with flowing hair. A coin, not the statue and not a fragment of it; the coin's face is not proved to copy the Colossus."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "An earthquake brought it down after little more than fifty years. The ruins lay for centuries, then were reportedly sold for scrap.",
+   "cap": "REPORTEDLY\nSOLD FOR SCRAP",
+   "img": "B03",
+   "picture": "ETCHING, published 1610, Antonio Tempesta, 'The Colossus of Rhodes', plate 2 of The Seven Wonders of the World (LACMA 65.37.290), detail: an imagined scene of the fallen statue's legs on a pedestal and its head on the ground, men breaking it up and loading camels, onlookers in turbans. Imagined 1,000 years after the reported sale: never present it as a record of the event."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Where it stood has never been established: by the harbour, or on the hill where this palace stands now.",
+   "cap": "WHERE IT STOOD:\nUNKNOWN",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (modern, 17 April 2011, Jebulon): the city of Rhodes from the sea: the Palace of the Grand Master (14th-century castle, much rebuilt in the 1930s) on the rise behind the walls, Mandraki harbour's mole with its three medieval windmills in front. No ancient remains visible; a present-day view of the two candidate areas, not a find."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The famous pose astride the harbour is later legend. What it looked like has never been established.",
+   "cap": "NEVER\nESTABLISHED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (modern, 13 April 2011, Jebulon): the 15th-century Fort of Saint Nicholas with its lighthouse at the end of the mole guarding Mandraki harbour, Rhodes, seen from the sea; a few parked cars at right. A present-day harbour view: nothing of the Colossus is in it."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "No piece of the Colossus has ever been identified: no verified remains of the statue survive or have been found (Archaeology magazine Nov/Dec 2025: no surviving remnants; Wikipedia infobox: 'no verified archaeological remains exist in situ'; WHE: no traces found despite extensive investigations; blocks at the Fort of St Nicholas are only a possible base, unconfirmed). Status 2024-26: no identification reported; Badoud's 2025 OUP book and Archaeology's 2025 feature both treat it as lost ('Not one piece of this giant has ever been identified', cap 'NOT ONE PIECE IDENTIFIED', title, caption, end 'Still unsolved.')",
+   "sources": [
+    "https://archaeology.org/issues/november-december-2025/collection/colossus-of-rhodes/secrets-of-the-seven-wonders/",
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://www.worldhistory.org/Colossus_of_Rhodes/",
+    "https://academic.oup.com/book/58178"
+   ]
+  },
+  {
+   "claim": "B01 is an engraving of 1572 (Philips Galle after Maarten van Heemskerck, The Eight Wonders of the World), an imagined image ('as imagined in fifteen seventy-two')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Kolos_van_Rhodos_Colossvs_Solis_(titel_op_object)_De_acht_wereldwonderen_(serietitel),_RP-P-1904-3301.jpg",
+    "https://www.rijksmuseum.nl/en/collection/RP-P-1904-3301"
+   ]
+  },
+  {
+   "claim": "The Colossus was a bronze statue of the sun god Helios, made by Chares of Lindos and completed about 280 BC after some twelve years ('It was the sun god Helios, cast in bronze around two hundred and eighty BC', cap 'SUN GOD HELIOS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://www.britannica.com/topic/Colossus-of-Rhodes",
+    "https://www.worldhistory.org/Colossus_of_Rhodes/"
+   ]
+  },
+  {
+   "claim": "B02 is a silver didrachm of Rhodes of c.305-275 BC (the period of the statue's building) showing the head of Helios; Rhodes struck Helios-head coins throughout the period ('This coin of the time shows his face'; the coin is not claimed to copy the statue)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Rhodes_Didrachm_Helios_305-275_BCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rhodos_-_304-189_BC_-_silver_tetradrachm_-_head_of_Helios_-_rose_-_Berlin_MK_AM_18203977.jpg",
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes"
+   ]
+  },
+  {
+   "claim": "It was said to be about 70 cubits, over 30 metres (32-33 m), tall (caption only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://www.britannica.com/topic/Colossus-of-Rhodes",
+    "https://peterburk.github.io/pliny/ChaptersHtml/34.%20Book%20XXXIV.%20The%20Natural%20History%20Of%20Metals./18.%20Chap.%2018.-The%20Most%20Celebrated%20Colossal%20Statues%20In%20The%20City..html"
+   ]
+  },
+  {
+   "claim": "An earthquake toppled it in 226 BC (some sources 227 BC), 54 years after completion (Pliny: 56 years) ('brought it down after little more than fifty years'; caption 'about 226 BC, little more than fifty years later')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://archaeology.org/issues/november-december-2025/collection/colossus-of-rhodes/secrets-of-the-seven-wonders/",
+    "https://peterburk.github.io/pliny/ChaptersHtml/34.%20Book%20XXXIV.%20The%20Natural%20History%20Of%20Metals./18.%20Chap.%2018.-The%20Most%20Celebrated%20Colossal%20Statues%20In%20The%20City..html",
+    "https://www.britannica.com/topic/Colossus-of-Rhodes"
+   ]
+  },
+  {
+   "claim": "Pliny the Elder (Natural History 34.18) wrote that even lying on the ground it was a wonder: few men could clasp its thumb in their arms, and its fingers were larger than most statues (caption)",
+   "sources": [
+    "https://peterburk.github.io/pliny/ChaptersHtml/34.%20Book%20XXXIV.%20The%20Natural%20History%20Of%20Metals./18.%20Chap.%2018.-The%20Most%20Celebrated%20Colossal%20Statues%20In%20The%20City..html",
+    "https://www.nationalgeographic.com/history/world-history-magazine/article/colossus-of-rhodes-ancient-greece-statue",
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes"
+   ]
+  },
+  {
+   "claim": "The ruins lay on the ground for centuries (seen by Strabo and Pliny) ('The ruins lay for centuries')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://archaeology.org/issues/november-december-2025/collection/colossus-of-rhodes/secrets-of-the-seven-wonders/",
+    "https://www.worldhistory.org/Colossus_of_Rhodes/"
+   ]
+  },
+  {
+   "claim": "Theophanes the Confessor (the sole primary source) reports that in AD 653 Arab forces at Rhodes sold the remains to a merchant of Edessa who carried the bronze off on 900 camels; historians doubt the story (Conrad: likely propaganda) ('then were reportedly sold for scrap', cap 'REPORTEDLY SOLD FOR SCRAP'; caption gives 653, 900 camels and the doubt)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://www.worldhistory.org/Colossus_of_Rhodes/",
+    "https://www.thecollector.com/colossus-of-rhodes/"
+   ]
+  },
+  {
+   "claim": "Where it stood has never been established: tradition puts it at the Mandraki harbour entrance; others argue for the high city/acropolis (Vedder) or a Helios sanctuary on a hill in the city centre now covered by the 14th-century fortress, i.e. the Palace of the Grand Master (Badoud, OUP 2025, with a chapter 'The Palace of the Grand Master and Its Environs') ('Where it stood has never been established: by the harbour, or on the hill where this palace stands now', cap 'WHERE IT STOOD: UNKNOWN')",
+   "sources": [
+    "https://archaeology.org/issues/november-december-2025/collection/colossus-of-rhodes/secrets-of-the-seven-wonders/",
+    "https://academic.oup.com/book/58178",
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://www.thearchaeologist.org/blog/the-colossus-of-rhodes-new-theories-on-its-location-and-appearance"
+   ]
+  },
+  {
+   "claim": "B04 shows the Palace of the Grand Master in Rhodes town seen from the sea, with Mandraki harbour's windmills in front (photo, 2011)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Palace_grand_master_Rhodes.jpg",
+    "https://en.wikipedia.org/wiki/Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes"
+   ]
+  },
+  {
+   "claim": "The image of the Colossus straddling the harbour is a medieval and later invention (late-14th-century pilgrims mistook harbour fortifications for parts of it); historians and engineers doubt it could have stood that way ('The famous pose astride the harbour came from later legend')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://archaeology.org/issues/november-december-2025/collection/colossus-of-rhodes/secrets-of-the-seven-wonders/",
+    "https://www.nationalgeographic.com/history/world-history-magazine/article/colossus-of-rhodes-ancient-greece-statue"
+   ]
+  },
+  {
+   "claim": "What it looked like (its pose and form) has never been established; reconstructions differ and no ancient depiction is securely identified as the statue ('What it looked like has never been established', cap 'NEVER ESTABLISHED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "https://archaeology.org/issues/november-december-2025/collection/colossus-of-rhodes/secrets-of-the-seven-wonders/",
+    "https://www.thearchaeologist.org/blog/the-colossus-of-rhodes-new-theories-on-its-location-and-appearance"
+   ]
+  },
+  {
+   "claim": "B05 shows the Fort of Saint Nicholas (tower built 1464-67 by the Knights, bastion added after 1480) with its lighthouse at the end of the mole guarding Mandraki harbour, Rhodes (photo, 2011)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Fort_Saint_Nicolas_Rhodes.jpg",
+    "https://en.wikipedia.org/wiki/Fortifications_of_Rhodes"
+   ]
+  },
+  {
+   "claim": "Caption: B03 is an etching by Antonio Tempesta published 1610 (Seven Wonders of the World), an imagined scene",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_Colossus_of_Rhodes_LACMA_65.37.290.jpg",
+    "https://en.wikipedia.org/wiki/Antonio_Tempesta"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Kolos van Rhodos Colossvs Solis (titel op object) De acht wereldwonderen (serietitel), RP-P-1904-3301.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Kolos_van_Rhodos_Colossvs_Solis_(titel_op_object)_De_acht_wereldwonderen_(serietitel),_RP-P-1904-3301.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kolos_van_Rhodos_Colossvs_Solis_%28titel_op_object%29_De_acht_wereldwonderen_%28serietitel%29%2C_RP-P-1904-3301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Philips Galle after Maarten van Heemskerck (Rijksmuseum scan)",
+   "date": "1572",
+   "depicts": "ENGRAVING, 1572, Philips Galle after a design by Maarten van Heemskerck, 'Colossus Solis', plate 4 of The Eight Wonders of the World (Rijksmuseum impression RP-P-1904-3301), detail: an imagined bronze Helios standing astride a harbour with ships sailing between his legs, torch raised. An artist's invention made some 1,800 years after the statue fell: never present it as what the Colossus looked like or where it stood.",
+   "orig_size": "4984x4136",
+   "crop": [
+    1994,
+    110,
+    4874,
+    2270
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Rhodes Didrachm Helios 305-275 BCE.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rhodes_Didrachm_Helios_305-275_BCE.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rhodes_Didrachm_Helios_305-275_BCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Asi7777 (photograph of an ancient coin)",
+   "date": "coin c.305-275 BC; photo 2025-02-01",
+   "depicts": "PHOTOGRAPH (modern, 2025) of an ancient SILVER didrachm of Rhodes, struck c.305-275 BC: the obverse only, the facing head of the sun god Helios with flowing hair. A coin, not the statue and not a fragment of it; the coin's face is not proved to copy the Colossus.",
+   "orig_size": "1800x900",
+   "crop": [
+    0,
+    0,
+    900,
+    900
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:The Colossus of Rhodes LACMA 65.37.290.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Colossus_of_Rhodes_LACMA_65.37.290.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/The_Colossus_of_Rhodes_LACMA_65.37.290.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Antonio Tempesta (Italy, Florence, 1555-1630)",
+   "date": "published 1610",
+   "depicts": "ETCHING, published 1610, Antonio Tempesta, 'The Colossus of Rhodes', plate 2 of The Seven Wonders of the World (LACMA 65.37.290), detail: an imagined scene of the fallen statue's legs on a pedestal and its head on the ground, men breaking it up and loading camels, onlookers in turbans. Imagined 1,000 years after the reported sale: never present it as a record of the event.",
+   "orig_size": "2100x1625",
+   "crop": [
+    350,
+    210,
+    1610,
+    1167
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Palace grand master Rhodes.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Palace_grand_master_Rhodes.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Palace_grand_master_Rhodes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Jebulon",
+   "date": "2011-04-17",
+   "depicts": "PHOTOGRAPH (modern, 17 April 2011, Jebulon): the city of Rhodes from the sea: the Palace of the Grand Master (14th-century castle, much rebuilt in the 1930s) on the rise behind the walls, Mandraki harbour's mole with its three medieval windmills in front. No ancient remains visible; a present-day view of the two candidate areas, not a find.",
+   "orig_size": "4216x2145",
+   "crop": [
+    234,
+    162,
+    3982,
+    2145
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Fort Saint Nicolas Rhodes.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Fort_Saint_Nicolas_Rhodes.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fort_Saint_Nicolas_Rhodes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Jebulon",
+   "date": "2011-04-13",
+   "depicts": "PHOTOGRAPH (modern, 13 April 2011, Jebulon): the 15th-century Fort of Saint Nicholas with its lighthouse at the end of the mole guarding Mandraki harbour, Rhodes, seen from the sea; a few parked cars at right. A present-day harbour view: nothing of the Colossus is in it.",
+   "orig_size": "3564x2333",
+   "crop": [
+    0,
+    0,
+    3564,
+    2333
+   ]
+  }
+ ],
+ "images_note": "Engravings of 1572 and 1610 (CC0 Rijksmuseum / PD LACMA), a CC0 photograph of an ancient Rhodian coin and two CC0 photographs of Rhodes (2011) from Wikimedia Commons; licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-11; PD/CC0 only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in source px in images_source; log in ~/byclaude/video/reels_lab/build-archival8.md.",
+ "fixes_1211": [
+  "vo B02: 'This coin of the time shows his face.' -> \"This coin of the time shows the god; the statue's face is lost.\" (2)",
+  "source: blind check analysis/batch8-checks/pdcolossus.txt"
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "title": "The Man Who Sailed Alone",
+ "subtitle": "Joshua Slocum · Vineyard Haven · November 1909",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This man was the first person to sail alone around the world. On his last voyage, he vanished.",
+   "cap": "SAILED ALONE.\nVANISHED.",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (halftone), Hollinger & Co., published in The Century Magazine, September 1899 (Library of Congress cph.3b46344): Captain Joshua Slocum, head and shoulders, bald crown, full beard, dark coat and tie. Taken after his voyage, ten years before he disappeared; not a picture from his last voyage."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Joshua Slocum left Boston in eighteen ninety-five. Three years and forty-six thousand miles later, he was home.",
+   "cap": "46,000 MILES\nALONE",
+   "img": "B02",
+   "picture": "ENGRAVED CHART, 1900, from Slocum's book 'Sailing Alone Around the World' (The Century Co.; illustrators Thomas Fogarty and George Varian): 'Chart of the Spray's course around the world, April 24, 1895, to July 3, 1898', two hemispheres with his track from Boston past Gibraltar, the Strait of Magellan, Samoa, Australia and the Cape of Good Hope. A printed map, not a log."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His boat, the Spray, was under forty feet long. He had rebuilt her himself from a derelict oyster sloop.",
+   "cap": "THE SPRAY",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, about 1898 (date per the Commons file; photographer not credited): the sloop Spray at anchor in a harbour under sail, an American flag at the stern, a small rowing boat beyond. A photograph of the real boat; not taken on his last voyage or at Vineyard Haven."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In November nineteen-oh-nine, aged sixty-five, he sailed her out of Vineyard Haven, alone, bound for South America.",
+   "cap": "NOVEMBER\n1909",
+   "img": "B04",
+   "picture": "POSTCARD (photomechanical print), before 1907, published by J. N. Chamberlain, Cottage City, Mass.: 'Vineyard Haven Harbor', the paddle steamer Nantucket approaching the wharf, old pilings in the foreground, a small sailboat on the right. The harbour a few years before 1909; the sailboat is NOT the Spray and this is not the day he left."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Neither he nor the Spray has ever been found. His book about sailing round the world was dedicated to the one who said: the Spray will come back.",
+   "cap": "THE SPRAY WILL\nCOME BACK",
+   "amber": true,
+   "img": "B05",
+   "picture": "BOOK PAGE, 1900: the printed dedication of Slocum's 'Sailing Alone Around the World' (The Century Co., New York), reading 'TO THE ONE WHO SAID: \"THE 'SPRAY' WILL COME BACK.\"' Scan of the first edition page, cropped to the dedication; the words are Slocum's own, from before he was lost."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Joshua Slocum was the first person to sail alone (single-handed) around the world, 1895-1898 ('the first person to sail alone around the world')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joshua_Slocum",
+    "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)",
+    "https://thecanadianencyclopedia.ca/en/article/joshua-slocum"
+   ]
+  },
+  {
+   "claim": "On his last voyage (from November 1909) he disappeared; he and the Spray were never found ('On his last voyage, he vanished'; 'Neither he nor the Spray has ever been found'; Wikipedia Spray: 'The boat and Slocum vanished and were never found'; ExplorersWeb: 'he vanished without a trace ... The Spray was never found'; Canadian Encyclopedia: died 'at sea sometime after 14 Nov 1909'). Status checked 2026-12-11: no wreck or new evidence in 2024-26; the old 'run down by a steamer' story is unconfirmed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)",
+    "https://explorersweb.com/exploration-mysteries-disappearance-joshua-slocum/",
+    "https://en.wikipedia.org/wiki/Joshua_Slocum",
+    "https://thecanadianencyclopedia.ca/en/article/joshua-slocum"
+   ]
+  },
+  {
+   "claim": "He left Boston on 24 April 1895 and returned (Newport, Rhode Island, 27 June 1898) after a voyage exceeding 46,000 miles ('left Boston in eighteen ninety-five. Three years and forty-six thousand miles later, he was home', cap '46,000 MILES ALONE'; ExplorersWeb: 'over 74,000km')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joshua_Slocum",
+    "https://thecanadianencyclopedia.ca/en/article/joshua-slocum",
+    "https://explorersweb.com/exploration-mysteries-disappearance-joshua-slocum/",
+    "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)"
+   ]
+  },
+  {
+   "claim": "The Spray was 36 ft 9 in long (under forty feet); Slocum rebuilt her himself (about 13 months, 1892-93, at Fairhaven) from a derelict oyster sloop ('under forty feet long. He had rebuilt her himself from a derelict oyster sloop')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)",
+    "https://thecanadianencyclopedia.ca/en/article/joshua-slocum",
+    "https://www.gutenberg.org/ebooks/6317"
+   ]
+  },
+  {
+   "claim": "On 14 November 1909 he sailed the Spray alone out of Vineyard Haven, Massachusetts, heading south (Wikipedia Slocum: 'for the West Indies on one of his usual winter voyages'; Wikipedia Spray: 'bound for the headwaters of the Orinoco River in Venezuela'; ExplorersWeb: 'for the Caribbean and South America') ('In November nineteen-oh-nine ... he sailed her out of Vineyard Haven, alone, bound for South America', cap 'NOVEMBER 1909')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joshua_Slocum",
+    "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)",
+    "https://explorersweb.com/exploration-mysteries-disappearance-joshua-slocum/"
+   ]
+  },
+  {
+   "claim": "Born 20 February 1844 (Wilmot Township, Nova Scotia), so aged sixty-five in November 1909 ('aged sixty-five')",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/joshua-slocum",
+    "https://en.wikipedia.org/wiki/Joshua_Slocum"
+   ]
+  },
+  {
+   "claim": "His book 'Sailing Alone Around the World' (The Century Co., 1900) is dedicated 'TO THE ONE WHO SAID: \"THE 'SPRAY' WILL COME BACK.\"' (B05 is that printed page) ('His book about the voyage was dedicated to the one who said: the Spray will come back', cap 'THE SPRAY WILL COME BACK')",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/6317/pg6317.txt",
+    "https://commons.wikimedia.org/wiki/File:Sailing_Alone_Around_the_World_(Slocum).djvu",
+    "https://en.wikipedia.org/wiki/Sailing_Alone_Around_the_World"
+   ]
+  },
+  {
+   "claim": "Caption: his wife told newspapers in July 1910 she believed he was lost at sea; he was declared legally dead in 1924",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joshua_Slocum",
+    "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)"
+   ]
+  },
+  {
+   "claim": "Caption: B01 is a Hollinger & Co. photograph of Slocum published in The Century Magazine, September 1899; B02 the route chart and B05 the dedication page from his 1900 book; B04 a pre-1907 postcard of Vineyard Haven harbour; B03 a photograph of the Spray",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Joshua_Slocum_cph.3b46344.jpg",
+    "https://en.wikipedia.org/wiki/Joshua_Slocum",
+    "https://commons.wikimedia.org/wiki/File:Spray_voyage.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hsl-pc-vh-Nantucket_VH_Harbor_pre-1907.jpg",
+    "https://commons.wikimedia.org/wiki/File:Spray.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Joshua Slocum cph.3b46344.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Joshua_Slocum_cph.3b46344.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Joshua_Slocum_cph.3b46344.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_tags": "PD-US-1923|PD-US-expired",
+   "author": "Hollinger & Co.",
+   "date": "1899-09",
+   "depicts": "PHOTOGRAPH (halftone), Hollinger & Co., published in The Century Magazine, September 1899 (Library of Congress cph.3b46344): Captain Joshua Slocum, head and shoulders, bald crown, full beard, dark coat and tie. Taken after his voyage, ten years before he disappeared; not a picture from his last voyage.",
+   "orig_size": "855x1407",
+   "crop": [
+    0,
+    0,
+    855,
+    700
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Spray voyage.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Spray_voyage.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Spray_voyage.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_tags": "PD-old-70",
+   "author": "Thomas Fogarty & George Varian (illustrators), in Joshua Slocum, Sailing Alone Around the World",
+   "date": "1900",
+   "depicts": "ENGRAVED CHART, 1900, from Slocum's book 'Sailing Alone Around the World' (The Century Co.; illustrators Thomas Fogarty and George Varian): 'Chart of the Spray's course around the world, April 24, 1895, to July 3, 1898', two hemispheres with his track from Boston past Gibraltar, the Strait of Magellan, Samoa, Australia and the Cape of Good Hope. A printed map, not a log.",
+   "orig_size": "1008x520",
+   "crop": [
+    10,
+    0,
+    998,
+    520
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Spray.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Spray.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Spray.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_tags": "PD-US",
+   "author": "Photographer not credited",
+   "date": "1898 (per Commons file description)",
+   "depicts": "PHOTOGRAPH, about 1898 (date per the Commons file; photographer not credited): the sloop Spray at anchor in a harbour under sail, an American flag at the stern, a small rowing boat beyond. A photograph of the real boat; not taken on his last voyage or at Vineyard Haven.",
+   "orig_size": "685x514",
+   "crop": [
+    0,
+    0,
+    685,
+    514
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Hsl-pc-vh-Nantucket VH Harbor pre-1907.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hsl-pc-vh-Nantucket_VH_Harbor_pre-1907.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hsl-pc-vh-Nantucket_VH_Harbor_pre-1907.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_tags": "PD-US",
+   "author": "Published by J. N. Chamberlain, Cottage City, Mass.",
+   "date": "before 1907",
+   "depicts": "POSTCARD (photomechanical print), before 1907, published by J. N. Chamberlain, Cottage City, Mass.: 'Vineyard Haven Harbor', the paddle steamer Nantucket approaching the wharf, old pilings in the foreground, a small sailboat on the right. The harbour a few years before 1909; the sailboat is NOT the Spray and this is not the day he left.",
+   "orig_size": "900x521",
+   "crop": [
+    0,
+    0,
+    900,
+    521
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Sailing Alone Around the World (Slocum).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File:Sailing_Alone_Around_the_World_(Slocum).djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Sailing_Alone_Around_the_World_%28Slocum%29.djvu/page7-1920px-Sailing_Alone_Around_the_World_%28Slocum%29.djvu.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_tags": "PD-US-expired",
+   "author": "Joshua Slocum (The Century Co.)",
+   "date": "1900",
+   "depicts": "BOOK PAGE, 1900: the printed dedication of Slocum's 'Sailing Alone Around the World' (The Century Co., New York), reading 'TO THE ONE WHO SAID: \"THE 'SPRAY' WILL COME BACK.\"' Scan of the first edition page, cropped to the dedication; the words are Slocum's own, from before he was lost.",
+   "orig_size": "2708x4544 (page 7 rendered at 1920x3221)",
+   "crop": [
+    440,
+    1240,
+    1560,
+    1830
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD only (the 1901 Erie Canal photo of the Spray is CC BY-SA, rejected). Processing: crop + Lanczos resize only (B01-B04 upscaled 1.6-2.3x from small originals; B05 = page 7 of the Commons DjVu of the 1900 first edition, rendered by Commons at 1920 px and cropped in px of that render; no AI, no colourisation, no retouching).",
+ "fixes_1211": [
+  "vo B05: 'His book about the voyage' -> 'His book about sailing round the world' (2)",
+  "source: blind check analysis/batch8-checks/pdslocum.txt"
+ ]
+}

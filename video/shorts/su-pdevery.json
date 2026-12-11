@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdevery",
+ "kicker": "THE PIRATE NEVER CAUGHT",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdevery",
+   "img": "B01",
+   "vo": "The first worldwide manhunt never caught its man. Henry Every, an English pirate.",
+   "cap": "NEVER\nCAUGHT",
+   "amber": true
+  },
+  {
+   "src": "pdevery",
+   "img": "B02",
+   "vo": "In September sixteen ninety-five, his ship took the Ganj-i-Sawai, a royal treasure ship sailing home to India.",
+   "cap": "THE TREASURE\nSHIP"
+  },
+  {
+   "src": "pdevery",
+   "img": "B03",
+   "vo": "It belonged to the Mughal emperor, Aurangzeb. It carried a fortune in gold, silver and jewels.",
+   "cap": "A FORTUNE\nIN GOLD"
+  },
+  {
+   "src": "pdevery",
+   "img": "B04",
+   "vo": "A large reward was offered for him. In sixteen ninety-six, his crew scattered from the Bahamas. He sailed for Ireland, and vanished from the records.",
+   "cap": "VANISHED\n1696"
+  },
+  {
+   "src": "pdevery",
+   "img": "B05",
+   "vo": "One old tale says he was cheated of his jewels and died poor. Another, that he lived on under a new name. Neither has ever been proved.",
+   "cap": "FATE\nUNKNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

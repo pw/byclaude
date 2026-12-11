@@ -1,0 +1,11 @@
+VERDICT: FIX
+WORDS:
+- su vo B04: "The Secretary of War said as many as fifteen planes had flown over." -> "The Secretary of War said as many as fifteen planes may have flown over."
+- caption: "said as many as fifteen planes had flown over" -> "said as many as fifteen planes may have flown over"
+  Stimson released an Army report saying as many as 15 planes "may have been" over the city. Contemporary report: https://newspapers.digitalnc.org/lccn/sn78002169/1942-02-27/ed-1/seq-2/ .
+- su vo B02: "sirens sounded and the city went dark." -> "sirens sounded and streets like this one went dark." Reason: B02 is a lit Hollywood corner (lamp on, headlights) from April 1942. Under "the city went dark / 2:25 AM BLACKOUT" it reads as that night, and it shows the opposite.
+PICTURES:
+- B02: fix with the vo change above, or replace with File:Battle of Los Angeles LATimes.jpg (LA Times page, 26 Feb 1942, same PD-US-not-renewed basis as B01).
+- B05: the source is a Bendix advertisement (Radio News, June 1943, p.95), not a news photo. Ad with no renewal, so PD-US-not-renewed is plausible. OK.
+- B01 (AP/LA Times, not renewed), B03 (OWI/Navy museum; a 3-inch M3, the kind of gun used in LA), B04 (Navy NHHC): OK.
+Checked: sirens 2:25, firing 3:16-4:14, 1,440 rounds, no aircraft found, retouched photo, Knox "false alarm", 1983 USAF history "points to meteorological balloons" (https://en.wikipedia.org/wiki/Battle_of_Los_Angeles). Stamp holds: no 2025-26 claim settles it, and "never been proved" is accurate.

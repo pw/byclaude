@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdkingsford",
+ "kicker": "KINGSFORD SMITH'S LAST FLIGHT",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdkingsford",
+   "img": "B01",
+   "vo": "Only a wheel, its tyre still inflated, has ever been confirmed from this airman's last flight.",
+   "cap": "ONE\nWHEEL",
+   "amber": true
+  },
+  {
+   "src": "pdkingsford",
+   "img": "B02",
+   "vo": "The Australian aviator Sir Charles Kingsford Smith was flying this plane, the Lady Southern Cross, chasing the England to Australia record in November nineteen thirty-five.",
+   "cap": "LADY SOUTHERN\nCROSS"
+  },
+  {
+   "src": "pdkingsford",
+   "img": "B03",
+   "vo": "With co-pilot Tommy Pethybridge, he flew overnight from India toward Singapore. In the early hours of the eighth, over the Andaman Sea, they vanished.",
+   "cap": "VANISHED\n8 NOV 1935"
+  },
+  {
+   "src": "pdkingsford",
+   "img": "B04",
+   "vo": "Eighteen months later, fishermen found that wheel, still on its undercarriage leg, washed up on Aye Island, off Burma.",
+   "cap": "AYE ISLAND\n1937"
+  },
+  {
+   "src": "pdkingsford",
+   "img": "B05",
+   "vo": "The plane and both men have never been recovered. Where they lie has never been proved.",
+   "cap": "NEVER\nRECOVERED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

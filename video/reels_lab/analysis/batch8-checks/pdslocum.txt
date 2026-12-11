@@ -1,0 +1,19 @@
+VERDICT: CLEAN
+WORDS: none required. Checked:
+- First solo circumnavigation, Boston 24 Apr 1895 to Newport 27 Jun 1898, "more than 46,000 miles".
+- Spray 36 ft 9 in, rebuilt by him from a derelict oyster boat at Fairhaven.
+- Left Vineyard Haven 14 Nov 1909, aged 65.
+- Never found; wife's July 1910 statement; declared dead 1924.
+- The dedication, matched against the book page image.
+https://en.wikipedia.org/wiki/Joshua_Slocum ; https://en.wikipedia.org/wiki/Spray_(sailing_vessel) ; https://explorersweb.com/exploration-mysteries-disappearance-joshua-slocum/
+Optional, truer:
+- su vo B04 "bound for South America" -> "bound for the West Indies and South America". He said West Indies, then up the Orinoco. The current line is a fair compression, not false. https://mvvacation.com/blog/joshua-slocum-marthas-vineyard-west-tisbury-vineyard-haven
+- su vo B05 "His book about the voyage" -> "His book about sailing round the world". Coming straight after the vanishing, "the voyage" could be heard as the 1909 one.
+STAMP: holds. No 2025-26 report of the boat or remains being found. Collision, storm and unsound boat are all unproven theories.
+PICTURES: none need changing.
+- B01: LOC photo by Hollinger & Co., Century Magazine 1899. PD-US expired.
+- B02: the route chart from the 1900 book. PD.
+- B03: Spray.jpg is the lead image of Wikipedia's Spray article. Its source is weak: a dead intermediate page, no photographer named, "1898" not checked. The PD basis still holds: an 1890s US photo is out of copyright whether published or not. Only "the Spray" is claimed.
+- B04: Chamberlain postcard from before 1907, the right harbour. PD-US.
+- B05: the 1900 book. PD-US expired.
+Checked hardest: still unfound as of 2026, the 1909 departure facts, and the dedication wording.

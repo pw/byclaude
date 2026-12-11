@@ -1,0 +1,243 @@
+{
+ "title": "Henry Every: The Pirate Never Caught",
+ "subtitle": "Indian Ocean · 1695",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The first worldwide manhunt never caught its man. Henry Every, an English pirate.",
+   "cap": "NEVER\nCAUGHT",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 18th century (Commons dates it 1702; its source is a pirate-history blog, so maker and date are not independently confirmed), unknown engraver: a depiction of Henry Every in a tricorn hat and long coat, holding a cutlass, ships (his Fancy) behind him. An artist's depiction, not a likeness drawn from life; no action shown."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In September sixteen ninety-five, his ship took the Ganj-i-Sawai, a royal treasure ship sailing home to India.",
+   "cap": "THE TREASURE\nSHIP",
+   "img": "B02",
+   "picture": "ILLUSTRATION (wood engraving), 1837, from Charles Ellms, The Pirates Own Book: 'Every engaging the Great Mogul's Ship': two sailing ships side by side under clouds, gunsmoke between them, small indistinct figures. Drawn some 140 years later; an artist's imagining, never the real ships or the real moment. Shows nothing of what happened aboard."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It belonged to the Mughal emperor, Aurangzeb. It carried a fortune in gold, silver and jewels.",
+   "cap": "A FORTUNE\nIN GOLD",
+   "img": "B03",
+   "picture": "MUGHAL PAINTING (opaque watercolour and gold on paper), dated 1110 AH / 1698-99, by Ghulaman, Victoria and Albert Museum IM.234-1921: 'Portrait of Alamgir (Aurangzeb) in old age', the emperor dressed in white with a halo, carried in a palanquin, attendants with a parasol and sunshade. Painted three or four years after the loss; it shows the emperor, not the ship or its cargo."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A large reward was offered for him. In sixteen ninety-six, his crew scattered from the Bahamas. He sailed for Ireland, and vanished from the records.",
+   "cap": "VANISHED\n1696",
+   "img": "B04",
+   "picture": "PRINTED PROCLAMATION, Edinburgh, 18 August 1696, Privy Council of Scotland (printed by the heirs of Andrew Anderson; scan via National Library of Scotland / EEBO): 'PROCLAMATION For Apprehending Henry Every, alias Bridgeman, and sundry other Pirates', the text naming the ship 'Phansie, alias Charles', its leaving 'the said Ship in the Island of Providence' and the crew dispersing. One of the notices of the manhunt (this one Scottish); not the English proclamation, and it offers £500 for Every, so the VO says only 'a large reward'."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "One old tale says he was cheated of his jewels and died poor. Another, that he lived on under a new name. Neither has ever been proved.",
+   "cap": "FATE\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "ILLUSTRATION (wood engraving by Aikmann after Howard Pyle), 1887, Harper's Magazine, 'Avary sells his Jewels': two men in a plain room at a table, a cloth of jewels between them, a bottle, a barred window. An illustration of the old legend (from Charles Johnson's 1724 account), not evidence of what happened; do not say which man is Every."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Henry Every (also Avery), an English pirate, was the target of what is called the first worldwide manhunt, and was never caught ('The first worldwide manhunt never caught its man. Henry Every, an English pirate.', cap 'NEVER CAUGHT'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://www.cbsnews.com/news/coins-new-england-help-solve-mystery-of-murderous-1600s-pirate-henry-every/",
+    "https://allthatsinteresting.com/henry-every"
+   ]
+  },
+  {
+   "claim": "On 7 September 1695 Every's ship (the Fancy, formerly Charles II), with other pirate vessels, took the Ganj-i-Sawai, an armed royal Mughal ship returning pilgrims and cargo from Mocha (Yemen) to Surat, India ('In September sixteen ninety-five, his ship took the Ganj-i-Sawai, a royal treasure ship sailing home to India', cap 'THE TREASURE SHIP'). Violence wall: only 'took'; nothing about what happened aboard.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ganj-i-Sawai",
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://www.history.com/articles/henry-everys-bloody-pirate-raid-320-years-ago",
+    "https://www.cbsnews.com/news/coins-new-england-help-solve-mystery-of-murderous-1600s-pirate-henry-every/"
+   ]
+  },
+  {
+   "claim": "The Ganj-i-Sawai belonged to the Mughal emperor Aurangzeb ('an armed royal vessel owned by Indian emperor Aurangzeb', CBS/AP; Wikipedia lists Aurangzeb among its owners, captured 'during Aurangzeb's reign') ('It belonged to the Mughal emperor, Aurangzeb')",
+   "sources": [
+    "https://www.cbsnews.com/news/coins-new-england-help-solve-mystery-of-murderous-1600s-pirate-henry-every/",
+    "https://en.wikipedia.org/wiki/Ganj-i-Sawai"
+   ]
+  },
+  {
+   "claim": "It carried a fortune in gold, silver and jewels (History.com: gold, silver and jewels worth £325,000-600,000; Wikipedia: up to £600,000 in precious metals and jewels) ('It carried a fortune in gold, silver and jewels', cap 'A FORTUNE IN GOLD')",
+   "sources": [
+    "https://www.history.com/articles/henry-everys-bloody-pirate-raid-320-years-ago",
+    "https://en.wikipedia.org/wiki/Henry_Every"
+   ]
+  },
+  {
+   "claim": "A large reward was offered for his capture (England's Privy Council and the East India Company: £1,000 combined; Scotland's proclamation of 18 August 1696, B04, offers £500 for Every) ('A large reward was offered for him')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://www.history.com/articles/henry-everys-bloody-pirate-raid-320-years-ago",
+    "https://commons.wikimedia.org/wiki/File:Proclamation_for_apprehending_Henry_Every.jpg"
+   ]
+  },
+  {
+   "claim": "In 1696 the Fancy reached the Bahamas (New Providence, governor Nicholas Trott) and the crew dispersed (B04 text: 'having left the said Ship in the Island of Providence ... have Dispersed themselves') ('In sixteen ninety-six, his crew scattered from the Bahamas')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://allthatsinteresting.com/henry-every",
+    "https://commons.wikimedia.org/wiki/File:Proclamation_for_apprehending_Henry_Every.jpg"
+   ]
+  },
+  {
+   "claim": "Every sailed for Ireland (in the sloop Seaflower, late June 1696, believed under the name Bridgeman) and then vanished from all records ('He sailed for Ireland, and vanished from the records', cap 'VANISHED 1696'). Note: Jim Bailey (AP/CBS 2022) argues Every hid out in New England before sailing for Ireland; the VO does not say he sailed straight there.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://www.history.com/articles/henry-everys-bloody-pirate-raid-320-years-ago",
+    "https://www.cbsnews.com/news/coins-new-england-help-solve-mystery-of-murderous-1600s-pirate-henry-every/"
+   ]
+  },
+  {
+   "claim": "One old tale (Charles Johnson, General History, 1724) says he was cheated out of his jewels/wealth (by Bristol merchants) and died poor; others say he changed his name and lived out his life quietly; neither is proved (Wikipedia: unclear how Johnson could know; 'No reliable information about Every's whereabouts or activities emerged after June 1696'; ATI 2024: 'no one knows for sure what became of the Pirate King'; History.com: 'died poor and anonymous' tale, 'fate remains something of a mystery') ('One old tale says he was cheated of his jewels and died poor. Another, that he lived on under a new name. Neither has ever been proved.', cap 'FATE UNKNOWN', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://allthatsinteresting.com/henry-every",
+    "https://www.history.com/articles/henry-everys-bloody-pirate-raid-320-years-ago"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: still unknown. A 2024 book/claim about a coded letter by 'Avery the Pirate' suggesting he became a spy is unproven (Wikipedia note: authenticity and attribution unproven); New England coin finds (2014-2024) trace his crew's movements, not his fate",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Every",
+    "https://allthatsinteresting.com/henry-every",
+    "https://www.cbsnews.com/news/coins-new-england-help-solve-mystery-of-murderous-1600s-pirate-henry-every/"
+   ]
+  },
+  {
+   "claim": "Caption: B03 is Ghulaman's portrait of Alamgir (Aurangzeb) in old age, dated 1698-99, V&A IM.234-1921",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Portrait_of_%27Alamgir_in_old_age.jpg",
+    "https://collections.vam.ac.uk/item/O113934/portrait-of-alamgir-in-old-painting-ghulaman/"
+   ]
+  },
+  {
+   "claim": "Caption: B05 is Howard Pyle's 'Avary sells his Jewels', Harper's Magazine 1887, illustrating Johnson's tale",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pyle_pirates_appraising.jpg",
+    "https://en.wikipedia.org/wiki/Henry_Every"
+   ]
+  },
+  {
+   "claim": "Caption: B02 is W. H. Overend's c.1890 illustration 'Avery chasing the Great Mogul's ship'",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Avery_Chasing_the_Great_Mughal%27s_Ship.jpg",
+    "https://www.nationalgeographic.co.uk/history-and-civilisation/2023/03/these-pirates-left-the-caribbean-behind-and-stole-the-biggest-booty-ever"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Henry Avery.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Henry_Avery.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Henry_Avery.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown engraver",
+   "date": "1702 per Commons (unconfirmed; 18th century)",
+   "depicts": "ENGRAVING, 18th century (Commons dates it 1702; its source is a pirate-history blog, so maker and date are not independently confirmed), unknown engraver: a depiction of Henry Every in a tricorn hat and long coat, holding a cutlass, ships (his Fancy) behind him. An artist's depiction, not a likeness drawn from life; no action shown.",
+   "orig_size": "1462x1362",
+   "crop": [
+    238,
+    0,
+    1462,
+    1023
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Every engaging the Great Mogul's Ship.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Every_engaging_the_Great_Mogul%27s_Ship.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Every_engaging_the_Great_Mogul%27s_Ship.jpg",
+   "licence": "Public domain (published 1837; PD-old / PD-US-expired)",
+   "licence_url": "",
+   "author": "Charles Ellms (The Pirates Own Book, 1837; via Project Gutenberg etext 12216)",
+   "date": "1837",
+   "depicts": "ILLUSTRATION (wood engraving), 1837, from Charles Ellms, The Pirates Own Book: 'Every engaging the Great Mogul's Ship': two sailing ships side by side under clouds, gunsmoke between them, small indistinct figures. Drawn some 140 years later; an artist's imagining, never the real ships or the real moment. Shows nothing of what happened aboard.",
+   "orig_size": "767x730",
+   "crop": [
+    0,
+    0,
+    767,
+    730
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Portrait of 'Alamgir in old age.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_'Alamgir_in_old_age.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Portrait_of_%27Alamgir_in_old_age.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Ghulaman (V&A IM.234-1921)",
+   "date": "1698-1699",
+   "depicts": "MUGHAL PAINTING (opaque watercolour and gold on paper), dated 1110 AH / 1698-99, by Ghulaman, Victoria and Albert Museum IM.234-1921: 'Portrait of Alamgir (Aurangzeb) in old age', the emperor dressed in white with a halo, carried in a palanquin, attendants with a parasol and sunshade. Painted three or four years after the loss; it shows the emperor, not the ship or its cargo.",
+   "orig_size": "1270x1904",
+   "crop": [
+    70,
+    570,
+    1215,
+    1666
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Proclamation for apprehending Henry Every.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Proclamation_for_apprehending_Henry_Every.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Proclamation_for_apprehending_Henry_Every.jpg/3840px-Proclamation_for_apprehending_Henry_Every.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Privy Council of Scotland",
+   "date": "1696 (dated 18 August 1696)",
+   "depicts": "PRINTED PROCLAMATION, Edinburgh, 18 August 1696, Privy Council of Scotland (printed by the heirs of Andrew Anderson; scan via National Library of Scotland / EEBO): 'PROCLAMATION For Apprehending Henry Every, alias Bridgeman, and sundry other Pirates', the text naming the ship 'Phansie, alias Charles', its leaving 'the said Ship in the Island of Providence' and the crew dispersing. One of the notices of the manhunt (this one Scottish); not the English proclamation, and it offers £500 for Every, so the VO says only 'a large reward'.",
+   "orig_size": "5368x6321 (fetched 3840x4522 thumb; crop in thumb px)",
+   "crop": [
+    0,
+    880,
+    3840,
+    2930
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Pyle pirates appraising.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pyle_pirates_appraising.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pyle_pirates_appraising.jpg",
+   "licence": "Public domain (PD-US; Pyle d. 1911)",
+   "licence_url": "",
+   "author": "Howard Pyle (engraver Aikmann)",
+   "date": "1887",
+   "depicts": "ILLUSTRATION (wood engraving by Aikmann after Howard Pyle), 1887, Harper's Magazine, 'Avary sells his Jewels': two men in a plain room at a table, a cloth of jewels between them, a bottle, a barred window. An illustration of the old legend (from Charles Johnson's 1724 account), not evidence of what happened; do not say which man is Every.",
+   "orig_size": "2000x1600",
+   "crop": [
+    38,
+    25,
+    1962,
+    1537
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName = Public domain) on 2026-12-11; PD only (an 1888 cigarette card (CC0) and a 1925 card were rejected because they show what happened aboard). Processing: crop to a 1.04..1.87 band + Lanczos resize only (no AI, no colourisation by us; B02's colouring is old hand-colouring in the source). B01 upscaled 1.3x, B03 1.4x. Crop boxes in each images_source entry.",
+ "fixes_1211": [
+  "caption: 'Neither has ever been proved.' -> 'Neither has ever been proved. A 2024 book argues a coded 1700 letter shows he became a government spy; that too is unproven.'",
+  "source: blind check analysis/batch8-checks/pdevery.txt",
+  "B02 replaced (blind check: hand-coloured Overend copy credited to Bridgeman = weak PD basis for the colouring) with Ellms 1837 engraving, Lanczos 767->1600 (2.09x); old file kept /tmp/b8every/B02_old_overend.png"
+ ]
+}

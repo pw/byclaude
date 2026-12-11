@@ -1,0 +1,249 @@
+{
+ "title": "The Sweating Sickness",
+ "subtitle": "Tudor England · 1485–1551",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A sickness that could be fatal within hours reached Henry the Eighth's court. England, summer, fifteen twenty-eight.",
+   "cap": "FATAL\nWITHIN HOURS",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL ON OAK PANEL, about 1537, Hans Holbein the Younger (Thyssen-Bornemisza Museum, Madrid): King Henry VIII, head and chest, plumed black hat, jewelled chain. Painted about nine years after the 1528 outbreak; it is a portrait, not a picture of the sickness, and the king himself is not known to have caught it."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Anne Boleyn caught it, and recovered. The king kept moving from house to house to stay clear of it.",
+   "cap": "ANNE BOLEYN\nCAUGHT IT",
+   "img": "B02",
+   "picture": "OIL ON PANEL, late 16th century, unknown English artist (National Portrait Gallery, London, NPG 668): Anne Boleyn, head and shoulders, with the 'B' pendant and the Latin inscription 'ANNA BOLLINA UXOR HENRICI OCTAVI' along the top. A later copy, probably after a lost contemporary portrait: never call it painted from life or in 1528."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It began with a sudden chill, then a drenching sweat. England saw five outbreaks, from fourteen eighty-five.",
+   "cap": "FIVE\nOUTBREAKS",
+   "img": "B03",
+   "picture": "WOODCUT, 1529, from a Strasbourg printing of Euricius Cordus's German pamphlet on the 'English sweat' (published when the sickness reached Germany that year): two patients in bed, covered, with four attendants standing behind. A contemporary printed illustration, not a picture of any particular English patient or of the 1528 court; do not describe anyone in it as dead."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In fifteen fifty-one, Henry Brandon, painted here as a boy, and his younger brother died of it within an hour of each other.",
+   "cap": "WITHIN\nAN HOUR",
+   "img": "B04",
+   "picture": "WATERCOLOUR ON VELLUM (portrait miniature), about 1541, Hans Holbein the Younger (Royal Collection, RCIN 422294): Henry Brandon, later 2nd Duke of Suffolk, as a small boy in a black feathered cap, leaning on a ledge with a Latin inscription. Painted about ten years before 1551, when he was a teenager: say 'painted as a boy'; never present it as how he looked in 1551."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A doctor, John Caius, wrote it all down. Then it vanished. What caused it has never been identified.",
+   "cap": "CAUSE NEVER\nIDENTIFIED",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL ON PANEL, 1563, unknown artist (Gonville and Caius College, Cambridge): John Caius, physician, aged 53, black cap, long white beard, the date '1563' and his coat of arms painted at the top. Painted eleven years after his 1552 book on the sweating sickness."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The sweating sickness could be fatal within hours of onset ('could be fatal within hours', cap 'FATAL WITHIN HOURS'; Wikipedia: 'death or recovery often occurred within 8-10 hours'; History.com: 'Within three to 18 hours, 30 to 50 percent of people afflicted with the illness were dead')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://www.history.com/articles/the-mysterious-epidemic-that-terrified-henry-viii",
+    "https://www.britannica.com/science/sweating-sickness"
+   ]
+  },
+  {
+   "claim": "The 1528 outbreak (summer 1528) reached Henry VIII's court; Henry broke up the court, left London and frequently changed his residence ('reached Henry the Eighth's court. England, summer, fifteen twenty-eight'; 'The king kept moving from house to house to stay clear of it'; Wikipedia: 'Henry VIII broke up the court and left London, frequently changing his residence'; History.com: he moved residences almost daily that summer)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://www.history.com/articles/the-mysterious-epidemic-that-terrified-henry-viii",
+    "https://en.wikipedia.org/wiki/Anne_Boleyn"
+   ]
+  },
+  {
+   "claim": "Anne Boleyn caught the sweating sickness in 1528 (at Hever Castle) and recovered; Henry sent his own physician ('Anne Boleyn caught it, and recovered', cap 'ANNE BOLEYN CAUGHT IT')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anne_Boleyn",
+    "https://en.wikipedia.org/wiki/Sweating_sickness"
+   ]
+  },
+  {
+   "claim": "Symptoms began suddenly with a chill / cold shivers, followed by a sudden profuse sweat (Caius's description) ('It began with a sudden chill, then a drenching sweat')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://www.britannica.com/science/sweating-sickness",
+    "https://www.historytoday.com/archive/english-sweat-other-medieval-epidemic"
+   ]
+  },
+  {
+   "claim": "England saw five outbreaks, the first in 1485 (Britannica: 1485, 1508, 1517, 1528, 1551; History.com: 'Beginning in 1485, five epidemics'; Wikipedia lists 1485, 1507/8, 1517, 1528, 1551) ('England saw five outbreaks, from fourteen eighty-five', cap 'FIVE OUTBREAKS')",
+   "sources": [
+    "https://www.britannica.com/science/sweating-sickness",
+    "https://www.history.com/articles/the-mysterious-epidemic-that-terrified-henry-viii",
+    "https://en.wikipedia.org/wiki/Sweating_sickness"
+   ]
+  },
+  {
+   "claim": "In July 1551 (14 July, Buckden) Henry Brandon, 2nd Duke of Suffolk, and his younger brother Charles, 3rd Duke, died of the sweating sickness within an hour of each other (Wikipedia: Charles died 'half an hour later' / 'just an hour before his brother Charles also succumbed'; Royal Collection: Charles survived him by less than an hour) ('In fifteen fifty-one, Henry Brandon, painted here as a boy, and his younger brother died of it within an hour of each other', cap 'WITHIN AN HOUR')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Brandon,_2nd_Duke_of_Suffolk",
+    "https://www.rct.uk/collection/422295",
+    "https://www.rct.uk/collection/422294",
+    "https://en.wikipedia.org/wiki/Sweating_sickness"
+   ]
+  },
+  {
+   "claim": "B04 is Holbein's portrait miniature of Henry Brandon, about 1541, when he was a small boy, i.e. about ten years before 1551 ('painted here as a boy')",
+   "sources": [
+    "https://www.rct.uk/collection/422294",
+    "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_Henry_Brandon,_2nd_Duke_of_Suffolk_(1535-51)_-_Google_Art_Project.jpg"
+   ]
+  },
+  {
+   "claim": "John Caius, a physician, wrote the main account of the disease: 'A Boke or Counseill Against the Disease Commonly Called the Sweate, or Sweatyng Sicknesse' (1552) ('A doctor, John Caius, wrote it all down')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://en.wikipedia.org/wiki/John_Caius",
+    "https://commons.wikimedia.org/wiki/File:A_boke,_or_counseill_against_the_disease_commonly_called_the_sweate,_or_sweatying_sicknesse._Very_necessary_for_everye_personne,_and_muche_requisite_to_be_had_in_the_handes_of_al_sortes,_(IA_b30329024).pdf"
+   ]
+  },
+  {
+   "claim": "After the 1551 outbreak the disease vanished and did not return to England (Wikipedia: 'after which the disease apparently vanished'; History.com: 'neither strain has reappeared'; a 1644 Tiverton report is not accepted as the same disease) ('Then it vanished')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://www.history.com/articles/the-mysterious-epidemic-that-terrified-henry-viii",
+    "https://www.britannica.com/science/sweating-sickness"
+   ]
+  },
+  {
+   "claim": "The cause has never been identified; hantavirus, relapsing fever and others are proposals only (Wikipedia: 'modern science is unable to identify what caused the Sweating sickness'; Britannica: 'a disease of unknown cause'; AIP Inside Science: medical historians still struggle to identify it) ('What caused it has never been identified', cap 'CAUSE NEVER IDENTIFIED'; status checked 2026-12-11, no 2024-26 identification found)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://www.britannica.com/science/sweating-sickness",
+    "https://www.aip.org/inside-science/medical-historians-still-struggle-to-identify-origin-of-disease-that-swept-across-england-500-years-ago",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3917436/"
+   ]
+  },
+  {
+   "claim": "Caption: in 1529 the sickness crossed to the continent (Hamburg in July 1529, then the Baltic and German cities), where pamphlets like Cordus's were printed (B03)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweating_sickness",
+    "https://commons.wikimedia.org/wiki/File:Sweating_sickness_16th_century.jpg"
+   ]
+  },
+  {
+   "claim": "Caption: B01 is Holbein's portrait of Henry VIII, about 1537 (Thyssen-Bornemisza); B02 the NPG Anne Boleyn, a late-16th-century copy; B05 the 1563 Caius portrait at Gonville and Caius College",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger,_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg",
+    "https://www.museothyssen.org/en/collection/artists/holbein-hans-joven/portrait-henry-viii-england",
+    "https://commons.wikimedia.org/wiki/File:Anne_Boleyn_from_NPG.jpg",
+    "https://www.npg.org.uk/collections/search/portrait/mw00142/Anne-Boleyn",
+    "https://commons.wikimedia.org/wiki/File:John_Caius_G%26C.jpg",
+    "https://artuk.org/discover/artworks/john-caius-master-15591573-233190"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Hans Holbein, the Younger, Around 1497-1543 - Portrait of Henry VIII of England - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger,_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Hans_Holbein%2C_the_Younger%2C_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Hans Holbein the Younger",
+   "date": "1537",
+   "depicts": "OIL ON OAK PANEL, about 1537, Hans Holbein the Younger (Thyssen-Bornemisza Museum, Madrid): King Henry VIII, head and chest, plumed black hat, jewelled chain. Painted about nine years after the 1528 outbreak; it is a portrait, not a picture of the sickness, and the king himself is not known to have caught it.",
+   "orig_size": "2994x4203",
+   "crop": [
+    0,
+    60,
+    2994,
+    2560
+   ],
+   "licence_tags": "PD-Art|PD-old-100-expired"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Anne Boleyn from NPG.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Anne_Boleyn_from_NPG.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Anne_Boleyn_from_NPG.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown artist (English)",
+   "date": "late 16th century",
+   "depicts": "OIL ON PANEL, late 16th century, unknown English artist (National Portrait Gallery, London, NPG 668): Anne Boleyn, head and shoulders, with the 'B' pendant and the Latin inscription 'ANNA BOLLINA UXOR HENRICI OCTAVI' along the top. A later copy, probably after a lost contemporary portrait: never call it painted from life or in 1528.",
+   "orig_size": "2400x3141",
+   "crop": [
+    0,
+    0,
+    2400,
+    2000
+   ],
+   "licence_tags": "PD-Art|PD-UK-unknown|PD-US-expired"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Sweating sickness 16th century.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Sweating_sickness_16th_century.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sweating_sickness_16th_century.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Euricius Cordus (pamphlet); woodcut artist unknown",
+   "date": "1529",
+   "depicts": "WOODCUT, 1529, from a Strasbourg printing of Euricius Cordus's German pamphlet on the 'English sweat' (published when the sickness reached Germany that year): two patients in bed, covered, with four attendants standing behind. A contemporary printed illustration, not a picture of any particular English patient or of the 1528 court; do not describe anyone in it as dead.",
+   "orig_size": "1024x746",
+   "crop": [
+    32,
+    0,
+    992,
+    746
+   ],
+   "licence_tags": "PD-old"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Hans Holbein the Younger - Henry Brandon, 2nd Duke of Suffolk (1535-51) - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_Henry_Brandon,_2nd_Duke_of_Suffolk_(1535-51)_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hans_Holbein_the_Younger_-_Henry_Brandon%2C_2nd_Duke_of_Suffolk_%281535-51%29_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Hans Holbein the Younger",
+   "date": "c. 1541",
+   "depicts": "WATERCOLOUR ON VELLUM (portrait miniature), about 1541, Hans Holbein the Younger (Royal Collection, RCIN 422294): Henry Brandon, later 2nd Duke of Suffolk, as a small boy in a black feathered cap, leaning on a ledge with a Latin inscription. Painted about ten years before 1551, when he was a teenager: say 'painted as a boy'; never present it as how he looked in 1551.",
+   "orig_size": "2472x2456",
+   "crop": [
+    0,
+    0,
+    2472,
+    2200
+   ],
+   "licence_tags": "PD-Art|PD-old-100-expired"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:John Caius G&C.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Caius_G%26C.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/John_Caius_G%26C.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unidentified painter",
+   "date": "1563",
+   "depicts": "OIL ON PANEL, 1563, unknown artist (Gonville and Caius College, Cambridge): John Caius, physician, aged 53, black cap, long white beard, the date '1563' and his coat of arms painted at the top. Painted eleven years after his 1552 book on the sweating sickness.",
+   "orig_size": "920x1200",
+   "crop": [
+    0,
+    0,
+    920,
+    800
+   ],
+   "licence_tags": "PD-Art|PD-old-100"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD only (the Wellcome CC BY copies of the woodcut and Caius's book were rejected). Processing: crop + Lanczos resize only (B03 and B05 upscaled about 1.7x from small originals; no AI, no colourisation, no retouching). Crop boxes in images_source."
+}

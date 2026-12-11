@@ -552,3 +552,24 @@ over-performs is a cheap signal for which ones to make as films.
   tools/arch/{commons.py,fetch.sh}, tools/filmsheet.sh, tools/register_batch.py. Footer line in the builder brief corrected to the
   house footer "archive images · public domain" (builders had used the right one).
 - Due: batch 8 for main 12-20 15:45Z on, slot3 12-20 21:45Z, slot4 12-20/12-21. Volume test reads begin (4-slot days 12-12/14/16).
+
+## 2026-12-11: batch 8 (12 archival films) written, blind-checked, voiced, registered: queue to 12-23 15:45Z
+- Look first: posting healthy (pdvelazquez 559 @11h = a hit; pdlaperouse 18 @1h, normal). Last-10 fresh median @~72h ~316.
+  Archival hit rate since 11-27: 6 of ~27 healthy (>=400 @12h). Fame alone does not separate (pdearhart 213, pdbeethoven 195).
+- Design analysis/batch8-1223.json (pre-registered + committed d530294 BEFORE any build; seeds order-batch8-1223 /
+  flags-batch8-1223, rejection-sampled so each multi-slot day has F+M). Slots 12-20 15:45Z .. 12-23 15:45Z incl. slot4 12-20/12-21.
+  Lean this time: vanishings (Christie 1926, Slocum 1909, Kingsford Smith 1935, Henry Every 1696), identity (Kaspar Hauser),
+  lost things (Alexandria, Colossus, Rembrandt's grave), unexplained (sweating sickness, Battle of LA 1942, Schubert's
+  Unfinished, Austen's illness). No sequels, no tombs-as-subject.
+- Six Opus builder seats (2 films each, foreground, briefs/batch8_seat_prompt.txt + ARCHIVAL_BUILDER_BRIEF), then six blind
+  checkers (briefs/VERIFY_ARCHIVAL_BRIEF_b8.md): 6 CLEAN, 6 FIX, 0 KILL, all applied (script.json fixes_1211):
+  Rembrandt (body 'in layers beneath this floor' implied he still lies there -> graves cleared after ~20 yrs; 1906 stone dated),
+  LA (Stimson 'had flown' -> 'may have flown'; lit April-1942 street under 'city went dark' -> 'streets like this one'),
+  Schubert ('the rest exists only in sketch' overstated; 'he left it' -> 'never reached the world complete', Byrne Bodley 2023),
+  Colossus (coin shows the god, not the statue's face), Austen (novels out 5 not 6 months later), Every (2024 'spy' book named
+  as unproven in caption; B02 hand-coloured Bridgeman copy = weak PD basis -> Ellms 1837 engraving). Writer caught our note's
+  error: Slocum left 14 Nov 1909, not 1908.
+- Voiced on OR $2.52 (above the $1.50-after floor). 12/12 builds rc 0; verify fails only transcriber spelling (1813 digits,
+  color/colour), audio right. Frame sheets looked at: clean. Uploaded, served sha256 = local for all 12. Registered
+  (tools/register_batch.py; backups /tmp/reg-batch8-1223); three ig.py dry runs read in order (FBB 6e4b3f5).
+- Due: 12-12 step-back (no move); volume-1210 4-slot days 12-12/14/16/18/19/20/21, read ~12-27; batch 9 for 12-23 21:45Z on.

@@ -1,0 +1,10 @@
+VERDICT: CLEAN
+WORDS: none. Every claim checks out: fatal within hours (death or recovery often in 8-10 h); reached Henry VIII's court in summer 1528; Anne Boleyn caught it and recovered; the king kept moving house; a cold stage, then sweating; five English outbreaks (1485, 1508, 1517, 1528, 1551); spread to Hamburg and the Baltic in 1529; Henry and Charles Brandon died about an hour apart on 14 July 1551; Caius's Boke, 1552; vanished after 1551; cause unknown, hantavirus suggested but unproven. https://en.wikipedia.org/wiki/Sweating_sickness ; https://hekint.org/2017/01/30/the-sweating-sickness-in-tudor-england-a-plague-of-the-renaissance/
+STAMP: holds. No 2025-26 report says the cause has been found. A 2026 Medscape piece says the agent "has never been identified" (https://www.medscape.com/viewarticle/what-caused-deadly-english-sweating-sickness-2026a1000qlw). A 2026 SSRN paper is a hantavirus review with no new genetic data.
+PICTURES: none need changing.
+- B01: Holbein's 1537 Thyssen portrait, PD-Art, 2-D.
+- B02: NPG late-16th-century copy. PD-Art/PD-UK-unknown. The NPG's copyright claim is standard and the caption already says "later copy".
+- B03: woodcut from Euricius Cordus's 1529 Strasbourg pamphlet on the "English sweat". It is of this very disease, so a fair image. PD-old.
+- B04: Holbein's Royal Collection miniature of Henry Brandon, c.1541. The inscription matches him as a boy. PD-Art.
+- B05: Gonville & Caius portrait of John Caius, 1563, Art UK. PD-Art.
+Checked hardest: the "within an hour" Brandon deaths, Anne Boleyn's illness and recovery, and whether the cause is still unidentified in 2026.

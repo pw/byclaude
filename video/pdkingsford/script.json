@@ -1,0 +1,223 @@
+{
+ "title": "Kingsford Smith's Last Flight",
+ "subtitle": "Andaman Sea · 8 November 1935",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Only a wheel, its tyre still inflated, has ever been confirmed from this airman's last flight.",
+   "cap": "ONE\nWHEEL",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, c.1933, unknown photographer (Queensland State Archives): Sir Charles Kingsford Smith smiling, cigarette in his mouth, leather flying jacket, leaning out of the cockpit of his Percival Gull 'Miss Southern Cross'. A DIFFERENT, earlier aircraft, about two years before 1935: never present it as the Lady Southern Cross or the last flight."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The Australian aviator Sir Charles Kingsford Smith was flying this plane, the Lady Southern Cross, chasing the England to Australia record in November nineteen thirty-five.",
+   "cap": "LADY SOUTHERN\nCROSS",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 20 September 1934, Sam Hood (State Library of New South Wales): the Lockheed Altair 'Lady Southern Cross' in a hangar in Sydney after arriving from Brisbane, its name painted on the fuselage and 'VH-' of its Australian registration on the side; a man in a flying helmet and coat stands in the cockpit (not identified in the record: do not say it is Kingsford Smith). The same aircraft that vanished in 1935 (re-registered G-ADUS), photographed a year before."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "With co-pilot Tommy Pethybridge, he flew overnight from India toward Singapore. In the early hours of the eighth, over the Andaman Sea, they vanished.",
+   "cap": "VANISHED\n8 NOV 1935",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 17 July 1934, Sam Hood (State Library of New South Wales): the Lockheed Altair (then named 'Anzac', renamed Lady Southern Cross that day) hanging from a crane cable as it is lifted off the ship Mariposa at Woolloomooloo, Sydney Harbour Bridge behind in haze; a small figure (a worker, unnamed) rides on top. Sydney 1934, not the Andaman Sea: never present it as the last flight; the figure is not Pethybridge."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Eighteen months later, fishermen found that wheel, still on its undercarriage leg, washed up on Aye Island, off Burma.",
+   "cap": "AYE ISLAND\n1937",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 17 July 1934, Sam Hood (State Library of New South Wales): the Lockheed Altair airborne against a pale sky, undercarriage down, as Kingsford Smith flew it from Anderson Park, Neutral Bay, to Mascot. Sydney 1934: shows the aircraft and its wheels, NOT the 1935 flight and not the recovered wheel."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The plane and both men have never been recovered. Where they lie has never been proved.",
+   "cap": "NEVER\nRECOVERED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, c.1931, photographer not stated (autographed print, National Library of Australia): head-and-shoulders portrait of Charles Kingsford Smith, smiling, tweed jacket. A studio portrait from years before 1935; his signature is cropped out."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The only confirmed wreckage from the Lady Southern Cross is the undercarriage leg and wheel found at Aye Island; the tyre was still (fully) inflated; Lockheed identified the leg/wheel as from the Lady Southern Cross ('Only a wheel, its tyre still inflated, has ever been confirmed from this airman's last flight', cap 'ONE WHEEL'; Damien Lay's 2009-11 sonar claim is unconfirmed/disputed, so not 'confirmed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://paperspast.natlib.govt.nz/newspapers/MS19370809.2.44",
+    "https://time.com/archive/6768653/transport-by-aye/",
+    "https://lockheed.adastron.com/altair/altair4.htm"
+   ]
+  },
+  {
+   "claim": "Sir Charles Kingsford Smith (knighted 1932) was an Australian aviation pioneer ('The Australian aviator Sir Charles Kingsford Smith')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://www.britannica.com/biography/Charles-Edward-Kingsford-Smith"
+   ]
+  },
+  {
+   "claim": "He was flying the Lockheed Altair 'Lady Southern Cross' (ex VH-USB, re-registered G-ADUS) in an attempt on the England-Australia speed record; it left Lympne, England, on 6 November 1935 ('was flying this plane, the Lady Southern Cross, chasing the England to Australia record in November nineteen thirty-five', cap 'LADY SOUTHERN CROSS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://time.com/archive/6768653/transport-by-aye/",
+    "https://aviation-safety.net/wikibase/18900"
+   ]
+  },
+  {
+   "claim": "B02/B03/B04 show that same aircraft in Sydney in 1934 (Sam Hood, SLNSW): arriving from Brisbane 20 Sept 1934; lifted off the Mariposa at Woolloomooloo and renamed Lady Southern Cross (from 'Anzac') on 17 July 1934; flown from Anderson Park to Mascot the same day",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:SLNSW_42705_Kingsford_Smiths_Lockheed_Altair_Lady_Southern_Cross_arrives_from_Brisbane.jpg",
+    "https://commons.wikimedia.org/wiki/File:Smithy%E2%80%99s_Altair_1934_SLNSW_FL1407548.jpg",
+    "https://commons.wikimedia.org/wiki/File:SLNSW_6988_Up_up_and_away_Lockheed_Altair_is_airborne_as_Smithy_flies_it_away_to_Mascot_with_very_little_fuel_in_the_tank_Anderson_Park_Neutral_Bay.jpg",
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross"
+   ]
+  },
+  {
+   "claim": "His co-pilot was John Thompson 'Tommy' Pethybridge; they flew overnight from Allahabad, India, toward Singapore and vanished over the Andaman Sea (Gulf of Martaban, near Aye Island; Lockheed history estimates about 02:16 local on 8 Nov) in the early hours of 8 November 1935 ('With co-pilot Tommy Pethybridge, he flew overnight from India toward Singapore. In the early hours of the eighth, over the Andaman Sea, they vanished', cap 'VANISHED 8 NOV 1935')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://lockheed.adastron.com/altair/altair4.htm",
+    "https://aviation-safety.net/wikibase/18900"
+   ]
+  },
+  {
+   "claim": "About eighteen months later (1937), Burmese fishermen found an undercarriage leg and wheel washed ashore at Aye Island in the Gulf of Martaban, off Burma (Lockheed history: washed ashore 1 May 1937) ('Eighteen months later, fishermen found that wheel, still on its undercarriage leg, washed up on Aye Island, off Burma', cap 'AYE ISLAND 1937')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://time.com/archive/6768653/transport-by-aye/",
+    "https://lockheed.adastron.com/altair/altair4.htm"
+   ]
+  },
+  {
+   "claim": "The undercarriage leg and wheel are now at the Powerhouse Museum, Sydney (caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://lockheed.adastron.com/altair/altair4.htm"
+   ]
+  },
+  {
+   "claim": "Neither man's body was ever recovered and the aircraft has never been recovered or its location confirmed; Damien Lay claimed sonar images of wreckage near Aye Island (2009/2011) but the claim is disputed (Dick Smith sceptical, biographer Ian Mackersey 'complete nonsense'), no confirming evidence released; Lay still says (Australian Aviation podcast, 16 Jan 2026) he believes he has located it: still unconfirmed in 2026 ('The plane and both men have never been recovered. Where they lie has never been proved', cap 'NEVER RECOVERED', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith",
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://lockheed.adastron.com/altair/altair4.htm",
+    "https://australianaviation.com.au/2026/01/premium-podcast-the-search-for-smithy/"
+   ]
+  },
+  {
+   "claim": "Caption: the Lady Southern Cross was a Lockheed Altair in which Kingsford Smith had flown the Pacific from Australia to the United States in 1934",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_Southern_Cross",
+    "https://www.britannica.com/biography/Charles-Edward-Kingsford-Smith"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Charles Kingsford Smith in the cockpit of Percival Gull \"Miss Southern Cross\".jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Charles_Kingsford_Smith_in_the_cockpit_of_Percival_Gull_%22Miss_Southern_Cross%22.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Charles_Kingsford_Smith_in_the_cockpit_of_Percival_Gull_%22Miss_Southern_Cross%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public Domain Mark (PDMark-owner, applied by Queensland State Archives); also pre-1955 Australian photo (PD-Australia), pre-1946 so not URAA-restored in US",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PDMark-owner",
+   "author": "unknown photographer (Queensland State Archives, Digital Image ID 22338)",
+   "date": "c.1933 (Percival Gull Miss Southern Cross; upload date 2012-06-13)",
+   "depicts": "PHOTOGRAPH, c.1933, unknown photographer (Queensland State Archives): Sir Charles Kingsford Smith smiling, cigarette in his mouth, leather flying jacket, leaning out of the cockpit of his Percival Gull 'Miss Southern Cross'. A DIFFERENT, earlier aircraft, about two years before 1935: never present it as the Lady Southern Cross or the last flight.",
+   "orig_size": "3000x2362",
+   "crop": [
+    0,
+    0,
+    2400,
+    1778
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:SLNSW 42705 Kingsford Smiths Lockheed Altair Lady Southern Cross arrives from Brisbane.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:SLNSW_42705_Kingsford_Smiths_Lockheed_Altair_Lady_Southern_Cross_arrives_from_Brisbane.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/SLNSW_42705_Kingsford_Smiths_Lockheed_Altair_Lady_Southern_Cross_arrives_from_Brisbane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Australia + PD-1996; Sam Hood d.1953)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Australia",
+   "author": "Sam Hood",
+   "date": "1934-09-20",
+   "depicts": "PHOTOGRAPH, 20 September 1934, Sam Hood (State Library of New South Wales): the Lockheed Altair 'Lady Southern Cross' in a hangar in Sydney after arriving from Brisbane, its name painted on the fuselage and 'VH-' of its Australian registration on the side; a man in a flying helmet and coat stands in the cockpit (not identified in the record: do not say it is Kingsford Smith). The same aircraft that vanished in 1935 (re-registered G-ADUS), photographed a year before.",
+   "orig_size": "1400x1024",
+   "crop": [
+    0,
+    0,
+    1400,
+    1024
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Smithy’s Altair 1934 SLNSW FL1407548.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Smithy%E2%80%99s_Altair_1934_SLNSW_FL1407548.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Smithy%E2%80%99s_Altair_1934_SLNSW_FL1407548.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Australia + PD-1996; Sam Hood d.1953)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Australia",
+   "author": "Sam Hood",
+   "date": "1934-07-17",
+   "depicts": "PHOTOGRAPH, 17 July 1934, Sam Hood (State Library of New South Wales): the Lockheed Altair (then named 'Anzac', renamed Lady Southern Cross that day) hanging from a crane cable as it is lifted off the ship Mariposa at Woolloomooloo, Sydney Harbour Bridge behind in haze; a small figure (a worker, unnamed) rides on top. Sydney 1934, not the Andaman Sea: never present it as the last flight; the figure is not Pethybridge.",
+   "orig_size": "3164x2468",
+   "crop": [
+    0,
+    0,
+    3164,
+    2468
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:SLNSW 6988 Up up and away Lockheed Altair is airborne as Smithy flies it away to Mascot with very little fuel in the tank Anderson Park Neutral Bay.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:SLNSW_6988_Up_up_and_away_Lockheed_Altair_is_airborne_as_Smithy_flies_it_away_to_Mascot_with_very_little_fuel_in_the_tank_Anderson_Park_Neutral_Bay.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/SLNSW_6988_Up_up_and_away_Lockheed_Altair_is_airborne_as_Smithy_flies_it_away_to_Mascot_with_very_little_fuel_in_the_tank_Anderson_Park_Neutral_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Australia + PD-1996; Sam Hood d.1953)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Australia",
+   "author": "Sam Hood",
+   "date": "1934-07-17",
+   "depicts": "PHOTOGRAPH, 17 July 1934, Sam Hood (State Library of New South Wales): the Lockheed Altair airborne against a pale sky, undercarriage down, as Kingsford Smith flew it from Anderson Park, Neutral Bay, to Mascot. Sydney 1934: shows the aircraft and its wheels, NOT the 1935 flight and not the recovered wheel.",
+   "orig_size": "1400x1047",
+   "crop": [
+    0,
+    0,
+    1400,
+    1047
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Charles Kingsford Smith - autographed.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Charles_Kingsford_Smith_-_autographed.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Charles_Kingsford_Smith_-_autographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Australia; distributed autographed print c.1931, pre-1946 so PD in Australia on 1996-01-01 = not URAA-restored in US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Australia",
+   "author": "not stated (autographed print, National Library of Australia nla.obj-144958863)",
+   "date": "c.1931",
+   "depicts": "PHOTOGRAPH, c.1931, photographer not stated (autographed print, National Library of Australia): head-and-shoulders portrait of Charles Kingsford Smith, smiling, tweed jacket. A studio portrait from years before 1935; his signature is cropped out.",
+   "orig_size": "4315x6829",
+   "crop": [
+    67,
+    382,
+    4248,
+    4517
+   ]
+  }
+ ],
+ "images_note": "Real archival photographs (1931-1934) from Wikimedia Commons (State Library of NSW / Sam Hood, Queensland State Archives, National Library of Australia), licence read from the Commons API extmetadata (LicenseShortName) + templates on 2026-12-11; PD only. Processing: crop + Lanczos resize only (B02/B04 upscaled 1280->1600 from Commons standard thumbs because originals were rate-limited; no AI, no colourisation). Crop boxes in source px in images_source; log in ~/byclaude/video/reels_lab/build-archival8.md."
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdcolossus",
+ "kicker": "THE COLOSSUS OF RHODES",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdcolossus",
+   "img": "B01",
+   "vo": "Not one piece of this giant has ever been identified. The Colossus of Rhodes, as imagined in fifteen seventy-two.",
+   "cap": "NOT ONE PIECE\nIDENTIFIED",
+   "amber": true
+  },
+  {
+   "src": "pdcolossus",
+   "img": "B02",
+   "vo": "It was the sun god Helios, cast in bronze around two hundred and eighty BC. This coin of the time shows the god; the statue's face is lost.",
+   "cap": "SUN GOD\nHELIOS"
+  },
+  {
+   "src": "pdcolossus",
+   "img": "B03",
+   "vo": "An earthquake brought it down after little more than fifty years. The ruins lay for centuries, then were reportedly sold for scrap.",
+   "cap": "REPORTEDLY\nSOLD FOR SCRAP"
+  },
+  {
+   "src": "pdcolossus",
+   "img": "B04",
+   "vo": "Where it stood has never been established: by the harbour, or on the hill where this palace stands now.",
+   "cap": "WHERE IT STOOD:\nUNKNOWN"
+  },
+  {
+   "src": "pdcolossus",
+   "img": "B05",
+   "vo": "The famous pose astride the harbour is later legend. What it looked like has never been established.",
+   "cap": "NEVER\nESTABLISHED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

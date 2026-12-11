@@ -1,0 +1,230 @@
+{
+ "title": "Schubert's Unfinished Symphony",
+ "subtitle": "Vienna · October 1822",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Franz Schubert wrote two movements of this symphony, began a third, and stopped.",
+   "cap": "NEVER\nFINISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1875, Wilhelm August Rieder: Franz Schubert half-length, seated, curly hair, round spectacles, black cravat, quill in hand (cropped to head and shoulders). Painted after Schubert's death (he died 1828), based on Rieder's own 1825 watercolour from life. A portrait, not a scene from 1822."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "His manuscript is dated Vienna, the thirtieth of October, eighteen twenty-two. A symphony in B minor.",
+   "cap": "VIENNA\n1822",
+   "img": "B02",
+   "picture": "MANUSCRIPT (reproduction, black-and-white scan via IMSLP), 1822, Franz Schubert: the title page of his autograph score, 'Sinfonia in H moll von Franz Schubert', dated in his hand 'Wien den 30. Octob. 1822'. Cropped above a later owner's signature. A reproduction of the page, not the paper itself."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Two movements are complete. The third begins in full score, then breaks off. Most of the rest of it survives only as a piano sketch.",
+   "cap": "IT BREAKS\nOFF",
+   "img": "B03",
+   "picture": "PRINTED FACSIMILE, 1885 (from Ludwig von Herbeck's biography of Johann von Herbeck), of a page of Schubert's 1822 autograph score: the opening of the third movement (scherzo, 'Allo'), orchestral staves labelled in his hand. A facsimile of the manuscript, not the original; do not claim it is the exact last bar he wrote."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The manuscript went to his friend, the composer Anselm Hüttenbrenner, here in the centre. It lay with him, unplayed, until eighteen sixty-five.",
+   "cap": "UNPLAYED\nUNTIL 1865",
+   "img": "B04",
+   "picture": "DRAWING (pencil with colour), dated 1827 (some scholars suggest 1828), Josef Eduard Teltscher: three friends, Johann Baptist Jenger (left), Anselm Hüttenbrenner (centre) and Franz Schubert (right, with spectacles). Positions checked against Teltscher's separate 1826 lithograph of Jenger (the left face). Not a scene of the manuscript changing hands."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Schubert lived six more years, and finished another great symphony. This one never reached the world complete. Why has never been known.",
+   "cap": "WHY:\nNEVER KNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "LITHOGRAPH, 1820s (Commons/Gallica date it 1828), Josef Eduard Teltscher: Franz Schubert head and shoulders in profile to the right, spectacles, cravat (cropped to the upper part). A portrait from his last years, from life; not an illustration of any event."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Schubert began the B minor symphony in 1822 and left only two completed movements; he began a third (scherzo) and stopped; it is known as the 'Unfinished' ('Franz Schubert wrote two movements of this symphony, began a third, and stopped.', cap 'NEVER FINISHED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+    "https://chicagosymphony.org/inside-the-music/article/7349/the-mystery-of-schuberts-unfinished-symphony",
+    "https://www.classicfm.com/composers/schubert/music/symphony-no-8-b-minor-unfinished/"
+   ]
+  },
+  {
+   "claim": "The autograph score is dated 30 October 1822, Vienna, and signed Franz Schubert; it is a symphony in B minor ('Sinfonia in H moll') (CSO: 'is dated 30 October 1822, Vienna, and signed'; the B02 page itself reads 'Wien den 30. Octob. 1822') ('His manuscript is dated Vienna, the thirtieth of October, eighteen twenty-two. A symphony in B minor.', cap 'VIENNA 1822')",
+   "sources": [
+    "https://chicagosymphony.org/inside-the-music/article/7349/the-mystery-of-schuberts-unfinished-symphony",
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+    "https://commons.wikimedia.org/wiki/File:Franz_Schubert_%E2%80%93_Symphony_No._8_in_B_minor_%E2%80%93_Title_Page.png"
+   ]
+  },
+  {
+   "claim": "Two movements are complete; the scherzo is orchestrated only at its start (Wikipedia: 'only two pages orchestrated'; CSO: 'nine measures of a scherzo, fully scored, followed by four blank pages') and otherwise survives in a (nearly complete) piano sketch ('Two movements are complete. The third begins in full score, then breaks off. The rest exists only in sketch.', cap 'IT BREAKS OFF'; bar count deliberately not stated because sources differ: 8, 9, 'two pages')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+    "https://chicagosymphony.org/inside-the-music/article/7349/the-mystery-of-schuberts-unfinished-symphony"
+   ]
+  },
+  {
+   "claim": "B03 is a facsimile of the opening of the third movement, printed in 1885 in the biography of Johann von Herbeck (Commons source line: 'The Unfinished, third movement, Facsimile, 1885, In J. R. von Herbeck's Biography')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Symphony_No._8_in_B_minor.jpg",
+    "https://en.wikipedia.org/wiki/Johann_von_Herbeck"
+   ]
+  },
+  {
+   "claim": "The manuscript went to Schubert's friend Anselm Hüttenbrenner, a composer and leading member of the Graz Music Society (Wikipedia: Schubert sent it to him after the 1823 honorary diploma; CSO: Josef Hüttenbrenner passed it to Anselm; 'went to' covers both accounts) ('The manuscript went to his friend, the composer Anselm Hüttenbrenner')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+    "https://chicagosymphony.org/inside-the-music/article/7349/the-mystery-of-schuberts-unfinished-symphony",
+    "https://en.wikipedia.org/wiki/Anselm_H%C3%BCttenbrenner"
+   ]
+  },
+  {
+   "claim": "B04 shows Jenger, Hüttenbrenner and Schubert; Hüttenbrenner is the centre figure (Commons/ONB title 'Johann Baptist Jenger, Anselm Hüttenbrenner und Franz Schubert'; the left face matches Teltscher's 1826 lithograph of Jenger; Schubert on the right with his spectacles) ('here in the centre')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jenger,_H%C3%BCttenbrenner_and_Franz_Schubert,_drawing_by_Joseph_Teltscher,_1827.jpg",
+    "https://commons.wikimedia.org/wiki/File:Johann_Baptist_Jenger_(1793-1856),_civil_servant,_musician_(1826)_by_H%C3%B6felich_and_Teltscher_(Cropped).jpg",
+    "https://onb.digital/result/10DCE858"
+   ]
+  },
+  {
+   "claim": "Hüttenbrenner kept the score unperformed until 1865, when he gave it to Johann von Herbeck, who premiered the two movements in Vienna on 17 December 1865 (CSO: it 'lay buried, like hidden treasure' until the 1860s; Classic FM: 'Schubert had sent it to him, some forty-three years earlier') ('It lay with him, unplayed, until eighteen sixty-five.', cap 'UNPLAYED UNTIL 1865')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+    "https://chicagosymphony.org/inside-the-music/article/7349/the-mystery-of-schuberts-unfinished-symphony",
+    "https://www.classicfm.com/composers/schubert/music/symphony-no-8-b-minor-unfinished/"
+   ]
+  },
+  {
+   "claim": "Schubert lived about six more years after starting it (died 19 November 1828, Vienna) (Classic FM: 'Schubert had some six years of his life remaining after he started working on the piece, but he never completed it') ('Schubert lived six more years')",
+   "sources": [
+    "https://www.classicfm.com/composers/schubert/music/symphony-no-8-b-minor-unfinished/",
+    "https://en.wikipedia.org/wiki/Franz_Schubert"
+   ]
+  },
+  {
+   "claim": "In those years he completed another large symphony, the 'Great' C major (D 944), composed 1825-26 ('and finished another great symphony'; caption names it)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._9_(Schubert)",
+    "https://berliner-philharmoniker.de/en/programme-notes/symphony-no-8-in-c-major-d-944-great",
+    "https://www.aspenmusicfestival.com/program_notes/view/schubert-symphony-no.-9-in-c-major-d.-944-the-great"
+   ]
+  },
+  {
+   "claim": "He never completed the B minor symphony, and why he stopped has never been established; musicologists disagree; theories include illness and distraction by other work (Wikipedia: 'Musicologists disagree as to why Schubert abandoned the symphony'; CSO: 'We don't know why Schubert never finished his B Minor symphony'; SCO Dec 2025: research has yet to prove conclusively why) ('This one he left as it was. Why has never been known.', cap 'WHY: NEVER KNOWN', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Schubert)",
+    "https://chicagosymphony.org/inside-the-music/article/7349/the-mystery-of-schuberts-unfinished-symphony",
+    "https://www.sco.org.uk/news/unfinished-symphonies"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Franz Schubert by Wilhelm August Rieder 1875.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Wilhelm August Rieder (1796-1880)",
+   "date": "1875",
+   "depicts": "OIL PAINTING, 1875, Wilhelm August Rieder: Franz Schubert half-length, seated, curly hair, round spectacles, black cravat, quill in hand (cropped to head and shoulders). Painted after Schubert's death (he died 1828), based on Rieder's own 1825 watercolour from life. A portrait, not a scene from 1822.",
+   "orig_size": "2437x2906",
+   "crop": [
+    330,
+    180,
+    1880,
+    1500
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Franz Schubert – Symphony No. 8 in B minor – Title Page.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_%E2%80%93_Symphony_No._8_in_B_minor_%E2%80%93_Title_Page.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Franz_Schubert_%E2%80%93_Symphony_No._8_in_B_minor_%E2%80%93_Title_Page.png",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Franz Schubert (autograph; scan via IMSLP)",
+   "date": "1822",
+   "depicts": "MANUSCRIPT (reproduction, black-and-white scan via IMSLP), 1822, Franz Schubert: the title page of his autograph score, 'Sinfonia in H moll von Franz Schubert', dated in his hand 'Wien den 30. Octob. 1822'. Cropped above a later owner's signature. A reproduction of the page, not the paper itself.",
+   "orig_size": "1636x1304",
+   "crop": [
+    20,
+    130,
+    1600,
+    1010
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Symphony No. 8 in B minor.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Symphony_No._8_in_B_minor.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Symphony_No._8_in_B_minor.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "",
+   "author": "Franz Schubert (autograph), facsimile printed 1885",
+   "date": "1822 (facsimile 1885)",
+   "depicts": "PRINTED FACSIMILE, 1885 (from Ludwig von Herbeck's biography of Johann von Herbeck), of a page of Schubert's 1822 autograph score: the opening of the third movement (scherzo, 'Allo'), orchestral staves labelled in his hand. A facsimile of the manuscript, not the original; do not claim it is the exact last bar he wrote.",
+   "orig_size": "3508x2480",
+   "crop": [
+    0,
+    0,
+    3508,
+    2480
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Jenger, Hüttenbrenner and Franz Schubert, drawing by Joseph Teltscher, 1827.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jenger%2C_H%C3%BCttenbrenner_and_Franz_Schubert%2C_drawing_by_Joseph_Teltscher%2C_1827.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jenger%2C_H%C3%BCttenbrenner_and_Franz_Schubert%2C_drawing_by_Joseph_Teltscher%2C_1827.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "",
+   "author": "Josef Eduard Teltscher (1801-1837)",
+   "date": "1827",
+   "depicts": "DRAWING (pencil with colour), dated 1827 (some scholars suggest 1828), Josef Eduard Teltscher: three friends, Johann Baptist Jenger (left), Anselm Hüttenbrenner (centre) and Franz Schubert (right, with spectacles). Positions checked against Teltscher's separate 1826 lithograph of Jenger (the left face). Not a scene of the manuscript changing hands.",
+   "orig_size": "2411x1861",
+   "crop": [
+    0,
+    0,
+    2411,
+    1861
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Franz Schubert by Josef Eduard Teltscher.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Josef_Eduard_Teltscher.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Franz_Schubert_by_Josef_Eduard_Teltscher.jpg",
+   "licence": "Public domain (PD-old-100-expired / PD-US-expired)",
+   "licence_url": "",
+   "author": "Josef Eduard Teltscher (1801-1837)",
+   "date": "1828",
+   "depicts": "LITHOGRAPH, 1820s (Commons/Gallica date it 1828), Josef Eduard Teltscher: Franz Schubert head and shoulders in profile to the right, spectacles, cravat (cropped to the upper part). A portrait from his last years, from life; not an illustration of any event.",
+   "orig_size": "2400x2400",
+   "crop": [
+    0,
+    0,
+    2400,
+    2000
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD only. Processing: crop to a band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source.crop.",
+ "fixes_1211": [
+  "vo B03: 'The rest exists only in sketch.' -> 'Most of the rest of it survives only as a piano sketch.' (2)",
+  "vo B05: 'This one he left as it was.' -> 'This one never reached the world complete.' (2)",
+  "caption: 'the rest of that movement survives only as a sketch for piano.' -> 'most of the rest of that movement survives only as a piano sketch, and its trio is incomplete.'",
+  "title -> 'Schubert began his \"Unfinished\" Symphony in 1822. Why it was never finished has never been known.'",
+  "source: blind check analysis/batch8-checks/pdschubert.txt"
+ ]
+}

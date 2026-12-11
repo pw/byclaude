@@ -1,0 +1,236 @@
+{
+ "title": "The Battle of Los Angeles",
+ "subtitle": "Los Angeles · 25 February 1942",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "More than fourteen hundred anti-aircraft shells went up over Los Angeles. No aircraft was ever found. This famous photo was retouched before it ran.",
+   "cap": "1,400 SHELLS\nNO AIRCRAFT",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 25 February 1942 (press photo, Los Angeles Times / AP; the Commons copy is 600 px): searchlight beams converging over the Los Angeles area during the alarm, a dark skyline at the bottom. This is the photograph the Times ran on 26 February 1942, which is known to have been heavily retouched (painted highlights where the beams meet, painted beams/skyline) for printing. Never present the bright spot as an object or the photo as evidence of anything in the sky; the VO says it was retouched."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "February the twenty-fifth, nineteen forty-two. At two twenty-five a.m., sirens sounded and streets like this one went dark.",
+   "cap": "2:25 AM\nBLACKOUT",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, April 1942, Russell Lee (US Office of War Information, Library of Congress): night at Sunset Boulevard and Vine Street, Hollywood: a traffic signal, a newsstand with war headlines, a newsboy and cars. Taken about two months after the alarm, on an ordinary lit night: never present it as the night of 25 February or the blackout itself; no one in it is named."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Guns like these filled the sky for about an hour, as searchlights hunted for a target.",
+   "cap": "ABOUT\nAN HOUR",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1941-42, US Navy collection (National Museum of the US Navy, Lot-9435-5): an American anti-aircraft gun and crew on snowy ground in New York City. A gun of that winter on the other coast, NOT one of the Los Angeles batteries: the VO says 'guns like these'; never say it shows Los Angeles."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The Navy Secretary called it a false alarm. The Secretary of War said as many as fifteen planes may have flown over.",
+   "cap": "FALSE ALARM?\nOR 15 PLANES",
+   "img": "B04",
+   "picture": "COLOUR PHOTOGRAPH (Kodachrome), 1943, US Navy (NHHC 80-G-K-13949): Frank Knox, Secretary of the Navy, head and shoulders, white suit, glasses. Taken the year after; this is Knox, NOT the Secretary of War (Henry Stimson), who is only mentioned in the second sentence."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Air Force historians later pointed to weather balloons like this one. What set it off has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "COLOUR PHOTOGRAPH, 1943, from Radio News magazine (June 1943): two US Navy sailors launching a large white weather balloon with a radiosonde and orange parachute beside an airport control tower. A weather balloon of the same years, NOT a balloon from the night of 25 February 1942 or from Los Angeles (VO: 'like this one'). Magazine caption text and watermark cropped out."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "During the alarm of 25 February 1942 Los Angeles anti-aircraft batteries (37th Coast Artillery Brigade) fired more than 1,400 shells (Wikipedia: 'over 1,400 shells'; History.com: 'over 1,400 rounds'; 1983 Air Force history: 1,440 rounds) ('More than fourteen hundred anti-aircraft shells went up over Los Angeles', cap '1,400 SHELLS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles",
+    "https://sfmuseum.org/hist9/aaf2.html"
+   ]
+  },
+  {
+   "claim": "No aircraft was ever found: Western Defense Command: 'no bombs were dropped and no planes were shot down'; Col. John G. Murphy: 'no planes of any type in the sky'; the Navy said there was no evidence of enemy planes; the Fourth Air Force believed there were no planes over Los Angeles ('No aircraft was ever found', cap 'NO AIRCRAFT')",
+   "sources": [
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles",
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.smithsonianmag.com/history/great-los-angeles-air-raid-terrified-citizenseven-though-no-bombs-were-dropped-180967890/"
+   ]
+  },
+  {
+   "claim": "The famous searchlight photograph printed by the Los Angeles Times on 26 February 1942 was heavily retouched before publication (routine then, to improve contrast); white paint where the beams converged was later misread as a UFO ('This famous photo was retouched before it ran')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://ladailymirror.com/2011/03/07/another-good-story-ruined-saucers-over-la-part-1",
+    "https://ladailymirror.com/2011/03/09/another-good-story-ruined-saucers-over-la-part-3/",
+    "https://greg.org/archive/2012/02/08/recreated-the-battle-of-los-angeles-searchlight-wigwam.html"
+   ]
+  },
+  {
+   "claim": "Air-raid sirens sounded at 2:25 a.m. on 25 February 1942 throughout Los Angeles County and a total blackout was ordered ('February the twenty-fifth, nineteen forty-two. At two twenty-five a.m., sirens sounded and the city went dark', cap '2:25 AM BLACKOUT')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles"
+   ]
+  },
+  {
+   "claim": "Firing began at 3:16 a.m. and continued sporadically until 4:14 a.m. ('about an hour'; History.com 'over an hour'; 1983 account 'hour-long action'), with searchlights sweeping the sky for the reported aircraft ('Guns like these filled the sky for about an hour, as searchlights hunted for a target', cap 'ABOUT AN HOUR')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles",
+    "https://sfmuseum.org/hist9/aaf2.html"
+   ]
+  },
+  {
+   "claim": "Secretary of the Navy Frank Knox called it a false alarm, due to anxiety and 'war nerves' (Wikipedia) / 'jittery nerves' (History.com) ('The Navy Secretary called it a false alarm'; caption: 'brought on by nerves')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles"
+   ]
+  },
+  {
+   "claim": "Secretary of War Henry Stimson said (released an Army report) that as many as 15 planes (History.com: 'at least 15') had flown over Los Angeles, possibly commercial planes operated by enemy agents ('The Secretary of War said as many as fifteen planes had flown over', cap 'OR 15 PLANES')",
+   "sources": [
+    "https://www.smithsonianmag.com/history/great-los-angeles-air-raid-terrified-citizenseven-though-no-bombs-were-dropped-180967890/",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles",
+    "https://newspapers.digitalnc.org/lccn/sn78002169/1942-02-27/ed-1/seq-2/"
+   ]
+  },
+  {
+   "claim": "The 1983 Office of Air Force History account (The Army Air Forces in World War II) concluded 'an analysis of the evidence points to meteorological balloons as the cause of the initial alarm'; the 1949 Coast Artillery Association account also named a weather balloon ('Air Force historians later pointed to weather balloons')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles",
+    "https://sfmuseum.org/hist9/aaf2.html"
+   ]
+  },
+  {
+   "claim": "What set it off has never been proved: the balloon explanation is an inference from the evidence, not a confirmed identification; official statements at the time conflicted and the event continues to be treated as unresolved ('What set it off has never been proved', cap 'NEVER PROVED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles",
+    "https://mst.military.com/daily-news/investigations-and-features/2025/11/13/wwii-mystery-behind-1942-battle-of-los-angeles-axis-planes-aliens-or-mass-hysteria.html",
+    "https://www.nbclosangeles.com/news/local/70-years-later-The-Great-LA-Air-Raid-Remains-a-Mystery-138954484.html"
+   ]
+  },
+  {
+   "claim": "Caption: weeks after Pearl Harbor (7 December 1941; 25 February 1942 is eleven weeks later); no bombs were dropped",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles",
+    "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles"
+   ]
+  },
+  {
+   "claim": "Picture facts: B02 Russell Lee, April 1942, Sunset Boulevard and Vine Street, Hollywood (LoC fsa 8d28150); B03 US Navy collection Lot-9435-5, anti-aircraft guns guarding New York City, 1941-1942; B04 Frank Knox, 1943, NHHC 80-G-K-13949; B05 US sailors launching a radiosonde, Radio News June 1943",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:LosAngeles1942NewsstandTrafficSignal.jpg",
+    "https://commons.wikimedia.org/wiki/File:Crew_demonstrating_steps_to_fire_anti-aircraft_guns_in_New_York_City,_New_York,_1941-1942_(23313070109).jpg",
+    "https://commons.wikimedia.org/wiki/File:Frank_Knox_1940s_portrait.jpg",
+    "https://commons.wikimedia.org/wiki/File:Launching_radiosonde_1943.jpg",
+    "https://www.history.navy.mil/content/history/nhhc/our-collections/photography/us-people/k/knox-frank/80-g-k-13949.html"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Battle of Los Angeles, 1942.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Los_Angeles%2C_1942.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Battle_of_Los_Angeles%2C_1942.jpg",
+   "licence": "Public domain (PD-US-not renewed)",
+   "licence_url": "",
+   "author": "Unknown (press photo; Commons credit AP / Los Angeles Times)",
+   "date": "1942-02-25",
+   "depicts": "PHOTOGRAPH, 25 February 1942 (press photo, Los Angeles Times / AP; the Commons copy is 600 px): searchlight beams converging over the Los Angeles area during the alarm, a dark skyline at the bottom. This is the photograph the Times ran on 26 February 1942, which is known to have been heavily retouched (painted highlights where the beams meet, painted beams/skyline) for printing. Never present the bright spot as an object or the photo as evidence of anything in the sky; the VO says it was retouched.",
+   "orig_size": "600x372",
+   "crop": null,
+   "crop_note": "fetched as the 500x310 Commons thumbnail (original 600x372 rate-limited, HTTP 429 from both vantage points); no crop; Lanczos to 1600 wide"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:LosAngeles1942NewsstandTrafficSignal.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALosAngeles1942NewsstandTrafficSignal.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/LosAngeles1942NewsstandTrafficSignal.jpg/960px-LosAngeles1942NewsstandTrafficSignal.jpg",
+   "licence": "Public domain (PD-USGov-FSA)",
+   "licence_url": "",
+   "author": "Russell Lee (Office of War Information)",
+   "date": "April 1942",
+   "depicts": "PHOTOGRAPH, April 1942, Russell Lee (US Office of War Information, Library of Congress): night at Sunset Boulevard and Vine Street, Hollywood: a traffic signal, a newsstand with war headlines, a newsboy and cars. Taken about two months after the alarm, on an ordinary lit night: never present it as the night of 25 February or the blackout itself; no one in it is named.",
+   "orig_size": "981x1024 (fetched as 960x1002 thumbnail)",
+   "crop": [
+    85,
+    150,
+    925,
+    840
+   ],
+   "crop_note": "in the 960px thumbnail; negative border and the OWI number cropped out; Lanczos to 1600 wide"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Crew demonstrating steps to fire anti-aircraft guns in New York City, New York, 1941-1942 (23313070109).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACrew_demonstrating_steps_to_fire_anti-aircraft_guns_in_New_York_City%2C_New_York%2C_1941-1942_%2823313070109%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Crew_demonstrating_steps_to_fire_anti-aircraft_guns_in_New_York_City%2C_New_York%2C_1941-1942_%2823313070109%29.jpg/1920px-Crew_demonstrating_steps_to_fire_anti-aircraft_guns_in_New_York_City%2C_New_York%2C_1941-1942_%2823313070109%29.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "",
+   "author": "US Navy (National Museum of the U.S. Navy, Lot-9435-5)",
+   "date": "1941-1942",
+   "depicts": "PHOTOGRAPH, 1941-42, US Navy collection (National Museum of the US Navy, Lot-9435-5): an American anti-aircraft gun and crew on snowy ground in New York City. A gun of that winter on the other coast, NOT one of the Los Angeles batteries: the VO says 'guns like these'; never say it shows Los Angeles.",
+   "orig_size": "2655x1830 (fetched as 1920x1323 thumbnail)",
+   "crop": null,
+   "crop_note": "no crop; 1920 wide"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Frank Knox 1940s portrait.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFrank_Knox_1940s_portrait.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Frank_Knox_1940s_portrait.jpg/1920px-Frank_Knox_1940s_portrait.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "",
+   "author": "United States Navy",
+   "date": "1943",
+   "depicts": "COLOUR PHOTOGRAPH (Kodachrome), 1943, US Navy (NHHC 80-G-K-13949): Frank Knox, Secretary of the Navy, head and shoulders, white suit, glasses. Taken the year after; this is Knox, NOT the Secretary of War (Henry Stimson), who is only mentioned in the second sentence.",
+   "orig_size": "4524x5796 (fetched as 1920x2460 thumbnail)",
+   "crop": [
+    0,
+    250,
+    1920,
+    1650
+   ],
+   "crop_note": "in the 1920px thumbnail; no resize"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Launching radiosonde 1943.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALaunching_radiosonde_1943.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Launching_radiosonde_1943.jpg/960px-Launching_radiosonde_1943.jpg",
+   "licence": "Public domain (PD-US-not renewed)",
+   "licence_url": "",
+   "author": "Unknown (Radio News magazine, Ziff-Davis, June 1943, p. 97)",
+   "date": "1943",
+   "depicts": "COLOUR PHOTOGRAPH, 1943, from Radio News magazine (June 1943): two US Navy sailors launching a large white weather balloon with a radiosonde and orange parachute beside an airport control tower. A weather balloon of the same years, NOT a balloon from the night of 25 February 1942 or from Los Angeles (VO: 'like this one'). Magazine caption text and watermark cropped out.",
+   "orig_size": "1228x1703 (fetched as 960x1331 thumbnail)",
+   "crop": [
+    0,
+    125,
+    960,
+    1045
+   ],
+   "crop_note": "in the 960px thumbnail; magazine caption text and watermark cropped out; Lanczos to 1600 wide"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD only. B03 and B05 are type pictures (a gun, a balloon) of the same years, named as such in VO ('like these', 'like this one'). Processing: crop to a 1.0..1.61 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes above.",
+ "fixes_1211": [
+  "vo B04: 'fifteen planes had flown over.' -> 'fifteen planes may have flown over.' (2)",
+  "vo B02: 'sirens sounded and the city went dark.' -> 'sirens sounded and streets like this one went dark.' (2)",
+  "caption: 'as many as fifteen planes had flown over' -> 'as many as fifteen planes may have flown over'",
+  "source: blind check analysis/batch8-checks/pdlosangeles.txt"
+ ]
+}

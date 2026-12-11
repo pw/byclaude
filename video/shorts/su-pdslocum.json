@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdslocum",
+ "kicker": "THE SAILOR WHO VANISHED",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdslocum",
+   "img": "B01",
+   "vo": "This man was the first person to sail alone around the world. On his last voyage, he vanished.",
+   "cap": "SAILED ALONE.\nVANISHED.",
+   "amber": true
+  },
+  {
+   "src": "pdslocum",
+   "img": "B02",
+   "vo": "Joshua Slocum left Boston in eighteen ninety-five. Three years and forty-six thousand miles later, he was home.",
+   "cap": "46,000 MILES\nALONE"
+  },
+  {
+   "src": "pdslocum",
+   "img": "B03",
+   "vo": "His boat, the Spray, was under forty feet long. He had rebuilt her himself from a derelict oyster sloop.",
+   "cap": "THE SPRAY"
+  },
+  {
+   "src": "pdslocum",
+   "img": "B04",
+   "vo": "In November nineteen-oh-nine, aged sixty-five, he sailed her out of Vineyard Haven, alone, bound for South America.",
+   "cap": "NOVEMBER\n1909"
+  },
+  {
+   "src": "pdslocum",
+   "img": "B05",
+   "vo": "Neither he nor the Spray has ever been found. His book about sailing round the world was dedicated to the one who said: the Spray will come back.",
+   "cap": "THE SPRAY WILL\nCOME BACK",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

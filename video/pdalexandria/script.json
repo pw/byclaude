@@ -1,0 +1,256 @@
+{
+ "title": "The End of the Library of Alexandria",
+ "subtitle": "Alexandria, Egypt · 48 BC to AD 391 and after",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "How the most famous library of the ancient world ended has never been settled. Alexandria, Egypt, as a painter imagined it in eighteen thirteen.",
+   "cap": "HOW IT ENDED:\nNEVER SETTLED",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1813, Vincenzo Camuccini, 'Ptolemy II Philadelphus in the Library of Alexandria' (cropped to the middle band): the king in a red cloak among bearded scholars at a table of open scrolls, columns behind. An imagining painted some two thousand years later: never present it as a picture of the real library, its building or its people."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In forty-eight BC, Julius Caesar's harbour fire may have reached its books. Yet the library seems to have carried on.",
+   "cap": "CAESAR'S FIRE\n48 BC",
+   "img": "B02",
+   "picture": "ENGRAVING (coloured), 1876, Hermann Göll, 'The burning of the Library of Alexandria': the city and harbour in flames, burning ships, the Pharos lighthouse at left. A nineteenth-century imagining, not a record: never present it as what happened or as proof the library burned."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Around two seventy-two, the Emperor Aurelian's war ruined the royal quarter where it stood.",
+   "cap": "AURELIAN\nAD 272",
+   "img": "B03",
+   "picture": "PHOTOGRAPH of a real coin: silver antoninianus of the Emperor Aurelian (reigned AD 270-275), obverse, his head in a radiate crown with the legend round the edge (Metropolitan Museum of Art, CC0). A coin of the emperor, not a picture of Alexandria or of the war."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In three ninety-one, the Serapeum, a temple that held a daughter library, was torn down. Whether books remained is not recorded.",
+   "cap": "391:\nTHE SERAPEUM",
+   "img": "B04",
+   "picture": "PAPYRUS LEAF (ancient manuscript, c. 5th century AD, the 'Alexandrian World Chronicle', reproduced from the Golenishchev papyrus publication): fragments with Greek text and a painted figure of Bishop Theophilus of Alexandria, gospel in hand, standing on top of the Serapeum, with the cult image of Serapis in the temple below. A real ancient drawing of the event's outcome, not a scroll from the library."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Most historians see a long, slow decline, not one fire. When its last scroll was lost has never been known.",
+   "cap": "THE LAST SCROLL:\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "ENGRAVING, 19th century, O. Von Corven: an imagined interior of the Library of Alexandria, Egyptian-style columns, scholars at a table, scrolls on shelves, a man on a ladder. An artistic reconstruction (based partly on the archaeology known then): never present it as the real library."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Library of Alexandria was the most famous library of Classical antiquity / one of the largest and most significant libraries of the ancient world ('the most famous library of the ancient world'), in Alexandria, Egypt",
+   "sources": [
+    "https://www.britannica.com/topic/Library-of-Alexandria",
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+   ]
+  },
+  {
+   "claim": "How and when it came to an end has never been settled: ancient sources point to several events (Caesar 48 BC, Aurelian 270s, the Serapeum 391, the later Arab-conquest story) and the decline was gradual; the matter remains debated ('has never been settled', cap 'HOW IT ENDED: NEVER SETTLED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.history.com/articles/library-of-alexandria-destroyed",
+    "https://www.britannica.com/topic/Library-of-Alexandria/The-fate-of-the-Library-of-Alexandria",
+    "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-2.1"
+   ]
+  },
+  {
+   "claim": "B01 is Vincenzo Camuccini's 1813 painting 'Ptolemy Philadelphus in the Library of Alexandria' ('as a painter imagined it in eighteen thirteen')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Ptoleme2_Vincenzo_Camuccini_1813.jpg",
+    "https://en.wikipedia.org/wiki/Vincenzo_Camuccini"
+   ]
+  },
+  {
+   "claim": "In 48 BC, during Caesar's war in Alexandria, Caesar set fire to ships in the harbour and the fire spread; ancient writers say it destroyed part of the library's collections (Plutarch: all; Cassius Dio: 'a great number of fine books'; others silent), but the library survived as an institution / seems to have partially survived or been quickly rebuilt ('Julius Caesar's harbour fire may have reached its books. Yet the library seems to have carried on.', cap 'CAESAR'S FIRE 48 BC')",
+   "sources": [
+    "https://www.history.com/articles/library-of-alexandria-destroyed",
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt"
+   ]
+  },
+  {
+   "claim": "Around AD 272 (early 270s), in Aurelian's war to retake Egypt from Zenobia of Palmyra, the Brucheion (royal/palace) quarter in which the main library stood was destroyed; if the library still existed it was almost certainly destroyed or damaged ('Around two seventy-two, the Emperor Aurelian's war ruined the royal quarter where it stood', cap 'AURELIAN AD 272')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-2.1",
+    "https://www.history.com/articles/library-of-alexandria-destroyed"
+   ]
+  },
+  {
+   "claim": "B03 is a silver antoninianus of Aurelian, AD 270-275, Metropolitan Museum of Art (Aurelian reigned 270-275)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Silver_antoninianus_of_Aurelian_MET_LC-08_170_375a.jpg",
+    "https://en.wikipedia.org/wiki/Aurelian"
+   ]
+  },
+  {
+   "claim": "The Serapeum of Alexandria, a temple of Serapis, housed a daughter (satellite / annex) library; it was demolished in 391 under a decree issued by Bishop Theophilus (following Theodosius I's decrees) ('In three ninety-one, the Serapeum, a temple that held a daughter library, was torn down', cap '391: THE SERAPEUM')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serapeum_of_Alexandria",
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.history.com/articles/library-of-alexandria-destroyed"
+   ]
+  },
+  {
+   "claim": "Whether an actual library (books) still existed in the Serapeum in 391, and how extensive, is not recorded ('Whether books remained is not recorded')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-2.1"
+   ]
+  },
+  {
+   "claim": "B04: the Alexandrian World Chronicle papyrus drawing shows Theophilus of Alexandria, gospel in hand, standing atop the Serapeum, with the cult image of Serapis in the temple below (caption: 'a page of an ancient Alexandrian chronicle showing Theophilus on top of the Serapeum')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serapeum_of_Alexandria",
+    "https://en.wikipedia.org/wiki/Alexandrian_World_Chronicle",
+    "https://commons.wikimedia.org/wiki/File:Alexandrian_World_Chronicle_-_6v.jpg"
+   ]
+  },
+  {
+   "claim": "Most modern historians see a gradual decline over centuries (neglect, loss of funding and scholars, repeated damage) rather than one destruction ('Most historians see a long, slow decline, not one fire')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.history.com/articles/library-of-alexandria-destroyed",
+    "https://www.nationalgeographic.com/newsletters/article/library-of-alexandria-destruction-stones-bones"
+   ]
+  },
+  {
+   "claim": "When the last of its collection was lost is not known; mention of the Great Library and the Mouseion disappears after the mid-3rd century and no record dates its final end ('When its last scroll was lost has never been known', cap 'THE LAST SCROLL: UNKNOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.britannica.com/topic/Library-of-Alexandria/The-fate-of-the-Library-of-Alexandria",
+    "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-2.1"
+   ]
+  },
+  {
+   "claim": "Caption: the story that the library was destroyed after the Arab conquest of Alexandria (642, under Amr ibn al-As, on the Caliph Omar's order) first appears centuries later (al-Qifti, 13th century; 'first appeared 500 years after the event') and modern scholars reject it as a later fabrication",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "https://www.history.com/articles/library-of-alexandria-destroyed"
+   ]
+  },
+  {
+   "claim": "B02/B05 makers and dates: Hermann Göll, 'The burning of the Library of Alexandria', 1876; O. Von Corven, 19th-century engraving of the library (artistic rendering)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_burning_of_the_Library_of_Alexandria.jpg",
+    "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg",
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Ptoleme2 Vincenzo Camuccini 1813.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APtoleme2_Vincenzo_Camuccini_1813.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Ptoleme2_Vincenzo_Camuccini_1813.jpg/1920px-Ptoleme2_Vincenzo_Camuccini_1813.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "Vincenzo Camuccini",
+   "date": "1813",
+   "depicts": "OIL PAINTING, 1813, Vincenzo Camuccini, 'Ptolemy II Philadelphus in the Library of Alexandria' (cropped to the middle band): the king in a red cloak among bearded scholars at a table of open scrolls, columns behind. An imagining painted some two thousand years later: never present it as a picture of the real library, its building or its people.",
+   "orig_size": "4010x5638 (fetched as 1920x2699 thumbnail)",
+   "crop": [
+    0,
+    500,
+    1920,
+    1980
+   ],
+   "crop_note": "crop in the 1920px thumbnail; resized 1920 wide (no resize)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:The burning of the Library of Alexandria.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_burning_of_the_Library_of_Alexandria.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/The_burning_of_the_Library_of_Alexandria.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Hermann Göll",
+   "date": "1876",
+   "depicts": "ENGRAVING (coloured), 1876, Hermann Göll, 'The burning of the Library of Alexandria': the city and harbour in flames, burning ships, the Pharos lighthouse at left. A nineteenth-century imagining, not a record: never present it as what happened or as proof the library burned.",
+   "orig_size": "1245x990",
+   "crop": [
+    35,
+    30,
+    1210,
+    960
+   ],
+   "crop_note": "rounded paper corners cropped; Lanczos to 1800 wide"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Silver antoninianus of Aurelian MET LC-08 170 375a.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASilver_antoninianus_of_Aurelian_MET_LC-08_170_375a.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Silver_antoninianus_of_Aurelian_MET_LC-08_170_375a.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Roman (Metropolitan Museum of Art photograph)",
+   "date": "AD 270-275",
+   "depicts": "PHOTOGRAPH of a real coin: silver antoninianus of the Emperor Aurelian (reigned AD 270-275), obverse, his head in a radiate crown with the legend round the edge (Metropolitan Museum of Art, CC0). A coin of the emperor, not a picture of Alexandria or of the war.",
+   "orig_size": "1504x1504",
+   "crop": [
+    380,
+    520,
+    1130,
+    1040
+   ],
+   "crop_note": "Lanczos to 1600 wide"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Alexandrian World Chronicle - 6v.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAlexandrian_World_Chronicle_-_6v.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Alexandrian_World_Chronicle_-_6v.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Unknown (ancient Alexandrian scribe/illustrator)",
+   "date": "5th century (as given on Commons)",
+   "depicts": "PAPYRUS LEAF (ancient manuscript, c. 5th century AD, the 'Alexandrian World Chronicle', reproduced from the Golenishchev papyrus publication): fragments with Greek text and a painted figure of Bishop Theophilus of Alexandria, gospel in hand, standing on top of the Serapeum, with the cult image of Serapis in the temple below. A real ancient drawing of the event's outcome, not a scroll from the library.",
+   "orig_size": "843x920",
+   "crop": [
+    0,
+    40,
+    843,
+    883
+   ],
+   "crop_note": "Lanczos to 1600 wide"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Ancientlibraryalex.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAncientlibraryalex.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ancientlibraryalex.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "O. Von Corven",
+   "date": "19th century",
+   "depicts": "ENGRAVING, 19th century, O. Von Corven: an imagined interior of the Library of Alexandria, Egyptian-style columns, scholars at a table, scrolls on shelves, a man on a ladder. An artistic reconstruction (based partly on the archaeology known then): never present it as the real library.",
+   "orig_size": "1072x1090",
+   "crop": [
+    0,
+    45,
+    1072,
+    1045
+   ],
+   "crop_note": "Lanczos to 1700 wide"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons (three are later imaginings, named as such; one ancient papyrus; one museum coin photo), licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD/CC0 only. Processing: crop to a 1.0..1.44 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes above.",
+ "fixes_1211": [
+  "caption: 'a page of an ancient Alexandrian chronicle' -> 'a 1905 facsimile page of an ancient Alexandrian chronicle'",
+  "caption: 'on the order of Bishop Theophilus' -> 'under Bishop Theophilus'",
+  "source: blind check analysis/batch8-checks/pdalexandria.txt"
+ ]
+}

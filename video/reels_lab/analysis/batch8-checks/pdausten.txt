@@ -1,0 +1,10 @@
+VERDICT: FIX
+
+WORDS:
+- su vo (B03): "Her last two novels came out six months later." -> "Her last two novels came out that December." Northanger Abbey and Persuasion came out on 20 December 1817, five months after 18 July, not six (the title page says 1818). https://jasna.org/austen/works/northanger-abbey/ ; https://exhibits.lib.lehigh.edu/exhibits/show/austen/austen/northanger_persuasion
+- caption: "came out six months after her death" -> "came out that December, five months after her death"
+
+PICTURES: none need changing. Note on B01: Commons tags it "Items with copyright claims" because the National Portrait Gallery has claimed rights in its scans. The PD-Art basis (a 2-D work from c.1810) is valid. No action needed.
+
+Checked and correct: died aged 41 on 18 July 1817 (born 16 Dec 1775); the 23 March 1817 letter to Fanny Knight with "black & white & every wrong colour" (https://americanliterature.com/author/jane-austen/letter/letter-to-fanny-knight-march-23-1817-among-her-last-letters); taken to Winchester for treatment in May 1817; Cassandra is believed to have destroyed most of the letters (https://en.wikipedia.org/wiki/Jane_Austen); Addison's (Cope 1964), Hodgkin's (Upfal 2005), lupus (Sanders & Graham 2021), arsenic (British Library spectacles 2017).
+STAMP holds: December 2025 coverage for her 250th birthday, a 2025 National Geographic piece and Hektoen International (Oct 2026) all say the cause is still unknown (https://www.nationalgeographic.com/history/article/jane-austen-death-causes ; https://hekint.org/2026/10/26/what-killed-jane-austen/). No walls crossed. Licences: all 5 public domain, with plausible bases.

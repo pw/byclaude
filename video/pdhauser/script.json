@@ -1,0 +1,235 @@
+{
+ "title": "Kaspar Hauser",
+ "subtitle": "Nuremberg · 26 May 1828",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A teenage boy appeared in Nuremberg in May, eighteen twenty-eight, with a letter, and almost no words.",
+   "cap": "A BOY\nFROM NOWHERE",
+   "amber": true,
+   "img": "B01",
+   "picture": "PASTEL PORTRAIT, about 1830, Johann Lorenz Kreul: Kaspar Hauser head and shoulders in an oval, fair curly hair, dark coat, white collar and black neck-tie (cropped to the oval). Made about two years after his arrival: a portrait, not the day he appeared."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The letter said he had been kept indoors since infancy. He later spoke of a dark cell.",
+   "cap": "A DARK\nCELL",
+   "img": "B02",
+   "picture": "COLOURED PRINT, 19th century, unknown artist: an imagined scene of Hauser's arrival in Nuremberg, a boy in a red-crossed waistcoat holding out a paper to a man in a long coat, soldiers at a gate. An artist's later imagining: never present it as a record of the day; do not name the man."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "A second note, said to be his mother's, gave a birthday: the thirtieth of April, eighteen twelve.",
+   "cap": "BORN\n30 APRIL 1812?",
+   "img": "B03",
+   "picture": "FACSIMILE of a handwritten note, about 1828 (the so-called 'Mägdleinzettel', the note said to be from his mother, found with Hauser): German script including 'Sie Heist Kasper' and 'gebohren ist er im 30 Aperil 1812' (cropped to the middle lines). An old facsimile reproduction, not the original paper; its true author is unknown."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Many believed he was this grand duchess's lost son, a prince of Baden. In twenty twenty-four, DNA from his hair did not match the Baden line.",
+   "cap": "DNA:\nNO MATCH",
+   "img": "B04",
+   "picture": "OIL PAINTING, 1806-07, François Gérard: Stéphanie de Beauharnais, later Grand Duchess of Baden, standing in a white embroidered gown with a diadem (cropped to head and upper body). Painted years before 1812: a portrait, not evidence of any link to Hauser."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He died in Ansbach in eighteen thirty-three. His gravestone calls him the riddle of his time. Who he was has never been established.",
+   "cap": "WHO HE WAS:\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 22 April 2006, Michael Zaschka (released into the public domain): Kaspar Hauser's gravestone in the Ansbach town cemetery, gold Latin letters 'HIC JACET CASPARUS HAUSER AENIGMA SUI TEMPORIS IGNOTA NATIVITAS OCCULTA MORS MDCCCXXXIII' (cropped to the inscription). A modern photograph of the grave."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 26 May 1828 a teenage boy (Kaspar Hauser) appeared in the streets of Nuremberg carrying a letter (two letters) ('A teenage boy appeared in Nuremberg in May, eighteen twenty-eight, with a letter', cap 'A BOY FROM NOWHERE'; Bath/Leicester: 'seemingly appeared out of nowhere in Germany in 1828')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://www.history.co.uk/articles/he-s-a-real-wild-child-the-enigma-of-kaspar-hauser-secret-prince-hoaxer-or-victim",
+    "https://encyclopedia.com/people/history/german-history-biographies/kaspar-hauser",
+    "https://bath.ac.uk/announcements/new-dna-analysis-helps-bust-200-year-old-royal-conspiracy-theory"
+   ]
+  },
+  {
+   "claim": "He could say almost nothing: he repeated a few phrases ('I want to be a cavalryman, as my father was', 'Horse! Horse!', 'don't know'); vocabulary very limited ('and almost no words')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://www.history.co.uk/articles/he-s-a-real-wild-child-the-enigma-of-kaspar-hauser-secret-prince-hoaxer-or-victim",
+    "https://encyclopedia.com/people/history/german-history-biographies/kaspar-hauser"
+   ]
+  },
+  {
+   "claim": "The letter (addressed to Captain von Wessenig of the 6th cavalry regiment) claimed the writer had had custody of him since infancy (7 October 1812) and never let him out of the house (Wikipedia: never let him 'take a single step out of my house'; Encyclopedia.com: 'had kept the boy indoors from infancy') ('The letter said he had been kept indoors since infancy.'; the letter's threat is deliberately not mentioned - violence wall)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://encyclopedia.com/people/history/german-history-biographies/kaspar-hauser"
+   ]
+  },
+  {
+   "claim": "Hauser later said he had spent his life alone in a small dark cell, fed on bread and water (his own account, framed as 'He later spoke of') ('He later spoke of a dark cell.', cap 'A DARK CELL')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://www.history.co.uk/articles/he-s-a-real-wild-child-the-enigma-of-kaspar-hauser-secret-prince-hoaxer-or-victim",
+    "https://encyclopedia.com/people/history/german-history-biographies/kaspar-hauser"
+   ]
+  },
+  {
+   "claim": "A second, shorter note, presented as from his mother, gave his name as Kaspar, his birth as 30 April 1812, and said his father, a cavalryman, was dead (Commons file transcribes it: 'geboren ist er im 30 Aperil 1812') ('A second note, said to be his mother's, gave a birthday: the thirtieth of April, eighteen twelve.', cap 'BORN 30 APRIL 1812?'; question mark because the note is generally thought fake)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://encyclopedia.com/people/history/german-history-biographies/kaspar-hauser",
+    "https://paperspast.natlib.govt.nz/newspapers/WC19280608.2.9",
+    "https://commons.wikimedia.org/wiki/File:Maegdleinzettel.jpg"
+   ]
+  },
+  {
+   "claim": "A popular theory held he was the hereditary prince of Baden, son of Grand Duke Charles and Stéphanie de Beauharnais, born 29 September 1812 and said to have died weeks later, supposedly swapped for a dying infant ('Many believed he was this grand duchess's lost son, a prince of Baden.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://en.wikipedia.org/wiki/St%C3%A9phanie_de_Beauharnais",
+    "https://phys.org/news/2024-08-dna-analysis-year-royal-conspiracy.html",
+    "https://www.history.co.uk/articles/he-s-a-real-wild-child-the-enigma-of-kaspar-hauser-secret-prince-hoaxer-or-victim"
+   ]
+  },
+  {
+   "claim": "A 2024 study (Parson et al., iScience 27, 110539) analysed hair strands attributed to Hauser; his mitochondrial DNA did not match that of members of the House of Baden, ruling out the prince theory ('In twenty twenty-four, DNA from his hair did not match the Baden line.', cap 'DNA: NO MATCH')",
+   "sources": [
+    "https://bath.ac.uk/announcements/new-dna-analysis-helps-bust-200-year-old-royal-conspiracy-theory",
+    "https://phys.org/news/2024-08-dna-analysis-year-royal-conspiracy.html",
+    "https://doi.org/10.1016/j.isci.2024.110539",
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://le.ac.uk/news/2024/july/kaspar-hauser"
+   ]
+  },
+  {
+   "claim": "Hauser died in Ansbach on 17 December 1833 (stated once, plainly; cause deliberately not given - violence wall) ('He died in Ansbach in eighteen thirty-three.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://www.history.co.uk/articles/he-s-a-real-wild-child-the-enigma-of-kaspar-hauser-secret-prince-hoaxer-or-victim"
+   ]
+  },
+  {
+   "claim": "His gravestone in Ansbach reads 'Hic jacet Casparus Hauser, aenigma sui temporis, ignota nativitas, occulta mors, MDCCCXXXIII' - 'Here lies Kaspar Hauser, riddle of his time, his birth unknown...' ('His gravestone calls him the riddle of his time.'; only the 'riddle' and 'birth unknown' phrases are translated in the film)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser",
+    "https://commons.wikimedia.org/wiki/File:Kaspar_hauser_grab.jpg"
+   ]
+  },
+  {
+   "claim": "Who he was has never been established; the 2024 team: 'Sadly our data still can't tell us who he was!' and 'he still remains an enigma in terms of his origins' ('Who he was has never been established.', cap 'WHO HE WAS: UNKNOWN', end 'Still unsolved.')",
+   "sources": [
+    "https://bath.ac.uk/announcements/new-dna-analysis-helps-bust-200-year-old-royal-conspiracy-theory",
+    "https://phys.org/news/2024-08-dna-analysis-year-royal-conspiracy.html",
+    "https://en.wikipedia.org/wiki/Kaspar_Hauser"
+   ]
+  },
+  {
+   "claim": "B01 is a pastel portrait of Hauser by Johann Lorenz Kreul, about 1830 (caption: 'a portrait made about two years after he appeared')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Hauser_2ndKreul_portrait.jpg",
+    "https://inclusivesocial.org/en/news-from-the-kaspar-hauser-research-circle-of-the-karl-koenig-institute/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Hauser 2ndKreul portrait.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hauser_2ndKreul_portrait.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hauser_2ndKreul_portrait.jpg",
+   "licence": "Public domain (PD-Art / PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Johann Lorenz Kreul (d. 1840)",
+   "date": "c. 1830",
+   "depicts": "PASTEL PORTRAIT, about 1830, Johann Lorenz Kreul: Kaspar Hauser head and shoulders in an oval, fair curly hair, dark coat, white collar and black neck-tie (cropped to the oval). Made about two years after his arrival: a portrait, not the day he appeared.",
+   "orig_size": "1402x1680",
+   "crop": [
+    60,
+    120,
+    1350,
+    1330
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Arrival of Kaspar Hauser in Nuremberg.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Arrival_of_Kaspar_Hauser_in_Nuremberg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Arrival_of_Kaspar_Hauser_in_Nuremberg.jpg",
+   "licence": "Public domain (PD-anon-70-EU; 19th-century print)",
+   "licence_url": "",
+   "author": "Unknown artist",
+   "date": "19th century",
+   "depicts": "COLOURED PRINT, 19th century, unknown artist: an imagined scene of Hauser's arrival in Nuremberg, a boy in a red-crossed waistcoat holding out a paper to a man in a long coat, soldiers at a gate. An artist's later imagining: never present it as a record of the day; do not name the man.",
+   "orig_size": "1137x828",
+   "crop": [
+    0,
+    0,
+    1137,
+    828
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Maegdleinzettel.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Maegdleinzettel.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Maegdleinzettel.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Unknown (attributed on Commons to Kaspar Hauser (?)); old facsimile",
+   "date": "c. 1828",
+   "depicts": "FACSIMILE of a handwritten note, about 1828 (the so-called 'Mägdleinzettel', the note said to be from his mother, found with Hauser): German script including 'Sie Heist Kasper' and 'gebohren ist er im 30 Aperil 1812' (cropped to the middle lines). An old facsimile reproduction, not the original paper; its true author is unknown.",
+   "orig_size": "1276x1791",
+   "crop": [
+    0,
+    380,
+    1276,
+    1490
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Stéphanie de Beauharnais, Grand Duchess of Baden.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:St%C3%A9phanie_de_Beauharnais%2C_Grand_Duchess_of_Baden.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/St%C3%A9phanie_de_Beauharnais%2C_Grand_Duchess_of_Baden.jpg/1280px-St%C3%A9phanie_de_Beauharnais%2C_Grand_Duchess_of_Baden.jpg",
+   "licence": "Public domain (PD-Art / PD-US-expired)",
+   "licence_url": "",
+   "author": "François Gérard (1770-1837)",
+   "date": "1806-1807",
+   "depicts": "OIL PAINTING, 1806-07, François Gérard: Stéphanie de Beauharnais, later Grand Duchess of Baden, standing in a white embroidered gown with a diadem (cropped to head and upper body). Painted years before 1812: a portrait, not evidence of any link to Hauser.",
+   "orig_size": "1254x1877 (used the 1280px thumbnail, 1280x1916)",
+   "crop": [
+    100,
+    110,
+    1180,
+    990
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Kaspar hauser grab.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Kaspar_hauser_grab.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kaspar_hauser_grab.jpg",
+   "licence": "Public domain (PD-self, released by the photographer)",
+   "licence_url": "",
+   "author": "Michael Zaschka",
+   "date": "2006-04-22",
+   "depicts": "PHOTOGRAPH, 22 April 2006, Michael Zaschka (released into the public domain): Kaspar Hauser's gravestone in the Ansbach town cemetery, gold Latin letters 'HIC JACET CASPARUS HAUSER AENIGMA SUI TEMPORIS IGNOTA NATIVITAS OCCULTA MORS MDCCCXXXIII' (cropped to the inscription). A modern photograph of the grave.",
+   "orig_size": "1200x1600",
+   "crop": [
+    120,
+    230,
+    1120,
+    860
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD only (B05 is a 2006 photo its author released as PD-self). Processing: crop to a band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source.crop."
+}

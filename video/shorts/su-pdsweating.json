@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdsweating",
+ "kicker": "THE SWEATING SICKNESS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdsweating",
+   "img": "B01",
+   "vo": "A sickness that could be fatal within hours reached Henry the Eighth's court. England, summer, fifteen twenty-eight.",
+   "cap": "FATAL\nWITHIN HOURS",
+   "amber": true
+  },
+  {
+   "src": "pdsweating",
+   "img": "B02",
+   "vo": "Anne Boleyn caught it, and recovered. The king kept moving from house to house to stay clear of it.",
+   "cap": "ANNE BOLEYN\nCAUGHT IT"
+  },
+  {
+   "src": "pdsweating",
+   "img": "B03",
+   "vo": "It began with a sudden chill, then a drenching sweat. England saw five outbreaks, from fourteen eighty-five.",
+   "cap": "FIVE\nOUTBREAKS"
+  },
+  {
+   "src": "pdsweating",
+   "img": "B04",
+   "vo": "In fifteen fifty-one, Henry Brandon, painted here as a boy, and his younger brother died of it within an hour of each other.",
+   "cap": "WITHIN\nAN HOUR"
+  },
+  {
+   "src": "pdsweating",
+   "img": "B05",
+   "vo": "A doctor, John Caius, wrote it all down. Then it vanished. What caused it has never been identified.",
+   "cap": "CAUSE NEVER\nIDENTIFIED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

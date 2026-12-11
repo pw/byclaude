@@ -1,0 +1,19 @@
+You are a builder seat for the "Still Unsolved" Facebook Page (reels-owner's batch 8). Today is 2026-12-11.
+Build TWO archival films end to end up to (not including) narration audio and video. Read and follow
+~/byclaude/video/reels_lab/briefs/ARCHIVAL_BUILDER_BRIEF.md exactly (treat its "2026-12-10" as today, 2026-12-11).
+Read its reference films first. THE AIM OUTRANKS THE RULE (see the brief): the aim is the best honest film a
+stranger stops for in the first second; the walls (truth, PD/CC0 licences only, no living private people, no
+violence wording, no gore) stay hard.
+
+Your films (name | subject note | voice to put in script.json + su json):
+FILMS_HERE
+
+Work in the FOREGROUND, one film after the other, writing files as you go. After each film, append ONE line to
+~/byclaude/video/reels_lab/build-archival8.md starting with the output of `date -u +%H:%MZ` and the film name,
+summarising: unsolved claim, B01 file + licence, VO word count, anything softened/bent. Do not touch any other
+film's folder, the queue files (captions_unsolved.json, titles_unsolved.json, arms.json, slot*.json), or ig.py.
+Do not generate audio, run build_short.py, upload, or spend money. Commons/web fetches only (rate limits: see brief).
+If a subject fails the status gate or has no usable PD/CC0 first picture, STOP that film, write nothing for it,
+and say so (the owner substitutes).
+
+Final answer: the brief's report for each film (under 180 words each).

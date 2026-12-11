@@ -98,20 +98,92 @@
   "pdausten",
   "pdevery"
  ],
- "slots": {
-  "2026-12-20T15:45Z": "pdagatha",
-  "2026-12-20T18:45Z(slot4)": "pdrembrandt",
-  "2026-12-20T21:45Z(slot3)": "pdsweating",
-  "2026-12-21T01:45Z": "pdslocum",
-  "2026-12-21T15:45Z": "pdalexandria",
-  "2026-12-21T18:45Z(slot4)": "pdlosangeles",
-  "2026-12-21T21:45Z(slot3)": "pdschubert",
-  "2026-12-22T01:45Z": "pdhauser",
-  "2026-12-22T15:45Z": "pdcolossus",
-  "2026-12-22T21:45Z(slot3)": "pdkingsford",
-  "2026-12-23T01:45Z": "pdausten",
-  "2026-12-23T15:45Z": "pdevery"
- },
+ "slots": [
+  {
+   "slot": "2026-12-20T15:45Z",
+   "film": "pdagatha",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-20T18:45Z(slot4)",
+   "film": "pdrembrandt",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-20T21:45Z(slot3)",
+   "film": "pdsweating",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-21T01:45Z",
+   "film": "pdslocum",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-21T15:45Z",
+   "film": "pdalexandria",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-21T18:45Z(slot4)",
+   "film": "pdlosangeles",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-21T21:45Z(slot3)",
+   "film": "pdschubert",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-22T01:45Z",
+   "film": "pdhauser",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-22T15:45Z",
+   "film": "pdcolossus",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-22T21:45Z(slot3)",
+   "film": "pdkingsford",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-23T01:45Z",
+   "film": "pdausten",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-23T15:45Z",
+   "film": "pdevery",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  }
+ ],
  "kinds": {
   "pdagatha": "person",
   "pdslocum": "person",
@@ -126,5 +198,6 @@
   "pdcolossus": "anomaly",
   "pdlosangeles": "anomaly"
  },
- "read": "Pooled with earlier archival batches (hit = >=400 at first snap >=12h). 12-20 and 12-21 are 4-slot days inside volume-1210; slot4 films are the volume tickets."
+ "read": "Pooled with earlier archival batches (hit = >=400 at first snap >=12h). 12-20 and 12-21 are 4-slot days inside volume-1210; slot4 films are the volume tickets.",
+ "checks": "analysis/batch8-checks/: CLEAN pdagatha pdsweating pdslocum(+1 optional applied) pdalexandria(+2 optional caption) pdhauser pdkingsford; FIX applied pdrembrandt pdlosangeles pdschubert pdcolossus pdausten pdevery (B02 replaced with Ellms 1837)."
 }

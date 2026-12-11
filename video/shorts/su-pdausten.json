@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdausten",
+ "kicker": "JANE AUSTEN'S LAST ILLNESS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdausten",
+   "img": "B01",
+   "vo": "Jane Austen died at forty-one, of an illness that has never been identified. Her sister drew her around eighteen ten.",
+   "cap": "NEVER\nIDENTIFIED",
+   "amber": true
+  },
+  {
+   "src": "pdausten",
+   "img": "B02",
+   "vo": "In March eighteen seventeen, she wrote that her looks had been 'black and white, and every wrong colour.'",
+   "cap": "EVERY WRONG\nCOLOUR"
+  },
+  {
+   "src": "pdausten",
+   "img": "B03",
+   "vo": "That May she was taken to Winchester for treatment. She died there on July the eighteenth. Her last two novels came out that December.",
+   "cap": "JULY 18,\n1817"
+  },
+  {
+   "src": "pdausten",
+   "img": "B04",
+   "vo": "Afterwards, her sister Cassandra is believed to have destroyed most of her letters. This one survived.",
+   "cap": "LETTERS\nDESTROYED"
+  },
+  {
+   "src": "pdausten",
+   "img": "B05",
+   "vo": "She lies in Winchester Cathedral. Addison's disease, lymphoma, lupus, even arsenic: each has been proposed. None has been proved.",
+   "cap": "NONE\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

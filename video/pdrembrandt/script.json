@@ -1,0 +1,238 @@
+{
+ "title": "Rembrandt's Lost Grave",
+ "subtitle": "Westerkerk, Amsterdam · October 1669",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Rembrandt's grave has been lost. He painted this in the last year of his life, sixteen sixty-nine.",
+   "cap": "GRAVE\nLOST",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, 1669, Rembrandt van Rijn: 'Self Portrait at the Age of 63' (National Gallery, London, NG221), detail: his face and shoulders, grey curls under a cap, dark reddish coat. A painting he made of himself in the year he died; not a photograph, not his deathbed."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "By then he was poor, and had outlived his partner Hendrickje and his son Titus, painted here.",
+   "cap": "OUTLIVED\nHIS SON",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1660, Rembrandt van Rijn: 'Rembrandt's Son Titus in a Monk's Habit' (Rijksmuseum, Amsterdam, SK-A-3138), detail: the young Titus, eyes lowered, in a brown hooded habit. Titus posing in costume eight years before his death in 1668; he was not a monk. Hendrickje is NOT shown."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He died in October, sixteen sixty-nine, and was buried four days later in the Westerkerk, in a rented grave with no stone of his own.",
+   "cap": "A RENTED\nGRAVE",
+   "img": "B03",
+   "picture": "OIL PAINTING, about 1660 (date as given on Commons/Web Gallery of Art), Jan van der Heyden: 'View of the Westerkerk, Amsterdam', the brick church and its tower across a canal, trees, a few small figures, swans. The church as it looked in Rembrandt's lifetime; it does NOT show his funeral."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Its number was lost, and graves like his were often cleared after twenty years.",
+   "cap": "NUMBER\nLOST",
+   "img": "B04",
+   "picture": "ENGRAVING, about 1770-1783, Cornelis Bogerts after a drawing by Hermanus Petrus Schouten, published by Pierre Fouquet (Rijksmuseum RP-P-2019-2311, CC0): the interior of the Westerkerk looking towards the organ, columns and galleries, a few visitors, and at lower right a floor grave open with a stone lifted and tools beside it. About a century after his burial: it does NOT show his grave or his burial."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A stone placed in nineteen oh-six says, here lies Rembrandt. In nineteen eighty-nine, a search at his son's grave did not find him. Where his grave lay has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 16 July 1906, unknown photographer (Stadsarchief Amsterdam ANWO00136000001): the memorial stone by Bart van Hove placed in the Westerkerk for the 1906 Rembrandt festival, inscribed 'HIER LIGT BEGRAVEN REMBRANDT HARMENSZ: VAN RYN GEB: 15 JULI 1606 GEST: 4 OCT 1669' ('here lies buried'), with the top of a laurel wreath below. The archive calls it the stone 'at the supposed grave': it is a memorial, NOT proof he lies under it, and NOT the 1989 search."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The exact location of Rembrandt's grave in the Westerkerk is unknown; the number of his grave was lost / it is not indicated in the burial-plot records ('Rembrandt's grave has been lost'; cap 'GRAVE LOST'; 'Its number was lost'; cap 'NUMBER LOST')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://bobwessels.nl/blog/2019-10-doc2-r-i-p-rembrandt-4-october-1669/",
+    "https://www.dutchnews.nl/2019/01/rembrandt-died-350-years-ago-this-year-some-key-facts-about-his-life",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands"
+   ]
+  },
+  {
+   "claim": "B01 is Rembrandt's 'Self Portrait at the Age of 63', painted in 1669, the year he died ('He painted this in the last year of his life, sixteen sixty-nine')",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-63",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt,_Self_Portrait_at_the_Age_of_63.jpg",
+    "https://en.wikipedia.org/wiki/Self-portraits_by_Rembrandt"
+   ]
+  },
+  {
+   "claim": "He died poor (dutchnews: 'where he died in 1669, a poor man'; Westerkerk: 'Rembrandt was buried as a poor man'; earlier insolvency, house and belongings sold) ('By then he was poor')",
+   "sources": [
+    "https://www.dutchnews.nl/2019/01/rembrandt-died-350-years-ago-this-year-some-key-facts-about-his-life",
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://en.wikipedia.org/wiki/Rembrandt"
+   ]
+  },
+  {
+   "claim": "He outlived his partner Hendrickje Stoffels (d. 1663) and his son Titus (d. September 1668) ('had outlived his partner Hendrickje and his son Titus'; cap 'OUTLIVED HIS SON')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rembrandt",
+    "https://en.wikipedia.org/wiki/Titus_van_Rijn",
+    "https://en.wikipedia.org/wiki/Hendrickje_Stoffels"
+   ]
+  },
+  {
+   "claim": "B02 is Rembrandt's portrait of his son Titus in a monk's habit, 1660, Rijksmuseum ('his son Titus, painted here')",
+   "sources": [
+    "https://www.rijksmuseum.nl/en/collection/SK-A-3138",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Rembrandts_zoon_Titus_in_monniksdracht_(Rijksmuseum_Amsterdam).jpg",
+    "https://en.wikipedia.org/wiki/Titus_van_Rijn"
+   ]
+  },
+  {
+   "claim": "He died 4 October 1669 and was buried four days later (8 October) in the Westerkerk, Amsterdam, in a rented grave without a headstone of his own (bobwessels: 'The grave was rented and did not carry any headstone'; Westerkerk wiki: in a numbered church-owned grave under a tombstone; NYT 1989: 'he had no money for a tombstone') ('He died in October, sixteen sixty-nine, and was buried four days later in the Westerkerk, in a rented grave with no stone of his own'; cap 'A RENTED GRAVE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rembrandt",
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://bobwessels.nl/blog/2019-10-doc2-r-i-p-rembrandt-4-october-1669/",
+    "http://www.nytimes.com/1989/09/27/arts/hunting-rembrandt-s-skeleton.html",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands"
+   ]
+  },
+  {
+   "claim": "For about 200 years after the church opened in 1631, people were buried in the Westerkerk in layers beneath the floor (architect Willem van Stigt, NYT/AP 1989) ('the dead lay in layers beneath this floor'); B04 shows the church floor with an open floor grave in the 1770s",
+   "sources": [
+    "http://www.nytimes.com/1989/09/27/arts/hunting-rembrandt-s-skeleton.html",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands",
+    "https://coord.info/WMHBRG"
+   ]
+  },
+  {
+   "claim": "A memorial stone inscribed 'Hier ligt begraven Rembrandt...' ('Here lies buried Rembrandt') was placed in the Westerkerk in 1906, at his supposed grave ('vermeende graf'), for the Rembrandt festival (300th anniversary of his birth) ('A stone says, here lies Rembrandt')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Stadsarchief_Amsterdam,_Afb_ANWO00136000001.jpg",
+    "http://beeldbank.amsterdam.nl/afbeelding/ANWO00136000001",
+    "https://bobwessels.nl/blog/2019-10-doc2-r-i-p-rembrandt-4-october-1669/"
+   ]
+  },
+  {
+   "claim": "In 1989, during restoration, the site of Titus's grave in the Westerkerk was uncovered and dug in the hope Rembrandt lay beside him; a skeleton found was 'definitely not Rembrandt' and the location of his remains stayed unknown ('In nineteen eighty-nine, a search at his son's grave did not find him')",
+   "sources": [
+    "http://www.nytimes.com/1989/09/27/arts/hunting-rembrandt-s-skeleton.html",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands",
+    "https://coord.info/WMHBRG"
+   ]
+  },
+  {
+   "claim": "Where Rembrandt rests has never been found (Westerkerk: exact location unknown; NYT 1989: 'the location of his remains is unknown'; the Westerkerk article adds that after twenty years such remains were removed, as was customary for the poor, which the film does not state) ('Where he rests has never been found'; cap 'NEVER FOUND'; title 'Where he lies has never been found')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "http://www.nytimes.com/1989/09/27/arts/hunting-rembrandt-s-skeleton.html",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands",
+    "https://www.dutchnews.nl/2019/01/rembrandt-died-350-years-ago-this-year-some-key-facts-about-his-life"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Rembrandt, Self Portrait at the Age of 63.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt,_Self_Portrait_at_the_Age_of_63.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg/1920px-Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "Rembrandt van Rijn",
+   "date": "1669",
+   "depicts": "OIL PAINTING, 1669, Rembrandt van Rijn: 'Self Portrait at the Age of 63' (National Gallery, London, NG221), detail: his face and shoulders, grey curls under a cap, dark reddish coat. A painting he made of himself in the year he died; not a photograph, not his deathbed.",
+   "orig_size": "3417x4227 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [158,105,1688,1635])",
+   "crop": [
+    281,
+    187,
+    3004,
+    2910
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Rembrandt van Rijn - Rembrandts zoon Titus in monniksdracht (Rijksmuseum Amsterdam).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Rembrandts_zoon_Titus_in_monniksdracht_(Rijksmuseum_Amsterdam).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Rembrandt_van_Rijn_-_Rembrandts_zoon_Titus_in_monniksdracht_%28Rijksmuseum_Amsterdam%29.jpg/1920px-Rembrandt_van_Rijn_-_Rembrandts_zoon_Titus_in_monniksdracht_%28Rijksmuseum_Amsterdam%29.jpg",
+   "licence": "Public domain (PD mark; 1660 painting)",
+   "licence_url": "",
+   "author": "Rembrandt van Rijn",
+   "date": "1660",
+   "depicts": "OIL PAINTING, 1660, Rembrandt van Rijn: 'Rembrandt's Son Titus in a Monk's Habit' (Rijksmuseum, Amsterdam, SK-A-3138), detail: the young Titus, eyes lowered, in a brown hooded habit. Titus posing in costume eight years before his death in 1668; he was not a monk. Hendrickje is NOT shown.",
+   "orig_size": "4602x5470 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [380,304,1750,1674])",
+   "crop": [
+    911,
+    729,
+    4195,
+    4012
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:View of the Westerkerk Amsterdam 1660 Jan van der Heyden.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Westerkerk_Amsterdam_1660_Jan_van_der_Heyden.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/View_of_the_Westerkerk_Amsterdam_1660_Jan_van_der_Heyden.jpg/1920px-View_of_the_Westerkerk_Amsterdam_1660_Jan_van_der_Heyden.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "Jan van der Heyden",
+   "date": "circa 1660",
+   "depicts": "OIL PAINTING, about 1660 (date as given on Commons/Web Gallery of Art), Jan van der Heyden: 'View of the Westerkerk, Amsterdam', the brick church and its tower across a canal, trees, a few small figures, swans. The church as it looked in Rembrandt's lifetime; it does NOT show his funeral.",
+   "orig_size": "3575x2815 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [0,200,1920,1512])",
+   "crop": [
+    0,
+    372,
+    3575,
+    2815
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Interieur van de Westerkerk te Amsterdam, RP-P-2019-2311.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Interieur_van_de_Westerkerk_te_Amsterdam,_RP-P-2019-2311.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Interieur_van_de_Westerkerk_te_Amsterdam%2C_RP-P-2019-2311.jpg/1920px-Interieur_van_de_Westerkerk_te_Amsterdam%2C_RP-P-2019-2311.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Cornelis Bogerts after Hermanus Petrus Schouten, publ. Pierre Fouquet (Rijksmuseum)",
+   "date": "circa 1770-1783",
+   "depicts": "ENGRAVING, about 1770-1783, Cornelis Bogerts after a drawing by Hermanus Petrus Schouten, published by Pierre Fouquet (Rijksmuseum RP-P-2019-2311, CC0): the interior of the Westerkerk looking towards the organ, columns and galleries, a few visitors, and at lower right a floor grave open with a stone lifted and tools beside it. About a century after his burial: it does NOT show his grave or his burial.",
+   "orig_size": "6370x4910 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [288,256,1625,1173])",
+   "crop": [
+    956,
+    849,
+    5391,
+    3892
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Stadsarchief Amsterdam, Afb ANWO00136000001.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Stadsarchief_Amsterdam,_Afb_ANWO00136000001.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Stadsarchief_Amsterdam%2C_Afb_ANWO00136000001.jpg/1920px-Stadsarchief_Amsterdam%2C_Afb_ANWO00136000001.jpg",
+   "licence": "Public domain (PD-anon-70-EU)",
+   "licence_url": "",
+   "author": "Unknown photographer (Stadsarchief Amsterdam)",
+   "date": "1906-07-16",
+   "depicts": "PHOTOGRAPH, 16 July 1906, unknown photographer (Stadsarchief Amsterdam ANWO00136000001): the memorial stone by Bart van Hove placed in the Westerkerk for the 1906 Rembrandt festival, inscribed 'HIER LIGT BEGRAVEN REMBRANDT HARMENSZ: VAN RYN GEB: 15 JULI 1606 GEST: 4 OCT 1669' ('here lies buried'), with the top of a laurel wreath below. The archive calls it the stone 'at the supposed grave': it is a memorial, NOT proof he lies under it, and NOT the 1989 search.",
+   "orig_size": "2181x2907 (worked from the 1920px Commons thumbnail; crop in thumbnail px = [199,142,1621,1564])",
+   "crop": [
+    226,
+    161,
+    1841,
+    1777
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-11; PD/CC0 only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model), from the 1920px Commons thumbnails (originals rate-limited); crops given in original px, thumbnail px in orig_size.",
+ "fixes_1211": [
+  "vo B04: 'and the dead lay in layers beneath this floor.' -> 'and graves like his were often cleared after twenty years.' (2)",
+  "vo B05: 'A stone says, here lies Rembrandt.' -> 'A stone placed in nineteen oh-six says, here lies Rembrandt.' (2)",
+  "vo B05: 'Where he rests has never been found.' -> 'Where his grave lay has never been found.' (2)",
+  "caption: 'Where Rembrandt rests has never been found.' -> \"Where Rembrandt's grave lay has never been found; his remains were likely cleared about twenty years after burial.\"",
+  "title -> 'Rembrandt was buried in Amsterdam in 1669. Where his grave lay has never been found.'",
+  "source: blind check analysis/batch8-checks/pdrembrandt.txt"
+ ]
+}
