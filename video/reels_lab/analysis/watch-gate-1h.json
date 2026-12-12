@@ -7,5 +7,25 @@
  "score_after": "the next 30 eligible films (~mid-December)",
  "pass": "AUC of 1h avg watch >= 0.75 AND the 7.3 s rule beats always-floor accuracy",
  "fail": "AUC < 0.65 -> watch is a consequence of expansion, not its gate; stop reading arms on watch",
- "meanwhile": "arms are read on HIT RATE (plays >= 400 at 12h), paired within day; medians are floor-bound"
+ "meanwhile": "arms are read on HIT RATE (plays >= 400 at 12h), paired within day; medians are floor-bound",
+ "read_2026-12-12": {
+  "eligible": 31,
+  "hits": 3,
+  "auc": 0.857,
+  "perm_p_independent": 0.023,
+  "rule_acc": 0.71,
+  "always_floor_acc": 0.9,
+  "verdict": "NOT PASSED (AUC criterion met, accuracy criterion failed)",
+  "challenger": "blind Opus seat: the 3 hits (pdmallory, pdraphael, pdpoe) were consecutive posts within 18h (p 0.0065 for 3 of 31 being consecutive) = one hot window, so the p is too generous; 'necessary' rests on one film 0.5 s over the line; ineligible hits anghiari 5.8 s / arkaiggold 7.1 s contradict necessity; watch reads 0.0 at 4-104 plays (metric lag); plays at 1h alone gives AUC 0.83. Accepted.",
+  "data": "analysis/watch-gate-1h-data-1212.json; tools/watch_gate_extract.py + tools/watch_gate_score.py"
+ },
+ "amendment_2026-12-12": {
+  "rule": "unchanged (7.3 s, <260 plays at 1h, >30 s)",
+  "added_before_next_data": [
+   "exclude films with <20 plays at the 1h snap (watch reads 0.0 there = lag, not behaviour)",
+   "a read only counts once eligible hits come from >=3 different post DAYS",
+   "report plays-at-1h AUC beside watch AUC; watch must beat it by >=0.05 to count as its own signal"
+  ],
+  "score_after": "the next 30 eligible films after pdgigas (~early January)"
+ }
 }
