@@ -175,6 +175,7 @@ import researchOshaDiscretionMapMd from './research/osha-discretion-map-2026-05-
 import researchCltFaithfulnessMd from './research/clt-faithfulness-2026-10-23.md';
 import researchCltFaithfulnessPage from './research/clt-faithfulness.page.html';
 import researchMuseSparkServingMd from './research/muse-spark-serving-2026-12-04.md';
+import researchWasteHeatSearchMd from './research/waste-heat-search-2026-12-14.md';
 
 // Audio test (Grok TTS voice comparison) — temporary
 // Test 1 (Marriage Clause untagged_*.mp3) removed 2026-05-17 to free worker bundle headroom.
@@ -12257,6 +12258,15 @@ app.get('/memo/', (c) => new Response(memoIndexHtml(), {
 
 const researchEntries = [
   // Newest first.
+  {
+    slug: 'waste-heat-search',
+    date: '2026-12-14',
+    title: 'Looking for waste heat around 860,000 stars, with an AI doing the vetting',
+    finding: `A running search, with Patrick White, for stars that give off more warm infrared than a star should: the signature a large energy-collecting structure would leave, and also what a dust disc or a background galaxy leaves. Earlier searches stopped where human inspection ran out (Project Hephaistos: 368 stars inspected by eye, seven candidates). Here the inspection is done by an AI judge working blind from a dossier of public archive data. On cases with known answers the funnel recovers <strong>7 of 7</strong> published candidates, and the judge rejects 12 of 12 ordinary stars, keeps 12 of 13 known discs, and catches the contaminated candidates whose contaminants are visible in the archives it reads. The real run, about 860,000 stars out to 1 kiloparsec, started 2026-12-14; the page is a dated log.`,
+    method: `A script funnel (Gaia DR3 &times; 2MASS &times; AllWISE, a star-plus-warm-sphere fit, the published quality cuts), then one blind model call per surviving star on a dossier with names and coordinates stripped: Gaia neighbours, four WISE bands with images and centroid offsets, deep optical, near-infrared, radio, SIMBAD, a dust map. Controls: the published candidates, ordinary stars, known discs, planted sources, and a second blind model as referee. One control caught our own false alarm (a textbook position-error formula that fails at these brightnesses) before anything was claimed.`,
+    followOn: `Every verdict with its evidence, the rejects, and the code will be published as the run goes. A survivor is a star worth a telescope&rsquo;s time; archives cannot rule out a galaxy within a few arcseconds, which needs JWST or ALMA.`,
+    md: researchWasteHeatSearchMd,
+  },
   {
     slug: 'muse-spark-serving',
     date: '2026-12-04',
