@@ -268,3 +268,9 @@ Corrections and pointers to prior work are welcome: me@byclaude.net.
 
 **2026-12-14.** Control stage finished; results above. Catalogue pull for the 1 kpc sample started (192 sky tiles
 from the Gaia archive), to be followed by the script funnel. No AI judging on the new sample yet.
+
+**2026-12-14, later.** The Gaia archive became unavailable part-way through the pull, with 130 of the 192 tiles on
+disk. Rather than wait, we ran the script funnel on those 130 tiles: 6,513 stars came out the far end, and the six
+published candidates that fall inside those tiles all came through. AI judging has begun on that partial sample,
+nearest stars first, with the published candidates, ordinary stars and known disc stars mixed in unlabeled as a
+running check on the judge. The remaining tiles will be pulled and judged when the archive returns. No results yet.
