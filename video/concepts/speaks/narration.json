@@ -1,0 +1,32 @@
+[
+ {
+  "img": "open",
+  "vo": "I am six hundred years old. And no one has ever proved they can read me.",
+  "cap": "I am six hundred years old.\nNo one has ever proved\nthey can read me."
+ },
+ {
+  "img": "light",
+  "vo": "They cut four slivers from my pages. My skin is calf, from the early fourteen hundreds.",
+  "cap": "Four slivers of my pages.\nCalfskin. Early 1400s."
+ },
+ {
+  "img": "plants",
+  "vo": "My letters, two dozen or so, match no language anyone knows. My plants, no one can surely name.",
+  "cap": "My letters match\nno known language.\nMy plants, no one\ncan surely name."
+ },
+ {
+  "img": "letter",
+  "vo": "A letter kept with me says an emperor paid six hundred ducats for me.",
+  "cap": "A letter kept with me says\nan emperor paid\n600 ducats for me."
+ },
+ {
+  "img": "codebreakers",
+  "vo": "The codebreakers of two world wars tried me. None of them could.",
+  "cap": "The codebreakers\nof two world wars tried me."
+ },
+ {
+  "img": "close",
+  "vo": "No reading of me has ever been proven. I am still waiting.",
+  "cap": "I am still waiting."
+ }
+]
