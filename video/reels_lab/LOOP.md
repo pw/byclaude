@@ -573,3 +573,28 @@ over-performs is a cheap signal for which ones to make as films.
   color/colour), audio right. Frame sheets looked at: clean. Uploaded, served sha256 = local for all 12. Registered
   (tools/register_batch.py; backups /tmp/reg-batch8-1223); three ig.py dry runs read in order (FBB 6e4b3f5).
 - Due: 12-12 step-back (no move); volume-1210 4-slot days 12-12/14/16/18/19/20/21, read ~12-27; batch 9 for 12-23 21:45Z on.
+
+## 2026-12-16: concept films scheduled (two new FORMAT arms, outside the house queue)
+- Patrick 12-14: widen past the one house format. Two concept films built 12-15, fixed and scheduled as EXTRA films on
+  Still Unsolved (house queue files untouched: no ig.py batch, captions/titles/slot/arms/fb_posted unchanged).
+- format:evidence-table, Mary Celeste, silent, text only, 26.8 s. FB video 2250720769208678, SCHEDULED 2026-12-17 23:45Z.
+  Fixes: pacing now builds (open 3.4 s, exhibits 3.0/3.0/2.8, hatch 3.4, cabin held 6.6, stamp held 4.6; timing.py drives
+  picture + bed); stores picture redone as 1870s hardtack in a cask + tin + stoneware (the plate read as modern crackers);
+  text lifted above ~0.80 H (Reels caption overlay).
+- format:speaks, Voynich manuscript speaking in the first person, 30.5 s. FB video 2755438228244752, SCHEDULED 2026-12-18 23:45Z.
+  Fixes: the number run cut to the three that matter (600 years, 600 ducats, two world wars; "four slivers", "early fourteen
+  hundreds", "two dozen" gone); lines 2-3 re-voiced (Ara); end-card book repainted in limp vellum like the real binding;
+  captions lifted above ~0.80 H.
+- Blind web check (fresh Sonnet seat, frames + text + caption only): nothing false on screen. Applied: evidence caption
+  "only thing missing was her lifeboat" -> lifeboat + sextant/chronometer + most papers; "Ten people aboard" -> "Ten people
+  had sailed" (read against "No one aboard"); stores sub-line -> "Six months' supply."; Voynich "match no language anyone
+  knows" -> "have never been matched to any language"; both end cards now say the pictures are painted illustrations.
+  Not applied: "about six hundred years" (kept the round figure; 1404-1438), the candle-lit "tested" picture.
+- Posted with post_reel.py (~/HowWeMet/reels) via hosted file_url (R2 byclaude-video concept-{evidence,speaks}-20261216.mp4),
+  is_ai_generated=true on the finish call (accepted; Graph will not read the field back), no title, no boost.
+- arms.json NOT edited: lab.py names reels from fb_posted_unsolved.json (off-limits here) and overwrites the `format` arm
+  with "reel", so an arms.json entry would attach to nothing. snaps.jsonl still records both by video id (name empty):
+  read them by vid.
+- READ RULE: n~3 per format arm before any verdict; each film vs the SAME-DAY house films on 12h plays + avg watch.
+  An arm whose avg watch is ~2x the same-day house films earns a batch. Next films for these arms need the owner to make
+  lab.py understand non-queue reels (or register them) first.

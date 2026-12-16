@@ -4,6 +4,7 @@ python3 render.py [t0 t1] -> out/part_*.mp4 ; render.py still T... -> out/still_
 Every line is checked against ~/byclaude/video/maryceleste2/script.json facts (VERIFY.md)."""
 import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from timing import T as TS, LENS, END
 
 W, H, FPS = 1080, 1920, 30
 F = os.path.expanduser('~/HowWeMet/fonts/')
@@ -29,7 +30,8 @@ def kb(im, u, z0=1.0, z1=1.1, c0=(.5, .5), c1=(.5, .5)):
 def gradient(h, bot_a=235):
     g = Image.new('L', (1, h)); g.putdata([int(bot_a * ease(i / h)) for i in range(h)]); g = g.resize((W, h))
     b = Image.new('RGBA', (W, h), INK + (0,)); b.putalpha(g); return b
-BAND = gradient(900)
+BAND = gradient(1250, 240)
+UP = 250  # lift all text so the lowest line ends above ~0.80 H (Reels caption overlay)
 
 class Frame:
     def __init__(self, base):
@@ -49,39 +51,39 @@ def tag(s, a=1.0, rot=-4):
     d.ellipse([22, 36, 42, 56], fill=(60, 50, 40, int(255 * a)))
     d.text((80, 46), s, font=f, fill=(52, 40, 30, int(255 * a)), anchor='lm')
     return L.rotate(rot, expand=True, resample=Image.BICUBIC)
-def put_tag(fr, s, t, t0=0.15, y=1250):
+def put_tag(fr, s, t, t0=0.15, y=1250 - 250):
     if t < t0: return
     k = ease((t - t0) / 0.22); L = tag(s, k)
     fr.paste(L, (W // 2 - L.size[0] // 2, int(y - 30 * (1 - k))))
 
-def exhibit(img, label, main, sub=None, z=(1.0, 1.1), c=((.5, .5), (.5, .5)), D=4.2, sub_t=1.5):
+def exhibit(img, label, main, sub=None, z=(1.0, 1.1), c=((.5, .5), (.5, .5)), D=4.2, sub_t=1.5, main_t=0.35):
     def f(t, first=False):
         fr = Frame(kb(ART[img], t / D, z[0], z[1], c[0], c[1])); fr.band()
         put_tag(fr, label, t, 0.0 if first else 0.15)
-        fr.text((W // 2, 1400), main, SERIF(104), CREAM, 1.0 if first else fade(t, 0.35))
-        if sub: fr.text((W // 2, 1400 + 124 * (main.count(chr(10)) + 1) + 30), sub, ITAL(72), GOLD, fade(t, sub_t))
+        fr.text((W // 2, 1400 - UP), main, SERIF(104), CREAM, 1.0 if first else fade(t, main_t))
+        if sub: fr.text((W // 2, 1400 - UP + 124 * (main.count(chr(10)) + 1) + 30), sub, ITAL(72), GOLD, fade(t, sub_t))
         return fr.out()
     return f
 
 def s0(t):  # frame 0 already carries picture + first line
-    fr = Frame(kb(ART['slate'], t / 3.6, 1.12, 1.18, (.5, .55), (.5, .5))); fr.band()
-    fr.text((W // 2, 1240), "DECEMBER 1872  ·  THE ATLANTIC", SANS(38), GREY, 1.0)
-    fr.text((W // 2, 1320), "A ship is found adrift.", SERIF(112), CREAM, 1.0)
-    fr.text((W // 2, 1460), "No one aboard.", SERIF(112), GOLD, fade(t, 0.9))
-    fr.text((W // 2, 1640), "This is what was found.", ITAL(64), GREY, fade(t, 2.0))
+    fr = Frame(kb(ART['slate'], t / LENS[0], 1.12, 1.18, (.5, .55), (.5, .5))); fr.band()
+    fr.text((W // 2, 1232 - UP), "DECEMBER 1872  ·  THE ATLANTIC", SANS(44), CREAM, 1.0)
+    fr.text((W // 2, 1320 - UP), "A ship is found adrift.", SERIF(112), CREAM, 1.0)
+    fr.text((W // 2, 1460 - UP), "No one aboard.", SERIF(112), GOLD, fade(t, 0.8))
+    fr.text((W // 2, 1640 - UP), "This is what was found.", ITAL(64), GREY, fade(t, 1.8))
     return fr.out()
 
-s1 = exhibit('slate', "EXHIBIT 1  THE LOG", "Last entry:\n25 November.", "Nine days before she was found.", (1.0, 1.12), ((.5, .5), (.45, .38)), sub_t=1.6)
-s2 = exhibit('barrels', "EXHIBIT 2  THE CARGO", "1,701 barrels\nof alcohol.", "Nine empty. The rest intact.", (1.0, 1.1), ((.5, .45), (.62, .5)))
-s3 = exhibit('stores', "EXHIBIT 3  THE STORES", "Food and water,\nplenty.", "Seaworthy, sails partly set.", (1.05, 1.15), ((.5, .4), (.5, .45)))
-s4 = exhibit('hatch', "EXHIBIT 4  THE MAIN HATCH", "The only lifeboat:\ngone.", None, (1.0, 1.16), ((.5, .35), (.5, .3)))
+s1 = exhibit('slate', "EXHIBIT 1  THE LOG", "Last entry:\n25 November.", "Nine days before she was found.", (1.0, 1.12), ((.5, .5), (.45, .38)), D=LENS[1], sub_t=1.05, main_t=0.2)
+s2 = exhibit('barrels', "EXHIBIT 2  THE CARGO", "1,701 barrels\nof alcohol.", "Nine empty. The rest intact.", (1.0, 1.1), ((.5, .45), (.62, .5)), D=LENS[2], sub_t=1.0, main_t=0.2)
+s3 = exhibit('stores', "EXHIBIT 3  THE STORES", "Food and water,\nplenty.", "Six months' supply.", (1.05, 1.15), ((.5, .4), (.5, .45)), D=LENS[3], sub_t=0.9, main_t=0.2)
+s4 = exhibit('hatch', "EXHIBIT 4  THE MAIN HATCH", "The only lifeboat:\ngone.", None, (1.0, 1.16), ((.5, .35), (.5, .3)), D=LENS[4], main_t=0.6)
 
 def s5(t):
-    fr = Frame(kb(ART['cabin'], t / 5.0, 1.0, 1.1, (.5, .5), (.42, .45))); fr.band()
+    fr = Frame(kb(ART['cabin'], t / LENS[5], 1.0, 1.16, (.5, .5), (.42, .45))); fr.band()
     put_tag(fr, "THE CAPTAIN'S CABIN", t)
-    fr.text((W // 2, 1400), "Ten people aboard.", SERIF(104), CREAM, fade(t, 0.35))
-    fr.text((W // 2, 1530), "The captain's wife. Their girl, two.", ITAL(70), GOLD, fade(t, 1.4))
-    fr.text((W // 2, 1660), "None was ever found.", SERIF(84), CREAM, fade(t, 2.9))
+    fr.text((W // 2, 1400 - UP), "Ten people had sailed.", SERIF(104), CREAM, fade(t, 0.5, 0.5))
+    fr.text((W // 2, 1530 - UP), "The captain's wife. Their girl, two.", ITAL(70), GOLD, fade(t, 2.0, 0.5))
+    fr.text((W // 2, 1660 - UP), "None was ever found.", SERIF(84), CREAM, fade(t, 3.8, 0.6))
     return fr.out()
 
 def stamp(a, scale):
@@ -92,7 +94,7 @@ def stamp(a, scale):
     d.text((pad, L.size[1] // 2), s, font=f, fill=c, anchor='lm')
     return L.rotate(6, expand=True, resample=Image.BICUBIC)
 def s6(t):
-    base = kb(ART['slate'], t / 3.4, 1.18, 1.22, (.5, .5), (.5, .5)).filter(ImageFilter.GaussianBlur(6))
+    base = kb(ART['slate'], t / LENS[6], 1.18, 1.24, (.5, .5), (.5, .5)).filter(ImageFilter.GaussianBlur(6))
     base = Image.blend(base, Image.new('RGB', (W, H), INK), 0.45)
     fr = Frame(base)
     fr.text((W // 2, 700), "Mary Celeste", SERIF(120), CREAM, fade(t, 0.1))
@@ -100,10 +102,12 @@ def s6(t):
     if t >= 0.7:
         k = ease((t - 0.7) / 0.16); L = stamp(0.4 + 0.6 * k, 1.5 - 0.5 * k)
         fr.paste(L, (W // 2 - L.size[0] // 2, 1080 - L.size[1] // 2))
+    fr.text((W // 2, 1300), "Why they left her\nwas never established.", ITAL(70), GREY, fade(t, 1.9, 0.5))
+    fr.text((W // 2, 1490), "Painted illustrations, not records from the ship.", SANS(32), GREY, 0.85 * fade(t, 2.6, 0.5))
     return fr.out()
 
-SHOTS = [(0, s0), (3.6, s1), (7.8, s2), (12.0, s3), (16.2, s4), (20.2, s5), (25.0, s6)]
-END = 28.4; XF = 0.35
+SHOTS = list(zip(TS, [s0, s1, s2, s3, s4, s5, s6]))
+XF = 0.3
 def frame_at(T):
     i = max(k for k, (t0, _) in enumerate(SHOTS) if t0 <= T)
     t0, f = SHOTS[i]; im = f(T - t0)

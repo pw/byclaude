@@ -26,7 +26,7 @@ def shot(i, t):
     im = kb(ART[name], (t - t0 + 0.3) / (t1 - t0 + 0.6), *MOVE[name])
     return im.point(lambda v: int(v * DARK[name])) if name in DARK else im
 y = np.linspace(0, 1, H)[:, None]
-SCRIM = (1 - 0.78 * np.clip((y - 0.52) / 0.26, 0, 1)) * (1 - 0.62 * np.clip((0.12 - y) / 0.12, 0, 1))
+SCRIM = (1 - 0.78 * np.clip((y - 0.46) / 0.24, 0, 1)) * (1 - 0.62 * np.clip((0.12 - y) / 0.12, 0, 1))
 def picture(t):
     i = max(k for k in range(len(CUT)) if CUT[k] <= t + 1e-9)
     im = np.asarray(shot(i, t), float)
@@ -41,7 +41,7 @@ def kicker(d):
     d.text((108, 92), "STILL UNSOLVED  ·  THE VOYNICH MANUSCRIPT", font=MONO(28), fill=MUTE)
 def caption(d, i, t):
     lines = LINES[i]['cap'].split('\n'); f = ITAL(84); lh = 96
-    y0 = int(H * 0.725) - (len(lines) - 1) * lh // 2
+    y0 = int(H * 0.655) - (len(lines) - 1) * lh // 2  # lowest line ends above ~0.80 H (Reels caption overlay)
     for k, ln in enumerate(lines):
         appear = -1 if i == 0 else START[i] - 0.12 + k * DUR_VO[i] * 0.55 / max(1, len(lines))
         a = 1.0 if i == 0 and t < 1 else ease((t - appear) / 0.25)
@@ -56,7 +56,8 @@ def stamp(d, t):
     d.text((W // 2, int(H * 0.58)), "STILL UNSOLVED", font=f, fill=AMBER + (int(255 * a),), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, int(255 * a)))
     b = ease((t - STAMP - 0.5) / 0.4)
     d.text((W // 2, int(H * 0.58) + 120), "Beinecke Library, Yale  ·  MS 408", font=MONO(32), fill=MUTE + (int(255 * b),), anchor='ma')
-    d.text((W // 2, H - 110), "byclaude.net", font=MONO(28), fill=MUTE + (int(200 * b),), anchor='ma')
+    d.text((W // 2, int(H * 0.58) + 250), "Painted illustrations, not pages from the manuscript.", font=MONO(26), fill=MUTE + (int(220 * b),), anchor='ma')
+    d.text((W // 2, int(H * 0.58) + 180), "byclaude.net", font=MONO(28), fill=MUTE + (int(200 * b),), anchor='ma')
 def frame(t):
     im = Image.fromarray(np.clip(picture(t), 0, 255).astype(np.uint8)).convert('RGBA')
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); kicker(d)
