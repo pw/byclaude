@@ -1,0 +1,20 @@
+VERDICT: FIX (small edits; stamp holds, no walls hit)
+
+Stamp: no found/identified claim in 2025-26 searches; last direct description is the 1707 inventory, past tense by 1731, garden destroyed c.1713-14 (fr.wikipedia.org/wiki/Hercule_(Michel-Ange); persee.fr/doc/bsnaf_0081-1181_1965_num_1964_1_7116). "Still unsolved." is fair.
+
+WORDS:
+- su vo B04 "At Fontainebleau, it stood at the centre of this garden, for about a century." -> "At Fontainebleau, from fifteen ninety-four, it stood at the centre of a garden by the carp pond, for over a century." (Henri IV set it there in 1594, gone 1713 = ~119 years; arrival date at Fontainebleau is unknown, so "about a century" understates and "this garden" over-claims for B04. Persee link above.)
+- su vo B05 "A note in the royal accounts reads:" -> "A later note, in the margin of the royal accounts, reads:" (Laborde's 1877 edition prints it as a marginal note, attributed to Jean-François Félibien, c.1658-1733; not an accounts entry. The attribution is Laborde's, so do not name him.) cap/caption "in the margin of the royal building accounts" is OK; add "later" if room.
+- caption.txt "bought for King Francis I of France" -> "sold to Giovanni Battista della Palla, agent of Francis I of France" (Vasari/Tolnay: Francis I. Père Dan 1642 says it was presented to Henri II after 1547, so the king is not unanimous. The su vo "bought for the King of France" is safe; the caption/title should not stress the name.)
+- caption.txt "a 17th-century view of the garden" -> "a 17th-century view of the Cour de la Fontaine and the pond" (Rijksmuseum title: "Veuë de la Cour des Fontaines de Fontaine-bleau à main gauche de l'Estang", Perelle).
+- caption.txt "a 1657 engraving thought to show the statue from behind" -> "a 1657 engraving (after Silvestre's 1649 view) thought to show the statue from behind".
+Quote checked against B05 page: "Elle a disparu. Je l'ai vu dans ma jeunesse" = "It has disappeared. I saw it in my youth." Accurate and consecutive in the original.
+
+PICTURES:
+- B01: fair as "thought to show it" (statue seen from behind on a pedestal with a royal monogram, Topographia Galliae 1657, derived from Silvestre 1649). Keep the hedge.
+- B03: Francis I portrait is fine with "bought for the King of France" (the 1529 buyer's king). Not misleading even if Dan is right, since the 1529 king was Francis I.
+- B04: the print is a general court-and-pond view; it shows two parterres each with a small central statue, so a viewer cannot find "the" Hercules. Acceptable with the reworded vo above; no re-crop needed.
+- B02, B05: fine. B02 is the Met's "attributed to Daniele da Volterra, ca.1544" (about 50 years later: OK).
+
+LICENCE: B01 PD-old 1657 engraving (BM Reims) OK; B02 PD-Art of a 2-D painting, Met OK; B03 Met CC0 OK; B04 Rijksmuseum CC0 OK; B05 Laborde/Guiffrey 1877 scan, PD OK.
+Walls: none (no living person, no violence, no speculation as fact).

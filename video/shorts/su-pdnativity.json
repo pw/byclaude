@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdnativity",
+ "kicker": "CARAVAGGIO'S LOST NATIVITY",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed \u2014 calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdnativity",
+   "img": "B01",
+   "vo": "This Caravaggio has been missing since nineteen sixty-nine. This is a photograph, taken before it was stolen.",
+   "cap": "MISSING\nSINCE 1969",
+   "amber": true
+  },
+  {
+   "src": "pdnativity",
+   "img": "B02",
+   "vo": "It hung above the altar of the Oratory of San Lorenzo, in Palermo, Sicily. Nearly nine feet tall.",
+   "cap": "PALERMO\nSICILY"
+  },
+  {
+   "src": "pdnativity",
+   "img": "B03",
+   "vo": "One night that October, two thieves cut the canvas from its frame and carried it away.",
+   "cap": "CUT FROM\nITS FRAME"
+  },
+  {
+   "src": "pdnativity",
+   "img": "B04",
+   "vo": "Over the years, informants told investigators it was burned, or hidden in a barn, or sold abroad. None of it has led to the painting.",
+   "cap": "BURNED?\nSOLD ABROAD?"
+  },
+  {
+   "src": "pdnativity",
+   "img": "B05",
+   "vo": "This is where it hung. The FBI named it one of its top ten art crimes. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images \u00b7 public domain"
+}

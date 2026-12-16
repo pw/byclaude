@@ -1,0 +1,11 @@
+VERDICT: FIX (one small wording tweak; licence bases weak on B01-B03; no factual or wall problem)
+
+WORDS:
+- su B05 vo: "Its owner has never been confirmed." -> "Its owner has never been publicly confirmed." The NYT (17 Dec 2024) reported an apparent buyer, a family in Switzerland; unconfirmed by owner or auction house, so "Still unsolved." stands but "publicly" keeps it fair. https://www.theartnewspaper.com/2024/12/20/once-the-most-expensive-painting-ever-auctioned-has-a-long-hidden-van-gogh-portrait-been-rediscovered
+- Checked and fine: June 1890 Auvers; letter to Gauguin c.17 June 1890 ("heart-broken expression of our time", unfinished draft, vangoghletters.org let893); Städel 1911; confiscated Dec 1937; Christie's 15 May 1990, $82.5M, then record; private sale 1998 after Saito's 1996 death; last seen 1990 (Art Newspaper 2019, 2024). No 2025-2026 report of it shown or owner confirmed. No living private person named; no violence wording.
+
+PICTURES:
+- B01: orientation OK. Matches the known reproduction (B04): head on hand at viewer's left, foxglove lower left, buttons right, and the painted book title "Manette Salomon" reads left-to-right. First version, not Orsay's. Licence: BnF Gallica btv1b69041614, "vers 1920", photographer unknown; US PD rests on "published before 1931", not evidenced. Plausible, keep.
+- B02: weakest basis (unknown author/date, source painting-picture.com, PD-anon-70-EU). He looks ~45-50, not the 61-year-old of 1890, so beside "DR GACHET JUNE 1890" it can read as the sitter in 1890: change cap to "DR GACHET" or crop the painting instead.
+- B03: Städel c.1929, unknown author (Städel stories page), no publication proof; prefer a clearly pre-1900 Commons view of the Städel if available.
+- B04/B05: scan of a printed art-book reproduction (halftone visible) of the first version; PD-Art valid for a 2-D painting; caption.txt discloses it.

@@ -1,0 +1,223 @@
+{
+ "title": "Caravaggio's Lost Nativity",
+ "subtitle": "Palermo, Sicily · missing since October 1969",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Caravaggio has been missing since nineteen sixty-nine. This is a photograph, taken before it was stolen.",
+   "cap": "MISSING\nSINCE 1969",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPHIC REPRODUCTION of an OIL PAINTING (Caravaggio, Nativity with Saint Francis and Saint Lawrence), upper part: the angel diving with the banner 'GLORIA IN EXCELSIS DEO', Saint Lawrence at left, Saint Francis and another saint at right, Mary below. Scan published 2002 (Yorck Project) of a photograph made before the 1969 theft (the original has not been seen since). It is NOT the painting in a museum today, NOT the 2015 replica, and NOT a photograph of the theft; colours come from an old reproduction. The Child, at the bottom, is cropped out."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "It hung above the altar of the Oratory of San Lorenzo, in Palermo, Sicily. Nearly nine feet tall.",
+   "cap": "PALERMO\nSICILY",
+   "img": "B02",
+   "picture": "DETAIL of the same photographic reproduction: Mary seated, looking down at the newborn Child lying on straw and a white cloth; a figure seen from behind (often read as Joseph) at right. A detail of the lost painting, not the oratory and not the replica."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "One night that October, two thieves cut the canvas from its frame and carried it away.",
+   "cap": "CUT FROM\nITS FRAME",
+   "img": "B03",
+   "picture": "DETAIL of the same photographic reproduction: the angel diving head-down from the dark, one arm raised, holding the banner 'GLORIA IN EXCELSIS DEO'. A detail of the painting; it shows nothing of the theft."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Over the years, informants told investigators it was burned, or hidden in a barn, or sold abroad. None of it has led to the painting.",
+   "cap": "BURNED?\nSOLD ABROAD?",
+   "img": "B04",
+   "picture": "DETAIL of the same photographic reproduction: two saints at upper right in brown habits, hands joined in prayer; the right-hand one has a halo and a white beard, his hand at his chin. A detail of the painting; NOT a picture of any informant or investigator."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "This is where it hung. The FBI named it one of its top ten art crimes. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (digital, taken no later than August 2009, by the Italian Wikipedia user Amrita, released into the public domain): the white stucco interior of the Oratory of San Lorenzo, Palermo (Serpotta's statues, windows, a chandelier); at right, under the arch, the dark frame above the altar where the Nativity hung. Taken decades after the theft and before the 2015 replica was hung. The frame looks empty here; Wikipedia says an enlarged photograph hung there before 2015, so the VO never calls it empty. Low resolution (640 px original, Lanczos-enlarged)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Caravaggio's Nativity with Saint Francis and Saint Lawrence was stolen from the Oratory of San Lorenzo in Palermo, Sicily, in October 1969 (night of 17-18 October) and has been missing since ('This Caravaggio has been missing since nineteen sixty-nine', 'MISSING SINCE 1969', 'One night that October').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-nativity-the-masterpiece-painted-in-rome-sent-to-palermo-and-stolen-in-1969"
+   ]
+  },
+  {
+   "claim": "It hung above the altar of the Oratory of San Lorenzo in Palermo ('It hung above the altar of the Oratory of San Lorenzo, in Palermo, Sicily'); Il Post and Finestre sull'Arte describe it above the altar; the replica now hangs in the same place.",
+   "sources": [
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-nativity-the-masterpiece-painted-in-rome-sent-to-palermo-and-stolen-in-1969",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  },
+  {
+   "claim": "Size about 268 x 197 cm (Wikipedia: about 2.7 m high), i.e. about 8.8 ft ('Nearly nine feet tall').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-nativity-the-masterpiece-painted-in-rome-sent-to-palermo-and-stolen-in-1969"
+   ]
+  },
+  {
+   "claim": "Two thieves cut the canvas from its frame and took it away (Wikipedia: 'They cut the painting from its frame'; Il Post: cut along the edges, leaving the stretcher) ('two thieves cut the canvas from its frame and carried it away', 'CUT FROM ITS FRAME').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.theartnewspaper.com/analysis/it-s-50-years-since-caravaggio-s-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time"
+   ]
+  },
+  {
+   "claim": "Over the decades Mafia informants gave investigators conflicting accounts: destroyed/burned (Spatuzza 2009: burned after damage in a barn), kept in a barn/stable, sold abroad (Grado 2018: to a Swiss dealer); none has led to the painting ('informants told investigators it was burned, or hidden in a barn, or sold abroad. None of it led to the painting'). Reported as claims, not facts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.theartnewspaper.com/analysis/it-s-50-years-since-caravaggio-s-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/"
+   ]
+  },
+  {
+   "claim": "The FBI named it one of its Top Ten Art Crimes (list announced 15 Nov 2005) ('The FBI named it one of its top ten art crimes').",
+   "sources": [
+    "https://www.fbi.gov/news/stories/2005/november/topten_art111505",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  },
+  {
+   "claim": "It has never been found; still unsolved as of 2026: Il Post (18 Aug 2026): 'non sappiamo chi abbia sottratto la tela, né dove si trovi o se sia stata distrutta'; no recovery reported in 2024-2026 searches (Art Newspaper Dec 2024 Pistoletto homage still treats it as stolen) ('It has never been found', 'NEVER FOUND', 'Still unsolved').",
+   "sources": [
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.theartnewspaper.com/2024/12/30/michelangelo-pistoletto-unveils-his-own-version-of-stolen-caravaggio-masterpiece-in-sicily",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  },
+  {
+   "claim": "A replica made by Factum Arte (commissioned by Sky) has hung in its place since December 2015 (caption only).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://factumfoundation.org/our-projects/digital-restorations/caravaggios-nativity-with-saint-francis-and-saint-lawrence/"
+   ]
+  },
+  {
+   "claim": "B01-B04 are a photograph of the original taken before the theft: the original has not been seen since 1969; the Commons file is a scan from The Yorck Project DVD (2002), which predates the 2015 replica, so it reproduces a photograph made before 1969 (Factum's replica itself was built from such photographs, incl. 1951 glass-plate negatives) ('This is a photograph, taken before it was stolen').",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://factumfoundation.org/our-projects/digital-restorations/caravaggios-nativity-with-saint-francis-and-saint-lawrence/"
+   ]
+  },
+  {
+   "claim": "B05 shows the oratory interior with the altar frame where the painting hung, photographed no later than August 2009 (Commons upload date), i.e. before the 2015 replica ('This is where it hung').",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Oratorio_di_San_Lorenzo.JPG",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Michelangelo Caravaggio 035.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michelangelo_Caravaggio_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art-YorckProject / PD-old-100)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); reproduction: The Yorck Project (2002)",
+   "date": "painting c. 1600 or 1609 (dated differently by scholars); scan 2002",
+   "depicts": "PHOTOGRAPHIC REPRODUCTION of an OIL PAINTING (Caravaggio, Nativity with Saint Francis and Saint Lawrence), upper part: the angel diving with the banner 'GLORIA IN EXCELSIS DEO', Saint Lawrence at left, Saint Francis and another saint at right, Mary below. Scan published 2002 (Yorck Project) of a photograph made before the 1969 theft (the original has not been seen since). It is NOT the painting in a museum today, NOT the 2015 replica, and NOT a photograph of the theft; colours come from an old reproduction. The Child, at the bottom, is cropped out.",
+   "orig_size": "2024x2785",
+   "crop": [
+    0,
+    0,
+    2024,
+    2024
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Michelangelo Caravaggio 035.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michelangelo_Caravaggio_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art-YorckProject / PD-old-100)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); reproduction: The Yorck Project (2002)",
+   "date": "painting c. 1600 or 1609 (dated differently by scholars); scan 2002",
+   "depicts": "DETAIL of the same photographic reproduction: Mary seated, looking down at the newborn Child lying on straw and a white cloth; a figure seen from behind (often read as Joseph) at right. A detail of the lost painting, not the oratory and not the replica.",
+   "orig_size": "2024x2785",
+   "crop": [
+    500,
+    1450,
+    1900,
+    2700
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Michelangelo Caravaggio 035.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michelangelo_Caravaggio_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art-YorckProject / PD-old-100)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); reproduction: The Yorck Project (2002)",
+   "date": "painting c. 1600 or 1609 (dated differently by scholars); scan 2002",
+   "depicts": "DETAIL of the same photographic reproduction: the angel diving head-down from the dark, one arm raised, holding the banner 'GLORIA IN EXCELSIS DEO'. A detail of the painting; it shows nothing of the theft.",
+   "orig_size": "2024x2785",
+   "crop": [
+    150,
+    0,
+    1450,
+    1250
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Michelangelo Caravaggio 035.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michelangelo_Caravaggio_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art-YorckProject / PD-old-100)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); reproduction: The Yorck Project (2002)",
+   "date": "painting c. 1600 or 1609 (dated differently by scholars); scan 2002",
+   "depicts": "DETAIL of the same photographic reproduction: two saints at upper right in brown habits, hands joined in prayer; the right-hand one has a halo and a white beard, his hand at his chin. A detail of the painting; NOT a picture of any informant or investigator.",
+   "orig_size": "2024x2785",
+   "crop": [
+    1240,
+    600,
+    2024,
+    1380
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Oratorio di San Lorenzo.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Oratorio_di_San_Lorenzo.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Oratorio_di_San_Lorenzo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-user-w: released into the public domain by its author)",
+   "licence_url": "",
+   "author": "Amrita (it.wikipedia user)",
+   "date": "by 20 August 2009 (upload date)",
+   "depicts": "PHOTOGRAPH (digital, taken no later than August 2009, by the Italian Wikipedia user Amrita, released into the public domain): the white stucco interior of the Oratory of San Lorenzo, Palermo (Serpotta's statues, windows, a chandelier); at right, under the arch, the dark frame above the altar where the Nativity hung. Taken decades after the theft and before the 2015 replica was hung. The frame looks empty here; Wikipedia says an enlarged photograph hung there before 2015, so the VO never calls it empty. Low resolution (640 px original, Lanczos-enlarged).",
+   "orig_size": "640x480",
+   "crop": [
+    0,
+    0,
+    640,
+    480
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-16; PD only. Processing: crop to a 1.0..1.9 band + Lanczos resize only (no AI, no colourisation, no upscaler model; B05 is a 640 px original enlarged 2.5x). Crop boxes in images_source and ~/byclaude/video/reels_lab/build-lostart.md."
+}

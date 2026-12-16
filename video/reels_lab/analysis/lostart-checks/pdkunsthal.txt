@@ -1,0 +1,14 @@
+VERDICT: FIX (one caption sentence; everything spoken and shown checks out)
+
+WORDS:
+- caption.txt: "The images are the pictures of the stolen works that police released, and a 2008 photograph of the Kunsthal, all public domain." -> "The Gauguin and the two Monets are the pictures police released, the self-portrait is a scan of a 2010 exhibition catalogue, and the building is a 2008 photograph, all public domain." B05 is NOT a police picture: Commons says it is a self-scanned reproduction from the cover of the 2010 Jewish Historical Museum catalogue "Meijer de Haan, le maitre cache". (Shorter option: "...the pictures of the stolen works that were published at the time, and a 2008 photograph of the Kunsthal".)
+- Optional, su vo B03 / caption.txt: "Meyer de Haan" -> "Meijer de Haan" (his Dutch spelling; AP used Meyer, so not wrong).
+- No other change. Checked: ~3 a.m. 16 Oct 2012; seven works; "under three minutes" is the prosecutors' figure (AFP/ArtDaily 63996; AP said under two, so "under three" is safe); 20th-anniversary Triton exhibition; Romanian arrests (Jan 2013); Olga Dogaru's burning statement and retraction; ash with pigments + nails of matching age but expert would not say it was the seven works; Radu Dogaru, Darie, Procop and Olga Dogaru convicted (2013-14). The narration names no suspect and gives no medium, so the pastel/oil trap is avoided (Monets and Picasso are pastels; Gauguin, de Haan are oil; nothing in the film says "oil").
+Sources: theartnewspaper.com/2012/11/01/thieves-foil-high-tech-security-at-kunsthal-rotterdam ; en.wikipedia.org/wiki/Kunsthal ; nltimes.nl/node/40995 ; artdaily.com/news/63996 ; abc.net.au/news/2014-07-15/art-thieves-ordered-to-pay-millions-over-missing-masterpieces/5597252
+
+STAMP: honest. Nothing recovered as of Dec 2026 in any 2024-26 Dutch/English search. The 2018 Picasso "find" was a Belgian theatre-group hoax (nltimes.nl/node/40995); the 2021 Arthur Brand Monet lead produced nothing (nltimes.nl/2021/07/05); the Commons file note says "non retrouve (2025)".
+
+PICTURES:
+- B01 Gauguin (1888; d.1903), B03 Waterloo Bridge, B04 Charing Cross Bridge (Monet d.1926), B05 de Haan (d.1895): all genuinely the stolen works, all PD-old. B03/B04 are the right bridges for "this Monet"/"the other Monet". B01/B03/B04 credit "Police Rotterdam" (AP): PD rests on PD-Art for faithful 2-D reproduction; plausible, slightly weaker than a pure own-work file, not a blocker.
+- B05: a face under "Which works burned, if any" could be read as "the burned one"; it is only de Haan's dead-for-130-years self-portrait, no living person, so acceptable. No Picasso, Matisse or Freud is pictured. Good.
+- B02: 2008 PD-self photo of the actual Kunsthal; the daytime photo sits under a "3 a.m." line but the caption discloses it; fine.

@@ -1,0 +1,222 @@
+{
+ "title": "Michelangelo's Lost Hercules",
+ "subtitle": "Florence and Fontainebleau · missing since about 1713",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Michelangelo's marble Hercules has been missing for three hundred years. This old engraving is thought to show it.",
+   "cap": "MISSING\n300+ YEARS",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, published 1657 in Martin Zeiller's Topographia Galliae (Merian), after Israël Silvestre's view of 1649: 'Prosp. aulae de Fontaine ex horto', the Cour de la Fontaine at Fontainebleau seen from the Jardin de l'Étang; in the foreground a large standing male statue on a tall carved pedestal, seen from BEHIND, facing the palace. Generally identified (Tolnay; French Wikipedia: 'generally accepted as the only in-situ image') as Michelangelo's Hercules, but the identification has been disputed; the print is small and not a likeness of the carving. NOT a photograph and NOT the statue itself. Cropped to the statue, pedestal and palace corner."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He carved it in Florence at about eighteen, larger than life. This is Michelangelo, fifty years later.",
+   "cap": "CARVED\nc. 1493",
+   "img": "B02",
+   "picture": "OIL PAINTING (unfinished portrait), c. 1544-45, attributed to Daniele da Volterra (Metropolitan Museum of Art, New York): Michelangelo at about seventy, grey-streaked dark hair and beard, red-brown robe. Painted about fifty years after the Hercules; NOT him at eighteen and NOT the statue. Cropped to head and shoulders."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It stood in the Strozzi palace until fifteen twenty-nine, when it was bought for the King of France.",
+   "cap": "TO FRANCE\n1529",
+   "img": "B03",
+   "picture": "ENGRAVING, dated 1536, Agostino Veneziano (Metropolitan Museum of Art, CC0): Francis I, King of France, bust in armour with a jewelled crown, monogram 'AV' at left. A portrait of the king the statue was bought for; it does not show the statue or the sale. Cropped above the inscription."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "At Fontainebleau, from fifteen ninety-four, it stood at the centre of a garden by the carp pond, for over a century.",
+   "cap": "FONTAINEBLEAU",
+   "img": "B04",
+   "picture": "ENGRAVING, 17th century (Rijksmuseum dates it 1640-1695; attributed to Gabriel Pérelle; published by N. Langlois, Paris), 'Veuë de la Cour des Fontaines de Fontaine-bleau à main gauche de l'Estang': the palace across the carp pond, boats on the water, and at right (letter F) the Jardin de l'Étang, its parterres with statues on pedestals. French Wikipedia's caption says the statue is visible at the centre of the garden; the figures are tiny and no single statue should be pointed at. Cropped above the printed caption."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Around seventeen thirteen, its garden was cleared away. A later note, in the margin of the royal accounts, reads: \"It has disappeared. I saw it in my youth.\" It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PRINTED BOOK PAGE, 1877: Léon de Laborde, 'Les comptes des bâtiments du roi (1528-1571)', vol. 1, p. 410 ('Rectifications et additions'), transcribing a handwritten marginal note found beside the lines about the marble Hercules in the old royal building accounts: 'Cette statue d'Hercules estoit de la main de Michel-Ange. Elle a disparu. Je l'ai vu dans ma jeunesse, elle étoit située au milieu du parterre du jardin de l'estang qui a esté supprimé.' A printed transcription, NOT the handwritten original; the note's author is unnamed on the page (French Wikipedia reports Laborde attributed it to Jean-François Félibien, d. 1733)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Michelangelo's marble Hercules is lost: last directly recorded in a 1707 inventory at Fontainebleau; the Jardin de l'Étang where it stood was destroyed c. 1713-14, after which all trace of it disappears; it is not in the château inventories from 1733; it has been lost for 'more than three centuries' ('has been missing for three hundred years', 'MISSING 300+ YEARS'; title 'It vanished around 1713').",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://it.wikipedia.org/wiki/Ercole_(Michelangelo)",
+    "https://en.wikipedia.org/wiki/Lost_artworks"
+   ]
+  },
+  {
+   "claim": "B01, a 1657 engraving (after Israël Silvestre, 1649) of the statue seen from behind in the Jardin de l'Étang, is generally accepted as the only in-situ image of Michelangelo's Hercules (Charles de Tolnay); the identification was disputed by Weinberger, hence 'is thought to show it'.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://it.wikipedia.org/wiki/Ercole_(Michelangelo)",
+    "https://commons.wikimedia.org/wiki/File:Fontainebleau_ex_horfo_13783.jpg"
+   ]
+  },
+  {
+   "claim": "Michelangelo carved the larger-than-life marble Hercules in Florence after Lorenzo de' Medici's death (8 April 1492), c. 1492-94 (en: 'Between 1493 and 1494 ... carved a larger-than-life statue of Hercules'; fr: c. 1492-1493 at 18; it: c. 1492-1493, about 2.35 m); Michelangelo was born 6 March 1475, so about seventeen to eighteen ('He carved it in Florence at about eighteen, larger than life', 'CARVED c. 1493').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michelangelo",
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://it.wikipedia.org/wiki/Ercole_(Michelangelo)"
+   ]
+  },
+  {
+   "claim": "B02 is a portrait of Michelangelo, c. 1544, attributed to Daniele da Volterra (Met 436771), about fifty years after the Hercules ('This is Michelangelo, fifty years later').",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/436771",
+    "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra.jpg"
+   ]
+  },
+  {
+   "claim": "The statue stood in the Strozzi palace in Florence (it: described there at least until the siege of 1529-30); per Vasari it was sold in 1529 to Giovanni Battista della Palla, buying for King Francis I of France ('It stood in the Strozzi palace until fifteen twenty-nine, when it was bought for the King of France', 'TO FRANCE 1529'). Père Dan (1642) instead names Henri II as receiving it; the VO says only 'bought for the King of France'.",
+   "sources": [
+    "https://it.wikipedia.org/wiki/Ercole_(Michelangelo)",
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://www.thehistoryofart.org/michelangelo/hercules/"
+   ]
+  },
+  {
+   "claim": "At Fontainebleau it stood on a pedestal at the centre of the Jardin de l'Étang, the square garden Henri IV built in 1594 by the carp pond (Dan 1642: 'une tres-belle & grande Statuë de marbre blanc, qui represente Hercule ... Elle est de Michel Ange'; the marginal note: 'au milieu du parterre du jardin de l'estang'); from Henri IV's placement until the last record in 1707 is about a century ('At Fontainebleau, it stood at the centre of this garden, for about a century'). B04 shows that garden (fr Wikipedia caption: the statue is visible at the centre of the garden).",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://it.wikipedia.org/wiki/Ercole_(Michelangelo)",
+    "https://archive.org/details/lescomptesdesb01labouoft"
+   ]
+  },
+  {
+   "claim": "The Jardin de l'Étang was destroyed/removed c. 1713-14 during a reworking of the Cour de la Fontaine (fr: 'détruit vers 1713-1714'; it: 'Pare che l'opera andò distrutta nel 1713'; en list: disappeared during the destruction of the Jardin de l'Étang, 1713-1733; the note: 'jardin de l'estang qui a esté supprimé') ('Around seventeen thirteen, its garden was cleared away').",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://it.wikipedia.org/wiki/Ercole_(Michelangelo)",
+    "https://en.wikipedia.org/wiki/Lost_artworks"
+   ]
+  },
+  {
+   "claim": "A handwritten marginal note in the royal building accounts, printed by Laborde (1877, vol. 1, p. 410), reads 'Cette statue d'Hercules estoit de la main de Michel-Ange. Elle a disparu. Je l'ai vu dans ma jeunesse...' ('A note in the royal accounts reads: it has disappeared. I saw it in my youth.'); verified in the archive.org OCR text and on the Commons page image.",
+   "sources": [
+    "https://archive.org/details/lescomptesdesb01labouoft",
+    "https://commons.wikimedia.org/wiki/File:Les_comptes_des_b%C3%A2timents_du_roi_(1528-1571)_suivis_de_documents_in%C3%A9dits_sur_les_ch%C3%A2teaux_royaux_et_les_beaux-arts_au_XVIe_si%C3%A8cle_(IA_gri_33125001065388).pdf",
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)"
+   ]
+  },
+  {
+   "claim": "It has never been found; still considered lost (fr Wikipedia: 'L'œuvre est considérée comme perdue'; blog 2023: all trace lost; 2024-2026 web searches on 2026-12-16 found no report of recovery; 2015 Cambridge 'Michelangelo bronzes' news concerns other works) ('It has never been found', 'NEVER FOUND', 'Still unsolved').",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Hercule_(Michel-Ange)",
+    "https://michelangelobuonarrotietornato.com/2023/01/14/quel-mio-ercole-scomparso-il-terra-francese/",
+    "https://en.wikipedia.org/wiki/Lost_artworks"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Fontainebleau ex horfo 13783.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Fontainebleau_ex_horfo_13783.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fontainebleau_ex_horfo_13783.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Martin Zeiller. Pour le versement, les modifications ː G.Garitan.",
+   "date": "1657",
+   "depicts": "ENGRAVING, published 1657 in Martin Zeiller's Topographia Galliae (Merian), after Israël Silvestre's view of 1649: 'Prosp. aulae de Fontaine ex horto', the Cour de la Fontaine at Fontainebleau seen from the Jardin de l'Étang; in the foreground a large standing male statue on a tall carved pedestal, seen from BEHIND, facing the palace. Generally identified (Tolnay; French Wikipedia: 'generally accepted as the only in-situ image') as Michelangelo's Hercules, but the identification has been disputed; the print is small and not a likeness of the carving. NOT a photograph and NOT the statue itself. Cropped to the statue, pedestal and palace corner.",
+   "orig_size": "2031x1668",
+   "crop": [
+    487,
+    385,
+    1625,
+    1522
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Miguel Ángel, por Daniele da Volterra.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Miguel_%C3%81ngel%2C_por_Daniele_da_Volterra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Attributed to Daniele da Volterra",
+   "date": "1545",
+   "depicts": "OIL PAINTING (unfinished portrait), c. 1544-45, attributed to Daniele da Volterra (Metropolitan Museum of Art, New York): Michelangelo at about seventy, grey-streaked dark hair and beard, red-brown robe. Painted about fifty years after the Hercules; NOT him at eighteen and NOT the statue. Cropped to head and shoulders.",
+   "orig_size": "2789x3875",
+   "crop": [
+    398,
+    80,
+    2391,
+    1914
+   ],
+   "crop_note": "crop made on the 1920 px Commons thumbnail (274,55,1646,1317), given here in source px"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Francois I, King of France Met DP888707.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Francois_I,_King_of_France_Met_DP888707.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Francois_I%2C_King_of_France_Met_DP888707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Agostino Veneziano",
+   "date": "dated 1536",
+   "depicts": "ENGRAVING, dated 1536, Agostino Veneziano (Metropolitan Museum of Art, CC0): Francis I, King of France, bust in armour with a jewelled crown, monogram 'AV' at left. A portrait of the king the statue was bought for; it does not show the statue or the sale. Cropped above the inscription.",
+   "orig_size": "2614x3780",
+   "crop": [
+    84,
+    42,
+    2530,
+    2192
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Gezicht op kasteel Fontainebleau met vijver, RP-P-1951-518-95.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_kasteel_Fontainebleau_met_vijver,_RP-P-1951-518-95.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gezicht_op_kasteel_Fontainebleau_met_vijver%2C_RP-P-1951-518-95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum",
+   "date": "between 1640 and 1695date QS:P,+1650-00-00T00:00:00Z/7,P1319",
+   "depicts": "ENGRAVING, 17th century (Rijksmuseum dates it 1640-1695; attributed to Gabriel Pérelle; published by N. Langlois, Paris), 'Veuë de la Cour des Fontaines de Fontaine-bleau à main gauche de l'Estang': the palace across the carp pond, boats on the water, and at right (letter F) the Jardin de l'Étang, its parterres with statues on pedestals. French Wikipedia's caption says the statue is visible at the centre of the garden; the figures are tiny and no single statue should be pointed at. Cropped above the printed caption.",
+   "orig_size": "4018x3172",
+   "crop": [
+    402,
+    643,
+    3114,
+    2350
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Les comptes des bâtiments du roi (1528-1571) suivis de documents inédits sur les châteaux royaux et les beaux-arts au XVIe siècle (IA gri 33125001065388).pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Les_comptes_des_b%C3%A2timents_du_roi_(1528-1571)_suivis_de_documents_in%C3%A9dits_sur_les_ch%C3%A2teaux_royaux_et_les_beaux-arts_au_XVIe_si%C3%A8cle_(IA_gri_33125001065388).pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Les_comptes_des_b%C3%A2timents_du_roi_%281528-1571%29_suivis_de_documents_in%C3%A9dits_sur_les_ch%C3%A2teaux_royaux_et_les_beaux-arts_au_XVIe_si%C3%A8cle_%28IA_gri_33125001065388%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Laborde, Léon, marquis de, 1807-1869",
+   "date": "",
+   "depicts": "PRINTED BOOK PAGE, 1877: Léon de Laborde, 'Les comptes des bâtiments du roi (1528-1571)', vol. 1, p. 410 ('Rectifications et additions'), transcribing a handwritten marginal note found beside the lines about the marble Hercules in the old royal building accounts: 'Cette statue d'Hercules estoit de la main de Michel-Ange. Elle a disparu. Je l'ai vu dans ma jeunesse, elle étoit située au milieu du parterre du jardin de l'estang qui a esté supprimé.' A printed transcription, NOT the handwritten original; the note's author is unnamed on the page (French Wikipedia reports Laborde attributed it to Jean-François Félibien, d. 1733).",
+   "orig_size": "1033x1500",
+   "crop": [
+    330,
+    650,
+    1160,
+    1090
+   ],
+   "crop_note": "PDF page 476 (printed p. 410) rendered by Commons at 1280 px wide; crop in that render's px"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-16; PD/CC0 only. Processing: crop to a 1.0..1.9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source and ~/byclaude/video/reels_lab/build-lostart.md.",
+ "fixes_1216": [
+  "blind check: B04 from 1594, over a century, garden by the carp pond (the print is a general view); B05 later marginal note; caption della Palla as agent of Francis I, 1594, Cour des Fontaines view, after Silvestre 1649"
+ ]
+}

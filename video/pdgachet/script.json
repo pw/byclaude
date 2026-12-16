@@ -1,0 +1,239 @@
+{
+ "title": "Van Gogh's Vanished Portrait of Dr Gachet",
+ "subtitle": "Auvers-sur-Oise 1890 · Frankfurt · New York 1990",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Van Gogh has not been seen in public since nineteen ninety. This is a printed copy of it.",
+   "cap": "UNSEEN\nSINCE 1990",
+   "amber": true,
+   "img": "B01",
+   "picture": "COLOUR REPRODUCTION (printed, from an art book) of Van Gogh's OIL PAINTING Portrait of Dr Gachet, first version, June 1890: Gachet in a blue coat and white cap, head on his hand, foxglove before him; cropped to a square (the lower table and his hand are cut). A printed copy of the painting itself, not a photograph of the 1990 auction; colours from an old reproduction."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He painted his doctor, Gachet, in June eighteen ninety, weeks before his own death. He wrote of its “heartbroken expression of our time.”",
+   "cap": "DR GACHET",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (portrait), 19th century, unidentified photographer: Dr Paul-Ferdinand Gachet (1828-1909), the doctor who looked after Van Gogh at Auvers-sur-Oise; head and shoulders, wild pale hair, moustache, dark coat. The real man, not the painting; the photograph's date is unknown, so never present it as taken in 1890 or with Van Gogh."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In nineteen eleven it went to this Frankfurt museum. In nineteen thirty-seven the Nazis took it, as “degenerate” art.",
+   "cap": "SEIZED\n1937",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, c. 1929, unknown photographer (Städel Museum archive): the Städel museum building in Frankfurt am Main from the street, trees at left, railings and a lamppost. The museum where the painting hung from 1911; it does not show the painting or the 1937 seizure."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In nineteen ninety it sold for eighty-two and a half million dollars, then an auction record.",
+   "cap": "$82.5\nMILLION",
+   "img": "B04",
+   "picture": "COLOUR PHOTOGRAPH (autochrome glass plate), c. 1920, unidentified photographer (Bibliothèque nationale de France, RES PHOTO EH9-1 (214)): Van Gogh's Portrait of Dr Gachet (first version, 1890) in an ornate gilt frame on an easel; Gachet leans his head on his hand, foxglove in a glass and yellow books on the red table. A real photograph of the lost painting taken decades before it vanished from view; colours shifted orange by the old plate. The Commons scan is mirror-reversed (the book lettering reads backwards), so it was flipped horizontally to show the painting the right way round. Not a photograph of the 1990 sale and not of where it is now."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Later it was sold again, privately. It has not been shown in public since. Its owner has never been publicly confirmed.",
+   "cap": "OWNER NEVER\nCONFIRMED",
+   "amber": true,
+   "img": "B05",
+   "picture": "DETAIL of the same printed colour reproduction as B04: Gachet's face, pale blue eyes, cheek on his hand. A copy of the painting, not the painting and not a recent sighting of it."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Van Gogh's Portrait of Dr Gachet (first version) has not been seen in public since its sale at Christie's New York in 1990 ('This Van Gogh has not been seen in public since nineteen ninety', 'UNSEEN SINCE 1990', 'It has not been shown in public since'; title; caption). Städel: 'it has vanished from public view and was last seen at that historic, record-breaking auction in 1990'.",
+   "sources": [
+    "https://www.staedelmuseum.de/en/digital/finding-van-gogh",
+    "https://www.theartnewspaper.com/2024/12/20/once-the-most-expensive-painting-ever-auctioned-has-a-long-hidden-van-gogh-portrait-been-rediscovered",
+    "https://www.newser.com/story/361258/art-sleuths-on-the-hunt-for-a-missing-van-gogh.html",
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet"
+   ]
+  },
+  {
+   "claim": "B01 is a colour autochrome (direct positive on glass, 10 x 8.3 cm) of the painting, unidentified photographer, dated by the BnF c. 1920 ('vers 1920'); it shows the FIRST version (books and foxglove in a glass on the table), although the BnF note names the Orsay version ('A colour photograph of it, from about nineteen twenty'; caption). The Commons scan is mirror-reversed: the lettering on the book reads backwards against every reproduction; flipped for B01.",
+   "sources": [
+    "https://catalogue.bnf.fr/ark:/12148/cb40313185d",
+    "https://gallica.bnf.fr/ark:/12148/btv1b69041614",
+    "https://commons.wikimedia.org/wiki/File:%22Portrait_du_Dr_Gachet_avec_branche_de_digitale%22_(1890)_par_Vincent_Van_Gogh_-_btv1b69041614.jpg"
+   ]
+  },
+  {
+   "claim": "Dr Paul-Ferdinand Gachet was the physician who looked after Van Gogh at Auvers-sur-Oise; Van Gogh painted the portrait (both versions) there in June 1890; Van Gogh died on 29 July 1890, weeks later ('He painted his doctor, Gachet, in June eighteen ninety, weeks before his own death'; 'DR GACHET JUNE 1890'; caption). Death stated plainly, no cause.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+    "https://en.wikipedia.org/wiki/Paul_Gachet",
+    "https://www.theartnewspaper.com/2019/11/15/where-is-the-portrait-of-dr-gachet-the-mysterious-disappearance-of-van-goghs-most-expensive-painting",
+    "https://vangoghletters.org/vg/letters/let886/print.html"
+   ]
+  },
+  {
+   "claim": "In an unfinished letter to Paul Gauguin (c. 17 June 1890, found among his papers) Van Gogh wrote: 'I have a portrait of Dr. Gachet with the heart-broken expression of our time' (Johanna van Gogh-Bonger translation; other translations give 'grief-stricken') ('He wrote of its “heartbroken expression of our time”'; caption quote).",
+   "sources": [
+    "https://www.webexhibits.org/vangogh/letter/21/643.htm",
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+    "https://core.ac.uk/download/85223254.pdf"
+   ]
+  },
+  {
+   "claim": "In 1911 the painting entered the Städel in Frankfurt (bought for the museum by director Georg Swarzenski's arrangement and donated; sources say 'donated to the Städel' / 'acquired by the Städtische Galerie') ('In nineteen eleven it went to this Frankfurt museum'; caption). B03 is a c.1929 photograph of the Städel building.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+    "https://www.theartnewspaper.com/blog/where-is-van-gogh-s-portrait-of-dr-gachet",
+    "https://commons.wikimedia.org/wiki/File:Staedel_Museum_Frankfurt_am_Main_1929.jpg"
+   ]
+  },
+  {
+   "claim": "In 1937 (December) the Nazis confiscated it from the Städel as so-called 'degenerate art'; it was then sold abroad (via Göring's agent to Franz Koenigs, later Siegfried Kramarsky in New York) ('In nineteen thirty-seven the Nazis took it, as “degenerate” art', 'SEIZED 1937'; caption 'sold abroad').",
+   "sources": [
+    "https://www.staedelmuseum.de/en/digital/finding-van-gogh",
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+    "https://www.theartnewspaper.com/blog/where-is-van-gogh-s-portrait-of-dr-gachet"
+   ]
+  },
+  {
+   "claim": "On 15 May 1990 it sold at Christie's New York for $82.5 million (incl. buyer's premium) to Ryoei Saito, then the highest price ever paid for a painting at auction ('In nineteen ninety it sold for eighty-two and a half million dollars, then an auction record', '$82.5 MILLION'; title 'a record $82.5M'; caption).",
+   "sources": [
+    "https://www.upi.com/Archives/1990/05/15/Van-Goghs-Dr-Gachet-fetches-record-825-million/8408642744000/",
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+    "https://www.staedelmuseum.de/en/digital/finding-van-gogh",
+    "https://www.theartnewspaper.com/2019/11/15/where-is-the-portrait-of-dr-gachet-the-mysterious-disappearance-of-van-goghs-most-expensive-painting"
+   ]
+  },
+  {
+   "claim": "After the buyer's death in 1996 the painting was sold privately (reported: to an Austrian financier, then on in 1998 via a private sale) and disappeared into a private collection ('Later it was sold again, privately'; caption 'sold again privately in the late 1990s'). No living private person named.",
+   "sources": [
+    "https://www.theartnewspaper.com/2024/12/20/once-the-most-expensive-painting-ever-auctioned-has-a-long-hidden-van-gogh-portrait-been-rediscovered",
+    "https://www.newser.com/story/361258/art-sleuths-on-the-hunt-for-a-missing-van-gogh.html",
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet"
+   ]
+  },
+  {
+   "claim": "In 2019 the Städel could not borrow it for its Van Gogh exhibition and displayed the original empty frame instead (caption).",
+   "sources": [
+    "https://www.theartnewspaper.com/2019/11/15/where-is-the-portrait-of-dr-gachet-the-mysterious-disappearance-of-van-goghs-most-expensive-painting",
+    "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet"
+   ]
+  },
+  {
+   "claim": "STATUS (2024-26): the current owner and location have never been confirmed. A New York Times report (17 Dec 2024) cited experts naming a likely owner family in Switzerland; the family would not comment; The Art Newspaper (20 Dec 2024): 'If the newspaper's report is confirmed...'; no confirmation found through 2026 ('Its owner has never been confirmed', 'OWNER NEVER CONFIRMED'; caption 'Newspapers have reported who may own it, but that has never been confirmed'). The family is NOT named anywhere in the film.",
+   "sources": [
+    "https://www.theartnewspaper.com/2024/12/20/once-the-most-expensive-painting-ever-auctioned-has-a-long-hidden-van-gogh-portrait-been-rediscovered",
+    "https://www.newser.com/story/361258/art-sleuths-on-the-hunt-for-a-missing-van-gogh.html",
+    "https://kottke.org/24/12/the-missing-van-gogh-masterpiece"
+   ]
+  },
+  {
+   "claim": "B02 is a photograph of Dr Paul-Ferdinand Gachet (1828-1909), unidentified photographer, 19th century.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Paul_Gachet.jpg",
+    "http://www.vggallery.com/photos/gachet.htm"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Van Gogh - Bildnis Doktor Gachet.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Doktor_Gachet.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Van_Gogh_-_Bildnis_Doktor_Gachet.jpeg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Vincent van Gogh (repro from art book)",
+   "date": "June 1890",
+   "depicts": "COLOUR REPRODUCTION (printed, from an art book) of Van Gogh's OIL PAINTING Portrait of Dr Gachet, first version, June 1890: Gachet in a blue coat and white cap, head on his hand, foxglove before him; cropped to a square (the lower table and his hand are cut). A printed copy of the painting itself, not a photograph of the 1990 auction; colours from an old reproduction. (crop taken on the 3840x5058 thumb: [0,0,3840,3840])",
+   "orig_size": "3858x5082",
+   "crop": [
+    0,
+    0,
+    3858,
+    3858
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Paul Gachet.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Paul_Gachet.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Paul_Gachet.jpg",
+   "licence": "Public domain (PD-anon-70-EU)",
+   "licence_url": "",
+   "author": "unknown author",
+   "date": "unknown date (19th century)",
+   "depicts": "PHOTOGRAPH (portrait), 19th century, unidentified photographer: Dr Paul-Ferdinand Gachet (1828-1909), the doctor who looked after Van Gogh at Auvers-sur-Oise; head and shoulders, wild pale hair, moustache, dark coat. The real man, not the painting; the photograph's date is unknown, so never present it as taken in 1890 or with Van Gogh.",
+   "orig_size": "1026x1150",
+   "crop": [
+    0,
+    60,
+    1026,
+    1086
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Staedel Museum Frankfurt am Main 1929.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Staedel_Museum_Frankfurt_am_Main_1929.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Staedel_Museum_Frankfurt_am_Main_1929.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "unknown author (Städel Museum archive)",
+   "date": "circa 1929",
+   "depicts": "PHOTOGRAPH, c. 1929, unknown photographer (Städel Museum archive): the Städel museum building in Frankfurt am Main from the street, trees at left, railings and a lamppost. The museum where the painting hung from 1911; it does not show the painting or the 1937 seizure.",
+   "orig_size": "3816x2760",
+   "crop": [
+    0,
+    250,
+    3816,
+    2610
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:\"Portrait du Dr Gachet avec branche de digitale\" (1890) par Vincent Van Gogh - btv1b69041614.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:\"Portrait_du_Dr_Gachet_avec_branche_de_digitale\"_(1890)_par_Vincent_Van_Gogh_-_btv1b69041614.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%22Portrait_du_Dr_Gachet_avec_branche_de_digitale%22_%281890%29_par_Vincent_Van_Gogh_-_btv1b69041614.jpg",
+   "licence": "Public domain (PD-France + PD-US-expired)",
+   "licence_url": "",
+   "author": "unidentified photographer (painting: Vincent van Gogh); Bibliothèque nationale de France",
+   "date": "c. 1920 (BnF: vers 1920)",
+   "depicts": "COLOUR PHOTOGRAPH (autochrome glass plate), c. 1920, unidentified photographer (Bibliothèque nationale de France, RES PHOTO EH9-1 (214)): Van Gogh's Portrait of Dr Gachet (first version, 1890) in an ornate gilt frame on an easel; Gachet leans his head on his hand, foxglove in a glass and yellow books on the red table. A real photograph of the lost painting taken decades before it vanished from view; colours shifted orange by the old plate. The Commons scan is mirror-reversed (the book lettering reads backwards), so it was flipped horizontally to show the painting the right way round. Not a photograph of the 1990 sale and not of where it is now. CROP is in the ORIGINAL scan px; the crop was then MIRRORED horizontally (ImageOps.mirror) to undo the reversed scan.",
+   "orig_size": "1944x2304",
+   "crop": [
+    300,
+    380,
+    1640,
+    1720
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Van Gogh - Bildnis Doktor Gachet.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Doktor_Gachet.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Van_Gogh_-_Bildnis_Doktor_Gachet.jpeg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Vincent van Gogh (repro from art book)",
+   "date": "June 1890",
+   "depicts": "DETAIL of the same printed colour reproduction as B04: Gachet's face, pale blue eyes, cheek on his hand. A copy of the painting, not the painting and not a recent sighting of it. (crop taken on the 3840x5058 thumb: [250,480,2170,2080])",
+   "orig_size": "3858x5082",
+   "crop": [
+    251,
+    482,
+    2181,
+    2090
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-16; PD only. Processing: crop + Lanczos resize only, EXCEPT B01, mirrored horizontally to undo a reversed scan of the autochrome (book lettering reads backwards in the scan). No AI, no colourisation, no retouching. Crop boxes in images_source.",
+ "fixes_1216": [
+  "blind check: B05 vo \"publicly confirmed\" (NYT 2024 report unconfirmed); B02 cap DR GACHET (photo not from 1890)",
+  "owner: B01<->B04 swapped (c.1920 autochrome murky at 270px; printed reproduction leads, called a printed copy in VO); caption already lists both"
+ ]
+}

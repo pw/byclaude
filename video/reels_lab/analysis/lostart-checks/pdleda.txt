@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS:
+- su B05 vo "By the end of that century, it was gone." -> "By about seventeen hundred, it was gone." (caption.txt "By the end of the 1600s it was gone." -> "By about 1700 it was gone."). Reason: dal Pozzo 1625 is the last sure sighting, but a 1692 Fontainebleau inventory still lists "Une Léda, peinte sur bois, de Léonard de Vincy" (maybe a copy, but not proven gone); Royal Collection says lost c.1700, Borghese "by the 18th century". Sources: https://borghese.gallery/collection/paintings/leda-and-the-swan.html ; https://openscience.fr/IMG/pdf/iste_artsci25v9n2_2.pdf ; https://www.rct.uk/collection/912518/the-head-of-leda
+- su B01 vo "This Leonardo da Vinci has been lost..." -> "Leonardo da Vinci's Leda has been lost for about three hundred years. This is a copy, probably by one of his assistants." (the opener reads as the picture being the Leonardo).
+- su B01 cap "LOST\n300 YEARS" -> "COPY OF A\nLOST LEONARDO"; B03 cap "TWINS\nFROM EGGS" -> "COPIES SHOW\nTWINS FROM EGGS" (so a copy is never captioned as the original).
+Checked OK: 1625, dal Pozzo, Fontainebleau, "three long panels which have split" (quote on Borghese page and Wikipedia), two pairs of twins, "may have been destroyed", "never proved". No living persons, no violence words.
+Stamp: "Still unsolved" is fair. A 2025 ISTE OpenScience paper floats that the Wilton House copy might be Leonardo's own; it is a hypothesis, standard references still say Cesare da Sesto copy.
+
+PICTURES:
+- B03: NUDITY RISK. Four nude infants; the left-centre boy's genitals are visible at about x590-640, y650-690 (1600x1200 source). Re-crop to the right-hand child and the two heads (x>=700, y<=620) or drop it; check the rendered frame.
+- B01: safe; Leda cut at the collarbone, no breast. The swan's head looks like a dolphin; harmless.
+- B04/B05: etchings are 1630s-1690s (B05 shows the horseshoe stair, built 1630s), not 1625; fine as a generic palace view. A small statue in B05 top-centre is a tiny etching, low risk.
+Licences: Melzi copy and Windsor Head of Leda (flat 2-D, PD-Art valid), Rijksmuseum etchings CC0: all fine.

@@ -1,0 +1,222 @@
+{
+ "title": "Leonardo's Lost Leda",
+ "subtitle": "Florence and Fontainebleau · 1505-1700",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Leonardo da Vinci's Leda has been lost for about three hundred years. This is a copy, probably by one of his assistants.",
+   "cap": "COPY OF A\nLOST LEONARDO",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING (detail), c. 1505-1515, workshop / circle of Leonardo da Vinci, probably Francesco Melzi (the 'Spiridon Leda', Uffizi, Florence): Leda's head with braided red-gold hair, eyes lowered, bare shoulders, the swan's head and beak beside her. A COPY of Leonardo's lost painting, not the lost painting and not by Leonardo's own hand; cropped above the chest."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He drew her face again and again, down to every braid. This drawing is his own.",
+   "cap": "HIS OWN\nDRAWING",
+   "img": "B02",
+   "picture": "DRAWING (pen and ink over black chalk), c. 1504-1508, Leonardo da Vinci (Royal Collection, RCIN 912518, 'The head of Leda'): a woman's head turned down, intricately braided and coiled hair, loose curls. Leonardo's own study for Leda; it is a drawing, not the lost painting."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Copies show the whole picture: Leda, the swan, and two pairs of twins hatching from eggs.",
+   "cap": "COPIES SHOW\nTWINS FROM EGGS",
+   "img": "B03",
+   "picture": "OIL PAINTING (detail), c. 1505-1515, workshop / circle of Leonardo, probably Francesco Melzi (the 'Spiridon Leda', Uffizi): the lower left corner - four infants (two pairs of twins) climbing out of broken eggshells in the grass. Part of the same COPY as B01; not Leonardo's own hand."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In sixteen twenty-five, a visiting scholar saw it at the French royal palace of Fontainebleau. Even then, its wooden panels had split.",
+   "cap": "FONTAINEBLEAU",
+   "img": "B04",
+   "picture": "ETCHING, 17th century, Israël Silvestre (Rijksmuseum RP-P-OB-74.146), titled 'Veuë du Chasteau de Fontaine bleau': the palace of Fontainebleau seen across a park, trees and small figures in the foreground. A general view of the palace; it does not show the painting, the 1625 visit or the room where it hung, and it may be later than 1625."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "By about seventeen hundred, it was gone. It may have been destroyed. What became of it has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "ETCHING, 17th century, Israël Silvestre (Rijksmuseum RP-P-OB-74.147), titled 'Autre veuë du bastiment de la cour du cheval blanc': the Cour du Cheval-Blanc at Fontainebleau with its horseshoe staircase, a statue on a pedestal, small figures. A view of the palace; it does not show the painting or its loss."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Leonardo da Vinci painted a standing Leda and the Swan (c. 1505-1510; the 1508 painting), now lost ('This Leonardo da Vinci')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)",
+    "https://mini-site.louvre.fr/trimestriel/2019/l%C3%A9onard_de_vinciGB/98/",
+    "https://news.artnet.com/art-world/the-hunt-leonardo-lost-leda-swan-2448071"
+   ]
+  },
+  {
+   "claim": "It was lost in the late 17th century (Louvre) / destroyed around 1700 (Royal Collection Trust); i.e. about three hundred years ago ('lost for about three hundred years'; 'LOST 300 YEARS'; 'By the end of that century, it was gone' = the seventeenth century, after the 1625 sighting; one account has it in the Fontainebleau inventory until 1692)",
+   "sources": [
+    "https://mini-site.louvre.fr/trimestriel/2019/l%C3%A9onard_de_vinciGB/98/",
+    "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-head-of-leda",
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)"
+   ]
+  },
+  {
+   "claim": "B01/B03 are from the 'Spiridon Leda' (Uffizi), a copy of Leonardo's composition, probably by a studio assistant / Francesco Melzi, c. 1505-1515; the Louvre calls it workshop of Leonardo, probably by a close collaborator ('This is a copy, probably by one of his assistants')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)",
+    "https://mini-site.louvre.fr/trimestriel/2019/l%C3%A9onard_de_vinciGB/98/",
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Uffizi)"
+   ]
+  },
+  {
+   "claim": "Leonardo made several drawn studies of Leda's head and elaborate braided hair (Royal Collection RCIN 912515-912518, c. 1504-1508); B02 is RCIN 912518, pen and ink over black chalk ('He drew her face again and again, down to every braid. This drawing is his own.'; 'HIS OWN DRAWING')",
+   "sources": [
+    "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-head-of-leda",
+    "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Head_of_Leda_-_Google_Art_Project.jpg",
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)"
+   ]
+  },
+  {
+   "claim": "The composition, known from copies, shows Leda standing with the swan and two sets of twins hatching from broken eggshells ('Copies show the whole picture: Leda, the swan, and two pairs of twins hatching from eggs'; 'TWINS FROM EGGS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)",
+    "https://mini-site.louvre.fr/trimestriel/2019/l%C3%A9onard_de_vinciGB/98/",
+    "https://www.collezionegalleriaborghese.it/en/opere/leda-3"
+   ]
+  },
+  {
+   "claim": "In 1625 the Italian scholar Cassiano dal Pozzo saw the painting at the French royal Château de Fontainebleau and recorded it was in a bad state because it was painted on three long (wooden) panels which had split apart, losing paint ('In sixteen twenty-five, a visiting scholar saw it at the French royal palace of Fontainebleau. Even then, its wooden panels had split.'; 'FONTAINEBLEAU 1625')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)",
+    "https://news.artnet.com/art-world/the-hunt-leonardo-lost-leda-swan-2448071",
+    "https://openscience.fr/New-research-on-Leda-and-the-Swan-by-Leonardo-da-Vinci-at-Wilton-House",
+    "https://www.arte.it/leonardo/-17343"
+   ]
+  },
+  {
+   "claim": "B04/B05 are 17th-century etchings of the palace of Fontainebleau by Israël Silvestre (Rijksmuseum RP-P-OB-74.146 and 74.147; Rijksmuseum dating 1631-1691; CC0)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Gezicht_op_het_kasteel_van_Fontainebleau,_RP-P-OB-74.146.jpg",
+    "http://hdl.handle.net/10934/RM0001.COLLECT.176117"
+   ]
+  },
+  {
+   "claim": "It may have been destroyed: Wikipedia 'probably deliberately destroyed'; RCT 'destroyed around 1700'; Artnet: it may have fallen into disrepair or been destroyed by a prudish owner - none of this is proved ('It may have been destroyed. What became of it has never been proved.'; 'NEVER PROVED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)",
+    "https://news.artnet.com/art-world/the-hunt-leonardo-lost-leda-swan-2448071",
+    "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-head-of-leda"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: still considered lost by the museums (Louvre, Uffizi, RCT); a minority reassessment (Pomerol & Popis, ISTE Arts et Sciences, July 2025, and a 2023 article) argues the Wilton House version may be Leonardo's own; it is catalogued as a copy (Cesare da Sesto) and the claim is unproven - hence 'never been proved', not 'never found'",
+   "sources": [
+    "https://openscience.fr/New-research-on-Leda-and-the-Swan-by-Leonardo-da-Vinci-at-Wilton-House",
+    "https://doaj.org/article/c4fc62cbd727482bbacbfd2f182382bd",
+    "https://en.wikipedia.org/wiki/Leda_and_the_Swan_(Leonardo)"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Leda Melzi Uffizi.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Leda_Melzi_Uffizi.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Leda_Melzi_Uffizi.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Francesco Melzi (attributed), after Leonardo da Vinci",
+   "date": "1508-1515",
+   "depicts": "OIL PAINTING (detail), c. 1505-1515, workshop / circle of Leonardo da Vinci, probably Francesco Melzi (the 'Spiridon Leda', Uffizi, Florence): Leda's head with braided red-gold hair, eyes lowered, bare shoulders, the swan's head and beak beside her. A COPY of Leonardo's lost painting, not the lost painting and not by Leonardo's own hand; cropped above the chest.",
+   "orig_size": "1500x2519",
+   "crop": [
+    540,
+    525,
+    1140,
+    925
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Leonardo da Vinci - Head of Leda - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Head_of_Leda_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Leonardo_da_Vinci_-_Head_of_Leda_-_Google_Art_Project.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-1923)",
+   "licence_url": "",
+   "author": "Leonardo da Vinci",
+   "date": "c. 1504-1506 (RCT: c. 1505-8)",
+   "depicts": "DRAWING (pen and ink over black chalk), c. 1504-1508, Leonardo da Vinci (Royal Collection, RCIN 912518, 'The head of Leda'): a woman's head turned down, intricately braided and coiled hair, loose curls. Leonardo's own study for Leda; it is a drawing, not the lost painting.",
+   "orig_size": "2222x2672",
+   "crop": [
+    0,
+    150,
+    2222,
+    2350
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Leda Melzi Uffizi.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Leda_Melzi_Uffizi.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Leda_Melzi_Uffizi.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Francesco Melzi (attributed), after Leonardo da Vinci",
+   "date": "1508-1515",
+   "depicts": "OIL PAINTING (detail), c. 1505-1515, workshop / circle of Leonardo, probably Francesco Melzi (the 'Spiridon Leda', Uffizi): the lower left corner - four infants (two pairs of twins) climbing out of broken eggshells in the grass. Part of the same COPY as B01; not Leonardo's own hand.",
+   "orig_size": "1500x2519",
+   "crop": [
+    0,
+    1690,
+    640,
+    2170
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Gezicht op het kasteel van Fontainebleau, RP-P-OB-74.146.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_het_kasteel_van_Fontainebleau,_RP-P-OB-74.146.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Gezicht_op_het_kasteel_van_Fontainebleau%2C_RP-P-OB-74.146.jpg",
+   "licence": "CC0 (Rijksmuseum)",
+   "licence_url": "",
+   "author": "Israël Silvestre (printmaker); Rijksmuseum",
+   "date": "1631-1691 (Rijksmuseum range)",
+   "depicts": "ETCHING, 17th century, Israël Silvestre (Rijksmuseum RP-P-OB-74.146), titled 'Veuë du Chasteau de Fontaine bleau': the palace of Fontainebleau seen across a park, trees and small figures in the foreground. A general view of the palace; it does not show the painting, the 1625 visit or the room where it hung, and it may be later than 1625.",
+   "orig_size": "2284x1600",
+   "crop": [
+    160,
+    110,
+    2155,
+    1430
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Gezicht op het Hof van het Witte Paard en gevel van kasteel Fontainebleau, RP-P-OB-74.147.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_het_Hof_van_het_Witte_Paard_en_gevel_van_kasteel_Fontainebleau,_RP-P-OB-74.147.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Gezicht_op_het_Hof_van_het_Witte_Paard_en_gevel_van_kasteel_Fontainebleau%2C_RP-P-OB-74.147.jpg",
+   "licence": "CC0 (Rijksmuseum)",
+   "licence_url": "",
+   "author": "Israël Silvestre (printmaker); Rijksmuseum",
+   "date": "1631-1691 (Rijksmuseum range)",
+   "depicts": "ETCHING, 17th century, Israël Silvestre (Rijksmuseum RP-P-OB-74.147), titled 'Autre veuë du bastiment de la cour du cheval blanc': the Cour du Cheval-Blanc at Fontainebleau with its horseshoe staircase, a statue on a pedestal, small figures. A view of the palace; it does not show the painting or its loss.",
+   "orig_size": "2264x1504",
+   "crop": [
+    160,
+    110,
+    2135,
+    1280
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-16; PD/CC0 only. Processing: plain crop + Lanczos resize only (B01 and B03 enlarged ~2.5x from a 1500-px scan; no AI, no colourisation, no upscaler model). Crop boxes in images_source.crop (source px).",
+ "fixes_1216": [
+  "blind check: B01 vo names Leda + cap COPY OF A LOST LEONARDO (copy never captioned as the original); B03 cap COPIES SHOW...; B05 by about 1700 (1692 inventory still lists a Leda); owner: B03 re-cropped from the builder PNG box (440,20,1460,560) to the two upper twins, no genitals in frame",
+  "owner: B04 cap FONTAINEBLEAU (etching is later than 1625)"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdpoppies",
+ "kicker": "VAN GOGH'S STOLEN POPPIES",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdpoppies",
+   "img": "B01",
+   "vo": "This Van Gogh was cut from its frame in a Cairo museum, and has never been found. This is a printed copy.",
+   "cap": "CUT FROM\nITS FRAME",
+   "amber": true
+  },
+  {
+   "src": "pdpoppies",
+   "img": "B02",
+   "vo": "He painted it in Paris in the eighteen-eighties: poppies and yellow flowers against the dark.",
+   "cap": "VAN GOGH\nIN PARIS"
+  },
+  {
+   "src": "pdpoppies",
+   "img": "B03",
+   "vo": "An Egyptian collector, Mohamed Mahmoud Khalil, took it home. After he and his wife died, their house on the Nile became a museum.",
+   "cap": "THE KHALIL\nCOLLECTION"
+  },
+  {
+   "src": "pdpoppies",
+   "img": "B04",
+   "vo": "In the nineteen seventies it was stolen from there, and was recovered years later, in Kuwait.",
+   "cap": "STOLEN\nONCE BEFORE"
+  },
+  {
+   "src": "pdpoppies",
+   "img": "B05",
+   "vo": "In August twenty ten it was taken again, in opening hours. Only seven of its forty-three cameras were working. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

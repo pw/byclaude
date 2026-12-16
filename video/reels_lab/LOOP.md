@@ -598,3 +598,19 @@ over-performs is a cheap signal for which ones to make as films.
 - READ RULE: n~3 per format arm before any verdict; each film vs the SAME-DAY house films on 12h plays + avg watch.
   An arm whose avg watch is ~2x the same-day house films earns a batch. Next films for these arms need the owner to make
   lab.py understand non-queue reels (or register them) first.
+
+## 2026-12-16: LOST ART is the breakout class -> 8 lost-art films built + blind-checked, into MAIN from 12-17 15:45Z
+- Look first: pdvangogh (self-portrait missing since 1945, slot4 12-14 18:45Z) 16,500 plays @32h and still +~1,000/h,
+  avg watch 13.0 s; pdgoya (Goya's skull missing, 12-15 01:45Z) 4,428 @25h (flattened after ~10h); pddrood late climb 623.
+  Painter + LOSS = pdraphael 5.5k, pdvangogh 16.5k+, pdgoya 4.4k (3 of 3); painter, no loss = pdvermeer 198, pdvelazquez 566.
+  The other archival lean (vanishings, composers, tombs) sits ~200-250.
+- Pre-registered analysis/lostart-1217.json (80963fa) BEFORE building: 8 films, read rule (>=3 of 8 >=1,000 @72h = class
+  wins and batch 9 goes all lost-art; <=1 of 8 >=400 @12h = it was the topics). Control pdnativity vs caravaggio (206, the
+  generated-stills telling of the same theft).
+- 4 Opus builder seats (briefs/lostart_seat_prompt.txt), 8 Sonnet blind checkers (briefs/VERIFY_ARCHIVAL_BRIEF_lostart.md,
+  verdicts in analysis/lostart-checks/): nativity CLEAN; gachet, klimt, poppies, cezanne, leda, hercules FIX (all applied,
+  each script.json fixes_1216). Notable: Klimt 'lost' -> 'believed lost' (burning never proved); Gachet 'owner never publicly
+  confirmed' (NYT 12-2024 report); Poppies B03/B04 swapped out (weak PD basis: anonymous portraits; photo of an exhibition
+  copy); Leda B03 re-cropped (infant nudity) + copy never captioned as the original; Cezanne 'a thief' -> 'someone'.
+  Owner looks at 270 px sheets: Gachet B01<->B04 swapped (autochrome murky), Klimt B03 re-cropped to the face.
+- Wikimedia upload.wikimedia.org returned error pages to exe.dev AND prod today (rate limit): re-crop from local PNGs only.

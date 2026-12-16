@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdklimt",
+ "kicker": "KLIMT'S LOST PAINTINGS",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdklimt",
+   "img": "B01",
+   "vo": "Three huge paintings by Gustav Klimt are believed lost in a fire in May nineteen forty-five. This is part of one, in an old photograph.",
+   "cap": "BELIEVED LOST\nMAY 1945",
+   "amber": true
+  },
+  {
+   "src": "pdklimt",
+   "img": "B02",
+   "vo": "He painted them for the University of Vienna. Eighty-seven professors protested. He returned the fee and took the paintings back.",
+   "cap": "87 PROFESSORS\nPROTESTED"
+  },
+  {
+   "src": "pdklimt",
+   "img": "B03",
+   "vo": "In the war, all three were sent for safekeeping to a castle north of Vienna.",
+   "cap": "STORED\n1943"
+  },
+  {
+   "src": "pdklimt",
+   "img": "B04",
+   "vo": "This is the castle in sixteen seventy-two. In May nineteen forty-five, as the war in Europe ended, it burned.",
+   "cap": "THE CASTLE\nBURNED"
+  },
+  {
+   "src": "pdklimt",
+   "img": "B05",
+   "vo": "The paintings are believed to have burned with it. That has never been proved. We know them from old photographs.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdhercules",
+ "kicker": "MICHELANGELO'S LOST HERCULES",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdhercules",
+   "img": "B01",
+   "vo": "Michelangelo's marble Hercules has been missing for three hundred years. This old engraving is thought to show it.",
+   "cap": "MISSING\n300+ YEARS",
+   "amber": true
+  },
+  {
+   "src": "pdhercules",
+   "img": "B02",
+   "vo": "He carved it in Florence at about eighteen, larger than life. This is Michelangelo, fifty years later.",
+   "cap": "CARVED\nc. 1493"
+  },
+  {
+   "src": "pdhercules",
+   "img": "B03",
+   "vo": "It stood in the Strozzi palace until fifteen twenty-nine, when it was bought for the King of France.",
+   "cap": "TO FRANCE\n1529"
+  },
+  {
+   "src": "pdhercules",
+   "img": "B04",
+   "vo": "At Fontainebleau, from fifteen ninety-four, it stood at the centre of a garden by the carp pond, for over a century.",
+   "cap": "FONTAINEBLEAU"
+  },
+  {
+   "src": "pdhercules",
+   "img": "B05",
+   "vo": "Around seventeen thirteen, its garden was cleared away. A later note, in the margin of the royal accounts, reads: \"It has disappeared. I saw it in my youth.\" It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

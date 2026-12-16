@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdkunsthal",
+ "kicker": "THE ROTTERDAM ART THEFT",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdkunsthal",
+   "img": "B01",
+   "vo": "This Gauguin has been missing since twenty twelve, with two Monets and a Picasso. This is the picture police released.",
+   "cap": "MISSING\nSINCE 2012",
+   "amber": true
+  },
+  {
+   "src": "pdkunsthal",
+   "img": "B02",
+   "vo": "At about three in the morning, thieves broke into Rotterdam's Kunsthal. In under three minutes, they took seven works.",
+   "cap": "UNDER\nTHREE MINUTES"
+  },
+  {
+   "src": "pdkunsthal",
+   "img": "B03",
+   "vo": "Among them, this Monet, a Matisse, a Lucian Freud, and Meyer de Haan's self-portrait.",
+   "cap": "SEVEN\nWORKS"
+  },
+  {
+   "src": "pdkunsthal",
+   "img": "B04",
+   "vo": "And the other Monet. Men were arrested in Romania. One suspect's mother said she had burned them in her stove.",
+   "cap": "SHE SAID\nSHE BURNED THEM"
+  },
+  {
+   "src": "pdkunsthal",
+   "img": "B05",
+   "vo": "Later she took it back. Her stove's ash held old paint and nails. Which works burned, if any, has never been settled. None has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

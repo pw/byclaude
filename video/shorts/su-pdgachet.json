@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdgachet",
+ "kicker": "THE VANISHED VAN GOGH",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdgachet",
+   "img": "B01",
+   "vo": "This Van Gogh has not been seen in public since nineteen ninety. This is a printed copy of it.",
+   "cap": "UNSEEN\nSINCE 1990",
+   "amber": true
+  },
+  {
+   "src": "pdgachet",
+   "img": "B02",
+   "vo": "He painted his doctor, Gachet, in June eighteen ninety, weeks before his own death. He wrote of its “heartbroken expression of our time.”",
+   "cap": "DR GACHET"
+  },
+  {
+   "src": "pdgachet",
+   "img": "B03",
+   "vo": "In nineteen eleven it went to this Frankfurt museum. In nineteen thirty-seven the Nazis took it, as “degenerate” art.",
+   "cap": "SEIZED\n1937"
+  },
+  {
+   "src": "pdgachet",
+   "img": "B04",
+   "vo": "In nineteen ninety it sold for eighty-two and a half million dollars, then an auction record.",
+   "cap": "$82.5\nMILLION"
+  },
+  {
+   "src": "pdgachet",
+   "img": "B05",
+   "vo": "Later it was sold again, privately. It has not been shown in public since. Its owner has never been publicly confirmed.",
+   "cap": "OWNER NEVER\nCONFIRMED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

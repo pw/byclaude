@@ -1,0 +1,233 @@
+{
+ "title": "Van Gogh's Poppy Flowers, Cut From Its Frame",
+ "subtitle": "Mohamed Mahmoud Khalil Museum, Cairo · August 2010",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Van Gogh was cut from its frame in a Cairo museum, and has never been found. This is a printed copy.",
+   "cap": "CUT FROM\nITS FRAME",
+   "amber": true,
+   "img": "B01",
+   "picture": "COLOUR REPRODUCTION (copied from an art book) of Van Gogh's OIL PAINTING 'Poppy Flowers' / 'Vase with Flowers' (Paris, 1886-87): a dark vase of small yellow flowers with two red poppies against a dark brown ground; square crop, the base of the vase and table cut. A printed copy of the stolen painting, NOT the painting and NOT a photograph taken in the museum; colours from an old reproduction."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He painted it in Paris in the eighteen-eighties: poppies and yellow flowers against the dark.",
+   "cap": "VAN GOGH\nIN PARIS",
+   "img": "B02",
+   "picture": "OIL PAINTING (self-portrait), spring 1887, Paris, Vincent van Gogh (Art Institute of Chicago, 1954.326): his face and red beard in dotted strokes, brown coat. Painted in Paris in the same period as the lost picture; it is not the lost painting and was never in Cairo."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "An Egyptian collector, Mohamed Mahmoud Khalil, took it home. After he and his wife died, their house on the Nile became a museum.",
+   "cap": "THE KHALIL\nCOLLECTION",
+   "img": "B03",
+   "picture": "PRINTED COPY (detail): the yellow flowers of Poppy Flowers, from the same art-book reproduction as B01. Not a picture of Khalil or the museum."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In the nineteen seventies it was stolen from there, and was recovered years later, in Kuwait.",
+   "cap": "STOLEN\nONCE BEFORE",
+   "img": "B04",
+   "picture": "PRINTED COPY (detail): the red poppies of Poppy Flowers, from the same art-book reproduction as B01. Not the museum, not the 1970s theft."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In August twenty ten it was taken again, in opening hours. Only seven of its forty-three cameras were working. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "DETAIL (lower part) of the same printed colour reproduction as B01: the dark vase, two red poppies, small yellow sprigs on the table. A copy of the painting; not a photograph of the museum, the empty frame or the 2010 theft."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Van Gogh's 'Poppy Flowers' (also 'Vase and Flowers', 'Vase with Viscaria', 'Vase with Flowers') was cut from its frame and stolen from the Mohamed Mahmoud Khalil Museum (Giza, Cairo) in August 2010 ('This Van Gogh was cut from its frame in a Cairo museum', 'CUT FROM ITS FRAME'; title; caption). Day differs by source (Sat 21 / Sun 22 Aug), so no day is given.",
+   "sources": [
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice",
+    "https://en.wikipedia.org/wiki/Mohamed_Mahmoud_Khalil_Museum",
+    "https://rehs.com/eng/?p=53076",
+    "https://en.wikipedia.org/wiki/Poppy_Flowers"
+   ]
+  },
+  {
+   "claim": "STATUS: never found / still missing (Rehs Galleries 'Still Missing: The Giza Van Gogh', 5 Apr 2024: not recovered; The Art Newspaper 2021: not traced since 2010; no recovery reported 2024-26; Wikipedia infobox 'Switzerland' is unexplained in the text and unsupported by any source found) ('has never been found', 'It has never been found', 'NEVER FOUND'; title; caption).",
+   "sources": [
+    "https://rehs.com/eng/?p=53076",
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice",
+    "https://news.artnet.com/market/unsolved-art-heists-the-missing-paintings-of-vincent-van-gogh-35614"
+   ]
+  },
+  {
+   "claim": "B01/B05 are a printed colour reproduction copied from an art book (Commons 'Copied from an art book'; this is the lead image of the Wikipedia article) ('This is a printed copy'; caption).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+    "https://en.wikipedia.org/wiki/Poppy_Flowers"
+   ]
+  },
+  {
+   "claim": "Van Gogh painted it in Paris in the 1880s (Art Newspaper: probably summer 1886; Wikipedia: believed 1887): small yellow blooms with contrasting red poppies against a dark background ('He painted it in Paris in the eighteen-eighties: poppies and yellow flowers against the dark'; caption).",
+   "sources": [
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice",
+    "https://en.wikipedia.org/wiki/Poppy_Flowers",
+    "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Pechnelken.jpeg"
+   ]
+  },
+  {
+   "claim": "B02 is Van Gogh's Self-Portrait, 1887, painted in Paris (Art Institute of Chicago 1954.326) ('VAN GOGH IN PARIS'; caption 'a Van Gogh self-portrait from Paris in 1887').",
+   "sources": [
+    "https://www.artic.edu/artworks/80607",
+    "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_1954.326_-_Art_Institute_of_Chicago.jpg"
+   ]
+  },
+  {
+   "claim": "The Egyptian collector and politician Mohamed Mahmoud Khalil (1877-1953) acquired the painting (Art Newspaper: bought it in Paris, possibly as early as the 1920s); after his death and his wife's death in 1960 the house and collection went to the state and became the museum, in his palace/mansion on the Nile at Giza, opened 1962 ('An Egyptian collector, Mohamed Mahmoud Khalil, took it home. After he and his wife died, their house on the Nile became a museum'; 'THE KHALIL COLLECTION'; caption). Deaths stated plainly.",
+   "sources": [
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice",
+    "https://en.wikipedia.org/wiki/Mohamed_Mahmoud_Khalil_Museum",
+    "https://www.theartnewspaper.com/2021/04/12/cairos-palatial-museum-full-of-impressionist-treasuresclosed-for-a-decade-after-a-van-gogh-was-stolenfinally-reopens-to-the-public"
+   ]
+  },
+  {
+   "claim": "B03 shows photographic portraits of Mohamed Mahmoud Khalil and his wife Émilienne Hector née Luce, from the museum's archives (published in Nadia Radwan, Les modernes d'Egypte, 2017).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Mohamed_Mahmoud_Khalil_and_Emilienne_Luce_his_wife_1920s.png",
+    "https://en.wikipedia.org/wiki/Mohamed_Mahmoud_Khalil_Museum"
+   ]
+  },
+  {
+   "claim": "It had been stolen from the same museum once before, in the late 1970s (Wikipedia: 4 June 1977; Art Newspaper/Fox: 1978), and was recovered in Kuwait (after two or ten years by source) ('In the nineteen seventies it was stolen from there, and was recovered years later, in Kuwait', 'STOLEN ONCE BEFORE'; caption 'late 1970s').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poppy_Flowers",
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice",
+    "https://www.foxnews.com/world/search-still-on-for-stolen-van-gogh-painting"
+   ]
+  },
+  {
+   "claim": "B04 is a detail of a photograph (by Szilas, 2013) of a reproduction shown at the 'Van Gogh, My Dream' exhibition in Budapest; since the original was stolen in 2010 and never recovered, what was shown is a copy.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Vase_with_Viscaria_(stolen)_-_My_Dream.jpg",
+    "https://rehs.com/eng/?p=53076"
+   ]
+  },
+  {
+   "claim": "The 2010 theft happened while the museum was open (Art Newspaper: the thief cut the canvas from its frame during opening hours; Rehs: discovered a couple of hours after opening) ('taken again, in opening hours'; caption).",
+   "sources": [
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice",
+    "https://rehs.com/eng/?p=53076"
+   ]
+  },
+  {
+   "claim": "Egypt's prosecutor general Abdel-Meguid Mahmoud said none of the museum's alarms and only seven of its 43 surveillance cameras were working ('Only seven of its forty-three cameras were working'; caption).",
+   "sources": [
+    "https://www.nbcnews.com/id/wbna38798000",
+    "https://rehs.com/eng/?p=53076",
+    "https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Van Gogh - Vase mit Pechnelken.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Vincent van Gogh (copied from an art book)",
+   "date": "Paris, Summer 1886 (Commons)",
+   "depicts": "COLOUR REPRODUCTION (copied from an art book) of Van Gogh's OIL PAINTING 'Poppy Flowers' / 'Vase with Flowers' (Paris, 1886-87): a dark vase of small yellow flowers with two red poppies against a dark brown ground; square crop, the base of the vase and table cut. A printed copy of the stolen painting, NOT the painting and NOT a photograph taken in the museum; colours from an old reproduction. Enlarged ~3x (Lanczos) from a 538 px source: soft.",
+   "orig_size": "538x640",
+   "crop": [
+    0,
+    30,
+    538,
+    568
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Vincent van Gogh - Self-Portrait - 1954.326 - Art Institute of Chicago.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_1954.326_-_Art_Institute_of_Chicago.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Vincent_van_Gogh_-_Self-Portrait_-_1954.326_-_Art_Institute_of_Chicago.jpg",
+   "licence": "Public domain (PD-old) + CC0 (photograph)",
+   "licence_url": "",
+   "author": "Vincent van Gogh",
+   "date": "1887",
+   "depicts": "OIL PAINTING (self-portrait), spring 1887, Paris, Vincent van Gogh (Art Institute of Chicago, 1954.326): his face and red beard in dotted strokes, brown coat. Painted in Paris in the same period as the lost picture; it is not the lost painting and was never in Cairo.",
+   "orig_size": "1774x2250",
+   "crop": [
+    0,
+    300,
+    1774,
+    2074
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Van Gogh - Vase mit Pechnelken.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Vincent van Gogh (copied from an art book)",
+   "date": "Paris, Summer 1886 (Commons)",
+   "depicts": "detail of the same art-book reproduction: the yellow flowers",
+   "orig_size": "538x640",
+   "crop": [
+    50,
+    50,
+    488,
+    366
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Van Gogh - Vase mit Pechnelken.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Vincent van Gogh (copied from an art book)",
+   "date": "Paris, Summer 1886 (Commons)",
+   "depicts": "detail of the same art-book reproduction: the red poppies",
+   "orig_size": "538x640",
+   "crop": [
+    0,
+    306,
+    303,
+    534
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Van Gogh - Vase mit Pechnelken.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Van_Gogh_-_Vase_mit_Pechnelken.jpeg",
+   "licence": "Public domain (PD-Art / PD-old)",
+   "licence_url": "",
+   "author": "Vincent van Gogh (copied from an art book)",
+   "date": "Paris, Summer 1886 (Commons)",
+   "depicts": "DETAIL (lower part) of the same printed colour reproduction as B01: the dark vase, two red poppies, small yellow sprigs on the table. A copy of the painting; not a photograph of the museum, the empty frame or the 2010 theft. Enlarged ~3x (Lanczos): soft.",
+   "orig_size": "538x640",
+   "crop": [
+    0,
+    330,
+    538,
+    640
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-16; PD/CC0 only (the only pre-theft museum photo of the painting, File:Van Gogh Vase mit Blumen.JPG, is CC BY-SA and was NOT used; museum building photos are all CC BY-SA). Processing: crop + Lanczos resize only (B01/B05 enlarged ~3x from a 538 px source, B03 ~2.2x). No AI, no colourisation, no retouching. Crop boxes in images_source.",
+ "fixes_1216": [
+  "blind check: B04 (2013 exhibition photo of a copy, no photographer PD basis) and B03 (anonymous Khalil portraits, weak PD basis) replaced by details of the B01 art-book reproduction"
+ ]
+}

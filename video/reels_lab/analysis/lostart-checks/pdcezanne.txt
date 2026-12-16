@@ -1,0 +1,18 @@
+VERDICT: FIX (one caption; two optional wording softeners). Stamp holds.
+
+STAMP: View of Auvers-sur-Oise is honestly still missing as of Dec 2026. No recovery report found in 2025-26 news; Wikipedia (current) says "not recovered", FBI Top Ten Art Crimes (2005) still lists it, a 2026 listing says still missing. Only Cezanne recovery in 2026 news is a DIFFERENT painting (Tasse et plat de cerises, Magnani-Rocca, Italy, Aug 2026). A Wikipedia-list snippet about a "1977 theft recovered in Kuwait" is not supported (Ashmolean only got it in 1980); ignore. "Still unsolved." is fair.
+
+WORDS:
+- su vo B05: "a thief came in through a skylight" -> "someone came in through a skylight" (police do not know whether it was one person or several; sources say "burglar/thieves" interchangeably). Optional but safer.
+- caption.txt: "The thief climbed to the roof, came in..." -> "Someone climbed to the roof, came in..." (same reason). "the thief has never been identified" -> "no one has been identified".
+- Everything else checks: skylight over the Hindley Smith Gallery, smoke bomb, fireworks cover, frame cut/smashed, only work taken, GBP 3m, uninsured, 1879-80, Chocquet first owner on record (catalogue raisonne provenance), accepted in lieu of tax, Ashmolean 1980 (Art UK WA1980.79), only Cezanne.
+Sources: https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise ; https://www.cezannecatalogue.com/catalogue/entry.php?id=396 ; https://artuk.org (WA1980.79)
+
+PICTURES:
+- B04: 1890s photochrom of Oxford High Street (aerial view, Radcliffe Camera visible) under cap "OXFORD 1980" and "came to the Ashmolean". Reads as Oxford in 1980 and/or the museum. It is neither, and it is not the theft scene (the theft is in B05 over the painting, which is fine). Fix: change cap "OXFORD\n1980" -> "OXFORD\nIN THE 1890s" (or "OXFORD\nA 1890s VIEW"); the vo keeps the 1980 date. Alternative: swap to a PD period photo of the Ashmolean itself if one is wanted.
+- B01/B05: same painting (B05 a detail crop). Faithful reproduction of a 2-D work by Cezanne (d. 1906): PD basis sound. "Photograph of it, taken before" is true. OK.
+- B02: Cezanne self-portrait c.1878-80 (Phillips Collection), cropped; OK, reads as the painter. B03: Yorck-project Portrait of Victor Chocquet 1876-77; OK.
+
+LICENCE: all four files PD on Commons (PD-old-100 / PD-Art; B04 Library of Congress photochrom PD-old-70, no known restrictions). No weak basis. Yorck Project scans are generally accepted as PD-Art; fine for a 2-D painting.
+
+WALLS: no living private person, no violence/injury, no speculation stated as fact beyond the "someone" point above.

@@ -1,0 +1,13 @@
+VERDICT: FIX (pictures only; words and the stamp are sound)
+
+WORDS: no change needed. Checked hardest:
+- Stamp: still missing. 2010 and 2011 "recovery" announcements (Cairo airport, Italians) were retracted. No 2025-26 find; Iconotheca re-verified "unrecovered" 31 Aug 2026; Argus Jan 2026 and Listverse Aug 2026 say missing. "Still unsolved." is fair.
+- "seven of its forty-three cameras" (and no alarms) = Egypt's prosecutor general, Aug 2010: https://www.irishtimes.com/news/prosecutor-blames-van-gogh-theft-on-lax-security-1.641372 and https://www.cbsnews.com/news/faulty-alarms-blamed-for-van-gogh-theft-in-egypt
+- 1970s theft, recovered in Kuwait "years later": sources disagree (Wikipedia 4 Jun 1977, recovered ~10 yrs later; Art Newspaper 1978, recovered ~2 yrs later). "In the nineteen seventies ... years later" is true on both. Do NOT add a year or "ten years". https://www.theartnewspaper.com/2021/05/21/how-a-van-gogh-painting-was-stolen-from-a-cairo-museumnot-once-but-twice
+- 21 Aug 2010, cut from frame during opening hours; Khalil bought it in Paris; house on the Nile (Giza) became a museum (opened 1962); painted Paris 1886/87: all fine.
+
+PICTURES:
+- B04: DROP/REPLACE. Commons "Vase with Viscaria (stolen) - My Dream.jpg" is a photo of the Budapest "Van Gogh, My Dream" exhibition (2013), medium given as "digital reconstruction of the original colours". Licence basis is only {{PD-old-100}} (the painter), with no licence from the photographer (Szilas) and a possibly new exhibition-made digital reproduction: not a safe PD/CC0 basis. It is also grainy and unlabelled, so beat 4 ("stolen once before") reads as the real painting. Replace with another crop of the B01 art-book reproduction (e.g. upper yellow flowers), keeping "This is a printed copy" valid; also update caption.txt, which names "a photographed copy".
+- B03: WEAK, fix or swap. Both portraits tagged PD-Art (PD-old-70), but PD-Art is for 2-D art, not original photos; basis is only "anonymous author, 'circa 1920s'" from a 2017 book. The woman's portrait looks 1940s, so the date and the PD-old-70 reasoning are shaky. Keep only if you can establish a real PD basis; otherwise replace with a safe crop of B01.
+- B01/B05: OK. Same Commons scan "copied from an art book" of a flat 2-D painting (PD-Art valid, painter d. 1890); vo "This is a printed copy" discloses it. Fine that B05 reuses it.
+- B02: OK (Art Institute of Chicago self-portrait, 1887, PD/CC0).

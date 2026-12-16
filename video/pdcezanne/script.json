@@ -1,0 +1,236 @@
+{
+ "title": "Cézanne's Millennium Theft",
+ "subtitle": "Ashmolean Museum, Oxford · New Year's Eve 1999",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Cézanne was stolen during the millennium fireworks, and has never been found. This is a photograph of it, taken before.",
+   "cap": "STOLEN ON\nMILLENNIUM EVE",
+   "amber": true,
+   "img": "B01",
+   "picture": "COLOUR PHOTOGRAPH OF THE PAINTING, made before it was stolen (the catalogue raisonné's photograph; date of the photograph unknown, never state one): Paul Cézanne's oil on canvas, 1879-80, a group of pale houses among trees in a green valley under a cloudy sky, signed 'P. Cezanne' in red lower left. It is a photograph of the lost painting, not the painting itself and not a view of the real place."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Paul Cézanne painted it around eighteen eighty: a few houses in a green valley, near Paris.",
+   "cap": "CÉZANNE\nc. 1880",
+   "img": "B02",
+   "picture": "OIL PAINTING (self-portrait), 1878-80, Paul Cézanne (Phillips Collection, Washington; Google Art Project scan): head and shoulders, bald crown, full dark beard, olive-green background. Cropped to the head. It is his own face from the same years, not the stolen painting."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Its first owner was his friend, the collector Victor Chocquet.",
+   "cap": "VICTOR\nCHOCQUET",
+   "img": "B03",
+   "picture": "OIL PAINTING, c.1876-77, Paul Cézanne: head of Victor Chocquet, grey swept-back hair, beard, white collar, signed 'P. Cezanne' at left (Yorck Project reproduction). It shows Chocquet, the first owner; it is not the stolen painting."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In nineteen eighty, it came to Oxford's Ashmolean Museum. It was the only Cézanne the museum had.",
+   "cap": "OXFORD\nIN THE 1890s",
+   "img": "B04",
+   "picture": "PHOTOCHROM PRINT (colourised photograph, Detroit Publishing / Photoglob, c.1890-1900, Library of Congress): Oxford seen from above, the High Street running away between old roofs, spires and the dome of the Radcliffe Camera. It is a view of the city a century earlier; it does NOT show the Ashmolean Museum and must not be presented as the museum or as 1980 or 1999."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "On New Year's Eve, nineteen ninety-nine, someone came in through a skylight, under cover of smoke, and cut it from its frame. Nothing else was taken. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "DETAIL of the same pre-theft colour PHOTOGRAPH OF THE PAINTING as B01 (houses, garden walls and trees in the centre of the canvas). A crop of the photograph of the lost painting; not the gallery, not the theft."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The painting was stolen from the Ashmolean Museum, Oxford, on New Year's Eve 1999 during the millennium fireworks, which police believe covered the theft ('stolen during the millennium fireworks', 'STOLEN ON MILLENNIUM EVE', 'On New Year's Eve, nineteen ninety-nine'). Exact minute unclear: most accounts say around midnight, one says about 1.30 am on 1 January; alarm responders arrived 1:43 am, so no clock time is stated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://www.fbi.gov/investigate/violent-crime/art-theft/fbi-top-ten-art-crimes/theft-of-cezannes-view-of-auvers-sur-oise",
+    "https://rehs.com/eng/2024/03/still-missing-the-new-years-eve-heist/",
+    "https://www.thedailybeast.com/the-cezanne-stolen-in-the-perfect-art-heist-for-a-new-millennium"
+   ]
+  },
+  {
+   "claim": "It has never been found/recovered, and the thief has never been identified ('has never been found', 'NEVER FOUND'); Rehs 4 Mar 2024 'Still Missing'; Daily Beast 2017 'It, and the thief, have never been found.'",
+   "sources": [
+    "https://rehs.com/eng/2024/03/still-missing-the-new-years-eve-heist/",
+    "https://www.thedailybeast.com/the-cezanne-stolen-in-the-perfect-art-heist-for-a-new-millennium",
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise"
+   ]
+  },
+  {
+   "claim": "B01/B05 are a colour photograph of the painting itself, necessarily made before the theft since it has not been seen since; the Commons file's source is the Feilchenfeldt/Warman/Nash catalogue raisonné entry, whose provenance marks the work 'stolen December 31, 1999' ('This is a photograph of it, taken before').",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:View_of_Auvers-sur-Oise_Paul_Cezanne.png",
+    "https://www.cezannecatalogue.com/catalogue/entry.php?id=396"
+   ]
+  },
+  {
+   "claim": "Paul Cézanne painted it c.1879-80, oil on canvas, 46 x 55 cm, signed lower left in red; it shows a group of houses in a landscape of the Île-de-France (catalogue title 'Groupe de maisons, paysage d'île de France'; Ashmolean: 'A View of buildings in a valley in the Ile-de-France'); Auvers-sur-Oise lies just north-west of Paris ('around eighteen eighty: a few houses in a green valley, near Paris'; 'CÉZANNE c. 1880'). Exact location of the view is not known, so the VO does not name a village.",
+   "sources": [
+    "https://www.cezannecatalogue.com/catalogue/entry.php?id=396",
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://en.wikipedia.org/wiki/Auvers-sur-Oise"
+   ]
+  },
+  {
+   "claim": "B02 is Cézanne's own self-portrait of 1878-80 ('his face' is implied by the picture, not stated beyond 'Paul Cézanne').",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "https://artsandculture.google.com/asset/kgFrANAtE-1nZg"
+   ]
+  },
+  {
+   "claim": "Victor Chocquet, collector and Cézanne's close friend and early champion, is the first owner listed in the catalogue raisonné provenance (then his widow 1891, sale 1899, Natanson, Cassirer, Walzer-Cassirer, Ashmolean) ('Its first owner was his friend, the collector Victor Chocquet').",
+   "sources": [
+    "https://www.cezannecatalogue.com/catalogue/entry.php?id=396",
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://en.wikipedia.org/wiki/Victor_Chocquet",
+    "https://www.roemerholz.ch/en/victor-chocquet-art-collector-and-friend-of-the-impressionists-renoir-cezanne-monet-manet"
+   ]
+  },
+  {
+   "claim": "It came to the Ashmolean in 1980 (accession WA1980.79; accepted in lieu of tax from the Walzer-Cassirer estate and allocated to the Ashmolean; Macau Daily Times/BBC: acquired in 1980) and was the museum's only Cézanne ('In nineteen eighty, it came to Oxford's Ashmolean Museum. It was the only Cézanne the museum had'; 'OXFORD 1980').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://macaudailytimes.com.mo/?p=122202",
+    "https://www.cezannecatalogue.com/catalogue/entry.php?id=396"
+   ]
+  },
+  {
+   "claim": "The thief climbed scaffolding to the roof, broke a skylight over the gallery, set off a smoke device (a fan spread the smoke), came down a rope ladder, cut the painting from its frame and left ('a thief came in through a skylight, under cover of smoke, and cut it from its frame').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://rehs.com/eng/2024/03/still-missing-the-new-years-eve-heist/",
+    "https://macaudailytimes.com.mo/?p=122202"
+   ]
+  },
+  {
+   "claim": "Only the Cézanne was taken from a room that also held works by Renoir, Rodin and Toulouse-Lautrec ('Nothing else was taken').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://www.fbi.gov/investigate/violent-crime/art-theft/fbi-top-ten-art-crimes/theft-of-cezannes-view-of-auvers-sur-oise",
+    "https://artlyst.com/top-10-most-wanted-stolen-artworks/7/"
+   ]
+  },
+  {
+   "claim": "Caption: Ashmolean valued it at about £3 million; it was not insured; the FBI listed the theft among its top ten art crimes (2005).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/View_of_Auvers-sur-Oise",
+    "https://macaudailytimes.com.mo/?p=122202",
+    "https://www.fbi.gov/investigate/violent-crime/art-theft/fbi-top-ten-art-crimes/theft-of-cezannes-view-of-auvers-sur-oise"
+   ]
+  },
+  {
+   "claim": "B04 is a photochrom of Oxford High Street c.1890-1900 (Library of Congress LCCN2002712613), used as a view of the city only.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:High_Street,_Oxford,_England_LCCN2002712613.tif",
+    "https://www.loc.gov/item/2002712613/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:View of Auvers-sur-Oise Paul Cezanne.png",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_Auvers-sur-Oise_Paul_Cezanne.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/View_of_Auvers-sur-Oise_Paul_Cezanne.png",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Paul Cézanne (photograph of the painting via the Cézanne catalogue raisonné, cezannecatalogue.com entry 396)",
+   "date": "1879-80 (painting)",
+   "depicts": "COLOUR PHOTOGRAPH OF THE PAINTING, made before it was stolen (the catalogue raisonné's photograph; date of the photograph unknown, never state one): Paul Cézanne's oil on canvas, 1879-80, a group of pale houses among trees in a green valley under a cloudy sky, signed 'P. Cezanne' in red lower left. It is a photograph of the lost painting, not the painting itself and not a view of the real place.",
+   "orig_size": "1406x1200",
+   "crop": [
+    0,
+    0,
+    1406,
+    1200
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Paul Cézanne - Self-Portrait - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Paul_Cézanne_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Paul_C%C3%A9zanne_-_Self-Portrait_-_Google_Art_Project.jpg/1920px-Paul_C%C3%A9zanne_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Paul Cézanne",
+   "date": "1878-1880",
+   "depicts": "OIL PAINTING (self-portrait), 1878-80, Paul Cézanne (Phillips Collection, Washington; Google Art Project scan): head and shoulders, bald crown, full dark beard, olive-green background. Cropped to the head. It is his own face from the same years, not the stolen painting.",
+   "orig_size": "3128x4001 (fetched 1920x2456 thumb; crop in thumb px)",
+   "crop": [
+    100,
+    250,
+    1820,
+    1626
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Portrait de Victor Chocquet, par Paul Cézanne, Yorck.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_de_Victor_Chocquet,_par_Paul_Cézanne,_Yorck.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Portrait_de_Victor_Chocquet%2C_par_Paul_C%C3%A9zanne%2C_Yorck.jpg/1920px-Portrait_de_Victor_Chocquet%2C_par_Paul_C%C3%A9zanne%2C_Yorck.jpg",
+   "licence": "Public domain (PD-Art-YorckProject, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Paul Cézanne",
+   "date": "1876-1877",
+   "depicts": "OIL PAINTING, c.1876-77, Paul Cézanne: head of Victor Chocquet, grey swept-back hair, beard, white collar, signed 'P. Cezanne' at left (Yorck Project reproduction). It shows Chocquet, the first owner; it is not the stolen painting.",
+   "orig_size": "2536x3309 (fetched 1920x2505 thumb; crop in thumb px)",
+   "crop": [
+    0,
+    60,
+    1920,
+    1800
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:High Street, Oxford, England LCCN2002712613.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:High_Street,_Oxford,_England_LCCN2002712613.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/High_Street%2C_Oxford%2C_England_LCCN2002712613.tif/lossy-page1-1920px-High_Street%2C_Oxford%2C_England_LCCN2002712613.tif.jpg",
+   "licence": "Public domain (PD-old-70-1923, PD-US-expired)",
+   "licence_url": "",
+   "author": "Detroit Publishing Co. / Photoglob (photochrom), Library of Congress",
+   "date": "c.1890-1900",
+   "depicts": "PHOTOCHROM PRINT (colourised photograph, Detroit Publishing / Photoglob, c.1890-1900, Library of Congress): Oxford seen from above, the High Street running away between old roofs, spires and the dome of the Radcliffe Camera. It is a view of the city a century earlier; it does NOT show the Ashmolean Museum and must not be presented as the museum or as 1980 or 1999.",
+   "orig_size": "7172x5368 (fetched 1920x1437 thumb; crop in thumb px; printed border and caption strip cropped out)",
+   "crop": [
+    40,
+    35,
+    1885,
+    1360
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:View of Auvers-sur-Oise Paul Cezanne.png",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_Auvers-sur-Oise_Paul_Cezanne.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/View_of_Auvers-sur-Oise_Paul_Cezanne.png",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Paul Cézanne (photograph via cezannecatalogue.com)",
+   "date": "1879-80 (painting)",
+   "depicts": "DETAIL of the same pre-theft colour PHOTOGRAPH OF THE PAINTING as B01 (houses, garden walls and trees in the centre of the canvas). A crop of the photograph of the lost painting; not the gallery, not the theft.",
+   "orig_size": "1406x1200",
+   "crop": [
+    300,
+    420,
+    1406,
+    1150
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-16; PD only. Processing: plain crop + Lanczos resize only (B01/B05 source is 1406 px wide, enlarged 1.14x / 1.45x to reach 1600 px; no AI, no colourisation, no retouching). Crop boxes in images_source (thumb px where a thumb was fetched).",
+ "fixes_1216": [
+  "blind check: thief -> someone (number of thieves unknown) in VO + caption; B04 cap OXFORD IN THE 1890s (photochrom, not 1980, not the museum)"
+ ]
+}

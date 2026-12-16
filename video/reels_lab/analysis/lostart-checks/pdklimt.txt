@@ -1,0 +1,19 @@
+VERDICT: FIX (small edits; the stamp survives, not KILL)
+
+WORDS:
+1. su vo B01: "Three huge paintings by Gustav Klimt were lost in a fire in May nineteen forty-five." -> "Three huge paintings by Gustav Klimt are believed lost in a fire in May nineteen forty-five." Reason: B01 states the burning as fact, then B05 says it is unproved; the film contradicts itself. Source: https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings ("not conclusively verified"; Storkovich: "no proof that the paintings were destroyed").
+2. su cap B01: "LOST\nMAY 1945" -> "BELIEVED LOST\nMAY 1945".
+3. title.txt: "Three Klimt paintings were lost in a fire in 1945. That they burned has never been proved." -> "Three Klimt paintings are believed lost in a 1945 fire. That they burned has never been proved."
+4. su vo B02: "He returned the fee and kept the paintings." -> "He returned the fee and took the paintings back." (He bought them back in 1905 with the Lederers' help, https://www.klimt-database.com/en/klimts-artworks/1904-1906/the-klimt-affair-surrounding-the-faculty-paintings/ ; the ministry claimed they were already state property, and Philosophy later went to the Lederers, so "kept" over-reads.) Same edit in caption.txt.
+5. su vo B04 (picture is a 1672 engraving, not the 1945 castle): "...the castle burned." -> "...the castle burned. Here it is in sixteen seventy-two." Or caption.txt already says it; the vo should too.
+6. Optional: caption.txt "who started the fire has never been established" -> "who set the fire has never been firmly established" (SS units are widely named; Falter 2025 says the arsonists remain unidentified, https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich ). No violence wording anywhere; no living persons. Good.
+
+STAMP: Defensible only as "never proved". Most sources (univie, iKlimt, Klimt-Datenbank) treat them as destroyed; no 2025-26 find or solving headline (AI colour reconstructions are not recoveries). Doubt is real: ORF (75 years on, not beyond doubt), Storkovich, ash never examined. Keep "believed" wording (fixes above) so "Still unsolved" means "unproved fate", not "might survive".
+
+PICTURES:
+B01 OK (Medicine detail, art-book reproduction of an old photo).
+B03 weak: a murky crop of Philosophy, near-abstract blur; not false, but unreadable. Re-crop wider (whole painting or Philosophy's central figures).
+B04 see WORDS 5: intact old engraving under "THE CASTLE BURNED" could read as the 1945 building.
+B02 OK (Moritz Nähr 1911).
+
+LICENCE: all five public domain (Klimt d.1918, Nähr d.1945, Vischer 1672); the three paintings are 2-D works, so PD-Art is valid. Only soft spot: B01/B03/B05 are scans "from artbook" (halftone), low risk.

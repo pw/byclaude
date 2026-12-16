@@ -1,0 +1,226 @@
+{
+ "title": "The Kunsthal Theft",
+ "subtitle": "Rotterdam · 16 October 2012",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Gauguin has been missing since twenty twelve, with two Monets and a Picasso. This is the picture police released.",
+   "cap": "MISSING\nSINCE 2012",
+   "amber": true,
+   "img": "B01",
+   "picture": "REPRODUCTION (photograph) of an OIL PAINTING, 1888, Paul Gauguin, 'Femme devant une fenêtre ouverte, dite La Fiancée' (Triton Foundation): a young woman in a red cap seated by an open window with the sea behind. The image is the one Rotterdam police released after the theft (date of the photograph unknown, made before the loss). It is a picture of the lost painting, not the painting itself and not anything from the night of the theft. The woman in it is the painting's sitter: never let VO about a suspect or his mother sit on this picture."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "At about three in the morning, thieves broke into Rotterdam's Kunsthal. In under three minutes, they took seven works.",
+   "cap": "UNDER\nTHREE MINUTES",
+   "img": "B02",
+   "picture": "COLOUR PHOTOGRAPH, 16 August 2008, by Wikimedia user Wikifrits (released PD-self): part of the Kunsthal, Rotterdam, by day, orange roof edge, 'KUNST HAL' sign, glass front, tram wires. Taken four years before the theft; it is not the night of the theft and shows no entry point."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Among them, this Monet, a Matisse, a Lucian Freud, and Meyer de Haan's self-portrait.",
+   "cap": "SEVEN\nWORKS",
+   "img": "B03",
+   "picture": "REPRODUCTION of a PASTEL on paper, 1901, Claude Monet, 'Waterloo Bridge, London' (Triton Foundation): the bridge's arches pale in blue mist, signed lower right. The image police released (AP) after the theft. A picture of the lost pastel, not an oil painting, not a photograph of London."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "And the other Monet. Men were arrested in Romania. One suspect's mother said she had burned them in her stove.",
+   "cap": "SHE SAID\nSHE BURNED THEM",
+   "img": "B04",
+   "picture": "REPRODUCTION of a PASTEL on paper, 1901, Claude Monet, 'Charing Cross Bridge, London' (Wildenstein P 84; Triton Foundation): a misty river with the bridge's piers, signed lower right. The image Rotterdam police released (AP). A picture of the lost pastel; it is not ash, a stove or evidence."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Later she took it back. Her stove's ash held old paint and nails. Which works burned, if any, has never been settled. None has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "REPRODUCTION (scan of a 2010 exhibition-catalogue plate) of an OIL PAINTING, c.1889-91, Meijer (Meyer) de Haan, self-portrait (Triton Foundation), stolen in the same theft: the painter's face, dark fez, red-brown beard, patterned scarf, yellow and red background. Cropped to a square. It is de Haan, the artist, dead since 1895: never a suspect, never 'her'."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Seven works were stolen from the Kunsthal, Rotterdam, in the early hours of 16 October 2012, at about 3 a.m., from a Triton Foundation exhibition marking the Kunsthal's 20th anniversary ('missing since twenty twelve', 'At about three in the morning, thieves broke into Rotterdam's Kunsthal', 'MISSING SINCE 2012').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kunsthal",
+    "https://m.washingtontimes.com/news/2012/oct/16/picasso-monets-stolen-dutch-heist/",
+    "https://www.aljazeera.com/news/2012/10/17/art-heist-baffles-dutch-police",
+    "https://www.interpol.int/News-and-Events/News/2012/INTERPOL-issues-alert-following-theft-of-paintings-from-Kunsthal-Museum-in-The-Netherlands"
+   ]
+  },
+  {
+   "claim": "The seven: Monet 'Waterloo Bridge, London' and 'Charing Cross Bridge, London' (both 1901), Picasso 'Tête d'Arlequin', Gauguin 'Femme devant une fenêtre ouverte, dite La Fiancée' (1888), Matisse 'La Liseuse en blanc et jaune', Meyer de Haan 'Autoportrait' (c.1889-91), Lucian Freud 'Woman with Eyes Closed' ('This Gauguin... with two Monets and a Picasso'; 'this Monet, a Matisse, a Lucian Freud, and Meyer de Haan's self-portrait'; 'And the other Monet'; 'SEVEN WORKS'). The two Monets are pastels (Wildenstein-Plattner pastels catalogue P 84), so the VO says 'works', not 'paintings'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kunsthal",
+    "https://www.interpol.int/News-and-Events/News/2012/INTERPOL-issues-alert-following-theft-of-paintings-from-Kunsthal-Museum-in-The-Netherlands",
+    "https://monet-pastels.wpi.art/oeuvres/cmearj-p84/"
+   ]
+  },
+  {
+   "claim": "The thieves were inside under three minutes (prosecutors: 2 minutes 48 seconds; early reports from CCTV: under two minutes) ('In under three minutes', 'UNDER THREE MINUTES').",
+   "sources": [
+    "https://artdaily.com/news/63996",
+    "https://artdaily.com/news/58489",
+    "https://westportlibrary.libguides.com/KunsthalHeist"
+   ]
+  },
+  {
+   "claim": "B01/B03/B04 are the images of the stolen works that Rotterdam police released (AP) after the theft ('This is the picture police released').",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Charing_Cross_Bridge,_London.jpg",
+    "https://commons.wikimedia.org/wiki/File:Waterloo_Bridge_in_London.jpg",
+    "https://commons.wikimedia.org/wiki/File:Girl_in_Front_of_Open_Window.jpg",
+    "https://www.cbsnews.com/pictures/modern-art-heist-at-dutch-museum"
+   ]
+  },
+  {
+   "claim": "Suspects (Romanian men) were arrested in Romania in 2013 and later convicted ('Men were arrested in Romania').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kunsthal",
+    "https://nltimes.nl/2013/11/27/court-sends-romanian-art-thieves-jail",
+    "https://nos.nl/l/2542903",
+    "https://hyperallergic.com/three-arrests-kunsthal-rotterdam-theft/"
+   ]
+  },
+  {
+   "claim": "The mother of a main suspect said she had burned the works in her stove, then retracted the statement ('One suspect's mother said she had burned them in her stove', 'Later she took it back', 'SHE SAID SHE BURNED THEM'). She is not named (living private person).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kunsthal",
+    "https://www.nytimes.com/2013/07/23/world/europe/romanian-says-her-tale-of-burning-art-treasures-was-a-lie.html",
+    "https://www.dutchnews.nl/news/2013/07/stolen_kunsthal_paintings_thre",
+    "https://salon.com/2013/07/17/stolen_picasso_monet_paintings_believed_to_be_burned_in_a_stove_ap/"
+   ]
+  },
+  {
+   "claim": "Romania's National History Museum found paint/pigment traces and old nails in the stove ash; its researcher called it evidence three works were destroyed but could not say which, and the director would not say the ash came from the stolen works; reports persist that some works were sold beforehand, and a photo of the Freud reportedly circulated in 2018 ('Her stove's ash held old paint and nails. Which works burned, if any, has never been settled').",
+   "sources": [
+    "https://www.dutchnews.nl/news/2013/07/stolen_kunsthal_paintings_thre",
+    "https://salon.com/2013/07/17/stolen_picasso_monet_paintings_believed_to_be_burned_in_a_stove_ap/",
+    "https://nltimes.nl/2019/09/09/photo-painting-stolen-2012-rotterdam-heist-circulating-underworld-report",
+    "https://romania-insider.com/art-heist-of-the-century-ends-up-in-ashes-eur-18-mln-worth-of-famous-paintings-stolen-from-dutch-museum-burned-in-countryside-stove-in-romania"
+   ]
+  },
+  {
+   "claim": "None of the seven has been recovered: NOS (1 Nov 2024) 'De werken blijven spoorloos'; a 2018 'found Picasso' in Romania was a publicity stunt; a 2021 lead on a Monet produced no recovery ('None has ever been found', 'NEVER FOUND').",
+   "sources": [
+    "https://nos.nl/l/2542903",
+    "https://nltimes.nl/node/40995",
+    "https://nltimes.nl/node/53269",
+    "https://en.wikipedia.org/wiki/Kunsthal"
+   ]
+  },
+  {
+   "claim": "B02 is a 2008 daytime photograph of the Kunsthal building (PD-self), four years before the theft.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Rotterdam_Kunsthal.jpg",
+    "https://en.wikipedia.org/wiki/Kunsthal"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Girl in Front of Open Window.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Girl_in_Front_of_Open_Window.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Girl_in_Front_of_Open_Window.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired, deathyear 1903)",
+   "licence_url": "",
+   "author": "Paul Gauguin (image: Police Rotterdam)",
+   "date": "1888 (painting)",
+   "depicts": "REPRODUCTION (photograph) of an OIL PAINTING, 1888, Paul Gauguin, 'Femme devant une fenêtre ouverte, dite La Fiancée' (Triton Foundation): a young woman in a red cap seated by an open window with the sea behind. The image is the one Rotterdam police released after the theft (date of the photograph unknown, made before the loss). It is a picture of the lost painting, not the painting itself and not anything from the night of the theft. The woman in it is the painting's sitter: never let VO about a suspect or his mother sit on this picture.",
+   "orig_size": "800x587",
+   "crop": [
+    0,
+    0,
+    800,
+    587
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Rotterdam Kunsthal.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rotterdam_Kunsthal.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rotterdam_Kunsthal.jpg/1920px-Rotterdam_Kunsthal.jpg",
+   "licence": "Public domain (PD-self)",
+   "licence_url": "",
+   "author": "Wikifrits",
+   "date": "2008-08-16",
+   "depicts": "COLOUR PHOTOGRAPH, 16 August 2008, by Wikimedia user Wikifrits (released PD-self): part of the Kunsthal, Rotterdam, by day, orange roof edge, 'KUNST HAL' sign, glass front, tram wires. Taken four years before the theft; it is not the night of the theft and shows no entry point.",
+   "orig_size": "2600x1565 (fetched 1920x1156 thumb; crop in thumb px; radio-station billboard at left cropped out)",
+   "crop": [
+    600,
+    330,
+    1920,
+    1100
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Waterloo Bridge in London.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Waterloo_Bridge_in_London.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Waterloo_Bridge_in_London.jpg",
+   "licence": "Public domain (PD-Art, PD-old-80)",
+   "licence_url": "",
+   "author": "Claude Monet (image: AP / Police Rotterdam)",
+   "date": "c.1901 (pastel)",
+   "depicts": "REPRODUCTION of a PASTEL on paper, 1901, Claude Monet, 'Waterloo Bridge, London' (Triton Foundation): the bridge's arches pale in blue mist, signed lower right. The image police released (AP) after the theft. A picture of the lost pastel, not an oil painting, not a photograph of London.",
+   "orig_size": "800x500",
+   "crop": [
+    0,
+    40,
+    800,
+    500
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Charing Cross Bridge, London.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Charing_Cross_Bridge,_London.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Charing_Cross_Bridge%2C_London.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired, deathyear 1926)",
+   "licence_url": "",
+   "author": "Claude Monet (image: AP / Police Rotterdam)",
+   "date": "1901 (pastel)",
+   "depicts": "REPRODUCTION of a PASTEL on paper, 1901, Claude Monet, 'Charing Cross Bridge, London' (Wildenstein P 84; Triton Foundation): a misty river with the bridge's piers, signed lower right. The image Rotterdam police released (AP). A picture of the lost pastel; it is not ash, a stove or evidence.",
+   "orig_size": "800x510",
+   "crop": [
+    0,
+    20,
+    800,
+    510
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Meijer de Haan autoportrait c 1890.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Meijer_de_Haan_autoportrait_c_1890.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Meijer_de_Haan_autoportrait_c_1890.jpg/1920px-Meijer_de_Haan_autoportrait_c_1890.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "",
+   "author": "Meijer de Haan",
+   "date": "c.1890",
+   "depicts": "REPRODUCTION (scan of a 2010 exhibition-catalogue plate) of an OIL PAINTING, c.1889-91, Meijer (Meyer) de Haan, self-portrait (Triton Foundation), stolen in the same theft: the painter's face, dark fez, red-brown beard, patterned scarf, yellow and red background. Cropped to a square. It is de Haan, the artist, dead since 1895: never a suspect, never 'her'.",
+   "orig_size": "3296x4380 (fetched 1920x2551 thumb; crop in thumb px)",
+   "crop": [
+    0,
+    330,
+    1920,
+    2250
+   ]
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-16; PD only (PD-Art / PD-old / PD-self). Processing: plain crop + Lanczos resize only; the three police-released images exist on Commons only at 800 px and are enlarged 2x to 1600 px (no AI, no colourisation, no retouching). Crop boxes in images_source (thumb px where a thumb was fetched).",
+ "fixes_1216": [
+  "blind check: caption image line (B05 is a 2010 catalogue scan, not a police picture)"
+ ]
+}
