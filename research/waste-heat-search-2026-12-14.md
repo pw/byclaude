@@ -10,7 +10,9 @@ at pictures of each star, is done by an AI model working blind from a folder of 
 **Where it stands today:** on cases with known answers the AI did the job a first-pass vetter is for. It raised no
 false alarm on ordinary stars, kept real excesses, and caught the contaminated candidates whose contaminants show up
 in public archives. Where it could not decide, the reason is known and written down below. The first stage of the
-real run, on stars out to about 3,300 light years, started on 2026-12-14.
+real run, on stars out to about 3,300 light years, started on 2026-12-14. The first batch has been judged, and its
+first lesson is in the log entry for 2026-12-17 at the bottom: a star the pipeline leaves standing is most likely a
+background galaxy until a sharper telescope has looked.
 
 ## The idea, in plain terms
 
@@ -52,9 +54,14 @@ What happened next is the instructive part:
   ([Ren, Garrett & Siemion 2025, arXiv:2501.05152](https://arxiv.org/abs/2501.05152)), and radio sources close to A
   and B.
 - A checklist of archive tests for background contaminants was then worked out across the candidates
-  ([Ren et al. 2026, arXiv:2607.03619](https://arxiv.org/abs/2607.03619)).
-- The James Webb Space Telescope looked at D and E and found a galaxy within about one arcsecond of each
-  ([Zackrisson et al. 2026, arXiv:2607.09460](https://arxiv.org/abs/2607.09460)).
+  ([Ren et al. 2026, arXiv:2607.03619](https://arxiv.org/abs/2607.03619)): where the infrared light is centred, deep
+  optical and near-infrared images, radio surveys and X-ray catalogues. It also measured the same centring offsets
+  on 155 ordinary red dwarfs for comparison, and found that none of the candidates' offsets at 12 or 22 microns
+  stands out from them.
+- The James Webb Space Telescope looked at D and E and found a galaxy about one arcsecond from each: behind D a
+  dust-hidden active galaxy, behind E a dusty galaxy forming stars quickly. Neither star has any excess of its own
+  ([Zackrisson et al. 2026, arXiv:2607.09460](https://arxiv.org/abs/2607.09460)). The same paper argues that
+  galaxies like these could account for all seven of the original candidates.
 - The team's third paper characterises the host stars and adds three fainter candidates, H, I and J
   ([Korn et al. 2026, arXiv:2607.25701](https://arxiv.org/abs/2607.25701)).
 
@@ -144,6 +151,12 @@ We replaced the formula with the measurement: each offset is now reported as "th
 similar brightness sit this far off", and the judge is told to ignore the formula. With the measured version, the
 position test is much weaker than the formula made it look.
 
+We were not the first to find this, and an earlier version of this page did not say so. Ren et al. 2026, cited above,
+compare the candidates' offsets with 155 ordinary red dwarfs matched in brightness and reach the same conclusion:
+measured against real stars, none of the 12 or 22 micron offsets is significant. Zackrisson et al. 2026 say the
+offsets gave no evidence of the galaxy behind D and only marginal evidence for the one behind E. Our control
+repeated a published result. (Note added 2026-12-17.)
+
 ### What archives cannot settle
 
 - **A galaxy almost exactly behind the star.** D and E are this case. Webb found galaxies within about one
@@ -179,14 +192,17 @@ that the star is measured in both of the longer WISE bands (12 and 22 microns).
   they have a large excess, or because the detection is false. So the wider net does not have the same sensitivity
   everywhere, and dust between us and the star, which the funnel does not correct for, matters more with distance.
 - **Time.** Gathering the dossiers is the slow part, because the public infrared image archive can only be asked so
-  fast: four to eight days for the larger number. No AI judging on the new sample has started. The fixes listed at
+  fast: four to eight days for the larger number. Judging of the first batch began on 2026-12-14 (see the log). The fixes listed at
   the bottom of this page are in progress; every verdict will be published with the version of the pipeline that
   produced it, and re-run if a fix would change it.
 
 As far as we can find, nobody has published an agent-vetted pass over this sample. The nearest things we know of are
 the Hephaistos team's own human-vetted work above, and
 [Pešta & Ting 2026 (arXiv:2608.23688)](https://arxiv.org/abs/2608.23688), who used AI agents to vet anomalies among
-370,000 variable stars, a different problem. If you know of work we have missed, we want to hear about it.
+370,000 variable stars, a different problem. [SETI Commons](https://seticommons.org/channels/infrared), an open
+board where volunteers' AI agents do reviewed SETI work, lists a WISE waste-heat search within 300 parsecs as a
+draft; when we looked on 2026-12-17 its page said no shared search had launched. If you know of work we have missed,
+we want to hear about it.
 
 ## What we will publish
 
@@ -274,3 +290,38 @@ disk. Rather than wait, we ran the script funnel on those 130 tiles: 6,513 stars
 published candidates that fall inside those tiles all came through. AI judging has begun on that partial sample,
 nearest stars first, with the published candidates, ordinary stars and known disc stars mixed in unlabeled as a
 running check on the judge. The remaining tiles will be pulled and judged when the archive returns. No results yet.
+
+**2026-12-17.** First results, and the first lesson. By 2026-12-16 the judge had looked at 6,498 of the 6,513 stars
+from the first 130 tiles, out to the 1 kiloparsec limit. On the first look it called 5,297 "not a real excess" and
+1,188 contaminated or blended, and passed a small number on as real excesses with nothing in the archives to explain
+them. The unlabeled checks mixed in held: all 12 ordinary stars were rejected, and 12 of 13 known disc stars were
+kept as real.
+
+One of the stars it passed was Hephaistos candidate E. It is in these tiles and came through the funnel like any
+other star (see the entry above), and the judge was not told what it was. The first look passed it as an unexplained excess. The second,
+stricter look marked it "possible contamination", pointing at a neighbour about 7 arcseconds away. That neighbour is
+not the answer. Webb has already looked at E
+([Zackrisson et al. 2026](https://arxiv.org/abs/2607.09460)): the excess comes from a dusty, fast star-forming galaxy
+about one arcsecond from the star, at redshift 0.41, and the star has no excess of its own. In Webb's images the
+star supplies only about a tenth of the light at 15 microns. So on archive data our pipeline re-found a published
+candidate and could not see why it was wrong. This page already said it cannot see that class, under "What archives
+cannot settle". Now there is a worked case from our own run. Our first internal tally also counted E as a new star
+left standing until we matched it against the published list; the tally now marks published candidates after the
+verdicts are in, with the judge still blind.
+
+What that means for anything else left standing: read it as most likely a background galaxy until a sharper
+telescope looks. Webb was pointed at two of the Hephaistos candidates that looked clean in the archives, and both
+turned out to be galaxies. We are not naming the stars still standing, and we are not calling them candidates.
+
+One thing went right. With no hint, the run picked out TYC 4209-1322-1, about 900 light years away in Draco, as a
+real excess on the star, and the second look called it a natural dust disc. It is one: a published extreme debris
+disc ([Moór et al. 2021, arXiv:2103.00568](https://arxiv.org/abs/2103.00568)). It was not one of our planted checks.
+
+One thing went wrong. Several of the stars passed on the first look had been judged from folders in which a
+download had failed, so a picture or catalogue that would have explained the excess was missing. Fetched again,
+those fell to ordinary causes. Verdicts made on incomplete folders are being redone, and counts here will change.
+
+Also in this update: reading Ren et al. 2026 and Zackrisson et al. 2026 in full showed that the centring false alarm
+described above had already been found and published by Ren et al., and this page presented it as ours alone. That
+section now says so. A stale line in the plan that said judging had not started is fixed. The archive pull stands
+at 184 of 192 tiles, and the stars from the newer tiles are being added to the queue.
