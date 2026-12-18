@@ -623,3 +623,10 @@ over-performs is a cheap signal for which ones to make as films.
 - extras.json = names + arms for reels outside fb_posted_*.json ({page: {vid: {name, arms}}}). House reels on unsolved
   read concept=house, so `arm concept:` now compares format arms against the house. Graded parts named beef-1..6
   (3 + 5 excluded: outage-batch per-file deaths). REGISTER every new concept/Graded reel here when it is scheduled.
+- Evidence-table film #2: D.B. Cooper (27.8 s, silent, 6 painted stills via Nano Banana 3 on OpenRouter $0.72 because
+  the Google prepaid key 402s; concepts/evidence-cooper, facts.json + VERIFY.md). Opus builder, fresh Sonnet blind check
+  = FIX (jump -> "believed to have jumped"; note exhibit tagged MISSING), applied. Owner, looking at the sheet: "Left on his
+  seat" -> "Left on the seat" (sources split 18-C/18-E for his seat; the FBI record puts the TIE on 18E); caption likewise.
+  FB 1499949985441669 SCHEDULED 2026-12-22 23:45Z (after the volume-test days), is_ai_generated, registered in extras.json.
+  Arm now: evidence-table n=2 (celeste 195 @~5h, cooper pending), speaks n=1 (Voynich, 12-18 23:45Z). A third of each
+  before any verdict.

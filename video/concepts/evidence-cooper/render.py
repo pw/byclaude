@@ -79,7 +79,7 @@ def s0(t):  # frame 0 already carries picture + first line
 
 s1 = exhibit('note', "EXHIBIT 1  THE NOTE (MISSING)", "\u201cI have a bomb.\u201d", "He took the note back.", (1.0, 1.14), ((.45, .5), (.4, .47)), D=LENS[1], sub_t=1.1, main_t=0.2)
 s2 = exhibit('demand', "EXHIBIT 2  THE DEMAND", "$200,000\nin twenties.", "And four parachutes.", (1.2, 1.3), ((.52, .6), (.55, .63)), D=LENS[2], sub_t=1.0, main_t=0.2)
-s3 = exhibit('tie', "EXHIBIT 3  SEAT 18-E", "A black\nclip-on tie.", "Left on his seat.", (1.0, 1.14), ((.5, .5), (.48, .55)), D=LENS[3], sub_t=0.95, main_t=0.2)
+s3 = exhibit('tie', "EXHIBIT 3  SEAT 18-E", "A black\nclip-on tie.", "Left on the seat.", (1.0, 1.14), ((.5, .5), (.48, .55)), D=LENS[3], sub_t=0.95, main_t=0.2)
 s4 = exhibit('stairs', "EXHIBIT 4  THE REAR STAIRS", "Lowered in flight.", "At night, over southwest Washington,\nhe is believed to have jumped.", (1.1, 1.24), ((.5, .6), (.5, .68)), D=LENS[4], sub_t=1.1, main_t=0.3)
 
 def s5(t):
