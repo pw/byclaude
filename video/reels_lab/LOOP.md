@@ -614,3 +614,12 @@ over-performs is a cheap signal for which ones to make as films.
   copy); Leda B03 re-cropped (infant nudity) + copy never captioned as the original; Cezanne 'a thief' -> 'someone'.
   Owner looks at 270 px sheets: Gachet B01<->B04 swapped (autochrome murky), Klimt B03 re-cropped to the face.
 - Wikimedia upload.wikimedia.org returned error pages to exe.dev AND prod today (rate limit): re-crop from local PNGs only.
+
+## 2026-12-18: lab.py reads scheduled posts and concept reels correctly
+- Bug: a scheduled reel's video created_time is its UPLOAD time, so age/72h reads of every scheduled post were off by
+  18-66 h (9 of 205: the Mary Celeste evidence film, every Graded beef part, the Elsie film, the flordelamar A/B copies).
+  House films post at slot time and were unaffected. Fix: snap() caches the POST created_time (= publish) in
+  pubtimes.json; report() re-ages old snaps from it.
+- extras.json = names + arms for reels outside fb_posted_*.json ({page: {vid: {name, arms}}}). House reels on unsolved
+  read concept=house, so `arm concept:` now compares format arms against the house. Graded parts named beef-1..6
+  (3 + 5 excluded: outage-batch per-file deaths). REGISTER every new concept/Graded reel here when it is scheduled.

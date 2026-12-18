@@ -1,0 +1,17 @@
+{
+ "unsolved": {
+  "2250720769208678": {"name": "cx-evidence-celeste", "arms": {"concept": "evidence-table", "topic": "unsolved", "origin": "fresh", "kind": "person", "voice": "none", "length": "short"}},
+  "2755438228244752": {"name": "cx-speaks-voynich", "arms": {"concept": "speaks", "topic": "unsolved", "origin": "fresh", "kind": "anomaly", "voice": "female"}},
+  "1655206206403130": {"name": "flordelamar-abA", "arms": {"excluded": "title A/B copy of flordelamar (abtests.json), same video re-uploaded: measures the duplicate, not an arm"}},
+  "2371452866941748": {"name": "flordelamar-abB", "arms": {"excluded": "title A/B copy of flordelamar (abtests.json), same video re-uploaded: measures the duplicate, not an arm"}}
+ },
+ "graded": {
+  "1907417753592827": {"name": "beef-1", "arms": {"concept": "series-explainer", "series": "beef", "cut": "v1"}},
+  "1200085369029158": {"name": "beef-2", "arms": {"concept": "series-explainer", "series": "beef", "cut": "v1"}},
+  "30275153835423766": {"name": "beef-3", "arms": {"concept": "series-explainer", "series": "beef", "cut": "v2", "excluded": "12-14 06:45Z outage-era upload batch: 1 play in days while beef-4 (same week) got 200; per-file death, not the content"}},
+  "2257361038144110": {"name": "beef-4", "arms": {"concept": "series-explainer", "series": "beef", "cut": "v2"}},
+  "2250612402159594": {"name": "beef-5", "arms": {"concept": "series-explainer", "series": "beef", "cut": "v2", "excluded": "12-14 06:45Z outage-era upload batch: 0 plays; per-file death, not the content"}},
+  "3683573108480614": {"name": "beef-6", "arms": {"concept": "series-explainer", "series": "beef", "cut": "v2"}},
+  "1114812894928639": {"name": "cx-guess-grade", "arms": {"concept": "quiz", "voice": "none", "length": "short"}}
+ }
+}

@@ -22,6 +22,23 @@ if os.path.exists(os.path.join(HERE, "pages.json")): PAGES.update(json.load(open
 POSTED = {"byclaude": os.path.expanduser("~/byclaude/video/publer/ig_posted.json"),
           "unsolved": os.path.join(HERE, "fb_posted_unsolved.json")}
 G = "https://graph.facebook.com/v21.0"
+# A scheduled reel's VIDEO created_time is its upload time (the Mary Celeste evidence-table film: uploaded 12-16 05:04Z,
+# published 12-17 23:45Z), so every age/72h read of a scheduled post was off by up to days (found 2026-12-18). The POST's
+# created_time is the publish time: cached here once seen (it never changes), and report() re-ages old snaps from it.
+PUB = os.path.join(HERE, "pubtimes.json")       # {vid: publish iso}
+# Reels posted outside the house queue (concept/format arms, How It's Graded) have no name in fb_posted_*.json:
+# name + arms live here instead, {page: {vid: {"name": .., "arms": {..}}}}. House reels on unsolved read concept=house.
+EXTRAS = os.path.join(HERE, "extras.json")
+
+
+def ts(iso): return dt.datetime.fromisoformat(iso.replace("+0000", "+00:00").replace("Z", "+00:00"))
+
+
+def pubtime(pid, vid, pt, cache):
+    if vid not in cache:
+        try: cache[vid] = get(f"{pid}_{vid}", {"fields": "created_time"}, pt)["created_time"]
+        except Exception: return None          # not published yet / unreadable: fall back to the video's time
+    return cache[vid]
 
 
 def token():
@@ -48,6 +65,7 @@ def names(page):
 
 def snap():
     toks, now, n = page_tokens(), dt.datetime.now(dt.timezone.utc), 0
+    cache = json.load(open(PUB)) if os.path.exists(PUB) else {}
     with open(SNAPS, "a") as out:
         for page, pid in PAGES.items():
             pt = toks.get(pid)
@@ -63,7 +81,7 @@ def snap():
                         x = {i["name"]: i["values"][0]["value"] for i in d["data"]}
                     except Exception as e:
                         print(f"  insight fail {v['id']}: {e}"); continue
-                    age = (now - dt.datetime.fromisoformat(v["created_time"].replace("+0000", "+00:00"))).total_seconds() / 3600
+                    age = (now - ts(pubtime(pid, v["id"], pt, cache) or v["created_time"])).total_seconds() / 3600
                     viewers = post_viewers(f"{pid}_{v['id']}", pt)
                     out.write(json.dumps(dict(t=now.isoformat(timespec="seconds"), page=page, vid=v["id"], name=nm.get(v["id"]), viewers=viewers,
                                               age_h=round(age, 1), plays=x.get("blue_reels_play_count"),
@@ -72,6 +90,7 @@ def snap():
                     n += 1
                 after = r.get("paging", {}).get("cursors", {}).get("after")
                 if not r.get("paging", {}).get("next"): break
+    json.dump(cache, open(PUB, "w"), indent=0)
     print(f"snap: {n} reels")
     m = snap_photos(toks, now)
     print(f"snap: {m} photo posts")
@@ -114,9 +133,12 @@ def report(age=72, page=None):
     rows = [json.loads(l) for l in open(SNAPS)] if os.path.exists(SNAPS) else []
     if not rows: print("CANNOT SEE: no snapshots"); sys.exit(2)
     arms = json.load(open(ARMS)) if os.path.exists(ARMS) else {}
+    pub = json.load(open(PUB)) if os.path.exists(PUB) else {}
+    extras = json.load(open(EXTRAS)) if os.path.exists(EXTRAS) else {}
     by = {}
     for r in rows:
         if page and r["page"] != page: continue
+        if r["vid"] in pub: r["age_h"] = round((ts(r["t"]) - ts(pub[r["vid"]])).total_seconds() / 3600, 1)
         by.setdefault((r["page"], r["vid"]), []).append(r)
     out = []
     for (pg, vid), rs in by.items():
@@ -125,9 +147,11 @@ def report(age=72, page=None):
         last = rs[-1]
         r = at or last
         isphoto = last.get("kind") == "photo"
-        a = dict(arms.get(pg, {}).get(last["name"] or "", {})) if not isphoto else {}
+        x = extras.get(pg, {}).get(vid)
+        a = dict(x["arms"]) if x else dict(arms.get(pg, {}).get(last["name"] or "", {})) if not isphoto else {}
         a["format"] = "photo" if isphoto else "reel"
-        out.append(dict(page=pg, name=last["name"] or last["desc"][:24], plays=r["plays"] or 0, young=at is None, age=r["age_h"],
+        if pg == "unsolved" and not isphoto: a.setdefault("concept", "house")
+        out.append(dict(page=pg, name=(x or {}).get("name") or last["name"] or last["desc"][:24], plays=r["plays"] or 0, young=at is None, age=r["age_h"],
                         watch=r["watch_s"], now=last["plays"], ret=round(r["watch_s"] / r["len_s"], 2) if r["len_s"] else 0, len=r["len_s"],
                         arms=a, photo=isphoto, eng=(r.get("reactions"), r.get("comments"), r.get("shares"))))
     out.sort(key=lambda o: -(o["plays"] or 0))
