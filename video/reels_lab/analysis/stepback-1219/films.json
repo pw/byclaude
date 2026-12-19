@@ -1,0 +1,1478 @@
+[
+{
+"name": "wychelm",
+"pub": "2026-10-11T22:12",
+"p12": 3,
+"p24": 3,
+"mx": 23,
+"burst_age": null,
+"lastage": 1636.6
+},
+{
+"name": "valentich",
+"pub": "2026-10-12T01:42",
+"p12": 203,
+"p24": 215,
+"mx": 239,
+"burst_age": null,
+"lastage": 1633.0
+},
+{
+"name": "isdal",
+"pub": "2026-10-12T15:42",
+"p12": 0,
+"p24": 2,
+"mx": 22,
+"burst_age": null,
+"lastage": 1619.0
+},
+{
+"name": "vela",
+"pub": "2026-10-13T01:48",
+"p12": 452,
+"p24": 970,
+"mx": 49102,
+"burst_age": 124.2,
+"lastage": 1609.0
+},
+{
+"name": "circleville",
+"pub": "2026-10-13T15:42",
+"p12": 1,
+"p24": 2,
+"mx": 21,
+"burst_age": null,
+"lastage": 464.3
+},
+{
+"name": "watcher",
+"pub": "2026-10-14T01:42",
+"p12": 200,
+"p24": 207,
+"mx": 238,
+"burst_age": null,
+"lastage": 1585.0
+},
+{
+"name": "wowsignal",
+"pub": "2026-10-14T15:42",
+"p12": 0,
+"p24": 0,
+"mx": 20,
+"burst_age": null,
+"lastage": 1571.0
+},
+{
+"name": "sodder",
+"pub": "2026-10-15T01:42",
+"p12": 185,
+"p24": 188,
+"mx": 217,
+"burst_age": null,
+"lastage": 1561.0
+},
+{
+"name": "beaumont",
+"pub": "2026-10-15T15:42",
+"p12": 0,
+"p24": 1,
+"mx": 27,
+"burst_age": null,
+"lastage": 1547.0
+},
+{
+"name": "springfieldthree",
+"pub": "2026-10-16T01:42",
+"p12": 274,
+"p24": 310,
+"mx": 348,
+"burst_age": null,
+"lastage": 1537.0
+},
+{
+"name": "maryceleste",
+"pub": "2026-10-16T15:42",
+"p12": 811,
+"p24": 927,
+"mx": 1007,
+"burst_age": null,
+"lastage": 1523.0
+},
+{
+"name": "roanoke",
+"pub": "2026-10-17T01:42",
+"p12": 302,
+"p24": 523,
+"mx": 561,
+"burst_age": null,
+"lastage": 1513.0
+},
+{
+"name": "maxheadroom",
+"pub": "2026-10-17T15:42",
+"p12": 187,
+"p24": 206,
+"mx": 247,
+"burst_age": null,
+"lastage": 1499.0
+},
+{
+"name": "brianshaffer",
+"pub": "2026-10-18T01:42",
+"p12": 201,
+"p24": 219,
+"mx": 268,
+"burst_age": null,
+"lastage": 1489.0
+},
+{
+"name": "hessdalen",
+"pub": "2026-10-18T15:48",
+"p12": 205,
+"p24": 209,
+"mx": 261,
+"burst_age": null,
+"lastage": 1475.0
+},
+{
+"name": "jamison",
+"pub": "2026-10-19T01:42",
+"p12": 242,
+"p24": 319,
+"mx": 419,
+"burst_age": null,
+"lastage": 1465.0
+},
+{
+"name": "taoshum",
+"pub": "2026-10-19T15:42",
+"p12": 198,
+"p24": 289,
+"mx": 459,
+"burst_age": null,
+"lastage": 1451.0
+},
+{
+"name": "voynich",
+"pub": "2026-10-20T01:42",
+"p12": 554,
+"p24": 1269,
+"mx": 1316,
+"burst_age": null,
+"lastage": 1441.0
+},
+{
+"name": "dorothyarnold",
+"pub": "2026-10-20T15:42",
+"p12": 198,
+"p24": 204,
+"mx": 212,
+"burst_age": null,
+"lastage": 1427.0
+},
+{
+"name": "dbcooper",
+"pub": "2026-10-21T01:48",
+"p12": 194,
+"p24": 200,
+"mx": 202,
+"burst_age": null,
+"lastage": 1417.0
+},
+{
+"name": "flannanisles",
+"pub": "2026-10-21T15:42",
+"p12": 425,
+"p24": 1130,
+"mx": 1190,
+"burst_age": null,
+"lastage": 1403.0
+},
+{
+"name": "zodiac",
+"pub": "2026-10-22T01:42",
+"p12": 232,
+"p24": 234,
+"mx": 235,
+"burst_age": null,
+"lastage": 1393.0
+},
+{
+"name": "blackdahlia",
+"pub": "2026-10-22T15:42",
+"p12": 301,
+"p24": 332,
+"mx": 339,
+"burst_age": null,
+"lastage": 1379.0
+},
+{
+"name": "hoffa",
+"pub": "2026-10-23T01:42",
+"p12": 15,
+"p24": 15,
+"mx": 18,
+"burst_age": null,
+"lastage": 1369.0
+},
+{
+"name": "flight19",
+"pub": "2026-10-24T01:42",
+"p12": 18,
+"p24": 18,
+"mx": 19,
+"burst_age": null,
+"lastage": 1345.0
+},
+{
+"name": "phaistos",
+"pub": "2026-10-24T15:42",
+"p12": 3,
+"p24": 4,
+"mx": 6,
+"burst_age": null,
+"lastage": 1331.0
+},
+{
+"name": "taracalico",
+"pub": "2026-10-25T01:48",
+"p12": 30,
+"p24": 31,
+"mx": 42,
+"burst_age": null,
+"lastage": 1321.0
+},
+{
+"name": "paulawelden",
+"pub": "2026-10-25T15:42",
+"p12": 5,
+"p24": 6,
+"mx": 12,
+"burst_age": null,
+"lastage": 1307.0
+},
+{
+"name": "shugborough",
+"pub": "2026-10-26T01:46",
+"p12": 191,
+"p24": 229,
+"mx": 245,
+"burst_age": null,
+"lastage": 1297.0
+},
+{
+"name": "whale52",
+"pub": "2026-10-26T15:42",
+"p12": 205,
+"p24": 455,
+"mx": 473,
+"burst_age": null,
+"lastage": 1283.0
+},
+{
+"name": "lakebodom",
+"pub": "2026-10-27T01:42",
+"p12": 3,
+"p24": 3,
+"mx": 7,
+"burst_age": null,
+"lastage": 1273.0
+},
+{
+"name": "beale",
+"pub": "2026-10-27T15:42",
+"p12": 296,
+"p24": 376,
+"mx": 396,
+"burst_age": null,
+"lastage": 1259.0
+},
+{
+"name": "copperscroll",
+"pub": "2026-10-28T01:42",
+"p12": 272,
+"p24": 338,
+"mx": 345,
+"burst_age": null,
+"lastage": 1249.0
+},
+{
+"name": "cyclops",
+"pub": "2026-10-28T15:42",
+"p12": 265,
+"p24": 389,
+"mx": 393,
+"burst_age": null,
+"lastage": 1235.0
+},
+{
+"name": "deering",
+"pub": "2026-10-29T01:42",
+"p12": 319,
+"p24": 564,
+"mx": 588,
+"burst_age": null,
+"lastage": 1225.0
+},
+{
+"name": "dorabella",
+"pub": "2026-10-29T15:42",
+"p12": 498,
+"p24": 545,
+"mx": 558,
+"burst_age": null,
+"lastage": 1211.0
+},
+{
+"name": "joyita",
+"pub": "2026-10-30T01:42",
+"p12": 310,
+"p24": 367,
+"mx": 389,
+"burst_age": null,
+"lastage": 1201.0
+},
+{
+"name": "baychimo",
+"pub": "2026-10-30T15:42",
+"p12": 0,
+"p24": 0,
+"mx": 2,
+"burst_age": null,
+"lastage": 1187.0
+},
+{
+"name": "dagapeyeff",
+"pub": "2026-10-31T01:42",
+"p12": 186,
+"p24": 194,
+"mx": 196,
+"burst_age": null,
+"lastage": 1177.0
+},
+{
+"name": "lineara",
+"pub": "2026-10-31T15:42",
+"p12": 205,
+"p24": 217,
+"mx": 222,
+"burst_age": null,
+"lastage": 1163.0
+},
+{
+"name": "rongorongo",
+"pub": "2026-11-01T01:42",
+"p12": 557,
+"p24": 604,
+"mx": 620,
+"burst_age": null,
+"lastage": 1153.0
+},
+{
+"name": "atalanta",
+"pub": "2026-11-01T15:42",
+"p12": 192,
+"p24": 194,
+"mx": 198,
+"burst_age": null,
+"lastage": 1139.0
+},
+{
+"name": "flannan2",
+"pub": "2026-11-02T01:42",
+"p12": 466,
+"p24": 724,
+"mx": 729,
+"burst_age": null,
+"lastage": 1129.0
+},
+{
+"name": "maryceleste2",
+"pub": "2026-11-02T15:42",
+"p12": 950,
+"p24": 1721,
+"mx": 1742,
+"burst_age": null,
+"lastage": 1115.0
+},
+{
+"name": "singaporestone",
+"pub": "2026-11-03T01:42",
+"p12": 233,
+"p24": 243,
+"mx": 255,
+"burst_age": null,
+"lastage": 1105.0
+},
+{
+"name": "voynich2",
+"pub": "2026-11-03T15:48",
+"p12": 569,
+"p24": 617,
+"mx": 639,
+"burst_age": null,
+"lastage": 1091.0
+},
+{
+"name": "waratah",
+"pub": "2026-11-04T01:42",
+"p12": 952,
+"p24": 960,
+"mx": 975,
+"burst_age": null,
+"lastage": 1081.0
+},
+{
+"name": "stendec",
+"pub": "2026-11-04T15:42",
+"p12": 213,
+"p24": 215,
+"mx": 218,
+"burst_age": null,
+"lastage": 1067.0
+},
+{
+"name": "indusscript",
+"pub": "2026-11-05T01:44",
+"p12": 211,
+"p24": 236,
+"mx": 241,
+"burst_age": null,
+"lastage": 1057.0
+},
+{
+"name": "flannanlog",
+"pub": "2026-11-05T15:42",
+"p12": 0,
+"p24": 1,
+"mx": 2,
+"burst_age": null,
+"lastage": 1043.0
+},
+{
+"name": "velaclues",
+"pub": "2026-11-06T01:44",
+"p12": 671,
+"p24": 763,
+"mx": 779,
+"burst_age": null,
+"lastage": 1033.0
+},
+{
+"name": "rongowood",
+"pub": "2026-11-06T15:42",
+"p12": 515,
+"p24": 533,
+"mx": 543,
+"burst_age": null,
+"lastage": 1019.0
+},
+{
+"name": "celestedoyle",
+"pub": "2026-11-07T01:44",
+"p12": 280,
+"p24": 527,
+"mx": 535,
+"burst_age": null,
+"lastage": 1009.0
+},
+{
+"name": "kobenhavn",
+"pub": "2026-11-07T15:42",
+"p12": 203,
+"p24": 205,
+"mx": 212,
+"burst_age": null,
+"lastage": 995.0
+},
+{
+"name": "doraenigma",
+"pub": "2026-11-08T01:45",
+"p12": 78,
+"p24": 84,
+"mx": 85,
+"burst_age": null,
+"lastage": 985.0
+},
+{
+"name": "waratahsearch",
+"pub": "2026-11-08T15:42",
+"p12": 321,
+"p24": 915,
+"mx": 936,
+"burst_age": null,
+"lastage": 971.0
+},
+{
+"name": "startiger",
+"pub": "2026-11-09T01:45",
+"p12": 749,
+"p24": 797,
+"mx": 812,
+"burst_age": null,
+"lastage": 961.0
+},
+{
+"name": "voynichvellum",
+"pub": "2026-11-09T15:42",
+"p12": 641,
+"p24": 778,
+"mx": 806,
+"burst_age": null,
+"lastage": 947.0
+},
+{
+"name": "griffon",
+"pub": "2026-11-10T01:45",
+"p12": 227,
+"p24": 293,
+"mx": 302,
+"burst_age": null,
+"lastage": 937.0
+},
+{
+"name": "deeringbottle",
+"pub": "2026-11-10T15:42",
+"p12": 224,
+"p24": 225,
+"mx": 229,
+"burst_age": null,
+"lastage": 923.0
+},
+{
+"name": "upsweep",
+"pub": "2026-11-11T01:45",
+"p12": 198,
+"p24": 199,
+"mx": 202,
+"burst_age": null,
+"lastage": 913.0
+},
+{
+"name": "roanokestone",
+"pub": "2026-11-11T15:42",
+"p12": 451,
+"p24": 507,
+"mx": 516,
+"burst_age": null,
+"lastage": 899.0
+},
+{
+"name": "velasat",
+"pub": "2026-11-12T01:44",
+"p12": 268,
+"p24": 343,
+"mx": 349,
+"burst_age": null,
+"lastage": 889.0
+},
+{
+"name": "ninthlegion",
+"pub": "2026-11-12T15:42",
+"p12": 319,
+"p24": 331,
+"mx": 333,
+"burst_age": null,
+"lastage": 875.0
+},
+{
+"name": "starariel",
+"pub": "2026-11-13T01:44",
+"p12": 210,
+"p24": 211,
+"mx": 212,
+"burst_age": null,
+"lastage": 865.0
+},
+{
+"name": "devilsprints",
+"pub": "2026-11-13T15:42",
+"p12": 197,
+"p24": 217,
+"mx": 220,
+"burst_age": null,
+"lastage": 851.0
+},
+{
+"name": "bathurst",
+"pub": "2026-11-14T01:45",
+"p12": 215,
+"p24": 222,
+"mx": 228,
+"burst_age": null,
+"lastage": 841.0
+},
+{
+"name": "celestehold",
+"pub": "2026-11-14T15:42",
+"p12": 533,
+"p24": 540,
+"mx": 541,
+"burst_age": null,
+"lastage": 827.0
+},
+{
+"name": "oiseaublanc",
+"pub": "2026-11-15T01:45",
+"p12": 189,
+"p24": 190,
+"mx": 193,
+"burst_age": null,
+"lastage": 817.0
+},
+{
+"name": "waratahsawyer",
+"pub": "2026-11-15T15:42",
+"p12": 193,
+"p24": 197,
+"mx": 227,
+"burst_age": null,
+"lastage": 803.0
+},
+{
+"name": "flight19lost",
+"pub": "2026-11-16T01:45",
+"p12": 210,
+"p24": 221,
+"mx": 223,
+"burst_age": null,
+"lastage": 793.0
+},
+{
+"name": "voynichletter",
+"pub": "2026-11-16T15:42",
+"p12": 169,
+"p24": 180,
+"mx": 184,
+"burst_age": null,
+"lastage": 779.0
+},
+{
+"name": "theodosia",
+"pub": "2026-11-17T01:45",
+"p12": 183,
+"p24": 185,
+"mx": 186,
+"burst_age": null,
+"lastage": 769.0
+},
+{
+"name": "startiger3",
+"pub": "2026-11-17T15:42",
+"p12": 204,
+"p24": 204,
+"mx": 206,
+"burst_age": null,
+"lastage": 755.0
+},
+{
+"name": "dodecahedron",
+"pub": "2026-11-18T01:45",
+"p12": 201,
+"p24": 202,
+"mx": 204,
+"burst_age": null,
+"lastage": 745.0
+},
+{
+"name": "vela4",
+"pub": "2026-11-18T15:48",
+"p12": 226,
+"p24": 228,
+"mx": 229,
+"burst_age": null,
+"lastage": 731.0
+},
+{
+"name": "fawcett",
+"pub": "2026-11-19T01:45",
+"p12": 195,
+"p24": 197,
+"mx": 198,
+"burst_age": null,
+"lastage": 721.0
+},
+{
+"name": "flannanrelief",
+"pub": "2026-11-19T15:42",
+"p12": 200,
+"p24": 201,
+"mx": 203,
+"burst_age": null,
+"lastage": 707.0
+},
+{
+"name": "naronic",
+"pub": "2026-11-20T01:45",
+"p12": 514,
+"p24": 524,
+"mx": 530,
+"burst_age": null,
+"lastage": 697.0
+},
+{
+"name": "celestebarrels",
+"pub": "2026-11-20T15:42",
+"p12": 470,
+"p24": 501,
+"mx": 507,
+"burst_age": null,
+"lastage": 683.0
+},
+{
+"name": "waratahharlow",
+"pub": "2026-11-21T01:45",
+"p12": 428,
+"p24": 448,
+"mx": 452,
+"burst_age": null,
+"lastage": 673.0
+},
+{
+"name": "amberroom",
+"pub": "2026-11-21T15:42",
+"p12": 479,
+"p24": 485,
+"mx": 493,
+"burst_age": null,
+"lastage": 659.0
+},
+{
+"name": "honjo",
+"pub": "2026-11-22T01:45",
+"p12": 251,
+"p24": 263,
+"mx": 263,
+"burst_age": null,
+"lastage": 649.0
+},
+{
+"name": "cleopatra",
+"pub": "2026-11-22T15:42",
+"p12": 193,
+"p24": 197,
+"mx": 201,
+"burst_age": null,
+"lastage": 635.0
+},
+{
+"name": "cambyses",
+"pub": "2026-11-23T01:45",
+"p12": 221,
+"p24": 223,
+"mx": 224,
+"burst_age": null,
+"lastage": 625.0
+},
+{
+"name": "crownjewels",
+"pub": "2026-11-23T15:42",
+"p12": 197,
+"p24": 197,
+"mx": 198,
+"burst_age": null,
+"lastage": 611.0
+},
+{
+"name": "ivanlibrary",
+"pub": "2026-11-24T01:45",
+"p12": 443,
+"p24": 445,
+"mx": 449,
+"burst_age": null,
+"lastage": 601.0
+},
+{
+"name": "fabergeeggs",
+"pub": "2026-11-24T15:42",
+"p12": 200,
+"p24": 200,
+"mx": 210,
+"burst_age": null,
+"lastage": 587.0
+},
+{
+"name": "gardner",
+"pub": "2026-11-25T01:45",
+"p12": 238,
+"p24": 240,
+"mx": 242,
+"burst_age": null,
+"lastage": 577.0
+},
+{
+"name": "genghistomb",
+"pub": "2026-11-25T15:42",
+"p12": 227,
+"p24": 228,
+"mx": 230,
+"burst_age": null,
+"lastage": 563.0
+},
+{
+"name": "kingjohn",
+"pub": "2026-11-26T01:45",
+"p12": 205,
+"p24": 208,
+"mx": 212,
+"burst_age": null,
+"lastage": 553.0
+},
+{
+"name": "longechoes",
+"pub": "2026-11-26T15:48",
+"p12": 230,
+"p24": 230,
+"mx": 232,
+"burst_age": null,
+"lastage": 539.0
+},
+{
+"name": "pdbierce",
+"pub": "2026-11-26T21:42",
+"p12": 223,
+"p24": 227,
+"mx": 233,
+"burst_age": null,
+"lastage": 533.0
+},
+{
+"name": "alexandertomb",
+"pub": "2026-11-27T01:45",
+"p12": 201,
+"p24": 205,
+"mx": 211,
+"burst_age": null,
+"lastage": 529.0
+},
+{
+"name": "ghostblimp",
+"pub": "2026-11-27T15:48",
+"p12": 551,
+"p24": 557,
+"mx": 561,
+"burst_age": null,
+"lastage": 515.0
+},
+{
+"name": "pdandree",
+"pub": "2026-11-27T21:42",
+"p12": 258,
+"p24": 286,
+"mx": 291,
+"burst_age": null,
+"lastage": 509.0
+},
+{
+"name": "cityofglasgow",
+"pub": "2026-11-28T01:45",
+"p12": 459,
+"p24": 465,
+"mx": 477,
+"burst_age": null,
+"lastage": 505.0
+},
+{
+"name": null,
+"pub": "2026-11-28T04:57",
+"p12": 183,
+"p24": 183,
+"mx": 225,
+"burst_age": null,
+"lastage": 443.0
+},
+{
+"name": "cascajal",
+"pub": "2026-11-28T15:45",
+"p12": 316,
+"p24": 318,
+"mx": 325,
+"burst_age": null,
+"lastage": 491.0
+},
+{
+"name": "pdscorpion",
+"pub": "2026-11-28T21:45",
+"p12": 220,
+"p24": 233,
+"mx": 240,
+"burst_age": null,
+"lastage": 485.0
+},
+{
+"name": "anghiari",
+"pub": "2026-11-29T01:45",
+"p12": 448,
+"p24": 452,
+"mx": 456,
+"burst_age": null,
+"lastage": 481.0
+},
+{
+"name": "limatreasure",
+"pub": "2026-11-29T15:45",
+"p12": 185,
+"p24": 186,
+"mx": 207,
+"burst_age": null,
+"lastage": 467.0
+},
+{
+"name": "pdprinces",
+"pub": "2026-11-29T21:45",
+"p12": 221,
+"p24": 226,
+"mx": 238,
+"burst_age": null,
+"lastage": 461.0
+},
+{
+"name": "caravaggio",
+"pub": "2026-11-30T01:45",
+"p12": 197,
+"p24": 202,
+"mx": 206,
+"burst_age": null,
+"lastage": 457.0
+},
+{
+"name": "pdearhart",
+"pub": "2026-11-30T21:45",
+"p12": 211,
+"p24": 221,
+"mx": 227,
+"burst_age": null,
+"lastage": 437.0
+},
+{
+"name": "justjudges",
+"pub": "2026-12-01T01:45",
+"p12": 189,
+"p24": 191,
+"mx": 198,
+"burst_age": null,
+"lastage": 433.0
+},
+{
+"name": "pekingfossils",
+"pub": "2026-12-01T15:45",
+"p12": 190,
+"p24": 191,
+"mx": 199,
+"burst_age": null,
+"lastage": 419.0
+},
+{
+"name": "pdglennmiller",
+"pub": "2026-12-01T21:45",
+"p12": 530,
+"p24": 532,
+"mx": 574,
+"burst_age": null,
+"lastage": 413.0
+},
+{
+"name": "dhammazedi",
+"pub": "2026-12-02T01:45",
+"p12": 152,
+"p24": 160,
+"mx": 166,
+"burst_age": null,
+"lastage": 409.0
+},
+{
+"name": "mahoganyship",
+"pub": "2026-12-02T15:45",
+"p12": 242,
+"p24": 243,
+"mx": 250,
+"burst_age": null,
+"lastage": 395.0
+},
+{
+"name": "pdleichhardt",
+"pub": "2026-12-02T21:45",
+"p12": 13,
+"p24": 13,
+"mx": 23,
+"burst_age": null,
+"lastage": 389.0
+},
+{
+"name": "alarictomb",
+"pub": "2026-12-03T01:45",
+"p12": 190,
+"p24": 193,
+"mx": 200,
+"burst_age": null,
+"lastage": 385.0
+},
+{
+"name": "arkaiggold",
+"pub": "2026-12-03T15:45",
+"p12": 458,
+"p24": 460,
+"mx": 467,
+"burst_age": null,
+"lastage": 371.0
+},
+{
+"name": "pdhudson",
+"pub": "2026-12-03T21:45",
+"p12": 210,
+"p24": 211,
+"mx": 225,
+"burst_age": null,
+"lastage": 365.0
+},
+{
+"name": "flordelamar",
+"pub": "2026-12-04T01:45",
+"p12": 303,
+"p24": 309,
+"mx": 322,
+"burst_age": null,
+"lastage": 361.0
+},
+{
+"name": "pdironmask",
+"pub": "2026-12-04T15:45",
+"p12": 238,
+"p24": 248,
+"mx": 251,
+"burst_age": null,
+"lastage": 347.0
+},
+{
+"name": "pdmallory",
+"pub": "2026-12-04T21:45",
+"p12": 585,
+"p24": 8995,
+"mx": 11182,
+"burst_age": 14.3,
+"lastage": 341.0
+},
+{
+"name": "pdraphael",
+"pub": "2026-12-05T01:45",
+"p12": 5116,
+"p24": 5489,
+"mx": 5509,
+"burst_age": 10.3,
+"lastage": 337.0
+},
+{
+"name": "pdpoe",
+"pub": "2026-12-05T15:45",
+"p12": 440,
+"p24": 442,
+"mx": 455,
+"burst_age": null,
+"lastage": 323.0
+},
+{
+"name": "pdcrater",
+"pub": "2026-12-05T21:45",
+"p12": 243,
+"p24": 247,
+"mx": 251,
+"burst_age": null,
+"lastage": 317.0
+},
+{
+"name": "pdbeethoven",
+"pub": "2026-12-06T01:45",
+"p12": 170,
+"p24": 196,
+"mx": 203,
+"burst_age": null,
+"lastage": 313.0
+},
+{
+"name": "pdmozart",
+"pub": "2026-12-06T15:45",
+"p12": 305,
+"p24": 310,
+"mx": 317,
+"burst_age": null,
+"lastage": 299.0
+},
+{
+"name": "pdamundsen",
+"pub": "2026-12-06T21:45",
+"p12": 211,
+"p24": 227,
+"mx": 228,
+"burst_age": null,
+"lastage": 293.0
+},
+{
+"name": "pdfranklin",
+"pub": "2026-12-07T01:45",
+"p12": 307,
+"p24": 364,
+"mx": 369,
+"burst_age": null,
+"lastage": 289.0
+},
+{
+"name": "pddrake",
+"pub": "2026-12-07T15:45",
+"p12": 212,
+"p24": 223,
+"mx": 229,
+"burst_age": null,
+"lastage": 275.0
+},
+{
+"name": "pdmallory2",
+"pub": "2026-12-07T18:45",
+"p12": 273,
+"p24": 277,
+"mx": 293,
+"burst_age": null,
+"lastage": 272.0
+},
+{
+"name": "pdnefertiti",
+"pub": "2026-12-07T21:45",
+"p12": 860,
+"p24": 1203,
+"mx": 1222,
+"burst_age": null,
+"lastage": 269.0
+},
+{
+"name": "pdbutch",
+"pub": "2026-12-08T01:45",
+"p12": 160,
+"p24": 167,
+"mx": 172,
+"burst_age": null,
+"lastage": 265.0
+},
+{
+"name": "pdhvalsey",
+"pub": "2026-12-08T15:45",
+"p12": 200,
+"p24": 200,
+"mx": 206,
+"burst_age": null,
+"lastage": 251.0
+},
+{
+"name": "pdraphael2",
+"pub": "2026-12-08T18:45",
+"p12": 285,
+"p24": 285,
+"mx": 290,
+"burst_age": null,
+"lastage": 248.0
+},
+{
+"name": "pdpocahontas",
+"pub": "2026-12-08T21:45",
+"p12": 193,
+"p24": 198,
+"mx": 205,
+"burst_age": null,
+"lastage": 245.0
+},
+{
+"name": "pdsantamaria",
+"pub": "2026-12-09T01:45",
+"p12": 195,
+"p24": 202,
+"mx": 208,
+"burst_age": null,
+"lastage": 241.0
+},
+{
+"name": "pdboone",
+"pub": "2026-12-09T15:45",
+"p12": 201,
+"p24": 206,
+"mx": 220,
+"burst_age": null,
+"lastage": 227.0
+},
+{
+"name": "pdvelazquez",
+"pub": "2026-12-10T15:45",
+"p12": 559,
+"p24": 562,
+"mx": 568,
+"burst_age": null,
+"lastage": 203.0
+},
+{
+"name": "pdfitzgerald",
+"pub": "2026-12-10T21:45",
+"p12": 198,
+"p24": 229,
+"mx": 239,
+"burst_age": null,
+"lastage": 197.0
+},
+{
+"name": "pdlaperouse",
+"pub": "2026-12-11T01:45",
+"p12": 232,
+"p24": 272,
+"mx": 294,
+"burst_age": null,
+"lastage": 193.0
+},
+{
+"name": "pdimhotep",
+"pub": "2026-12-11T15:45",
+"p12": 186,
+"p24": 186,
+"mx": 190,
+"burst_age": null,
+"lastage": 179.0
+},
+{
+"name": "pdpaine",
+"pub": "2026-12-11T21:45",
+"p12": 417,
+"p24": 422,
+"mx": 428,
+"burst_age": null,
+"lastage": 173.0
+},
+{
+"name": "pdgigas",
+"pub": "2026-12-12T01:45",
+"p12": 197,
+"p24": 199,
+"mx": 205,
+"burst_age": null,
+"lastage": 169.0
+},
+{
+"name": "pdmermoz",
+"pub": "2026-12-12T15:45",
+"p12": 254,
+"p24": 256,
+"mx": 262,
+"burst_age": null,
+"lastage": 155.0
+},
+{
+"name": "pdvermeer",
+"pub": "2026-12-12T18:45",
+"p12": 193,
+"p24": 195,
+"mx": 203,
+"burst_age": null,
+"lastage": 152.0
+},
+{
+"name": "pdamyjohnson",
+"pub": "2026-12-12T21:45",
+"p12": 588,
+"p24": 597,
+"mx": 615,
+"burst_age": null,
+"lastage": 149.0
+},
+{
+"name": "pdpresident",
+"pub": "2026-12-13T01:45",
+"p12": 681,
+"p24": 685,
+"mx": 697,
+"burst_age": null,
+"lastage": 145.0
+},
+{
+"name": "pdmayflower",
+"pub": "2026-12-13T15:45",
+"p12": 226,
+"p24": 227,
+"mx": 234,
+"burst_age": null,
+"lastage": 131.0
+},
+{
+"name": "pdkells",
+"pub": "2026-12-13T21:45",
+"p12": 196,
+"p24": 214,
+"mx": 224,
+"burst_age": null,
+"lastage": 125.0
+},
+{
+"name": "pddickinson",
+"pub": "2026-12-14T01:45",
+"p12": 201,
+"p24": 232,
+"mx": 253,
+"burst_age": null,
+"lastage": 121.0
+},
+{
+"name": "pditalia",
+"pub": "2026-12-14T15:45",
+"p12": 237,
+"p24": 239,
+"mx": 247,
+"burst_age": null,
+"lastage": 107.0
+},
+{
+"name": "pdvangogh",
+"pub": "2026-12-14T18:45",
+"p12": 4035,
+"p24": 9085,
+"mx": 27527,
+"burst_age": 11.0,
+"lastage": 104.0
+},
+{
+"name": "pddrood",
+"pub": "2026-12-14T21:45",
+"p12": 191,
+"p24": 401,
+"mx": 817,
+"burst_age": null,
+"lastage": 101.0
+},
+{
+"name": "pdgoya",
+"pub": "2026-12-15T01:45",
+"p12": 2539,
+"p24": 4428,
+"mx": 4470,
+"burst_age": 10.3,
+"lastage": 97.0
+},
+{
+"name": "pdbayeux",
+"pub": "2026-12-15T15:45",
+"p12": 192,
+"p24": 196,
+"mx": 202,
+"burst_age": null,
+"lastage": 83.0
+},
+{
+"name": "pdshakespeare",
+"pub": "2026-12-15T21:45",
+"p12": 205,
+"p24": 248,
+"mx": 251,
+"burst_age": null,
+"lastage": 77.0
+},
+{
+"name": "pdhemingway",
+"pub": "2026-12-16T01:45",
+"p12": 167,
+"p24": 173,
+"mx": 175,
+"burst_age": null,
+"lastage": 73.0
+},
+{
+"name": "pddiesel",
+"pub": "2026-12-16T15:45",
+"p12": 327,
+"p24": 332,
+"mx": 353,
+"burst_age": null,
+"lastage": 59.0
+},
+{
+"name": "pdnightwatch",
+"pub": "2026-12-16T18:45",
+"p12": 185,
+"p24": 188,
+"mx": 190,
+"burst_age": null,
+"lastage": 56.0
+},
+{
+"name": "pdvenus",
+"pub": "2026-12-16T21:45",
+"p12": 331,
+"p24": 343,
+"mx": 351,
+"burst_age": null,
+"lastage": 53.0
+},
+{
+"name": "pddarwin",
+"pub": "2026-12-17T01:45",
+"p12": 232,
+"p24": 252,
+"mx": 255,
+"burst_age": null,
+"lastage": 49.0
+},
+{
+"name": "pdgachet",
+"pub": "2026-12-17T15:45",
+"p12": 470,
+"p24": 482,
+"mx": 487,
+"burst_age": null,
+"lastage": 35.0
+},
+{
+"name": "pdgreekfire",
+"pub": "2026-12-17T21:45",
+"p12": 285,
+"p24": 290,
+"mx": 291,
+"burst_age": null,
+"lastage": 29.0
+},
+{
+"name": "pdklimt",
+"pub": "2026-12-18T01:45",
+"p12": 201,
+"p24": 203,
+"mx": 203,
+"burst_age": null,
+"lastage": 25.0
+},
+{
+"name": "pdnativity",
+"pub": "2026-12-18T15:45",
+"p12": 197,
+"p24": 197,
+"mx": 197,
+"burst_age": null,
+"lastage": 11.0
+},
+{
+"name": "pdpiedpiper",
+"pub": "2026-12-18T18:45",
+"p12": 478,
+"p24": 478,
+"mx": 478,
+"burst_age": null,
+"lastage": 8.0
+},
+{
+"name": "pdhindenburg",
+"pub": "2026-12-18T21:45",
+"p12": 196,
+"p24": 196,
+"mx": 196,
+"burst_age": null,
+"lastage": 5.0
+},
+{
+"name": "pdcezanne",
+"pub": "2026-12-19T01:45",
+"p12": 275,
+"p24": 275,
+"mx": 275,
+"burst_age": null,
+"lastage": 1.0
+}
+]

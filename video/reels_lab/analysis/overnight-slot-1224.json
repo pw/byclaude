@@ -1,0 +1,8 @@
+{
+ "registered": "2026-12-19 04:50Z tick (reels-owner step-back), before any data",
+ "change": "Move the Still Unsolved main 15:45Z slot to 23:00Z (cron line '45 15,1' -> '0 23' + '45 1' kept), from 2026-12-24 (volume-1210 ends 12-23).",
+ "why": "Three breakout events so far surged mainly 00-12Z and lifted films posted ~1-8h before; the 15:45Z film is 8-14h old then (0/17 breakouts since 12-01 vs 5/37). Hit rate >=400@24h is ~30% in every slot, so the move costs nothing measurable.",
+ "read": "~2027-01-21: count breakout events (any film >=4,000 lifetime) and which films each lifted; compare the 23:00Z film's catch rate with the other slots'. n will be tiny (events are ~1-2/month): this is a cheap bet, not a test that can prove much.",
+ "harm": "if the 23:00Z slot's hit rate (>=400@24h) is <=0.67x the other slots' at n>=20, or the page's daily unique viewers fall vs the last good stretch, move it back.",
+ "not_in_scope": "Reactive posting after a jump (refuted 12-19). lostart-1217 class test stays separate."
+}

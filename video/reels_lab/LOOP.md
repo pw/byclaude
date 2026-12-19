@@ -630,3 +630,10 @@ over-performs is a cheap signal for which ones to make as films.
   FB 1499949985441669 SCHEDULED 2026-12-22 23:45Z (after the volume-test days), is_ai_generated, registered in extras.json.
   Arm now: evidence-table n=2 (celeste 195 @~5h, cooper pending), speaks n=1 (Voynich, 12-18 23:45Z). A third of each
   before any verdict.
+
+## ★ 2026-12-19 step-back: breakouts are page-level EVENTS
+- Three events (Vela 10-19/20; 12-05 Mallory + Raphael; 12-15 Van Gogh + Goya) each lifted the freshest in-class films live when it
+  started, all surging mainly 00-12Z. The four December breakouts were floor films at 4h; medium hits are already up by 4h. So no
+  early gate may demote a film, and posting AFTER a jump is useless (both second breakouts were posted before the first jumped).
+- Lever = fresh films live going into 00-12Z. Registered analysis/overnight-slot-1224.json: 15:45Z main slot -> 23:00Z from 12-24.
+- Class (lost art) is confounded with the windows; lostart-1217 (read ~12-24) is the only clean class test.

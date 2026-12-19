@@ -1,0 +1,545 @@
+{
+ "note": "Films posted 2026-12-01..12-17 on Still Unsolved, >=24h old at 12-19 04:50Z, excluded/repost/concept films removed. p4h = last snap at age 3.5-5h. Breakouts = max>=4000.",
+ "films": [
+  {
+   "name": "justjudges",
+   "pub": "2026-12-01T01:45",
+   "slot": "01:45",
+   "p4h": 189,
+   "p12": 189,
+   "p24": 191,
+   "max": 198,
+   "archival": false
+  },
+  {
+   "name": "pekingfossils",
+   "pub": "2026-12-01T15:45",
+   "slot": "15:45",
+   "p4h": 177,
+   "p12": 190,
+   "p24": 191,
+   "max": 199,
+   "archival": false
+  },
+  {
+   "name": "pdglennmiller",
+   "pub": "2026-12-01T21:45",
+   "slot": "21:45",
+   "p4h": 527,
+   "p12": 530,
+   "p24": 532,
+   "max": 574,
+   "archival": true
+  },
+  {
+   "name": "dhammazedi",
+   "pub": "2026-12-02T01:45",
+   "slot": "01:45",
+   "p4h": 132,
+   "p12": 152,
+   "p24": 160,
+   "max": 166,
+   "archival": false
+  },
+  {
+   "name": "mahoganyship",
+   "pub": "2026-12-02T15:45",
+   "slot": "15:45",
+   "p4h": 242,
+   "p12": 242,
+   "p24": 243,
+   "max": 250,
+   "archival": false
+  },
+  {
+   "name": "alarictomb",
+   "pub": "2026-12-03T01:45",
+   "slot": "01:45",
+   "p4h": 146,
+   "p12": 190,
+   "p24": 193,
+   "max": 200,
+   "archival": false
+  },
+  {
+   "name": "arkaiggold",
+   "pub": "2026-12-03T15:45",
+   "slot": "15:45",
+   "p4h": 456,
+   "p12": 458,
+   "p24": 460,
+   "max": 467,
+   "archival": false
+  },
+  {
+   "name": "pdhudson",
+   "pub": "2026-12-03T21:45",
+   "slot": "21:45",
+   "p4h": 210,
+   "p12": 210,
+   "p24": 211,
+   "max": 225,
+   "archival": true
+  },
+  {
+   "name": "flordelamar",
+   "pub": "2026-12-04T01:45",
+   "slot": "01:45",
+   "p4h": 280,
+   "p12": 303,
+   "p24": 309,
+   "max": 322,
+   "archival": false
+  },
+  {
+   "name": "pdironmask",
+   "pub": "2026-12-04T15:45",
+   "slot": "15:45",
+   "p4h": 236,
+   "p12": 238,
+   "p24": 248,
+   "max": 251,
+   "archival": true
+  },
+  {
+   "name": "pdmallory",
+   "pub": "2026-12-04T21:45",
+   "slot": "21:45",
+   "p4h": 188,
+   "p12": 585,
+   "p24": 8995,
+   "max": 11182,
+   "archival": true
+  },
+  {
+   "name": "pdraphael",
+   "pub": "2026-12-05T01:45",
+   "slot": "01:45",
+   "p4h": 219,
+   "p12": 5116,
+   "p24": 5489,
+   "max": 5509,
+   "archival": true
+  },
+  {
+   "name": "pdpoe",
+   "pub": "2026-12-05T15:45",
+   "slot": "15:45",
+   "p4h": 432,
+   "p12": 440,
+   "p24": 442,
+   "max": 455,
+   "archival": true
+  },
+  {
+   "name": "pdcrater",
+   "pub": "2026-12-05T21:45",
+   "slot": "21:45",
+   "p4h": 240,
+   "p12": 243,
+   "p24": 247,
+   "max": 251,
+   "archival": true
+  },
+  {
+   "name": "pdbeethoven",
+   "pub": "2026-12-06T01:45",
+   "slot": "01:45",
+   "p4h": 86,
+   "p12": 170,
+   "p24": 196,
+   "max": 203,
+   "archival": true
+  },
+  {
+   "name": "pdmozart",
+   "pub": "2026-12-06T15:45",
+   "slot": "15:45",
+   "p4h": 207,
+   "p12": 305,
+   "p24": 310,
+   "max": 317,
+   "archival": true
+  },
+  {
+   "name": "pdamundsen",
+   "pub": "2026-12-06T21:45",
+   "slot": "21:45",
+   "p4h": 210,
+   "p12": 211,
+   "p24": 227,
+   "max": 228,
+   "archival": true
+  },
+  {
+   "name": "pdfranklin",
+   "pub": "2026-12-07T01:45",
+   "slot": "01:45",
+   "p4h": 282,
+   "p12": 307,
+   "p24": 364,
+   "max": 369,
+   "archival": true
+  },
+  {
+   "name": "pddrake",
+   "pub": "2026-12-07T15:45",
+   "slot": "15:45",
+   "p4h": 124,
+   "p12": 212,
+   "p24": 223,
+   "max": 229,
+   "archival": true
+  },
+  {
+   "name": "pdmallory2",
+   "pub": "2026-12-07T18:45",
+   "slot": "18:45",
+   "p4h": 270,
+   "p12": 273,
+   "p24": 277,
+   "max": 293,
+   "archival": true
+  },
+  {
+   "name": "pdnefertiti",
+   "pub": "2026-12-07T21:45",
+   "slot": "21:45",
+   "p4h": 671,
+   "p12": 860,
+   "p24": 1203,
+   "max": 1222,
+   "archival": true
+  },
+  {
+   "name": "pdbutch",
+   "pub": "2026-12-08T01:45",
+   "slot": "01:45",
+   "p4h": 127,
+   "p12": 160,
+   "p24": 167,
+   "max": 172,
+   "archival": true
+  },
+  {
+   "name": "pdhvalsey",
+   "pub": "2026-12-08T15:45",
+   "slot": "15:45",
+   "p4h": 192,
+   "p12": 200,
+   "p24": 200,
+   "max": 206,
+   "archival": true
+  },
+  {
+   "name": "pdraphael2",
+   "pub": "2026-12-08T18:45",
+   "slot": "18:45",
+   "p4h": 284,
+   "p12": 285,
+   "p24": 285,
+   "max": 290,
+   "archival": true
+  },
+  {
+   "name": "pdpocahontas",
+   "pub": "2026-12-08T21:45",
+   "slot": "21:45",
+   "p4h": 188,
+   "p12": 193,
+   "p24": 198,
+   "max": 205,
+   "archival": true
+  },
+  {
+   "name": "pdsantamaria",
+   "pub": "2026-12-09T01:45",
+   "slot": "01:45",
+   "p4h": 193,
+   "p12": 195,
+   "p24": 202,
+   "max": 208,
+   "archival": true
+  },
+  {
+   "name": "pdboone",
+   "pub": "2026-12-09T15:45",
+   "slot": "15:45",
+   "p4h": null,
+   "p12": 201,
+   "p24": 206,
+   "max": 220,
+   "archival": true
+  },
+  {
+   "name": "pdvelazquez",
+   "pub": "2026-12-10T15:45",
+   "slot": "15:45",
+   "p4h": 552,
+   "p12": 559,
+   "p24": 562,
+   "max": 568,
+   "archival": true
+  },
+  {
+   "name": "pdfitzgerald",
+   "pub": "2026-12-10T21:45",
+   "slot": "21:45",
+   "p4h": 195,
+   "p12": 198,
+   "p24": 229,
+   "max": 239,
+   "archival": true
+  },
+  {
+   "name": "pdlaperouse",
+   "pub": "2026-12-11T01:45",
+   "slot": "01:45",
+   "p4h": 210,
+   "p12": 232,
+   "p24": 272,
+   "max": 294,
+   "archival": true
+  },
+  {
+   "name": "pdimhotep",
+   "pub": "2026-12-11T15:45",
+   "slot": "15:45",
+   "p4h": 145,
+   "p12": 186,
+   "p24": 186,
+   "max": 190,
+   "archival": true
+  },
+  {
+   "name": "pdpaine",
+   "pub": "2026-12-11T21:45",
+   "slot": "21:45",
+   "p4h": 417,
+   "p12": 417,
+   "p24": 422,
+   "max": 428,
+   "archival": true
+  },
+  {
+   "name": "pdgigas",
+   "pub": "2026-12-12T01:45",
+   "slot": "01:45",
+   "p4h": 197,
+   "p12": 197,
+   "p24": 199,
+   "max": 205,
+   "archival": true
+  },
+  {
+   "name": "pdmermoz",
+   "pub": "2026-12-12T15:45",
+   "slot": "15:45",
+   "p4h": 254,
+   "p12": 254,
+   "p24": 256,
+   "max": 262,
+   "archival": true
+  },
+  {
+   "name": "pdvermeer",
+   "pub": "2026-12-12T18:45",
+   "slot": "18:45",
+   "p4h": 147,
+   "p12": 193,
+   "p24": 195,
+   "max": 203,
+   "archival": true
+  },
+  {
+   "name": "pdamyjohnson",
+   "pub": "2026-12-12T21:45",
+   "slot": "21:45",
+   "p4h": 568,
+   "p12": 588,
+   "p24": 597,
+   "max": 615,
+   "archival": true
+  },
+  {
+   "name": "pdpresident",
+   "pub": "2026-12-13T01:45",
+   "slot": "01:45",
+   "p4h": 680,
+   "p12": 681,
+   "p24": 685,
+   "max": 697,
+   "archival": true
+  },
+  {
+   "name": "pdmayflower",
+   "pub": "2026-12-13T15:45",
+   "slot": "15:45",
+   "p4h": 225,
+   "p12": 226,
+   "p24": 227,
+   "max": 234,
+   "archival": true
+  },
+  {
+   "name": "pdkells",
+   "pub": "2026-12-13T21:45",
+   "slot": "21:45",
+   "p4h": 196,
+   "p12": 196,
+   "p24": 214,
+   "max": 224,
+   "archival": true
+  },
+  {
+   "name": "pddickinson",
+   "pub": "2026-12-14T01:45",
+   "slot": "01:45",
+   "p4h": null,
+   "p12": 201,
+   "p24": 232,
+   "max": 253,
+   "archival": true
+  },
+  {
+   "name": "pditalia",
+   "pub": "2026-12-14T15:45",
+   "slot": "15:45",
+   "p4h": 237,
+   "p12": 237,
+   "p24": 239,
+   "max": 247,
+   "archival": true
+  },
+  {
+   "name": "pdvangogh",
+   "pub": "2026-12-14T18:45",
+   "slot": "18:45",
+   "p4h": 213,
+   "p12": 4035,
+   "p24": 9085,
+   "max": 27527,
+   "archival": true
+  },
+  {
+   "name": "pddrood",
+   "pub": "2026-12-14T21:45",
+   "slot": "21:45",
+   "p4h": 183,
+   "p12": 191,
+   "p24": 401,
+   "max": 817,
+   "archival": true
+  },
+  {
+   "name": "pdgoya",
+   "pub": "2026-12-15T01:45",
+   "slot": "01:45",
+   "p4h": 122,
+   "p12": 2539,
+   "p24": 4428,
+   "max": 4470,
+   "archival": true
+  },
+  {
+   "name": "pdbayeux",
+   "pub": "2026-12-15T15:45",
+   "slot": "15:45",
+   "p4h": 151,
+   "p12": 192,
+   "p24": 196,
+   "max": 202,
+   "archival": true
+  },
+  {
+   "name": "pdshakespeare",
+   "pub": "2026-12-15T21:45",
+   "slot": "21:45",
+   "p4h": 200,
+   "p12": 205,
+   "p24": 248,
+   "max": 251,
+   "archival": true
+  },
+  {
+   "name": "pdhemingway",
+   "pub": "2026-12-16T01:45",
+   "slot": "01:45",
+   "p4h": 119,
+   "p12": 167,
+   "p24": 173,
+   "max": 175,
+   "archival": true
+  },
+  {
+   "name": "pddiesel",
+   "pub": "2026-12-16T15:45",
+   "slot": "15:45",
+   "p4h": 317,
+   "p12": 327,
+   "p24": 332,
+   "max": 353,
+   "archival": true
+  },
+  {
+   "name": "pdnightwatch",
+   "pub": "2026-12-16T18:45",
+   "slot": "18:45",
+   "p4h": 141,
+   "p12": 185,
+   "p24": 188,
+   "max": 190,
+   "archival": true
+  },
+  {
+   "name": "pdvenus",
+   "pub": "2026-12-16T21:45",
+   "slot": "21:45",
+   "p4h": 325,
+   "p12": 331,
+   "p24": 343,
+   "max": 351,
+   "archival": true
+  },
+  {
+   "name": "pddarwin",
+   "pub": "2026-12-17T01:45",
+   "slot": "01:45",
+   "p4h": 224,
+   "p12": 232,
+   "p24": 252,
+   "max": 255,
+   "archival": true
+  },
+  {
+   "name": "pdgachet",
+   "pub": "2026-12-17T15:45",
+   "slot": "15:45",
+   "p4h": 311,
+   "p12": 470,
+   "p24": 482,
+   "max": 487,
+   "archival": true
+  },
+  {
+   "name": "pdgreekfire",
+   "pub": "2026-12-17T21:45",
+   "slot": "21:45",
+   "p4h": 284,
+   "p12": 285,
+   "p24": 290,
+   "max": 291,
+   "archival": true
+  },
+  {
+   "name": "pdklimt",
+   "pub": "2026-12-18T01:45",
+   "slot": "01:45",
+   "p4h": 200,
+   "p12": 201,
+   "p24": 203,
+   "max": 203,
+   "archival": true
+  }
+ ]
+}
