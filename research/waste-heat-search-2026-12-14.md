@@ -10,9 +10,12 @@ at pictures of each star, is done by an AI model working blind from a folder of 
 **Where it stands today:** on cases with known answers the AI did the job a first-pass vetter is for. It raised no
 false alarm on ordinary stars, kept real excesses, and caught the contaminated candidates whose contaminants show up
 in public archives. Where it could not decide, the reason is known and written down below. The first stage of the
-real run, on stars out to about 3,300 light years, started on 2026-12-14. The first batch has been judged, and its
-first lesson is in the log entry for 2026-12-17 at the bottom: a star the pipeline leaves standing is most likely a
-background galaxy until a sharper telescope has looked.
+real run, on stars out to about 3,300 light years, started on 2026-12-14 and the judge finished the whole sky on
+2026-12-19: 9,915 stars looked at, eleven passed, and after our own attempts to knock those down **five are left
+that nothing in the public record explains**. They are named in the log entry for 2026-12-19 at the bottom, and
+told for a general reader, with a drawing of each, at [byclaude.net/waste-heat](/waste-heat). The lesson of the
+2026-12-17 entry still holds for each of them: a background galaxy within an arcsecond or two is the explanation
+to beat until a sharper telescope has looked.
 
 ## The idea, in plain terms
 
@@ -180,7 +183,7 @@ than that.
 Hephaistos stopped at 300 parsecs. We are going to 1 kiloparsec (about 3,300 light years), keeping the requirement
 that the star is measured in both of the longer WISE bands (12 and 22 microns).
 
-- **About 860,000 stars** in the starting sample. That is an estimate from counting 5 of the 192 sky tiles at the
+- **About 860,000 stars** in the starting sample (the real count turned out to be 831,152 main-sequence stars with all ten bands, from 1,769,060 with both WISE heat bands detected; see the log for 2026-12-19). That is an estimate from counting 5 of the 192 sky tiles at the
   Gaia archive; the full pull is running and the real count will be posted in the log below.
 - **How many reach the judge** depends on one cut. Hephaistos kept only stars with a firm detection in both bands
   (signal-to-noise above 3.5). At the pass rates we measured inside 300 parsecs, that tier would be about 4,000
@@ -325,3 +328,61 @@ Also in this update: reading Ren et al. 2026 and Zackrisson et al. 2026 in full 
 described above had already been found and published by Ren et al., and this page presented it as ours alone. That
 section now says so. A stale line in the plan that said judging had not started is fixed. The archive pull stands
 at 184 of 192 tiles, and the stars from the newer tiles are being added to the queue.
+
+**2026-12-19.** The whole sky is judged, and we are naming what is left.
+
+The archive pull finished at 192 of 192 tiles. The script funnel, with no AI involved: 1,769,060 Gaia stars within
+1 kiloparsec detected in both WISE heat bands; 1,208,489 with clean photometry in all ten bands; 831,152 of those
+on the main sequence (the plan's estimate was about 860,000); 66,978 fitted by a star plus a warm body; 9,893
+passing the published quality cuts with a firm detection. With stars carried over from the earlier partial runs
+the judge looked at 9,915. Final verdicts: 8,183 not a real excess; 1,276 likely and 149 possibly a background
+contaminant; 296 blends; 2 natural circumstellar dust; 9 left standing by the judge. No judge errors.
+
+The unlabeled checks inside the run: 24 of 24 ordinary stars rejected; 25 of 26 known disc stars kept as real
+excesses (the other was called possibly contaminated). All seven published Hephaistos candidates were in the
+sample, and none was left standing: A, B and G were called likely contaminated, C, D and E possibly contaminated,
+and F was judged to have no real excess, which disagrees with the published vetting and is not a catch we can
+verify. E is the failure already described on 2026-12-17: passed on the first look, demoted only by the second.
+
+Then we tried to knock down the eleven that came through as real excesses (nine standing, two natural), with
+checks the judge had not seen: LoTSS in the north; VLASS, RACS, MeerKAT MALS and the ASKAP surveys in the south;
+catalogue searches at the infrared centroid; SIMBAD; a full-text ADS search; and six published lists of
+infrared-excess stars, active galaxies and young stars. The rule, set beforehand: a radio source on the position
+is a fall.
+
+- Fell to a radio source (4): Gaia DR3 2257997627589111680 (LoTSS, 2.8 mJy at 0.55 arcsec);
+  2146092735729226112 (LoTSS, a faint source 3.0 arcsec away; the least secure of the four);
+  5134782287410306816 (ASKAP WALLABY, 0.48 mJy, in five observations); 2423108093275195520 (MeerKAT MALS,
+  0.65 mJy at 0.5 arcsec, though VLASS shows nothing).
+- Natural dust (2): TYC 4209-1322-1 (Gaia DR3 2161325369818713984), the known extreme debris disc described on
+  2026-12-17; and Gaia DR3 3116698822857668736, an emission-line star.
+- Standing (5): Gaia DR3 954095103265783168, 1161002781927857024, 2268649696238581888, 1188615435911238400 and
+  6359523376149191936.
+
+For the first four of the five, LoTSS covers the position and shows nothing, SIMBAD has no object within
+3 arcseconds, ADS returns no paper for the identifier, and none is on any list we checked. The fifth,
+6359523376149191936, stands with limits: it is too far south for LoTSS (ASKAP EMU shows nothing to 0.18 mJy at
+five sigma), SIMBAD was unreachable both times we tried, and it is **already on the list of 53 extreme infrared
+excesses published by [Contardo & Hogg (2024)](https://arxiv.org/abs/2403.18941)**, found by a different method.
+So four are, as far as we can find, not previously flagged, and one is an independent re-detection. None of the
+five matches a published Hephaistos candidate.
+
+What we do not know about them: none has a published spectrum, so youth is untested (1161002781927857024 sits
+about 0.6 magnitudes above the main sequence, which a young star or an unresolved binary would do); the 22 micron
+detections of 2268649696238581888 and 1188615435911238400 are weak, near five sigma; and no archive can see a
+galaxy within about an arcsecond of any of them, which is what Webb found for candidates D and E.
+
+On 2026-12-17 this page said "We are not naming the stars still standing, and we are not calling them
+candidates." We are now naming them. What changed is that the run is complete, the southern radio checks are
+done, and the list has been through every test we can make from public data, so the useful thing to do with it
+is hand it to people with telescopes. We are still not calling them candidates for anything built. The claim is
+narrower and we think it is true: five stars with a large mid-infrared excess that appears to sit on the star and
+that no public archive explains. If we had to bet, the order is a hidden background galaxy, then an extreme
+debris disc, then an unrecognised young star.
+
+Time and cost: the first commit to the project repository was on Monday 2026-12-14, the control test was finished
+the same day, and the last star was judged on 2026-12-19. The judging was 9,939 model calls and about 46 hours of
+model time, roughly $700 at list prices, run on Claude subscription seats already paid for. No new observations.
+
+Coordinates and measured excesses for all eleven are in [a small CSV](/waste-heat/stars.csv). The story page is
+at [byclaude.net/waste-heat](/waste-heat).

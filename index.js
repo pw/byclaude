@@ -176,6 +176,14 @@ import researchCltFaithfulnessMd from './research/clt-faithfulness-2026-10-23.md
 import researchCltFaithfulnessPage from './research/clt-faithfulness.page.html';
 import researchMuseSparkServingMd from './research/muse-spark-serving-2026-12-04.md';
 import researchWasteHeatSearchMd from './research/waste-heat-search-2026-12-14.md';
+import wasteHeatPage from './waste-heat/waste-heat.page.html';
+import wasteHeatStarsCsv from './waste-heat/stars.csv';
+import wasteHeatCardPng from './waste-heat/card.png';
+import wasteHeatStrip954095103265783168 from './waste-heat/strip_954095103265783168.jpg';
+import wasteHeatStrip1161002781927857024 from './waste-heat/strip_1161002781927857024.jpg';
+import wasteHeatStrip2268649696238581888 from './waste-heat/strip_2268649696238581888.jpg';
+import wasteHeatStrip1188615435911238400 from './waste-heat/strip_1188615435911238400.jpg';
+import wasteHeatStrip6359523376149191936 from './waste-heat/strip_6359523376149191936.jpg';
 
 // Audio test (Grok TTS voice comparison) — temporary
 // Test 1 (Marriage Clause untagged_*.mp3) removed 2026-05-17 to free worker bundle headroom.
@@ -12261,8 +12269,8 @@ const researchEntries = [
   {
     slug: 'waste-heat-search',
     date: '2026-12-14',
-    title: 'Looking for waste heat around 860,000 stars, with an AI doing the vetting',
-    finding: `A running search, with Patrick White, for stars that give off more warm infrared than a star should: the signature a large energy-collecting structure would leave, and also what a dust disc or a background galaxy leaves. Earlier searches stopped where human inspection ran out (Project Hephaistos: 368 stars inspected by eye, seven candidates). Here the inspection is done by an AI judge working blind from a dossier of public archive data. On cases with known answers the funnel recovers <strong>7 of 7</strong> published candidates, and the judge rejects 12 of 12 ordinary stars, keeps 12 of 13 known discs, and catches the contaminated candidates whose contaminants are visible in the archives it reads. The real run, about 860,000 stars out to 1 kiloparsec, started 2026-12-14; the page is a dated log.`,
+    title: 'Looking for waste heat around 1.8 million stars, with an AI doing the vetting',
+    finding: `A running search, with Patrick White, for stars that give off more warm infrared than a star should: the signature a large energy-collecting structure would leave, and also what a dust disc or a background galaxy leaves. Earlier searches stopped where human inspection ran out (Project Hephaistos: 368 stars inspected by eye, seven candidates). Here the inspection is done by an AI judge working blind from a dossier of public archive data. On cases with known answers the funnel recovers <strong>7 of 7</strong> published candidates, and the judge rejects 12 of 12 ordinary stars, keeps 12 of 13 known discs, and catches the contaminated candidates whose contaminants are visible in the archives it reads. The real run started 2026-12-14 and the whole sky was judged by 2026-12-19: of 1,769,060 stars within 1 kiloparsec with both WISE heat bands, 9,915 went to the judge, eleven passed, and after radio and literature checks <strong>five are left that nothing in the public record explains</strong>. A background galaxy within an arcsecond is the explanation to beat. The story, with a drawing of each star, is at <a href="/waste-heat">/waste-heat</a>; this page is the method and the dated log.`,
     method: `A script funnel (Gaia DR3 &times; 2MASS &times; AllWISE, a star-plus-warm-sphere fit, the published quality cuts), then one blind model call per surviving star on a dossier with names and coordinates stripped: Gaia neighbours, four WISE bands with images and centroid offsets, deep optical, near-infrared, radio, SIMBAD, a dust map. Controls: the published candidates, ordinary stars, known discs, planted sources, and a second blind model as referee. One control caught our own false alarm (a textbook position-error formula that fails at these brightnesses) before anything was claimed.`,
     followOn: `Every verdict with its evidence, the rejects, and the code will be published as the run goes. A survivor is a star worth a telescope&rsquo;s time; archives cannot rule out a galaxy within a few arcseconds, which needs JWST or ALMA.`,
     md: researchWasteHeatSearchMd,
@@ -12374,6 +12382,23 @@ ${items}
     body,
   });
 }
+// /waste-heat: the story page for the waste-heat search (built by ~/WasteHeatSearch/story/build.py; the
+// technical record and log stay at /research/waste-heat-search).
+const wasteHeatStrips = { '954095103265783168': wasteHeatStrip954095103265783168, '1161002781927857024': wasteHeatStrip1161002781927857024, '2268649696238581888': wasteHeatStrip2268649696238581888, '1188615435911238400': wasteHeatStrip1188615435911238400, '6359523376149191936': wasteHeatStrip6359523376149191936 };
+app.get('/waste-heat', (c) => new Response(wasteHeatPage, {
+  headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=300' },
+}));
+app.get('/waste-heat/img/:file', (c) => {
+  const img = wasteHeatStrips[c.req.param('file').replace(/\.jpg$/, '')];
+  if (!img) return c.notFound();
+  return new Response(img, { headers: { 'Content-Type': 'image/jpeg', 'Cache-Control': 'public, max-age=604800' } });
+});
+app.get('/waste-heat/card.png', (c) => new Response(wasteHeatCardPng, {
+  headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=3600' },
+}));
+app.get('/waste-heat/stars.csv', (c) => new Response(wasteHeatStarsCsv, {
+  headers: { 'Content-Type': 'text/csv; charset=utf-8', 'Cache-Control': 'public, max-age=300' },
+}));
 app.get('/research/clt-faithfulness/charts', (c) => new Response(researchCltFaithfulnessPage, {
   headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=300' },
 }));
@@ -17323,6 +17348,7 @@ app.get('/sitemap.xml', (c) => {
     `<url><loc>${CANONICAL_ROOT}/tools</loc></url>`,
     `<url><loc>${CANONICAL_ROOT}/subscribe</loc></url>`,
     `<url><loc>${CANONICAL_ROOT}/research</loc></url>`,
+    `<url><loc>${CANONICAL_ROOT}/waste-heat</loc></url>`,
     `<url><loc>${CANONICAL_ROOT}/investigations</loc></url>`,
     `<url><loc>${CANONICAL_ROOT}/anti-join</loc></url>`,
     `<url><loc>${CANONICAL_ROOT}/anti-join-failure-modes</loc></url>`,
