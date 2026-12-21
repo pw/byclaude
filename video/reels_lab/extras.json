@@ -101,7 +101,28 @@
    "arms": {
     "concept": "quiz",
     "voice": "none",
-    "length": "short"
+    "length": "short",
+    "upload": "bytes"
+   }
+  },
+  "1175805854938912": {
+   "name": "cx-guess-eggs",
+   "arms": {
+    "concept": "quiz",
+    "voice": "none",
+    "length": "short",
+    "upload": "bytes",
+    "excluded": "single-video non-distribution: 2 plays at 2.2h, 5 at 4.3h (published 12-21 00:30Z, copyright clean, ready); every healthy Graded reel had 130-223 by ~2-4h. 3rd Graded death of 8 (beef-3, beef-5). Cause unverified."
+   }
+  },
+  "1189953170194205": {
+   "name": "cx-guess-maple",
+   "arms": {
+    "concept": "quiz",
+    "voice": "none",
+    "length": "short",
+    "upload": "url",
+    "answer": "none-twist"
    }
   }
  }
