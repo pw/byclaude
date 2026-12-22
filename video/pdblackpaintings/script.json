@@ -1,0 +1,284 @@
+{
+ "title": "Goya's Black Paintings",
+ "subtitle": "Quinta del Sordo, Madrid · about 1820-1823",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A dog's head, looking up, and nothing else. Goya painted it straight onto a wall of his own house.",
+   "cap": "A DOG,\nALONE",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING (oil on plaster, later transferred to canvas), about 1820-1823, Francisco de Goya: 'The Dog' (Perro semihundido), Museo del Prado; crop of the lower part: the small dark head of a dog looking up over a brown slope, an empty ochre field above. A painting, not a photograph; its title was given by others, not by Goya."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In eighteen nineteen, deaf and seventy-three, he nearly died. In eighteen twenty, he painted himself in his doctor's arms.",
+   "cap": "73,\nAND DEAF",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1820, Francisco de Goya: 'Self-Portrait with Dr Arrieta' (Minneapolis Institute of Art), crop of the upper part: the doctor holding the pale, sick Goya and offering him a glass; dark faces in the background. Painted the year after the illness; not one of the Black Paintings and not painted on the walls of the house."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In that house outside Madrid, drawn here decades later, he filled two rooms with fourteen dark paintings. He gave them no titles.",
+   "cap": "14 PAINTINGS,\nNO TITLES",
+   "img": "B03",
+   "picture": "ENGRAVING, 1867 (Jules Férat, for Charles Yriarte's book on Goya): the front of the Quinta del Sordo, Goya's house outside Madrid, behind bare trees and bushes. Made decades after Goya left it (1824) and after his death: do not say it shows the house as it was in his time. The house was demolished in 1909."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Photographed on the wall in eighteen seventy-four, it shows what look like two birds above the dog. Today those shapes are gone.",
+   "cap": "TWO BIRDS?\nNOW GONE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 1874, J. Laurent: 'The Dog' still on the wall of the Quinta del Sordo, before it was cut away and transferred to canvas; black-and-white, a measuring rule at the left edge and the wall moulding at right; above the dog a large dark rock-like mass and two small dark shapes that look like birds (crop removes Laurent's later printed catalogue label). A photograph of the painting, not of a real dog."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In another, a figure shouts into an old man's ear. Goya never explained them. What they mean has never been settled.",
+   "cap": "NEVER\nEXPLAINED",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING (oil on plaster, transferred to canvas), about 1820-1823, Francisco de Goya: 'Two Old Men' (Dos viejos, also called Two Monks), Museo del Prado, one of the Black Paintings; crop of the upper part: a bearded old man leaning on a stick while a grotesque figure shouts into his ear (reproduction from the Yorck Project; colours slightly warm). Never present the old man as Goya himself."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "B01 / The Dog: an oil painting on plaster (a mural), later transferred to canvas, about 1819/1820-1823, now in the Prado; it shows only a dog's head looking up above a dark slope, with an empty field above ('A dog's head, looking up, and nothing else', cap 'A DOG, ALONE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Dog_(Goya)",
+    "https://fundaciongoyaenaragon.es/eng/obra/perro-semihundido/671",
+    "https://en.wikipedia.org/wiki/Black_Paintings"
+   ]
+  },
+  {
+   "claim": "Goya painted the Black Paintings, including The Dog, directly onto the walls of his own house, the Quinta del Sordo ('Goya painted it straight onto a wall of his own house')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Paintings",
+    "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings",
+    "https://en.wikipedia.org/wiki/The_Dog_(Goya)"
+   ]
+  },
+  {
+   "claim": "Goya suffered an acute, dangerous illness at the end of 1819, aged seventy-three (his own inscription on the 1820 painting: he thanks Arrieta, who saved his life); he had been (nearly) deaf since an illness in his forties (1792-93) ('In eighteen nineteen, deaf and seventy-three, he nearly died', cap '73, AND DEAF')",
+   "sources": [
+    "https://fundaciongoyaenaragon.es/eng/obra/goya-a-su-medico-arrieta/200",
+    "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+    "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes",
+    "https://en.wikipedia.org/wiki/Black_Paintings",
+    "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings"
+   ]
+  },
+  {
+   "claim": "In 1820 Goya painted himself supported by his doctor, Eugenio García Arrieta (Self-Portrait with Dr Arrieta, Minneapolis Institute of Art) ('A year later, he painted himself in his doctor's arms')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+    "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes",
+    "https://fundaciongoyaenaragon.es/eng/obra/goya-a-su-medico-arrieta/200"
+   ]
+  },
+  {
+   "claim": "The Quinta del Sordo was a country house on the outskirts of Madrid (Carabanchel, by the Manzanares), bought by Goya on 27 February 1819; named for a previous deaf owner, not Goya; demolished 1909 ('that house outside Madrid')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quinta_del_Sordo",
+    "https://en.wikipedia.org/wiki/Black_Paintings"
+   ]
+  },
+  {
+   "claim": "There are fourteen Black Paintings, painted in oil on the walls of two rooms of the house (dining room and sitting room / two rooms) ('he filled two rooms with fourteen dark paintings', cap '14 PAINTINGS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Paintings",
+    "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings"
+   ]
+  },
+  {
+   "claim": "Goya gave the paintings no titles (or never revealed any); the names used today were given by others (Antonio Brugada's 1828 inventory, later art historians) ('He gave them no titles', cap 'NO TITLES')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Paintings",
+    "https://bigthink.com/culture-religion/mystery-of-the-black-paintings",
+    "https://www.thecollector.com/why-did-francisco-goya-make-his-black-paintings/"
+   ]
+  },
+  {
+   "claim": "J. Laurent photographed the Black Paintings on the walls of the Quinta del Sordo in 1874, before they were transferred to canvas (transfer begun 1874 by Salvador Martínez Cubells for Baron Émile d'Erlanger) ('A photograph from eighteen seventy-four, still on the wall')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Paintings",
+    "https://en.wikipedia.org/wiki/The_Dog_(Goya)",
+    "https://www.xataka.com/otros/dia-que-entendimos-cuadro-goya-gracias-a-vieja-fotografia"
+   ]
+  },
+  {
+   "claim": "Laurent's 1874 photograph shows, above the dog, a rocky outcrop and two small shapes that appear to be birds (Xataka: 'algo muy parecido a dos pájaros revoloteando', captioned '¿Son dos pájaros?'); they are not visible in the painting today, the transfer to canvas lost detail (checked by eye on the Prado image B01 vs B04) ('what look like two birds above the dog. Today they are gone', cap 'TWO BIRDS? NOW GONE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Dog_(Goya)",
+    "https://www.xataka.com/otros/dia-que-entendimos-cuadro-goya-gracias-a-vieja-fotografia",
+    "https://fundaciongoyaenaragon.es/eng/obra/perro-semihundido/671"
+   ]
+  },
+  {
+   "claim": "Two Old Men (Dos viejos), one of the Black Paintings: a bearded old man leaning on a stick while a grotesque figure shouts into his ear ('In another, a figure shouts into an old man's ear')",
+   "sources": [
+    "https://fundaciongoyaenaragon.es/eng/obra/dos-viejos/655",
+    "https://en.wikipedia.org/wiki/Two_Old_Men",
+    "https://medhum.med.nyu.edu/view/12685"
+   ]
+  },
+  {
+   "claim": "Goya never explained the paintings; they were not commissioned and not meant to leave his house; what they mean (and why he painted them) has never been settled: interpretations range widely (Fundación Goya on The Dog: 'a very enigmatic work', 'difficult to provide a clear interpretation'; Robert Hughes, quoted by Wikipedia: 'We do not know what it means'; NatGeo: 'it remains unclear'); a 2016 claim of hidden political portraits remains one author's theory, no 2024-2026 report of a solution ('Goya never explained them. What they mean has never been settled', cap 'NEVER EXPLAINED', end 'Still unsolved.')",
+   "sources": [
+    "https://fundaciongoyaenaragon.es/eng/obra/perro-semihundido/671",
+    "https://en.wikipedia.org/wiki/The_Dog_(Goya)",
+    "https://bigthink.com/culture-religion/mystery-of-the-black-paintings",
+    "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings",
+    "https://en.wikipedia.org/wiki/Black_Paintings"
+   ]
+  },
+  {
+   "claim": "Caption: Goya left for exile in Bordeaux in 1824; the paintings were shown at the 1878 Paris World's Fair and given to the Spanish state (Prado) in 1881",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/goya-and-the-black-paintings",
+    "https://en.wikipedia.org/wiki/Black_Paintings"
+   ]
+  },
+  {
+   "claim": "Caption: in 2003 art historian Juan José Junquera argued the paintings were not Goya's (his son Javier has been suggested); the Prado and most scholars (e.g. Nigel Glendinning) still hold them to be Goya's",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Paintings",
+    "https://www.theartnewspaper.com/2003/06/01/doubts-cast-on-authorship-of-goyas-black-paintings"
+   ]
+  },
+  {
+   "claim": "B03 is an 1867 engraving of the Quinta del Sordo (Charles Yriarte / Jules Férat); B04 is J. Laurent's 1874 photograph of The Dog on the wall",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Grabado_Quinta_del_Sordo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Perro_semihundido_(Juan_Laurent).jpg",
+    "https://en.wikipedia.org/wiki/The_Dog_(Goya)"
+   ]
+  },
+  {
+   "claim": "B03 vo 'drawn here decades later' + caption 'an 1867 engraving of the house after his heirs had altered it': the 1867 Yriarte/Férat engraving shows the house as it was in his descendants' time (es.wikipedia caption: 'Este palacete era de la época de sus descendientes'; the heirs transformed the quinta into a palacete); Goya left in 1824, so 1867 is four decades later",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Quinta_del_Sordo",
+    "https://dialnet.unirioja.es/descarga/articulo/9564933.pdf",
+    "https://commons.wikimedia.org/wiki/File:Grabado_Quinta_del_Sordo.jpg"
+   ]
+  },
+  {
+   "claim": "B02 'In eighteen twenty, he painted himself in his doctor's arms': the illness was at the end of 1819; the self-portrait with Arrieta is dated 1820 (replaces 'A year later')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+    "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Goya Dog.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGoya_Dog.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Goya_Dog.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Francisco Goya",
+   "date": "between 1820 and 1823",
+   "depicts": "OIL PAINTING (oil on plaster, later transferred to canvas), about 1820-1823, Francisco de Goya: 'The Dog' (Perro semihundido), Museo del Prado; crop of the lower part: the small dark head of a dog looking up over a brown slope, an empty ochre field above. A painting, not a photograph; its title was given by others, not by Goya.",
+   "orig_size": "1797x3051",
+   "crop": [
+    148,
+    1880,
+    1248,
+    2760
+   ],
+   "note": "resized 1100->1600 wide, Lanczos (x1.45)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Francisco Goya Self-Portrait with Dr Arrieta MIA 5214.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFrancisco_Goya_Self-Portrait_with_Dr_Arrieta_MIA_5214.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Francisco_Goya_Self-Portrait_with_Dr_Arrieta_MIA_5214.jpg/3840px-Francisco_Goya_Self-Portrait_with_Dr_Arrieta_MIA_5214.jpg",
+   "licence": "Public domain (PD-Art, PD-Art-old-100)",
+   "licence_url": "",
+   "author": "Francisco Goya (source: artsmia.org)",
+   "date": "1820",
+   "depicts": "OIL PAINTING, 1820, Francisco de Goya: 'Self-Portrait with Dr Arrieta' (Minneapolis Institute of Art), crop of the upper part: the doctor holding the pale, sick Goya and offering him a glass; dark faces in the background. Painted the year after the illness; not one of the Black Paintings and not painted on the walls of the house.",
+   "orig_size": "6457x8806",
+   "crop": [
+    0,
+    1513,
+    6457,
+    6054
+   ],
+   "note": "fetched as the 3840 px API thumb; crop (0,900,3840,3600) in thumb px = shown here scaled to source px; resized to 2048 wide"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Grabado Quinta del Sordo.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AGrabado_Quinta_del_Sordo.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Grabado_Quinta_del_Sordo.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Charles Yriarte / Jules Férat",
+   "date": "1867",
+   "depicts": "ENGRAVING, 1867 (Jules Férat, for Charles Yriarte's book on Goya): the front of the Quinta del Sordo, Goya's house outside Madrid, behind bare trees and bushes. Made decades after Goya left it (1824) and after his death: do not say it shows the house as it was in his time. The house was demolished in 1909.",
+   "orig_size": "1596x1098",
+   "crop": [
+    0,
+    0,
+    1596,
+    1098
+   ],
+   "note": "resized to 1600 wide"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Perro semihundido (Juan Laurent).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APerro_semihundido_%28Juan_Laurent%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Perro_semihundido_%28Juan_Laurent%29.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "",
+   "author": "J. Laurent (1816-1886)",
+   "date": "1874",
+   "depicts": "PHOTOGRAPH, 1874, J. Laurent: 'The Dog' still on the wall of the Quinta del Sordo, before it was cut away and transferred to canvas; black-and-white, a measuring rule at the left edge and the wall moulding at right; above the dog a large dark rock-like mass and two small dark shapes that look like birds (crop removes Laurent's later printed catalogue label). A photograph of the painting, not of a real dog.",
+   "orig_size": "1028x1556",
+   "crop": [
+    30,
+    420,
+    1028,
+    1410
+   ],
+   "note": "greyscale; resized 998->1600 wide, Lanczos (x1.6); crop drops the printed label"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Two Old Men by Goya.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATwo_Old_Men_by_Goya.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Two_Old_Men_by_Goya.jpg/1280px-Two_Old_Men_by_Goya.jpg",
+   "licence": "Public domain (PD-Art-YorckProject, PD-old-100)",
+   "licence_url": "",
+   "author": "Francisco Goya (The Yorck Project reproduction)",
+   "date": "1821-1823",
+   "depicts": "OIL PAINTING (oil on plaster, transferred to canvas), about 1820-1823, Francisco de Goya: 'Two Old Men' (Dos viejos, also called Two Monks), Museo del Prado, one of the Black Paintings; crop of the upper part: a bearded old man leaning on a stick while a grotesque figure shouts into his ear (reproduction from the Yorck Project; colours slightly warm). Never present the old man as Goya himself.",
+   "orig_size": "1256x2833",
+   "crop": [
+    0,
+    138,
+    1256,
+    1143
+   ],
+   "note": "fetched as the 1280 px thumb (1280x2887); crop (0,140,1280,1165) in thumb px, shown here in source px; resized to 1600 wide (x1.25)"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-22; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching). Crop boxes in images_source.crop (source px). Four paintings/engraving are labelled as such in each picture note; B04 is the one photograph (of the painting, 1874).",
+ "fixes_1222": [
+  "B02 vo: 'A year later' -> 'In eighteen twenty' (illness end 1819, painting 1820)",
+  "B03 vo: adds 'drawn here decades later' (engraving shows the house as altered by his heirs)",
+  "B04 vo: 'Photographed on the wall in eighteen seventy-four, it shows what look like two birds above the dog. Today those shapes are gone.' (the painting was on the wall when photographed, not the photo; 'shapes', not birds asserted; shorter than checker's line to keep VO near 100)",
+  "caption: engraving 'after his heirs had altered it' (checker said 'enlarged'; sources say transformed/rebuilt into a palacete, so 'altered' is the safe word)"
+ ]
+}

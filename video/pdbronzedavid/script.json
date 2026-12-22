@@ -1,0 +1,221 @@
+{
+ "title": "Michelangelo's Lost Bronze David",
+ "subtitle": "Florence 1502 · Bury · Villeroy, 17th century",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Not this David. Michelangelo also made one in bronze, at the same time. It has been lost for centuries.",
+   "cap": "NOT THIS\nDAVID",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (albumen print), c. 1860-1870, John Brampton Philpot: Michelangelo's MARBLE David (1501-1504) in its original place before the Palazzo Vecchio, Florence, with the leaf covering then added to it; cropped head to knees. This is the famous marble statue, NOT the lost bronze David; the VO and cap say 'Not this David'. Never present it as the bronze."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Florence ordered it from him in fifteen-oh-two, as a gift for a French marshal, Pierre de Rohan.",
+   "cap": "ORDERED\n1502",
+   "img": "B02",
+   "picture": "OIL PAINTING, c. 1535, attributed to Jacopino del Conte (Casa Buonarroti, Florence): Michelangelo at about sixty, dark clothes, grey-black beard, looking out at the viewer; cropped head to waist. Painted some thirty years after the commission: NOT him at the time, NOT Pierre de Rohan, NOT the statue."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Rohan fell from favour. In fifteen-oh-eight it went to Florimond Robertet, treasurer of France. It stood at his château of Bury.",
+   "cap": "FRANCE\n1508",
+   "img": "B03",
+   "picture": "ENGRAVING, published 1657 in Martin Zeiller's Topographia Galliae (Merian): 'Casteau de BURY en Blaisois', bird's-eye view of the Château de Bury near Blois, its walled courtyard, towers and garden parterre (photographed book page). A small statue on a pedestal is drawn in the courtyard; it is too small to identify and should NOT be pointed at as the David (the print was published after the statue had left Bury). A view of the place, not of the statue."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In the seventeenth century it was moved to the Château de Villeroy, south of Paris. Its trail ends there.",
+   "cap": "TRAIL ENDS:\nVILLEROY",
+   "img": "B04",
+   "picture": "ETCHING, 1652, Israël Silvestre (Rijksmuseum RP-P-OB-74.034, CC0): 'Veuë du Chasteau de Villeroy, appartenant a Mr le Mareschal de Villeroy, Duc et Pair de France', the château's front with riders, hunters and dogs on the lawn before it, an empty cartouche at centre. A view of the château around the time the statue arrived; it does NOT show the statue."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "No clear picture of it survives. This sketch in his hand is thought to be for it. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PEN AND BROWN INK DRAWING, c. 1502-1503, Michelangelo (Louvre, Département des Arts graphiques, INV 714 recto, 'Etudes pour la figure de David'): a small standing nude David with his foot on Goliath's head, a large study of a raised right arm, and Michelangelo's own lines 'Davitte colla fromba / e io coll'arco / Michelagnolo'. Cropped to the figure, the arm and the inscription; the Louvre links the David figure to the lost bronze (one scholar, Levine 1984, linked it to the marble instead). A sketch, NOT the statue; the upper arm study is generally tied to the marble David."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Michelangelo made a bronze David (lost) in the same years he carved the marble David (marble 1501-1504; bronze contract 12 August 1502, figure cast by about 1503, finished by Benedetto da Rovezzano by 1508) ('Not this David. Michelangelo also made one in bronze, at the same time.'; cap 'NOT THIS DAVID')",
+   "sources": [
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/",
+    "https://collections.louvre.fr/en/ark:/53355/cl020001235",
+    "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+   ]
+  },
+  {
+   "claim": "The bronze David is lost; it has not been found and no surviving bronze is accepted as the original; STATUS GATE (checked 2026-12-22): no 2024-2026 report of its discovery; the 2015 Fitzwilliam 'Michelangelo bronzes' are the panther riders, not the David ('It has been lost for centuries'; 'It has never been found'; 'Still unsolved.') (Gothein's 1913 garden history calls it 'since destroyed', unproved; no source documents its destruction, so the film says only that it has never been found)",
+   "sources": [
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/",
+    "https://www.apollo-magazine.com/fitzwilliam-museum-attributes-two-bronzes-michelangelo/",
+    "https://www.cam.ac.uk/research/news/michelangelo-bronzes-discovered"
+   ]
+  },
+  {
+   "claim": "The Florentine government (Signoria) commissioned it from Michelangelo in 1502 (contract 12 August 1502) as a diplomatic gift for Pierre de Rohan, Maréchal de Gié, Marshal of France, who had asked for a bronze David in 1501 ('Florence ordered it from him in fifteen-oh-two, as a gift for a French marshal, Pierre de Rohan'; cap 'ORDERED 1502')",
+   "sources": [
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/",
+    "https://collections.louvre.fr/en/ark:/53355/cl020001235"
+   ]
+  },
+  {
+   "claim": "Rohan fell from the French king's favour (1504) before the statue was finished, and it was given instead to Florimond Robertet, treasurer of France; it was finished and handed over/shipped in 1508 ('Rohan fell from favour. In fifteen-oh-eight it went to Florimond Robertet, treasurer of France'; cap 'FRANCE 1508'; fr.wikipedia Florimond Robertet: 'le David de bronze, commandé par Florence à Michel-Ange en 1502 et remis à Florimond en 1508')",
+   "sources": [
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/",
+    "https://fr.wikipedia.org/wiki/Florimond_Ier_Robertet"
+   ]
+  },
+  {
+   "claim": "Robertet first set it at his house in Blois, then at his Château de Bury near Blois, where it stood in the middle of the courtyard ('It stood at his château of Bury'; Rijksmuseum Bulletin: moved from Blois to the Château de Bury; fr.wikipedia: 'Il l'installera dans son château de Bury'; thehistoryofart: an inventory places the 'beautiful great David' in the middle of the château; Gothein via Gardenvisit: a bronze David in the middle of the cour d'honneur)",
+   "sources": [
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://fr.wikipedia.org/wiki/Florimond_Ier_Robertet",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/",
+    "https://www.gardenvisit.com/history_theory/library_online_ebooks/ml_gothein_history_garden_art_design/gardens_bury_dampierre_valleri"
+   ]
+  },
+  {
+   "claim": "The Villeroy family (Nicolas IV de Neufville, seigneur de Villeroy) bought Bury on 17 August 1604; the statue is credibly recorded there in 1616; his son Charles de Neufville d'Halincourt inherited in 1617 and on 2 December 1633 ceded Bury to Charles de Rostaing, having (per Duchon, an inference) stripped it of its treasures, the David included, which he set up at Villeroy; a 1650 text by Henri Chesneau already says it had been carried off to the Château de Villeroy, and c.1654 Silvestre's print of Bury shows a fountain where it stood. Other accounts differ on the date (it.wikipedia: 'between the end of the 16th and the start of the 17th century, on an unknown date'; Rijksmuseum Bulletin: 1653; Boeck: mid-17th century), so the VO says only 'In the seventeenth century', true under every account, and the caption gives 'probably before the Villeroy family sold Bury in 1633'. After Villeroy nothing certain is heard of it (last noted there in 1795 inventories; Apollo: 'vanished during the French Revolution'), so the VO says only that its trail ends at Villeroy, its last known place ('In the seventeenth century it was moved to the Château de Villeroy, south of Paris. Its trail ends there.'; cap 'TRAIL ENDS: VILLEROY')",
+   "sources": [
+    "http://web.archive.org/web/2020/http://www.mennecy-et-son-histoire.com/David-de-bronze.htm",
+    "https://it.wikipedia.org/wiki/David_De_Rohan",
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://journals.ub.uni-heidelberg.de/index.php/mkhi/article/view/41317/34972",
+    "https://www.apollo-magazine.com/fitzwilliam-museum-attributes-two-bronzes-michelangelo/"
+   ]
+  },
+  {
+   "claim": "No clear image of the finished bronze survives: the two 16th-century engravings of Bury show it too small to reconstruct it (Rijksmuseum Bulletin); the Louvre pen drawing INV 714 (c. 1502-1503), inscribed 'Davitte colla fromba / e io coll'arco / Michelagnolo', is linked by the Louvre to the lost bronze for Pierre de Rohan, though one scholar (Levine 1984) tied the sketch to the marble ('No clear picture of it survives. This sketch in his hand is thought to be for it.')",
+   "sources": [
+    "https://collections.louvre.fr/en/ark:/53355/cl020001235",
+    "https://bulletin.rijksmuseum.nl/article/download/19934/21602/49245",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/"
+   ]
+  },
+  {
+   "claim": "Caption: 'some accounts say it vanished in the Revolution' (theory, one line): Apollo Magazine, on the 2015 Fitzwilliam bronzes, says the bronze David 'vanished during the French Revolution'; thehistoryofart gives a last record of 1795",
+   "sources": [
+    "https://www.apollo-magazine.com/fitzwilliam-museum-attributes-two-bronzes-michelangelo/",
+    "https://www.thehistoryofart.org/michelangelo/de-rohan-david/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Michelangelo David Philpot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_David_Philpot.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Michelangelo_David_Philpot.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "",
+   "author": "John Brampton Philpot",
+   "date": "c. 1860-1870",
+   "depicts": "PHOTOGRAPH (albumen print), c. 1860-1870, John Brampton Philpot: Michelangelo's MARBLE David (1501-1504) in its original place before the Palazzo Vecchio, Florence, with the leaf covering then added to it; cropped head to knees. This is the famous marble statue, NOT the lost bronze David; the VO and cap say 'Not this David'. Never present it as the bronze.",
+   "orig_size": "1394x1859",
+   "crop": [
+    186,
+    124,
+    1301,
+    1208
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Jacopo del Conte - Portrait of Michelangelo - WGA5207.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jacopo_del_Conte_-_Portrait_of_Michelangelo_-_WGA5207.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jacopo_del_Conte_-_Portrait_of_Michelangelo_-_WGA5207.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "attributed to Jacopino del Conte",
+   "date": "c. 1535",
+   "depicts": "OIL PAINTING, c. 1535, attributed to Jacopino del Conte (Casa Buonarroti, Florence): Michelangelo at about sixty, dark clothes, grey-black beard, looking out at the viewer; cropped head to waist. Painted some thirty years after the commission: NOT him at the time, NOT Pierre de Rohan, NOT the statue.",
+   "orig_size": "845x1200",
+   "crop": [
+    0,
+    0,
+    845,
+    800
+   ],
+   "crop_note": "845 px wide resized to 1600 (Lanczos x1.89)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Château de Bury 1657 Martin Zeiller 15071.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bury_1657_Martin_Zeiller_15071.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ch%C3%A2teau_de_Bury_1657_Martin_Zeiller_15071.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Martin Zeiller (Topographia Galliae, Merian)",
+   "date": "1657",
+   "depicts": "ENGRAVING, published 1657 in Martin Zeiller's Topographia Galliae (Merian): 'Casteau de BURY en Blaisois', bird's-eye view of the Château de Bury near Blois, its walled courtyard, towers and garden parterre (photographed book page). A small statue on a pedestal is drawn in the courtyard; it is too small to identify and should NOT be pointed at as the David (the print was published after the statue had left Bury). A view of the place, not of the statue.",
+   "orig_size": "3649x2292",
+   "crop": [
+    60,
+    243,
+    3649,
+    2250
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Gezicht op het kasteel van Villeroy, RP-P-OB-74.034.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_het_kasteel_van_Villeroy,_RP-P-OB-74.034.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Gezicht_op_het_kasteel_van_Villeroy%2C_RP-P-OB-74.034.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Israël Silvestre (Rijksmuseum)",
+   "date": "1652",
+   "depicts": "ETCHING, 1652, Israël Silvestre (Rijksmuseum RP-P-OB-74.034, CC0): 'Veuë du Chasteau de Villeroy, appartenant a Mr le Mareschal de Villeroy, Duc et Pair de France', the château's front with riders, hunters and dogs on the lawn before it, an empty cartouche at centre. A view of the château around the time the statue arrived; it does NOT show the statue.",
+   "orig_size": "2360x1364",
+   "crop": [
+    89,
+    89,
+    2277,
+    1245
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Michelangelo - Esquisse pour un David de profil à gauche, le pied posé sur la tête coupée de Goliath ; études d'une épaule et d'un bras droit., INV 714, Recto.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Esquisse_pour_un_David_de_profil_%C3%A0_gauche,_le_pied_pos%C3%A9_sur_la_t%C3%AAte_coup%C3%A9e_de_Goliath_;_%C3%A9tudes_d%27une_%C3%A9paule_et_d%27un_bras_droit.,_INV_714,_Recto.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Michelangelo_-_Esquisse_pour_un_David_de_profil_%C3%A0_gauche%2C_le_pied_pos%C3%A9_sur_la_t%C3%AAte_coup%C3%A9e_de_Goliath_%3B_%C3%A9tudes_d%27une_%C3%A9paule_et_d%27un_bras_droit.%2C_INV_714%2C_Recto.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "Michelangelo",
+   "date": "c. 1502-1503",
+   "depicts": "PEN AND BROWN INK DRAWING, c. 1502-1503, Michelangelo (Louvre, Département des Arts graphiques, INV 714 recto, 'Etudes pour la figure de David'): a small standing nude David with his foot on Goliath's head, a large study of a raised right arm, and Michelangelo's own lines 'Davitte colla fromba / e io coll'arco / Michelagnolo'. Cropped to the figure, the arm and the inscription; the Louvre links the David figure to the lost bronze (one scholar, Levine 1984, linked it to the marble instead). A sketch, NOT the statue; the upper arm study is generally tied to the marble David.",
+   "orig_size": "553x768",
+   "crop": [
+    20,
+    120,
+    545,
+    640
+   ],
+   "crop_note": "only Commons copy is 553x768: 525 px crop resized to 1600 (Lanczos x3.05), soft"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-22; PD/CC0 only. Processing: crop to a 1.0..1.9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source.",
+ "fixes_1222": [
+  "B04 vo 'In the sixteen-fifties it was moved' -> 'In the seventeenth century it was moved' (1650s was false per Duchon: Villeroys bought Bury 1604, sold it 2 Dec 1633 after removing the statue, a 1650 text already places it at Villeroy; sources disagree on the exact year, it.wiki 'early 17th c., unknown date', Rijksmuseum 1653, so the VO uses the one wording true under all of them)",
+  "caption: 'In the 1650s' -> 'In the 17th century, probably before the Villeroy family sold Bury in 1633, it was moved to their Château de Villeroy'",
+  "subtitle 'Villeroy, 1650s' -> 'Villeroy, 17th century'; Villeroy fact rewritten with Duchon (archived) + it.wikipedia sources"
+ ]
+}

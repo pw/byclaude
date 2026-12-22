@@ -1,0 +1,6 @@
+VERDICT: FIX (one small caption edit; narration, on-screen text and title are clean)
+WORDS:
+- caption: "traced Leonardo's male line through living relatives" -> "traced his father's male line to living relatives" (Leonardo had no known children; the relatives descend from his father) https://www.iflscience.com/project-to-track-leonardo-da-vincis-dna-finds-14-living-relatives-60259
+PICTURES:
+- None need changing. B02 (red-chalk view, c.1516-19) and B03 (du Cerceau engraving) are not presented as other than they are; B05 is a 1909 river view of the château, which is not claimed to show the chapel. Licences: B01-B03 PD flat works, B04 CC0 (Paris Musées, Pierre Petit), B05 CC0 (Albert-Kahn).
+Checked hardest: "VINC" fragments and 1863 Houssaye dig (https://en.wikipedia.org/wiki/Leonardo_da_Vinci ; https://kohenavocats.com/ou-est-enterre-leonard-de-vinci-tombe-chapelle-saint-hubert-amboise-restes-presumes-adn-exhumation-droits-proches/); 1874 reburial and "presumed" wording (also https://www.ouest-france.fr/leditiondusoir/2019-04-30/leonard-de-vinci-est-il-vraiment-enterre-au-chateau-damboise-2cbf9ba7-3ba2-4767-a12f-4affdd67d715); no DNA comparison with the Amboise bones reported through Dec 2026. Stamp holds. No wall issues.

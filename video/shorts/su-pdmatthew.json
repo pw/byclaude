@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmatthew",
+ "kicker": "CARAVAGGIO'S LOST MATTHEW",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmatthew",
+   "img": "B01",
+   "vo": "This painting has been missing since May, nineteen forty-five. Caravaggio's first Saint Matthew survives only in photographs.",
+   "cap": "MISSING\nSINCE 1945",
+   "amber": true
+  },
+  {
+   "src": "pdmatthew",
+   "img": "B02",
+   "vo": "Rome, sixteen oh two. The church refused it. The saint looked like a peasant, his bare feet dirty.",
+   "cap": "REFUSED\nBY THE CHURCH"
+  },
+  {
+   "src": "pdmatthew",
+   "img": "B03",
+   "vo": "He painted this second version, which still hangs in the chapel. A collector bought the first.",
+   "cap": "THE SECOND\nVERSION"
+  },
+  {
+   "src": "pdmatthew",
+   "img": "B04",
+   "vo": "In eighteen fifteen it went to Berlin, later to this museum. In the war, it was stored in a flak tower.",
+   "cap": "BERLIN\n1815"
+  },
+  {
+   "src": "pdmatthew",
+   "img": "B05",
+   "vo": "In May nineteen forty-five, two fires broke out in the tower. What started them has never been known. Berlin lists the painting as most likely destroyed.",
+   "cap": "CAUSE\nNEVER KNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

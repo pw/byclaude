@@ -1,0 +1,13 @@
+VERDICT: FIX (pdhalliburton)
+WORDS (source: https://en.wikipedia.org/wiki/Richard_Halliburton):
+1. su cap B04: "\"WISH YOU\nWERE HERE\"" (drops the point) -> "\"HERE INSTEAD\nOF ME\""
+2. su vo B04: "Nearly three weeks out, the captain radioed: wish you were here instead of me." -> "Nearly three weeks out, in gales, the junk radioed: wish you were here instead of me."
+3. su vo B05: "Then a storm, and the radio went silent." (storm was already on) -> "Then the radio went silent."
+4. caption: "Captain John Welch radioed a cheerful message that ended," -> "a message under Captain John Welch's name reported gales and ended,"; "Then the junk ran into a storm, and the radio went silent." -> "Then the radio went silent."
+5. su vo B03: "in a junk like this one, the Sea Dragon." (reads as this IS her) -> "in a junk called the Sea Dragon. This is another junk."
+6. title: "It has never been found." -> "He was never seen again."
+7. caption: "a 1939 postcard of the fair" -> "a period postcard of the fair"
+PICTURES:
+B01: licence unsafe. Anonymous 1935 European-route photo; US copyright was likely restored (URAA). Replace with the 1925 frontispiece "Halliburton before the Taj Mahal" (US PD): https://archive.org/download/royalroadtoroman00hall/page/n7_w2000.jpg ; caption: "a photograph of Halliburton riding an elephant on a mountain road" -> "a photograph of Halliburton at the Taj Mahal".
+Weak but tolerable: B05 (unknown author, no publication shown for "not renewed"); B03 (undated, anonymous).
+Stamp holds.

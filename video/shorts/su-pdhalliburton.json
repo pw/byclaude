@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdhalliburton",
+ "kicker": "HALLIBURTON'S SEA DRAGON",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdhalliburton",
+   "img": "B01",
+   "vo": "One of America's most famous travel writers sailed into the Pacific in a Chinese junk, and was never seen again.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true
+  },
+  {
+   "src": "pdhalliburton",
+   "img": "B02",
+   "vo": "Richard Halliburton swam the Panama Canal, rode an elephant into the Alps, and wrote bestsellers about his travels.",
+   "cap": "RICHARD\nHALLIBURTON"
+  },
+  {
+   "src": "pdhalliburton",
+   "img": "B03",
+   "vo": "In March, nineteen thirty-nine, he sailed from Hong Kong for San Francisco in a junk called the Sea Dragon. This is another junk.",
+   "cap": "BOUND FOR\nSAN FRANCISCO"
+  },
+  {
+   "src": "pdhalliburton",
+   "img": "B04",
+   "vo": "It was meant for the World's Fair there. Nearly three weeks out, in gales, the junk radioed: wish you were here instead of me.",
+   "cap": "\"HERE INSTEAD\nOF ME\""
+  },
+  {
+   "src": "pdhalliburton",
+   "img": "B05",
+   "vo": "Soon after, the radio went silent. The Sea Dragon, and everyone aboard, have never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

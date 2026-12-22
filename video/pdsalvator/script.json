@@ -1,0 +1,234 @@
+{
+ "title": "The $450 Million Painting",
+ "subtitle": "Salvator Mundi · Christie's, New York · 15 November 2017",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The most expensive painting ever sold has not been seen in public since the night it sold. New York, November, twenty seventeen.",
+   "cap": "UNSEEN\nSINCE 2017",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (reproduction) of the painting Salvator Mundi, oil on walnut, c.1500, attributed to Leonardo da Vinci, as it looks after its modern restoration (the state in which it was sold in 2017): Christ facing out, right hand raised in blessing, cropped above the orb. A photograph of the painting, not of the sale or of where it is now."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In nineteen fifty-eight, overpainted and credited to a pupil, it sold for forty-five pounds.",
+   "cap": "SOLD FOR\n£45",
+   "img": "B02",
+   "picture": "BLACK-AND-WHITE PHOTOGRAPH of the same painting before its modern restoration, in its heavily overpainted state (the face, hair and beard repainted), as it looked in the Cook collection in the early twentieth century (source: Christie's timeline; exact date of the photograph not given on Commons). Not a photograph of the 1958 sale."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Cleaned back to this, then restored, it was shown in London in twenty eleven as Leonardo's own work. Some experts still doubt it.",
+   "cap": "LEONARDO?",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 2006-07, of the same painting after cleaning and before retouching: the old overpaint removed, cracks and losses showing as pale streaks across the panel. A record of the restoration, not damage done to it later; not the 2011 London exhibition."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Its price: four hundred and fifty million dollars, the most ever paid for a painting.",
+   "cap": "$450.3\nMILLION",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (reproduction, credited Getty Images on Commons) of the restored painting, cropped INSIDE the painted panel (no frame: PD-Art covers the flat painting only): the lower half, Christ's mouth and beard, the raised blessing hand, the crossed embroidered bands and the crystal orb in his left hand. Not a photograph of the saleroom or of its present setting."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A planned Abu Dhabi unveiling never happened, and the Louvre's great Leonardo show in Paris went ahead without it. Where it is has never been publicly confirmed.",
+   "cap": "WHERE IT IS:\nUNCONFIRMED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, albumen print, c.1875-1900, unknown photographer (Rijksmuseum RP-F-00-3939): the Louvre in Paris, the west wing of the Cour Carrée with its domed central pavilion (titled on the print 'Le Louvre, pavillon Henri II'), the courtyard empty. A nineteenth-century view of the building only: never present it as 2019 or as the exhibition."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salvator Mundi, attributed to Leonardo da Vinci, sold at Christie's New York on 15 November 2017 (Post-War & Contemporary Art Evening Sale, lot 9B) for $450.3 million ($400M hammer + $50,312,500 fees), the highest price ever paid for a painting ('the night it sold', 'New York, November, twenty seventeen', 'four hundred and fifty million dollars, the most ever paid for a painting', cap '$450.3 MILLION')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)",
+    "https://www.nytimes.com/2017/11/15/arts/design/leonardo-da-vinci-salvator-mundi-christies-auction.html",
+    "https://en.wikipedia.org/wiki/List_of_most_expensive_paintings"
+   ]
+  },
+  {
+   "claim": "It has not been seen/shown in public since the 2017 sale (Art Newspaper 2024: not seen in public since its 2017 sale; CNN 2019; a 2018 private examination at the Louvre's lab was not public) ('has not been seen in public since', cap 'UNSEEN SINCE 2017')",
+   "sources": [
+    "https://www.theartnewspaper.com/2024/08/19/where-is-salvator-mundi-in-storage-in-geneva-apparently",
+    "https://www.cnn.com/style/article/salvator-mundi-leonardo-da-vinci-whereabouts/index.html",
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)"
+   ]
+  },
+  {
+   "claim": "In 1958, when the Cook collection was dispersed, the painting, then extensively overpainted, sold at auction for £45 as the work of Leonardo's pupil Giovanni Antonio Boltraffio (earlier given to Luini), the attribution it kept until 2011 ('In nineteen fifty-eight, overpainted and credited to a pupil, it sold for forty-five pounds', cap 'SOLD FOR £45'; caption 'as the work of a Leonardo pupil')",
+   "sources": [
+    "https://www.theartnewspaper.com/2022/11/18/a-timeline-of-the-450m-salvator-mundi-centuries-of-deals-disputes-and-drama",
+    "https://news.artnet.com/market/timeline-salvator-mundi-went-45-to-450-million-59-years-1150661",
+    "https://www.theartnewspaper.com/2017/11/14/from-pound45-to-dollar100m-leonardo-heads-to-new-york",
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)"
+   ]
+  },
+  {
+   "claim": "After its rediscovery (2005) it was cleaned and restored (Dianne Modestini, from 2005-06), and London's National Gallery exhibited it as an autograph work by Leonardo in 'Leonardo da Vinci: Painter at the Court of Milan', November 2011 to February 2012 ('Cleaned back to this, then restored, it was shown in London in twenty eleven as Leonardo's own work'); B03 shows the cleaned, not yet restored panel (2006-07), hence 'Cleaned back to this, then restored'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)",
+    "https://www.christies.com.cn/en/stories/salvator-mundi-timeline-c2649d575ad54e50bb64eb79f51ba10c",
+    "https://news.artnet.com/market/timeline-salvator-mundi-went-45-to-450-million-59-years-1150661"
+   ]
+  },
+  {
+   "claim": "Some experts dispute the full attribution to Leonardo (e.g. Frank Zöllner, Matthew Landrus, Carmen Bambach, Charles Hope) ('Some experts still doubt it', cap 'LEONARDO?')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)",
+    "https://www.theguardian.com/artanddesign/2018/aug/06/leonardo-da-vinci-scholar-challenges-attribution-salvator-mundi-bernardino-luini",
+    "https://www.vulture.com/2017/11/christies-says-this-painting-is-by-leonardo-i-doubt-it.html"
+   ]
+  },
+  {
+   "claim": "A planned unveiling at the Louvre Abu Dhabi (September 2018) was postponed indefinitely and has not taken place ('A planned Abu Dhabi unveiling never happened')",
+   "sources": [
+    "https://www.theguardian.com/artanddesign/2018/sep/03/louvre-abu-dhabi-postpones-display-of-worlds-most-expensive-painting-leonardo-da-vinci",
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)",
+    "https://www.theartnewspaper.com/2024/08/19/where-is-salvator-mundi-in-storage-in-geneva-apparently"
+   ]
+  },
+  {
+   "claim": "The Louvre's major Leonardo exhibition (opened 24 October 2019, Paris) went ahead without it ('the Louvre's great Leonardo show in Paris went ahead without it'; B05 is the Paris Louvre, so the VO names Abu Dhabi for the cancelled unveiling and Paris for the show)",
+   "sources": [
+    "https://www.theartnewspaper.com/2019/10/18/leonardo-review-salvator-mundi-hovers-in-the-wings-but-louvre-show-is-still-magnificent-without-it",
+    "https://www.theartnewspaper.com/2019/09/30/salvator-mundi-set-to-be-a-no-show-in-louvre-show",
+    "https://www.pbs.org/newshour/arts/5-things-we-learned-at-the-louvres-historic-leonardo-da-vinci-exhibit"
+   ]
+  },
+  {
+   "claim": "Its location has never been publicly confirmed: reports have placed it on a yacht (2019, unnamed sources), at a secret location, or in storage in Geneva (2024, one secondhand source, 'apparently'); none officially confirmed ('Where it is has never been publicly confirmed', cap 'WHERE IT IS: UNCONFIRMED')",
+   "sources": [
+    "https://www.theartnewspaper.com/2024/08/19/where-is-salvator-mundi-in-storage-in-geneva-apparently",
+    "https://www.cnn.com/style/article/salvator-mundi-leonardo-da-vinci-whereabouts/index.html",
+    "https://publicprograms.nyuad.nyu.edu/en/the-institute/events/2025/october/leonardo-da-vinci-s-salvator-mundi-lost-and-found-.html"
+   ]
+  },
+  {
+   "claim": "Caption: painted around 1500 (dates proposed c.1499-1510; Christie's: c.1500); title means 'Saviour of the World'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)",
+    "https://www.christies.com.cn/en/stories/salvator-mundi-timeline-c2649d575ad54e50bb64eb79f51ba10c"
+   ]
+  },
+  {
+   "claim": "B05 picture: the west facade of the Cour Carrée of the Louvre, Paris, seen from the courtyard (print titled 'Le Louvre, pavillon Henri II'); albumen print c.1875-1900, Rijksmuseum RP-F-00-3939",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Westelijke_gevel_van_het_Mus%C3%A9e_du_Louvre_te_Parijs,_gezien_vanaf_de_binnenplaats_PARIS._Le_Louvre,_pavillon_Henri_II._(titel_op_object),_RP-F-00-3939.jpg",
+    "http://hdl.handle.net/10934/RM0001.COLLECT.595062"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Leonardo da Vinci, Salvator Mundi, c.1500, oil on walnut, 45.4 × 65.6 cm.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi,_c.1500,_oil_on_walnut,_45.4_×_65.6_cm.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Leonardo da Vinci (attributed); reproduction after restoration (credit Getty Images)",
+   "date": "c.1500 (painting); photograph after the restoration",
+   "depicts": "PHOTOGRAPH (reproduction) of the painting Salvator Mundi, oil on walnut, c.1500, attributed to Leonardo da Vinci, as it looks after its modern restoration (the state in which it was sold in 2017): Christ facing out, right hand raised in blessing, cropped above the orb. A photograph of the painting, not of the sale or of where it is now.",
+   "orig_size": "3300x4856",
+   "crop": [
+    0,
+    300,
+    3300,
+    3300
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Leonardo da Vinci, Salvator Mundi before restoration (black and white), Cook Collection.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi_before_restoration_(black_and_white),_Cook_Collection.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Leonardo_da_Vinci%2C_Salvator_Mundi_before_restoration_%28black_and_white%29%2C_Cook_Collection.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Leonardo da Vinci (attributed); black-and-white photographic reproduction (source Christie's)",
+   "date": "c.1500 (painting); photograph early 20th century, undated on Commons",
+   "depicts": "BLACK-AND-WHITE PHOTOGRAPH of the same painting before its modern restoration, in its heavily overpainted state (the face, hair and beard repainted), as it looked in the Cook collection in the early twentieth century (source: Christie's timeline; exact date of the photograph not given on Commons). Not a photograph of the 1958 sale.",
+   "orig_size": "1104x1601",
+   "crop": [
+    16,
+    60,
+    1104,
+    1046
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Salvator Mundi, 2006-07 photograph, after cleaning.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Salvator_Mundi,_2006-07_photograph,_after_cleaning.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Salvator_Mundi%2C_2006-07_photograph%2C_after_cleaning.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Leonardo da Vinci (attributed); photograph 2006-07",
+   "date": "c.1500 (painting); photograph 2006-07",
+   "depicts": "PHOTOGRAPH, 2006-07, of the same painting after cleaning and before retouching: the old overpaint removed, cracks and losses showing as pale streaks across the panel. A record of the restoration, not damage done to it later; not the 2011 London exhibition.",
+   "orig_size": "3755x5436",
+   "crop": [
+    0,
+    300,
+    3755,
+    3700
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Leonardo da Vinci, Salvator Mundi, c.1500, oil on walnut (framed).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi,_c.1500,_oil_on_walnut_(framed).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut_%28framed%29.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Leonardo da Vinci (attributed); reproduction (credit Getty Images)",
+   "date": "c.1500 (painting)",
+   "depicts": "PHOTOGRAPH (reproduction, credited Getty Images on Commons) of the restored painting, cropped INSIDE the painted panel (no frame: PD-Art covers the flat painting only): the lower half, Christ's mouth and beard, the raised blessing hand, the crossed embroidered bands and the crystal orb in his left hand. Not a photograph of the saleroom or of its present setting.",
+   "orig_size": "3000x3906",
+   "crop": [
+    560,
+    1475,
+    2500,
+    3415
+   ],
+   "resize": "1940x1940 -> 1600x1600 Lanczos, from the full 3000x3906 Commons original",
+   "crop_note_1222": "re-cropped 12-22 to the painted panel only (old crop 0,450,3000,3450 included the 3-D frame, not covered by PD-Art); the full panel is portrait, so a square inside it (w/h 1.0) keeps hand, orb and mouth"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Westelijke gevel van het Musée du Louvre te Parijs, gezien vanaf de binnenplaats PARIS. Le Louvre, pavillon Henri II. (titel op object), RP-F-00-3939.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Westelijke_gevel_van_het_Musée_du_Louvre_te_Parijs,_gezien_vanaf_de_binnenplaats_PARIS._Le_Louvre,_pavillon_Henri_II._(titel_op_object),_RP-F-00-3939.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Westelijke_gevel_van_het_Mus%C3%A9e_du_Louvre_te_Parijs%2C_gezien_vanaf_de_binnenplaats_PARIS._Le_Louvre%2C_pavillon_Henri_II._%28titel_op_object%29%2C_RP-F-00-3939.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Unknown photographer (Rijksmuseum)",
+   "date": "ca. 1875 - ca. 1900",
+   "depicts": "PHOTOGRAPH, albumen print, c.1875-1900, unknown photographer (Rijksmuseum RP-F-00-3939): the Louvre in Paris, the west wing of the Cour Carrée with its domed central pavilion (titled on the print 'Le Louvre, pavillon Henri II'), the courtyard empty. A nineteenth-century view of the building only: never present it as 2019 or as the exhibition.",
+   "orig_size": "7244x5154 (fetched as the 3840px Commons thumbnail; crop in thumbnail px)",
+   "crop": [
+    760,
+    510,
+    3070,
+    2190
+   ]
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-22; PD-Art and CC0 only. Processing: crop + Lanczos resize only (B02 upscaled 1088->1600 px by Lanczos; no AI, no colourisation, no retouching). Crop boxes in images_source.",
+ "fixes_1222": [
+  "B02 vo: 'credited to a pupil'; caption: 'as the work of a Leonardo pupil' (1958 sale as Boltraffio)",
+  "B03 vo: 'Cleaned back to this, then restored, it was shown...' so the line matches the cleaned, unrestored picture (checker's 'Stripped to this' reworded)",
+  "B05 vo: 'A planned Abu Dhabi unveiling ... the Louvre's great Leonardo show in Paris ...' (picture kept: it is the Paris Louvre, now named)",
+  "B04 picture re-cropped inside the painted panel (no frame), square 1600 from the full original: hand, orb, mouth; old crop included the 3-D frame",
+  "B03 trim: 'as Leonardo's own work' (holds length)"
+ ]
+}

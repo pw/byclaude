@@ -1,0 +1,7 @@
+VERDICT: FIX
+WORDS:
+1. caption: "The images are archival black-and-white photographs of the lost painting, the second version, and a 1905 photograph of the museum, all public domain." -> "The images are black-and-white archive photographs of the lost painting, a colour image of the second version, and a 1905 photograph of the museum, all public domain." (the second version shown is in colour, and it is not a lost-painting photograph)
+Checked and holding: rejection, dirty feet, Giustiniani, 1815 and "most likely destroyed" are all on Berlin's record https://search.smb.museum/object/obj-870411 ; two fires, cause unknown, about 430 paintings https://www.smb.museum/en/whats-new/detail/berlins-gemaeldegalerie-uses-high-resolution-to-make-lost-masterpieces-viewable-again/
+Optional, not required: some scholarship (Spezzaferro) disputes that the first version was rejected.
+PICTURES: none. Licences OK (B01/B02/B05 Berlin museum photo, marked Public Domain Mark; B03 PD-Art of a flat painting; B04 H. Rueckwardt, 1905, PD).
+Stamp holds: fate unproved; no 2025-26 rediscovery found.

@@ -1,0 +1,243 @@
+{
+ "title": "The Lost Dutchman's Mine",
+ "subtitle": "Superstition Mountains, Arizona · 1891",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A lost gold mine is said to lie near this peak. Weaver's Needle, in Arizona's Superstition Mountains.",
+   "cap": "A LOST\nGOLD MINE",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (colour), 11 February 2009, Flickr photographer (CC0): Weaver's Needle, the tall eroded volcanic spire in the Superstition Wilderness, Arizona, seen from the Peralta Trail, blue sky, desert scrub in front. A modern photograph of the landmark: never present it as the mine, as Waltz's time, or as showing where the mine is."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The man said to know the way, Jacob Waltz, a German immigrant, died in Phoenix in eighteen ninety-one.",
+   "cap": "JACOB WALTZ\n1891",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (halftone print), 1898, unknown photographer (engraver's mark 'Franklin Eng. Co.'), from an 1898 Salt River Valley publication: Washington Street, Phoenix, Arizona, a dirt street with horse carriages, wagons, cyclists and crowds of people, shops and telegraph poles (its printed caption cropped off). Phoenix seven years after Waltz died: never present it as 1891, his funeral or his house, and do not name anyone in it."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The woman who had nursed him searched the next summer, and came back with nothing. She was later reported selling maps to it.",
+   "cap": "SHE FOUND\nNOTHING",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (aerial), 12-13 November 1924, US Army Air Service, 1st Photo Section (National Archives 23933789): the cliffs and canyons of the Superstition Mountains, Arizona, from the air (the print's handwritten border and negative number cropped off; that border wrongly says '38 miles West of Phoenix'). Taken 33 years after Waltz died: never present it as Julia Thomas's search or as showing the mine."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Thousands have searched these canyons since. Several mines have been claimed as his. None has been verified.",
+   "cap": "NONE\nVERIFIED",
+   "img": "B04",
+   "picture": "MAP, 1966, US Geological Survey, 'Weavers Needle' 7.5-minute topographic quadrangle (detail): contour lines around Weavers Needle, with the printed words 'Weavers Needle', 'Terrapin Pass', 'Bluff Spring Mountain' and 'Super[stition]' (the 'Mines' and 'Prospects' labels cropped out 2026-12-22). A modern government survey map: NEVER present it as Julia Thomas's map, a treasure map, or as marking the Dutchman's mine."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Some doubt these volcanic mountains hold much gold at all. Whether the mine ever existed has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "ETCHING, 1929 (NGA date; pencil inscription cropped off), George Elbert Burr, 'Superstition Mountain, Apache Trail, Arizona (no. 1)', National Gallery of Art: the mountain's cliffs across a flat desert with saguaro cacti. An artist's print from 1929: not a photograph and not a record of any search."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "According to legend a rich gold mine lies in the Superstition Mountains, east of Phoenix, Arizona; in many versions Weavers Needle is the landmark for locating it ('A lost gold mine is said to lie near this peak. Weaver's Needle, in Arizona's Superstition Mountains'; cap 'A LOST GOLD MINE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://www.legendsofamerica.com/az-lostdutchman/",
+    "https://en.wikipedia.org/wiki/Superstition_Mountains"
+   ]
+  },
+  {
+   "claim": "B01 shows Weavers Needle, a tall eroded volcanic remnant in the Superstition Wilderness, photographed from the Peralta Trail in 2009",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Peralta_Trail,_Weavers_Needle_(3286097407).jpg",
+    "https://en.wikipedia.org/wiki/Superstition_Mountains"
+   ]
+  },
+  {
+   "claim": "Jacob Waltz, a German immigrant (hence 'the Dutchman', from Deutsch), was the man said to know the mine's location; he died in Phoenix on 25 October 1891, nursed by Julia Thomas ('The man said to know the way, Jacob Waltz, a German immigrant, died in Phoenix in eighteen ninety-one'; cap 'JACOB WALTZ 1891')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://www.legendsofamerica.com/az-lostdutchman/",
+    "https://www.kjzz.org/qaz/2026-11-12/q-az-is-there-really-a-lost-dutchmans-gold-mine-in-arizona",
+    "https://www.courthousenews.com/in-arizona-a-quixotic-search-for-a-fabled-gold-mine/"
+   ]
+  },
+  {
+   "claim": "Julia Thomas, who had nursed Waltz, searched the Superstitions for the mine in the summer of 1892 (Arizona Enterprise reported on 1 Sept 1892) and came back with nothing (legendsofamerica: 'after five weeks, the three returned with nothing'; Wikipedia: 'unsuccessful') ('The woman who had nursed him searched the next summer, and came back with nothing'; cap 'SHE FOUND NOTHING')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://www.legendsofamerica.com/az-lostdutchman/"
+   ]
+  },
+  {
+   "claim": "After that, Thomas and her partners were reported to be selling maps to the mine ($7 each per Wikipedia and True West; Kollenborn calls the maps fabricated) ('She was later reported selling maps to it')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://truewestmagazine.com/?p=36666",
+    "https://www.ajpl.org/?p=5051"
+   ]
+  },
+  {
+   "claim": "Thousands have searched since (one estimate: 9,000 people a year) ('Thousands have searched these canyons since')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://www.legendsofamerica.com/az-lostdutchman/",
+    "https://boingboing.net/2026/08/10/lost-dutchman-gold-mine.html"
+   ]
+  },
+  {
+   "claim": "Several mines have been claimed to be the one Waltz discovered, but none of those claims has been verified ('Several mines have been claimed as his. None has been verified.'; cap 'NONE VERIFIED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superstition_Mountains",
+    "https://www.legendsofamerica.com/az-lostdutchman/",
+    "https://archives.sharlothallmuseum.org/articles/days-past-articles/1/the-lost-dutchman-mine-a-mystery-solved"
+   ]
+  },
+  {
+   "claim": "The Superstitions are volcanic (igneous); some (e.g. author John D. Wilburn) argue they hold little or no gold, and a historian on KJZZ doubts Waltz mined gold there ('Some doubt these volcanic mountains hold much gold at all')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://history.denverlibrary.org/comment/13255",
+    "https://boingboing.net/2026/08/10/lost-dutchman-gold-mine.html",
+    "https://www.kjzz.org/qaz/2026-11-12/q-az-is-there-really-a-lost-dutchmans-gold-mine-in-arizona"
+   ]
+  },
+  {
+   "claim": "The mine has never been found/proved to exist; status 2024-26: KJZZ (12 Nov 2026) 'it's never been found, though many people have tried' ('Whether the mine ever existed has never been proved'; cap 'NEVER PROVED')",
+   "sources": [
+    "https://www.kjzz.org/qaz/2026-11-12/q-az-is-there-really-a-lost-dutchmans-gold-mine-in-arizona",
+    "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "https://www.legendsofamerica.com/az-lostdutchman/"
+   ]
+  },
+  {
+   "claim": "B02 is Washington Street, Phoenix, 1898; B03 an Army Air Service aerial photograph of the Superstition Mountains, November 1924; B04 the USGS 1966 Weavers Needle quadrangle; B05 George Elbert Burr's 1929 etching of Superstition Mountain (NGA)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Washington_Street,_Phoenix,_Arizona_(1898).jpg",
+    "https://commons.wikimedia.org/wiki/File:Arizona_-_Superstition_Mountains_-_NARA_-_23933789.jpg",
+    "https://catalog.archives.gov/id/23933789",
+    "https://commons.wikimedia.org/wiki/File:AZ_Weavers_Needle_313985_1966_24000_geo_(TIF).tif",
+    "https://commons.wikimedia.org/wiki/File:George_Elbert_Burr,_Superstition_Mountain,_Apache_Trail,_Arizona_(no.1),_1929,_NGA_69346.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Peralta Trail, Weavers Needle (3286097407).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Peralta_Trail,_Weavers_Needle_(3286097407).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Peralta_Trail%2C_Weavers_Needle_%283286097407%29.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Deborah Lee Soltesz (Flickr), released CC0",
+   "date": "2009-02-11",
+   "depicts": "PHOTOGRAPH (colour), 11 February 2009, Flickr photographer (CC0): Weaver's Needle, the tall eroded volcanic spire in the Superstition Wilderness, Arizona, seen from the Peralta Trail, blue sky, desert scrub in front. A modern photograph of the landmark: never present it as the mine, as Waltz's time, or as showing where the mine is.",
+   "orig_size": "3264x2448",
+   "crop": [
+    0,
+    204,
+    1870,
+    1530
+   ],
+   "fetch_note": "original fetched via the prod box (local 429)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Washington Street, Phoenix, Arizona (1898).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Washington_Street,_Phoenix,_Arizona_(1898).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Washington_Street%2C_Phoenix%2C_Arizona_%281898%29.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Unknown photographer (halftone, 'Franklin Eng. Co.' mark), 1898 Salt River Valley publication",
+   "date": "1898",
+   "depicts": "PHOTOGRAPH (halftone print), 1898, unknown photographer (engraver's mark 'Franklin Eng. Co.'), from an 1898 Salt River Valley publication: Washington Street, Phoenix, Arizona, a dirt street with horse carriages, wagons, cyclists and crowds of people, shops and telegraph poles (its printed caption cropped off). Phoenix seven years after Waltz died: never present it as 1891, his funeral or his house, and do not name anyone in it.",
+   "orig_size": "1527x843",
+   "crop": [
+    110,
+    52,
+    1390,
+    730
+   ],
+   "fetch_note": "original fetched via the prod box; Lanczos-upscaled 1280->1600"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Arizona - Superstition Mountains - NARA - 23933789.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Arizona_-_Superstition_Mountains_-_NARA_-_23933789.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Arizona_-_Superstition_Mountains_-_NARA_-_23933789.jpg",
+   "licence": "Public domain (PD-USGov-Military-Air Force)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force",
+   "author": "US Army Air Service, 1st Photo Section (NARA 23933789)",
+   "date": "12 November 1924",
+   "depicts": "PHOTOGRAPH (aerial), 12-13 November 1924, US Army Air Service, 1st Photo Section (National Archives 23933789): the cliffs and canyons of the Superstition Mountains, Arizona, from the air (the print's handwritten border and negative number cropped off; that border wrongly says '38 miles West of Phoenix'). Taken 33 years after Waltz died: never present it as Julia Thomas's search or as showing the mine.",
+   "orig_size": "4981x4235",
+   "crop": [
+    389,
+    908,
+    4592,
+    3762
+   ],
+   "fetch_note": "fetched as the 3840 px Commons thumbnail; crop given in original px"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:AZ Weavers Needle 313985 1966 24000 geo (TIF).tif",
+   "url": "https://commons.wikimedia.org/wiki/File:AZ_Weavers_Needle_313985_1966_24000_geo_(TIF).tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/AZ_Weavers_Needle_313985_1966_24000_geo_%28TIF%29.tif",
+   "licence": "Public domain (PD-USGov-USGS)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-USGS",
+   "author": "US Geological Survey",
+   "date": "1966",
+   "depicts": "MAP, 1966, US Geological Survey, 'Weavers Needle' 7.5-minute topographic quadrangle (detail): contour lines around Weavers Needle, with the printed words 'Weavers Needle', 'Terrapin Pass', 'Bluff Spring Mountain' and 'Super[stition]' (the 'Mines' and 'Prospects' labels cropped out 2026-12-22). A modern government survey map: NEVER present it as Julia Thomas's map, a treasure map, or as marking the Dutchman's mine.",
+   "orig_size": "6467x8017",
+   "crop": [
+    492,
+    3266,
+    2277,
+    4237
+   ],
+   "fetch_note": "fetched as the 3840 px Commons JPEG thumbnail of the TIF; crop given in original px",
+   "crop_before_1222": [
+    492,
+    3132,
+    2277,
+    4480
+   ],
+   "crop_note_1222": "re-cropped 2026-12-22 from the existing 1600x1208 B04.png at y=120-990 (plain crop, no resample) -> 1600x870 (w/h 1.84), to drop the printed 'Mines' (top left) and 'Prospects' (bottom) labels; crop above in original px"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:George Elbert Burr, Superstition Mountain, Apache Trail, Arizona (no.1), 1929, NGA 69346.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Elbert_Burr,_Superstition_Mountain,_Apache_Trail,_Arizona_(no.1),_1929,_NGA_69346.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/George_Elbert_Burr%2C_Superstition_Mountain%2C_Apache_Trail%2C_Arizona_%28no.1%29%2C_1929%2C_NGA_69346.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "George Elbert Burr (National Gallery of Art open access)",
+   "date": "1929",
+   "depicts": "ETCHING, 1929 (NGA date; pencil inscription cropped off), George Elbert Burr, 'Superstition Mountain, Apache Trail, Arizona (no. 1)', National Gallery of Art: the mountain's cliffs across a flat desert with saguaro cacti. An artist's print from 1929: not a photograph and not a record of any search.",
+   "orig_size": "3690x2708",
+   "crop": [
+    77,
+    77,
+    3613,
+    2345
+   ],
+   "fetch_note": "fetched as the 1920 px Commons thumbnail; crop given in original px"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-22; PD/CC0 only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model); printed captions, handwritten borders and pencil inscriptions cropped off. Crop boxes in images_source (original px) and ~/byclaude/video/reels_lab/build-archival9.md.",
+ "fixes_1222": [
+  "B04 image re-cropped to y=120-990 of the old 1600x1208 PNG (now 1600x870) so the map's printed 'Mines' and 'Prospects' labels no longer sit beside 'Several mines have been claimed as his'; picture/depicts text updated"
+ ]
+}

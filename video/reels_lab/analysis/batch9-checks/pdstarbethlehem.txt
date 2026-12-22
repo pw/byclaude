@@ -1,0 +1,7 @@
+VERDICT: FIX
+WORDS:
+1. su vo B02: "Johannes Kepler pointed to Jupiter and Saturn." -> "Johannes Kepler linked a new star to Jupiter and Saturn." Kepler's star was not the planets: he held their meeting produced a nova. As written, B05 "Others suggest a new star, like the one Kepler saw" sounds like a rival to Kepler. https://en.wikipedia.org/wiki/Star_of_Bethlehem
+2. caption.txt: "In 1614 Johannes Kepler pointed to Jupiter and Saturn, which met three times in 7 BC;" -> "In 1614 Johannes Kepler linked it to Jupiter and Saturn, which met three times in 7 BC, a meeting he thought produced a new star;"
+3. su vo B05 (goes with 1): "Others suggest a new star, like the one Kepler saw." -> "Others suggest an exploding star, like the one Kepler saw in sixteen oh four." (also marks the B05 remnant as 1604's, not Bethlehem's)
+PICTURES: none. B01-B05 are what they appear; all PD/CC0 on Commons. Note only: B05 is a 2004 NASA/ESA/STScI composite, tagged PD; ESA/Hubble's own site usually asks credit, so add "NASA/ESA" to caption if wanted.
+STAMP: holds. Matney's Dec 2025 comet paper (JBAA) got "solved" headlines but shows only that a comet could have behaved so; not proof of identity. https://phys.org/news/2025-12-star-bethlehem-comet-ancient-chinese.html

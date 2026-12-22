@@ -1,0 +1,9 @@
+VERDICT: FIX
+WORDS:
+- su vo B05 "The last newspaper report of him came from Canada, in eighteen fifty-seven." -> "His last known public appearance was in Canada, in eighteen fifty-seven." (false as written: 1858 newspapers reported on him, e.g. Columbus Daily Enquirer 16 Oct 1858, rumoring re-enslavement) https://en.wikipedia.org/wiki/Solomon_Northup
+- caption "and the last newspaper report of him came from Canada in 1857" -> "and his last known public appearance was in Canada in 1857"
+- caption "a later family recollection places him helping people escape slavery" -> "a Vermont minister's son later recalled him helping people escape slavery" (it was Rev. John L. Smith's son, not Northup's family; same source)
+- su vo B04 "His book ends with a wish:" -> "His story ends with a wish:" (optional; an appendix follows in the book)
+- title "Where he is buried has never been found." -> "His grave has never been found."
+PICTURES: none. B01-B05 are what they appear to be (1853 frontispiece, title page, homecoming plate, closing paragraph, frontispiece foot and signature). All PD (1853; Coffin/Orr long dead).
+Stamp holds: no death record or grave found as of Dec 2026; no 2025-26 discovery (the Find a Grave entry is a cenotaph). https://www.npr.org/blogs/codeswitch/2013/10/19/231520610/12-years-records-enslavement-but-how-does-the-story-end

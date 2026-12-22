@@ -1,0 +1,12 @@
+VERDICT: FIX
+WORDS:
+- su vo B04 "But the children of ... before it was printed." -> "But the family of Henry Livingston, a farmer and poet, later said he had read it to his children years before it was printed." https://en.wikipedia.org/wiki/Henry_Livingston_Jr.
+- su vo B05 "Scholars have weighed ... never been proved." -> "Most still credit Moore. But some scholars argue for Livingston, and the dispute has never been settled." https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas
+- su cap B05 "NEVER\nPROVED" -> "STILL\nARGUED"
+- title "Who wrote it has never been proved." -> "Some still argue over who wrote it."
+- caption "his children remembered him reading it to them" -> "his family later said he had read it to his children"
+- caption "Who wrote it has never been proved." -> "A few still dispute it."
+- caption "and in 1844 Moore put the poem ... for his children." -> "and in 1844 Moore wrote that he had composed it to amuse his children, and put it in his own book of poems." (said in a letter, not the book) https://melvilliana.blogspot.com/2017/01/clement-c-moores-published-letter-on.html
+- caption "a portrait of Livingston from about 1820" -> "a portrait of Livingston" (artist unknown, date only "circa")
+PICTURES: no changes. All PD; B04 is a soft 175x261 original.
+Note: stamp is defensible only if the film says Moore is generally credited; it is a minority dispute. No 2025-26 development found. If the Page wants only wide-open mysteries, drop it.

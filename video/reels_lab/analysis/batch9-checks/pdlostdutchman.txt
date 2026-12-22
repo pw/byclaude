@@ -1,0 +1,6 @@
+VERDICT: CLEAN
+Checked hardest: (1) Waltz, German immigrant, died Phoenix 25 Oct 1891, nursed by Julia Thomas; (2) her failed summer-1892 search and reported $7 map sales; (3) "several mines claimed, none verified" and the volcanic-rock doubt. All hold: https://en.wikipedia.org/wiki/Lost_Dutchman's_Gold_Mine , https://www.ajpl.org/julia-thomas/
+STAMP: holds. Search found no 2025-26 verified discovery.
+LICENCE: all five PD/CC0 on Commons, bases plausible.
+WORDS: none.
+PICTURES (optional, not blocking): B04 map prints "Mines" (top left) and "Prospects" (bottom), which beside "Several mines have been claimed as his" could read as those claims. If cheap, crop the 1600x1208 image to y=120-990 (keeps Weavers Needle and "SUPER..."). B02 is Phoenix 1898, seven years after Waltz died; caption.txt already says so.

@@ -1,0 +1,9 @@
+VERDICT: FIX (pdholt)
+WORDS:
+1. su vo B02: "Here beside President Johnson, he had led Australia for less than two years." (photo is Oct 1966, nine months in) -> "Here with President Johnson in 1966. In all, he led Australia less than two years." https://commons.wikimedia.org/wiki/File:Harold_Holt_and_Lyndon_Johnson.jpg
+2. su vo B04: "Hundreds joined them, for nearly three weeks." (most left within days; then a beach patrol until 5 Jan) -> "Hundreds joined. The search was not called off for nearly three weeks." https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt
+3. caption: "hundreds took part over nearly three weeks" -> "hundreds joined the search, which was called off after nearly three weeks" (same URL)
+4. su vo B05: "He has never been found." -> "Where the sea took him is still unknown." A coroner has ruled drowning, so pin "Still unsolved" to the missing body (same URL).
+PICTURES:
+B03: modern colour photo under "17 DEC 1967 / A ROUGH SEA" reads as that day. Keep it; su cap -> "POINT NEPEAN,\nYEARS LATER".
+Licences OK (PD-AustraliaGov, PD-USGov, PD-self). No 2025-26 find turned up.

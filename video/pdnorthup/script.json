@@ -1,0 +1,231 @@
+{
+ "title": "Solomon Northup's Last Chapter",
+ "subtitle": "After Twelve Years a Slave · 1853-1857",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The man who wrote Twelve Years a Slave has no known grave. This is Solomon Northup, as drawn for his book.",
+   "cap": "NO KNOWN\nGRAVE",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING (wood engraving), 1853, drawn by Frederick M. Coffin and engraved by Nathaniel Orr: the frontispiece of Twelve Years a Slave, captioned in the book 'Solomon in his plantation suit': Solomon Northup seated on a bench in a straw hat and plain white work clothes, a barrel and a broom behind him. A drawn likeness made for his book after his rescue, not a photograph."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Born free in New York, he was kidnapped in eighteen forty-one and enslaved in Louisiana for nearly twelve years.",
+   "cap": "KIDNAPPED\n1841",
+   "img": "B02",
+   "picture": "BOOK PAGE (scan), 1853: the title page of Twelve Years a Slave (Auburn: Derby and Miller; this copy is the 'Fifth Thousand' printing of 1853, University of North Carolina library copy): 'Twelve Years a Slave. Narrative of Solomon Northup, a citizen of New-York, kidnapped in Washington City in 1841, and rescued in 1853'. A library's pencil shelf mark beside '1841' is on the original page."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Rescued in eighteen fifty-three, he came home to his wife and children, and told his story.",
+   "cap": "HOME\n1853",
+   "img": "B03",
+   "picture": "BOOK ILLUSTRATION (wood engraving), 1853, engraved by N. Orr, from Twelve Years a Slave, captioned in the book 'Arrival home, and first meeting with his wife and children' (caption cropped off): Northup embracing his wife in a parlour, two of his children beside them. An illustrator's imagining for the book, not a picture made at the moment."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "His story ends with a wish: to rest at last in the churchyard where my father sleeps.",
+   "cap": "WHERE MY\nFATHER SLEEPS",
+   "img": "B04",
+   "picture": "BOOK PAGE (scan), 1853: the last paragraph of Twelve Years a Slave (page 321, 'Conclusion'), ending 'I hope henceforward to lead an upright though lowly life, and rest at last in the church yard where my father sleeps.' The brown spots are foxing on the original page."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "His last known public appearance was in Canada, in eighteen fifty-seven. No record of his death, and no grave, has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "BOOK PAGE (scan), 1853: the foot of the same book's frontispiece: the shoes and floor of the engraving, the caption 'Solomon in his plantation suit.' and a printed facsimile of Solomon Northup's signature. A reproduction of his signature in the book, not a document he signed later."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Solomon Northup wrote Twelve Years a Slave (1853, written with the help of local lawyer and writer David Wilson); it sold about 30,000 copies in three years ('The man who wrote Twelve Years a Slave'; caption: 'some 30,000 copies in three years')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://www.history.com/articles/solomon-northup-after-his-12-years-a-slave",
+    "https://docsouth.unc.edu/fpn/northup/summary.html"
+   ]
+  },
+  {
+   "claim": "His death has never been documented and no grave is known: no contemporaneous record of his death; historians suppose 1863-64; the Find a Grave memorial at Hudson Falls is a cenotaph because his burial place is unknown; History.com (updated 27 May 2025): 'his ultimate fate is still a mystery' ('has no known grave'; cap 'NO KNOWN GRAVE'; 'No record of his death, and no grave, has ever been found'; cap 'NEVER FOUND'; end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://www.history.com/articles/solomon-northup-after-his-12-years-a-slave",
+    "https://www.npr.org/blogs/codeswitch/2013/10/19/231520610/12-years-records-enslavement-but-how-does-the-story-end",
+    "https://findagrave.com/memorial/208610680/solomon-northup"
+   ]
+  },
+  {
+   "claim": "B01 is the 1853 frontispiece of Twelve Years a Slave, 'Solomon in his plantation suit', drawn by Frederick M. Coffin, engraved by Nathaniel Orr ('This is Solomon Northup, as drawn for his book')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Solomon_Northup_engraving_c1853.jpg",
+    "https://commons.wikimedia.org/wiki/File:Twelve_Years_a_Slave_(1853).djvu",
+    "https://archive.org/details/twelveyearsslave00nort"
+   ]
+  },
+  {
+   "claim": "Northup was born free in New York (Minerva, Essex County, 1807 or 1808); in 1841 two men offered him work as a musician with a travelling show, took him to Washington, D.C., where he was sold into slavery (title page: 'kidnapped in Washington City in 1841') ('Born free in New York, he was kidnapped in eighteen forty-one'; cap 'KIDNAPPED 1841'; caption 'a free Black man and violinist ... lured to Washington, D.C., with an offer of work in a travelling show' (he was a skilled violinist/fiddler; the offer was fiddling work with a circus / travelling musical show))",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://docsouth.unc.edu/fpn/northup/summary.html",
+    "https://www.history.com/articles/solomon-northup-after-his-12-years-a-slave"
+   ]
+  },
+  {
+   "claim": "He was enslaved in Louisiana (mostly Avoyelles Parish, the Red River region) for nearly twelve years, 1841-1853 ('enslaved in Louisiana for nearly twelve years')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://docsouth.unc.edu/fpn/northup/summary.html"
+   ]
+  },
+  {
+   "claim": "He was freed in January 1853 (Henry B. Northup secured his release; 3 or 4 January) and returned to his wife Anne and their children at Sandy Hill / Glens Falls, New York, later that month ('Rescued in eighteen fifty-three, he came home to his wife and children'; cap 'HOME 1853'; title page 'rescued in 1853')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://docsouth.unc.edu/fpn/northup/summary.html",
+    "https://www.smithsonianmag.com/smart-news/solomon-northups-twelve-years-a-slave-came-to-an-end-as-he-regained-his-long-awaited-freedom-on-this-day-in-1853-180985722/"
+   ]
+  },
+  {
+   "claim": "The narrative's last sentence (Conclusion, p. 321 of the 1853 edition): 'I hope henceforward to lead an upright though lowly life, and rest at last in the church yard where my father sleeps.' ('His story ends with a wish: to rest at last in the churchyard where my father sleeps'; cap 'WHERE MY FATHER SLEEPS') | 1222: VO now 'His story ends with a wish' (the narrative ends there; an appendix of documents follows in the book)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Twelve_Years_a_Slave_(1853).djvu",
+    "https://en.wikisource.org/wiki/Twelve_Years_a_Slave/Chapter_22",
+    "https://docsouth.unc.edu/fpn/northup/northup.html"
+   ]
+  },
+  {
+   "claim": "He lectured against slavery after the book; in 1857 a Canadian newspaper reported a lecture in Streetsville, Ontario, where a hostile crowd kept him from speaking; History.com: 'The last mention of him in the press occurred in 1857' ('The last newspaper report of him came from Canada, in eighteen fifty-seven') | 1222: VO/caption now 'His last known public appearance was in Canada, in eighteen fifty-seven' (summer 1857 lecture tour, Streetsville, Ontario; Boston Herald 25 Aug 1857); 'last newspaper report' was dropped because 1858 newspapers still printed rumours about him (e.g. Columbus Daily Enquirer, 16 Oct 1858)",
+   "sources": [
+    "https://www.history.com/articles/solomon-northup-after-his-12-years-a-slave",
+    "https://en.wikipedia.org/wiki/Solomon_Northup"
+   ]
+  },
+  {
+   "claim": "Caption only, as a recollection not a record: letters from the 1930s by the son of Rev. John L. Smith said his father worked with Northup aiding fugitive slaves in the early 1860s and that Northup was alive in early 1863 ('a Vermont minister's son later recalled him helping people escape slavery in the early 1860s') | 1222: caption now 'a Vermont minister's son later recalled him helping people escape slavery' (John R. Smith, son of Rev. John L. Smith, a Methodist minister in Vermont; not Northup's family)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://www.npr.org/blogs/codeswitch/2013/10/19/231520610/12-years-records-enslavement-but-how-does-the-story-end"
+   ]
+  },
+  {
+   "claim": "Title 'His grave has never been found': his burial place is unknown; the Find a Grave memorial at Hudson Falls is a cenotaph; no 2025-26 discovery",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solomon_Northup",
+    "https://findagrave.com/memorial/208610680/solomon-northup",
+    "https://www.npr.org/blogs/codeswitch/2013/10/19/231520610/12-years-records-enslavement-but-how-does-the-story-end"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Solomon Northup engraving c1853.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Solomon_Northup_engraving_c1853.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Solomon_Northup_engraving_c1853.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Frederick M. Coffin (engraved by Nathaniel Orr)",
+   "date": "c. 1853",
+   "depicts": "ENGRAVING (wood engraving), 1853, drawn by Frederick M. Coffin and engraved by Nathaniel Orr: the frontispiece of Twelve Years a Slave, captioned in the book 'Solomon in his plantation suit': Solomon Northup seated on a bench in a straw hat and plain white work clothes, a barrel and a broom behind him. A drawn likeness made for his book after his rescue, not a photograph.",
+   "orig_size": "1763x2351 (fetched as the Commons 1280px thumb, 1280x1707; crop in thumb px)",
+   "crop": [
+    380,
+    170,
+    1200,
+    990
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Twelve Years a Slave (1853).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File:Twelve_Years_a_Slave_(1853).djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Twelve_Years_a_Slave_%281853%29.djvu",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Solomon Northup (Derby and Miller, Auburn, 1853); scan UNC Chapel Hill / Internet Archive",
+   "date": "1853",
+   "depicts": "BOOK PAGE (scan), 1853: the title page of Twelve Years a Slave (Auburn: Derby and Miller; this copy is the 'Fifth Thousand' printing of 1853, University of North Carolina library copy): 'Twelve Years a Slave. Narrative of Solomon Northup, a citizen of New-York, kidnapped in Washington City in 1841, and rescued in 1853'. A library's pencil shelf mark beside '1841' is on the original page.",
+   "orig_size": "DjVu page 1672x2748 (page 11, rendered by Commons at 1920x3167; crop in render px)",
+   "crop": [
+    20,
+    340,
+    1900,
+    1880
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Twelve Years a Slave (1853).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File:Twelve_Years_a_Slave_(1853).djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Twelve_Years_a_Slave_%281853%29.djvu",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Engraved by N. Orr (after F. M. Coffin), in Twelve Years a Slave, 1853",
+   "date": "1853",
+   "depicts": "BOOK ILLUSTRATION (wood engraving), 1853, engraved by N. Orr, from Twelve Years a Slave, captioned in the book 'Arrival home, and first meeting with his wife and children' (caption cropped off): Northup embracing his wife in a parlour, two of his children beside them. An illustrator's imagining for the book, not a picture made at the moment.",
+   "orig_size": "DjVu page 1672x2748 (page 341, rendered at 1920x2956)",
+   "crop": [
+    40,
+    760,
+    1800,
+    2500
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Twelve Years a Slave (1853).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File:Twelve_Years_a_Slave_(1853).djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Twelve_Years_a_Slave_%281853%29.djvu",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Solomon Northup, Twelve Years a Slave, 1853",
+   "date": "1853",
+   "depicts": "BOOK PAGE (scan), 1853: the last paragraph of Twelve Years a Slave (page 321, 'Conclusion'), ending 'I hope henceforward to lead an upright though lowly life, and rest at last in the church yard where my father sleeps.' The brown spots are foxing on the original page.",
+   "orig_size": "DjVu page 1672x2748 (page 343, rendered at 1920x3189)",
+   "crop": [
+    70,
+    1920,
+    1720,
+    2810
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Twelve Years a Slave (1853).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File:Twelve_Years_a_Slave_(1853).djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Twelve_Years_a_Slave_%281853%29.djvu",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Frontispiece of Twelve Years a Slave, 1853 (Coffin / Orr; facsimile signature)",
+   "date": "1853",
+   "depicts": "BOOK PAGE (scan), 1853: the foot of the same book's frontispiece: the shoes and floor of the engraving, the caption 'Solomon in his plantation suit.' and a printed facsimile of Solomon Northup's signature. A reproduction of his signature in the book, not a document he signed later.",
+   "orig_size": "DjVu page 1672x2748 (page 10, rendered at 1920x3214)",
+   "crop": [
+    220,
+    2100,
+    1760,
+    3214
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-22; PD only. B02-B05 are pages of the Commons DjVu scan of the 1853 edition (rendered by Commons' own page thumbnailer). Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in ~/byclaude/video/reels_lab/build-archival9.md.",
+ "fixes_1222": [
+  "B05 vo + caption: 'last newspaper report' -> 'last known public appearance was in Canada, in 1857' (1858 papers still mentioned him)",
+  "caption: the early-1860s recollection is 'a Vermont minister's son', not family",
+  "B04 vo: 'His book ends' -> 'His story ends' (an appendix follows the narrative)",
+  "title: 'His grave has never been found.'",
+  "caption: \"It ends with his hope\" -> \"His narrative ends with the hope\" (same appendix point)"
+ ]
+}

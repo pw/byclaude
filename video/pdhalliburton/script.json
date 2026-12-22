@@ -1,0 +1,252 @@
+{
+ "title": "The Last Voyage of the Sea Dragon",
+ "subtitle": "Hong Kong to San Francisco · March 1939",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One of America's most famous travel writers sailed into the Pacific in a Chinese junk, and was never seen again.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, published 1925 as the frontispiece of The Royal Road to Romance (Bobbs-Merrill), printed caption 'Richard Halliburton before the Taj Mahal'; taken on the 1921-23 journey the book tells, photographer not named: Halliburton in a white turban and scarf, shorts and long socks, standing at the end of the long pool with the Taj Mahal and cypress rows behind (cropped square to the dome and him to the waist). Years before the voyage: never present it as 1939 or the sea."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Richard Halliburton swam the Panama Canal, rode an elephant into the Alps, and wrote bestsellers about his travels.",
+   "cap": "RICHARD\nHALLIBURTON",
+   "img": "B02",
+   "picture": "BOOK COVER (scan), 1925, Bobbs-Merrill: the gilt title 'The Royal Road to Romance' on the dark cloth cover of Halliburton's first book (Internet Archive copy, cropped to the title). It is the book, not a photograph of him."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In March, nineteen thirty-nine, he sailed from Hong Kong for San Francisco in a junk called the Sea Dragon. This is another junk.",
+   "cap": "BOUND FOR\nSAN FRANCISCO",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, undated (early 20th century), photographer unknown, Museum aan de Stroom (MAS), Antwerp, titled 'Een Chinese jonk te Hong Kong': a two-masted Chinese junk under full battened sails in Hong Kong harbour, waterfront buildings and the Peak behind. NOT the Sea Dragon: VO says 'This is another junk'; never call it his ship."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "It was meant for the World's Fair there. Nearly three weeks out, in gales, the junk radioed: wish you were here instead of me.",
+   "cap": "\"HERE INSTEAD\nOF ME\"",
+   "img": "B04",
+   "picture": "DETAIL of B03 (same undated early-20th-century photograph of a two-masted junk at Hong Kong, MAS Antwerp): the battened sails against a dark sky. NOT the Sea Dragon, NOT the gale."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Soon after, the radio went silent. The Sea Dragon, and everyone aboard, have never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, undated publicity portrait (1920s-30s), photographer unknown: Richard Halliburton, head and shoulders, hair slicked back, pinstripe suit and tie (cropped inside the mount, above his signature)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Richard Halliburton was one of the most famous American travel writers of his time (Explorersweb: 'the most famous travel writer of the 1930s'; Wikipedia: lectures, columns and broadcasts 'made him a household name', 'he had few rivals') ('One of America's most famous travel writers')",
+   "sources": [
+    "https://explorersweb.com/legends-series-richard-halliburton/",
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://dartmouthalumnimagazine.com/articles/sea-dreams"
+   ]
+  },
+  {
+   "claim": "In March 1939 (final departure 4 March 1939) he sailed from Hong Kong into the Pacific, bound for San Francisco, in the Sea Dragon, a Chinese junk built in Kowloon (Hong Kong) for the voyage; neither he nor the junk was seen again ('sailed into the Pacific in a Chinese junk, and was never seen again'; 'In March, nineteen thirty-nine, he sailed from Hong Kong for San Francisco in a junk called the Sea Dragon. This is another junk.'; caps 'NEVER SEEN AGAIN', 'BOUND FOR SAN FRANCISCO')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://explorersweb.com/legends-series-richard-halliburton/",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/",
+    "https://dartmouthalumnimagazine.com/articles/sea-dreams"
+   ]
+  },
+  {
+   "claim": "He swam the length of the Panama Canal in 1928 (paying a 36-cent toll) ('swam the Panama Canal')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/",
+    "https://explorersweb.com/legends-series-richard-halliburton/"
+   ]
+  },
+  {
+   "claim": "In 1935, following Hannibal, he took an elephant (Elizabeth Dalrymple) into the Alps, from Martigny toward Aosta (Crimereads says the crossing attempt faltered; hence 'rode an elephant into the Alps', not 'crossed the Alps') ('rode an elephant into the Alps')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/"
+   ]
+  },
+  {
+   "claim": "He wrote best-selling travel books (The Royal Road to Romance, 1925, a bestseller; Dartmouth: 'seven best-selling travel books') ('wrote bestsellers about his travels'; B02 = the 1925 cover)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://dartmouthalumnimagazine.com/articles/sea-dreams",
+    "https://archive.org/details/royalroadtoroman00hall"
+   ]
+  },
+  {
+   "claim": "The Sea Dragon was meant to be an attraction at the Golden Gate International Exposition, the 1939 San Francisco World's Fair on Treasure Island ('It was meant for the World's Fair there')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/",
+    "https://en.wikipedia.org/wiki/Golden_Gate_International_Exposition"
+   ]
+  },
+  {
+   "claim": "About three weeks after the 4 March departure (message logged 'Sea Dragon, March 23rd', signed 'Welch, master', sent 24 March 1939), the junk radioed, under Captain John Welch's name, a message reporting 'Southerly gales. Squalls. Lee rail under water.' and ending 'Having wonderful time. Wish you were here instead of me.' ('Nearly three weeks out, in gales, the junk radioed: wish you were here instead of me'; cap 'HERE INSTEAD OF ME'; caption 'a message under Captain John Welch's name reported gales')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/"
+   ]
+  },
+  {
+   "claim": "The gales were already on when that message was sent; one further message (southerly gale, high sea, position, 'All well') followed, and after it nothing more was heard (Wikipedia: 'That was the last message heard from the junk') ('Soon after, the radio went silent'; the storm is not placed after the message, and the message is not called cheerful)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://dartmouthalumnimagazine.com/articles/sea-dreams",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/"
+   ]
+  },
+  {
+   "claim": "A US Navy search found nothing; neither the Sea Dragon, its wreck, nor anyone aboard has ever been found (Explorersweb: 'Neither their remains or the wreck of the Sea Dragon has ever been recovered'); a 1940 flotsam sighting was never confirmed; status checked 2026-12-22, no find reported ('The Sea Dragon, and everyone aboard, have never been found'; cap 'NEVER FOUND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://explorersweb.com/legends-series-richard-halliburton/",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/",
+    "https://dartmouthalumnimagazine.com/articles/sea-dreams"
+   ]
+  },
+  {
+   "claim": "He was declared legally dead by a Memphis chancery court on 5 October 1939 (caption only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://crimereads.com/the-mysterious-life-and-disappearance-of-richard-halliburton-writer-adventurer-extraordinaire/"
+   ]
+  },
+  {
+   "claim": "B01 is the frontispiece of The Royal Road to Romance (Bobbs-Merrill, 1925), captioned 'Richard Halliburton before the Taj Mahal'; caption 'a photograph of Halliburton at the Taj Mahal'",
+   "sources": [
+    "https://archive.org/details/royalroadtoroman00hall",
+    "https://archive.org/download/royalroadtoroman00hall/page/n7_w2000.jpg"
+   ]
+  },
+  {
+   "claim": "Title 'He was never seen again.': neither Halliburton nor anyone aboard was seen after the March 1939 messages",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Halliburton",
+    "https://explorersweb.com/legends-series-richard-halliburton/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "source": "Internet Archive: The Royal Road to Romance (1925), frontispiece (leaf n7)",
+   "url": "https://archive.org/details/royalroadtoroman00hall",
+   "file_url": "https://archive.org/download/royalroadtoroman00hall/page/n7_w2000.jpg",
+   "licence": "PD-US-expired (published 1925, USA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "licence_note": "US book published 1925: US copyright expired 1 Jan 2021. archive.org used instead of Commons on the owner's 12-22 decision because the PD basis is certain (same book as B02).",
+   "author": "Photographer not named (book by Richard Halliburton, Bobbs-Merrill, 1925)",
+   "date": "published 1925 (photo c. 1922)",
+   "depicts": "PHOTOGRAPH, published 1925 as the frontispiece of The Royal Road to Romance (Bobbs-Merrill), printed caption 'Richard Halliburton before the Taj Mahal'; taken on the 1921-23 journey the book tells, photographer not named: Halliburton in a white turban and scarf, shorts and long socks, standing at the end of the long pool with the Taj Mahal and cypress rows behind (cropped square to the dome and him to the waist). Years before the voyage: never present it as 1939 or the sea.",
+   "orig_size": "2133x3350 (page scan, w2000 rendition)",
+   "crop": [
+    360,
+    457,
+    1889,
+    1987
+   ],
+   "resize": "1529x1530 -> 1600x1600 Lanczos",
+   "replaced_1222": {
+    "was": "File:Reizen, ontdekkingsreizen, olifanten, bergen, SFA005005150.jpg",
+    "why": "blind check: anonymous 1935 European photo, US copyright likely restored under URAA; licence unsafe"
+   }
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:The royal road to romance (IA royalroadtoroman00hall).djvu",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_royal_road_to_romance_%28IA_royalroadtoroman00hall%29.djvu",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_royal_road_to_romance_%28IA_royalroadtoroman00hall%29.djvu",
+   "licence": "Public domain (PD-old-auto-expired / PD-US-expired, PD-scan)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Richard Halliburton (book, 1925); Internet Archive scan",
+   "date": "1925",
+   "depicts": "BOOK COVER (scan), 1925, Bobbs-Merrill: the gilt title 'The Royal Road to Romance' on the dark cloth cover of Halliburton's first book (Internet Archive copy, cropped to the title). It is the book, not a photograph of him.",
+   "orig_size": "2321x3653 (page 1, cover)",
+   "crop": [
+    0,
+    48,
+    2321,
+    1378
+   ],
+   "note": "page 1 rendered via the Commons 1920px page thumbnail (crop 0,40,1920,1140)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Een Chinese jonk te Hong Kong, asset pX8p9gZLYeNw87VYEWhqlAv3.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEen_Chinese_jonk_te_Hong_Kong%2C_asset_pX8p9gZLYeNw87VYEWhqlAv3.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Een_Chinese_jonk_te_Hong_Kong%2C_asset_pX8p9gZLYeNw87VYEWhqlAv3.tif",
+   "licence": "Public domain (PD-old + PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Unknown photographer (MAS, Antwerp)",
+   "date": "undated",
+   "depicts": "PHOTOGRAPH, undated (early 20th century), photographer unknown, Museum aan de Stroom (MAS), Antwerp, titled 'Een Chinese jonk te Hong Kong': a two-masted Chinese junk under full battened sails in Hong Kong harbour, waterfront buildings and the Peak behind. NOT the Sea Dragon: VO says 'This is another junk'; never call it his ship.",
+   "orig_size": "1257x1718",
+   "crop": [
+    137,
+    280,
+    1129,
+    1272
+   ],
+   "note": "processed from the Commons 1280px JPEG rendering of the TIFF (crop 140,285,1150,1295)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Een Chinese jonk te Hong Kong, asset pX8p9gZLYeNw87VYEWhqlAv3.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEen_Chinese_jonk_te_Hong_Kong%2C_asset_pX8p9gZLYeNw87VYEWhqlAv3.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Een_Chinese_jonk_te_Hong_Kong%2C_asset_pX8p9gZLYeNw87VYEWhqlAv3.tif",
+   "licence": "Public domain (PD-old + PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Unknown photographer (MAS, Antwerp)",
+   "date": "undated",
+   "depicts": "DETAIL of B03 (same undated early-20th-century photograph of a two-masted junk at Hong Kong, MAS Antwerp): the battened sails against a dark sky. NOT the Sea Dragon, NOT the gale.",
+   "orig_size": "1257x1718",
+   "crop": "detail of B03.png: box [230,0,1670,1020] of the 1700x1700 B03 render, Lanczos to 1694x1200",
+   "note": "processed from the Commons 1280px JPEG rendering of the TIFF (crop 140,285,1150,1295)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Richard Halliburton.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARichard_Halliburton.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Richard_Halliburton.jpg",
+   "licence": "Public domain (PD-US-not renewed)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-not_renewed",
+   "author": "Unknown photographer",
+   "date": "undated (1920s-30s)",
+   "depicts": "PHOTOGRAPH, undated publicity portrait (1920s-30s), photographer unknown: Richard Halliburton, head and shoulders, hair slicked back, pinstripe suit and tie (cropped inside the mount, above his signature).",
+   "orig_size": "880x1144",
+   "crop": [
+    50,
+    45,
+    820,
+    815
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons (B01 from the Internet Archive scan of a 1925 US book, owner's exception 12-22), licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-22; PD only (no Flickr 'no known restrictions' files). Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source. No photograph of the Sea Dragon itself is on Commons under a PD licence: B03 is another Hong Kong junk, said so in the VO.",
+ "fixes_1222": [
+  "B01 picture replaced: elephant photo (licence unsafe, URAA) -> 1925 Royal Road to Romance frontispiece, Halliburton before the Taj Mahal (archive.org, PD-US-expired); square crop, checked at 270 px",
+  "B03 vo: 'in a junk called the Sea Dragon. This is another junk.'",
+  "B04 cap: '\"HERE INSTEAD / OF ME\"'; vo: 'in gales, the junk radioed'",
+  "B05 vo + caption: storm-after-message removed; 'Soon after, the radio went silent.' (checker's 'Then the radio went silent.' skipped the one further gale/position message)",
+  "caption: message under Welch's name reported gales (not 'cheerful'); 'a period postcard'; images sentence names the Taj Mahal photo",
+  "title: 'He was never seen again.'",
+  "owner: B04 postcard dropped (Tichnor 1939 card carried a (C) SFBE notice, so PD-US-no notice was wrong; renewal unproven) -> detail of the B03 junk photograph"
+ ]
+}

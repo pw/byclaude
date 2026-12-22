@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdsalvator",
+ "kicker": "THE $450 MILLION PAINTING",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdsalvator",
+   "img": "B01",
+   "vo": "The most expensive painting ever sold has not been seen in public since the night it sold. New York, November, twenty seventeen.",
+   "cap": "UNSEEN\nSINCE 2017",
+   "amber": true
+  },
+  {
+   "src": "pdsalvator",
+   "img": "B02",
+   "vo": "In nineteen fifty-eight, overpainted and credited to a pupil, it sold for forty-five pounds.",
+   "cap": "SOLD FOR\n£45"
+  },
+  {
+   "src": "pdsalvator",
+   "img": "B03",
+   "vo": "Cleaned back to this, then restored, it was shown in London in twenty eleven as Leonardo's own work. Some experts still doubt it.",
+   "cap": "LEONARDO?"
+  },
+  {
+   "src": "pdsalvator",
+   "img": "B04",
+   "vo": "Its price: four hundred and fifty million dollars, the most ever paid for a painting.",
+   "cap": "$450.3\nMILLION"
+  },
+  {
+   "src": "pdsalvator",
+   "img": "B05",
+   "vo": "A planned Abu Dhabi unveiling never happened, and the Louvre's great Leonardo show in Paris went ahead without it. Where it is has never been publicly confirmed.",
+   "cap": "WHERE IT IS:\nUNCONFIRMED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

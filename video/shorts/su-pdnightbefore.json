@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdnightbefore",
+ "kicker": "THE NIGHT BEFORE CHRISTMAS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdnightbefore",
+   "img": "B01",
+   "vo": "The poem that gave Santa Claus his eight reindeer was first printed with no name on it.",
+   "cap": "NO NAME\nON IT",
+   "amber": true
+  },
+  {
+   "src": "pdnightbefore",
+   "img": "B02",
+   "vo": "Troy, New York, December the twenty-third, eighteen twenty-three. The paper wrote: we know not to whom we are indebted.",
+   "cap": "AUTHOR\nUNKNOWN"
+  },
+  {
+   "src": "pdnightbefore",
+   "img": "B03",
+   "vo": "Fourteen years later, a New York professor, Clement Clarke Moore, was named as its author. He said he wrote it for his children.",
+   "cap": "MOORE\nCLAIMED IT"
+  },
+  {
+   "src": "pdnightbefore",
+   "img": "B04",
+   "vo": "But the family of Henry Livingston, a farmer and poet, later said he had read it to his children years before it was printed.",
+   "cap": "OR\nLIVINGSTON?"
+  },
+  {
+   "src": "pdnightbefore",
+   "img": "B05",
+   "vo": "Most still credit Moore. But some scholars argue for Livingston, and it has never been proved either way.",
+   "cap": "MOST CREDIT\nMOORE",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

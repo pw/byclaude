@@ -1,0 +1,10 @@
+VERDICT: FIX
+WORDS:
+- su vo b2: "overpainted and taken for a copy" -> "overpainted and credited to a pupil" (catalogued in 1958 as Boltraffio, Leonardo's assistant) https://www.theartnewspaper.com/2022/11/18/a-timeline-of-the-450m-salvator-mundi-centuries-of-deals-disputes-and-drama
+- caption: "for £45 as a copy." -> "for £45 as the work of a Leonardo pupil." (same source)
+- su vo b3: "Cleaned and restored, it was shown" -> "Stripped to this, then restored, it was shown" (B03 is the cleaned, unrestored state; not what London showed) https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)
+- su vo b5: "A planned museum unveiling" -> "A planned Abu Dhabi unveiling" (picture is the Paris Louvre; the cancelled unveiling was Louvre Abu Dhabi) https://www.aljazeera.com/amp/features/2018/9/3/louvre-abu-dhabi-delays-exhibition-of-da-vincis-salvator-mundi
+PICTURES:
+- B04: photo includes the 3-D frame, so the PD-Art basis does not cover it. Crop to the painted panel only (about 1380x1985+333+34 on the 2048px image; keeps face, hand, orb).
+- B01, B02, B03, B05: match their lines; licences acceptable (PD-Art flat painting; B05 CC0 Rijksmuseum). B02 is the c.1908-10 overpainted state.
+Stamp holds: no official confirmation of location found as of Dec 2026; "reportedly in storage in Saudi Arabia" is unconfirmed. Price record still stands.

@@ -1,0 +1,5 @@
+VERDICT: CLEAN
+Checked hardest: B05 really is the Storm's own frame (museum Dutch Room Guide, south wall: Virgin and Child, frame no. 14, Zurbaran; matches the picture; rehung 2025, room open); still unrecovered with no solve claim found (searched 2025-26 news, late Nov 2026 coverage); 1633 / bought 1898 / 13 works / police disguise / $10M reward / "only known seascape".
+Sources: https://www.gardnermuseum.org/sites/default/files/uploads/files/Dutch%20Room%20Guide.pdf ; https://www.wbur.org/news/2025/03/18/gardner-museum-heist-anniversay-empty-frames ; https://www.fbi.gov/history/cases-and-criminals/isabella-stewart-gardner-museum-heist
+Licences: all five tagged public domain on Commons. B05 rests on PD-USGov (FBI 2013 release); no EXIF to confirm the photographer, acceptable.
+Optional, not required: su kicker "REMBRANDT'S ONLY SEASCAPE" -> "HIS ONLY KNOWN SEASCAPE" (matches the narration's hedge). su vo beat 4 "In the early hours, two men" follows an 1898 line; "That night in nineteen ninety, two men" reads cleaner.

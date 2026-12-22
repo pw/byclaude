@@ -1,0 +1,258 @@
+{
+ "title": "Caravaggio's Lost Saint Matthew",
+ "subtitle": "Rome 1602 · Berlin, May 1945",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This painting has been missing since May, nineteen forty-five. Caravaggio's first Saint Matthew survives only in photographs.",
+   "cap": "MISSING\nSINCE 1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH OF THE PAINTING (black-and-white, Berlin Gemäldegalerie archive photograph, made before the 1945 loss; exact date of the photograph unknown: never state a year for it): upper part of Caravaggio's lost 'Saint Matthew and the Angel' (oil on canvas, 1602, 223 x 183 cm): the bald, bearded saint writing in a book on his knee, the angel leaning on him and guiding his hand. A photograph of a painting, not the painting itself; never colourised."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Rome, sixteen oh two. The church refused it. The saint looked like a peasant, his bare feet dirty.",
+   "cap": "REFUSED\nBY THE CHURCH",
+   "img": "B02",
+   "picture": "PHOTOGRAPH OF THE PAINTING (same archival photograph as B01): detail of the lower part: Matthew's crossed legs and bare feet thrust toward the viewer, the angel's bare foot and robe at right."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He painted this second version, which still hangs in the chapel. A collector bought the first.",
+   "cap": "THE SECOND\nVERSION",
+   "img": "B03",
+   "picture": "OIL PAINTING, 1602, Caravaggio: 'The Inspiration of Saint Matthew', the accepted SECOND version, still in the Contarelli Chapel, San Luigi dei Francesi, Rome (colour reproduction); crop of the upper part: the angel above, Matthew in an orange robe turning toward him. This is NOT the lost painting."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen fifteen it went to Berlin, later to this museum. In the war, it was stored in a flak tower.",
+   "cap": "BERLIN\n1815",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 1905, Hermann Rückwardt: the Kaiser-Friedrich-Museum in Berlin (today the Bode-Museum), with its dome, and the Monbijou bridges over the Spree. Taken decades before the war: NOT the flak tower and not the fire; do not say the painting is visible in it."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In May nineteen forty-five, two fires broke out in the tower. What started them has never been known. Berlin lists the painting as most likely destroyed.",
+   "cap": "CAUSE\nNEVER KNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH OF THE PAINTING (same archival photograph as B01): detail of the angel's face, curls and great white wing, Matthew's head at the left edge."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Caravaggio's first Saint Matthew and the Angel (Berlin, Gemäldegalerie Ident. Nr. 365, 'The Evangelist Matthew', 223 x 183 cm) has been missing ('verschollen') since the end of the war, lost in May 1945 in the Friedrichshain flak bunker ('This painting has been missing since May, nineteen forty-five', cap 'MISSING SINCE 1945')",
+   "sources": [
+    "https://search.smb.museum/object/obj-870411",
+    "https://www.smb.museum/en/whats-new/detail/berlins-gemaeldegalerie-uses-high-resolution-to-make-lost-masterpieces-viewable-again/",
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel",
+    "https://artsandculture.google.com/story/oQWhutX6JtY75w"
+   ]
+  },
+  {
+   "claim": "It survives only in (black-and-white) photographs / reproductions (Berlin digitised its pre-war glass negatives of the lost paintings, released May 2026) ('Caravaggio's first Saint Matthew survives only in photographs')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel",
+    "https://www.smb.museum/en/whats-new/detail/berlins-gemaeldegalerie-uses-high-resolution-to-make-lost-masterpieces-viewable-again/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-lost-st-matthew-perhaps-it-was-not-painted-for-the-contarelli-chapel"
+   ]
+  },
+  {
+   "claim": "Painted in Rome in 1602 ('before 1602' in Berlin's record, whose description says 1602) for the high altar of the Contarelli Chapel, San Luigi dei Francesi; the church (congregation) rejected it ('Rome, sixteen oh two. The church refused it', cap 'REFUSED BY THE CHURCH'); a 2017 argument that it never reached the altar is not used",
+   "sources": [
+    "https://search.smb.museum/object/obj-870411",
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel",
+    "https://www.thehistoryofart.org/it/caravaggio/san-matteo-e-langelo-la-prima-pala-perduta/"
+   ]
+  },
+  {
+   "claim": "The reason given: the saint was shown as an unlearned, crude peasant, poorly groomed, with dirty (bare) feet (Bellori's account: legs crossed and feet exposed to the people) ('The saint looked like a peasant, his bare feet dirty')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel",
+    "https://www.thehistoryofart.org/it/caravaggio/san-matteo-e-langelo-la-prima-pala-perduta/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-lost-st-matthew-perhaps-it-was-not-painted-for-the-contarelli-chapel"
+   ]
+  },
+  {
+   "claim": "Caravaggio painted a second version, The Inspiration of Saint Matthew (1602), which remains in the Contarelli Chapel ('He painted this second version, which still hangs in the chapel', cap 'THE SECOND VERSION')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Inspiration_of_Saint_Matthew",
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel"
+   ]
+  },
+  {
+   "claim": "The collector Marchese Vincenzo Giustiniani bought the first version ('A collector bought the first')",
+   "sources": [
+    "https://search.smb.museum/object/obj-870411",
+    "https://www.thehistoryofart.org/it/caravaggio/san-matteo-e-langelo-la-prima-pala-perduta/"
+   ]
+  },
+  {
+   "claim": "It came to Berlin in 1815, when the Prussian king bought the Giustiniani collection; it was later in the Kaiser-Friedrich-Museum (today the Bode-Museum) ('In eighteen fifteen it went to Berlin, later to this museum', cap 'BERLIN 1815')",
+   "sources": [
+    "https://search.smb.museum/object/obj-870411",
+    "https://www.thehistoryofart.org/it/caravaggio/san-matteo-e-langelo-la-prima-pala-perduta/",
+    "https://brandenburg.museum-digital.de/pdf/object/11898.pdf?lang=en",
+    "https://commons.wikimedia.org/wiki/File:Caravaggio_saint_matthew_DLI_06163009908.jpg",
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel"
+   ]
+  },
+  {
+   "claim": "During the war it was moved for safety to the flak tower (Flakbunker) in Friedrichshain, Berlin ('In the war, it was stored in a flak tower')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel",
+    "https://search.smb.museum/object/obj-870411",
+    "https://conservation.pushkinmuseum.art/data/specprojects/twice-rescued/about-eng.html"
+   ]
+  },
+  {
+   "claim": "In May 1945 two fires broke out in the Friedrichshain flak bunker (about 5-6 May and 14-18 May, after the bunker passed to the Red Army) ('In May nineteen forty-five, two fires broke out in the tower')",
+   "sources": [
+    "https://conservation.pushkinmuseum.art/data/specprojects/twice-rescued/about-eng.html",
+    "https://artsandculture.google.com/story/oQWhutX6JtY75w",
+    "https://www.smb.museum/en/whats-new/detail/berlins-gemaeldegalerie-uses-high-resolution-to-make-lost-masterpieces-viewable-again/"
+   ]
+  },
+  {
+   "claim": "The cause of the fires has never been established (SMB May 2026: 'The cause of the fires remains unknown'; Google Arts/Gemäldegalerie: 'the cause of which remains unexplained to this day'; Pushkin Museum: causes 'have not been established', arson suspected for at least one, not proved) ('What started them has never been known', cap 'CAUSE NEVER KNOWN', end 'Still unsolved.')",
+   "sources": [
+    "https://www.smb.museum/en/whats-new/detail/berlins-gemaeldegalerie-uses-high-resolution-to-make-lost-masterpieces-viewable-again/",
+    "https://artsandculture.google.com/story/oQWhutX6JtY75w",
+    "https://conservation.pushkinmuseum.art/data/specprojects/twice-rescued/about-eng.html"
+   ]
+  },
+  {
+   "claim": "Berlin's own collection record says the painting was 'most likely destroyed' ('Vermutlich im Mai 1945 ... vernichtet'); destruction has not been proved, though many sources state it as fact; no report 2024-2026 of it surfacing ('Berlin lists the painting as most likely destroyed')",
+   "sources": [
+    "https://search.smb.museum/object/obj-870411",
+    "https://www.thehistoryofart.org/it/caravaggio/san-matteo-e-langelo-la-prima-pala-perduta/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-lost-st-matthew-perhaps-it-was-not-painted-for-the-contarelli-chapel"
+   ]
+  },
+  {
+   "claim": "Caption: around 430 paintings from Berlin's picture gallery were lost in the bunker fires",
+   "sources": [
+    "https://artsandculture.google.com/story/oQWhutX6JtY75w",
+    "https://www.smb.museum/en/whats-new/detail/berlins-gemaeldegalerie-uses-high-resolution-to-make-lost-masterpieces-viewable-again/"
+   ]
+  },
+  {
+   "claim": "B04 is a 1905 photograph by Hermann Rückwardt of the Kaiser-Friedrich-Museum, now the Bode-Museum",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:1905_Kaiser-Friedrich-Museum_Monbijoubruecke.jpg",
+    "https://en.wikipedia.org/wiki/Bode_Museum"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Caravaggio (Michelangelo Merisi) (1571 - 1610) - The Evangelist Matthew - 365 - Gemäldegalerie.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACaravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg/1920px-Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Caravaggio (photograph: Staatliche Museen zu Berlin)",
+   "date": "1602 (painting); photograph before 1945",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (black-and-white, Berlin Gemäldegalerie archive photograph, made before the 1945 loss; exact date of the photograph unknown: never state a year for it): upper part of Caravaggio's lost 'Saint Matthew and the Angel' (oil on canvas, 1602, 223 x 183 cm): the bald, bearded saint writing in a book on his knee, the angel leaning on him and guiding his hand. A photograph of a painting, not the painting itself; never colourised.",
+   "orig_size": "3049x4000",
+   "crop": [
+    300,
+    449,
+    3000,
+    2350
+   ],
+   "note": "fetched as the 1920 px thumb (originals 429); crop (189,283,1889,1480) in thumb px; greyscale; resized 1700->2048 (x1.20)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Caravaggio (Michelangelo Merisi) (1571 - 1610) - The Evangelist Matthew - 365 - Gemäldegalerie.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACaravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg/1920px-Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Caravaggio (photograph: Staatliche Museen zu Berlin)",
+   "date": "1602 (painting); photograph before 1945",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (same archival photograph as B01): detail of the lower part: Matthew's crossed legs and bare feet thrust toward the viewer, the angel's bare foot and robe at right.",
+   "orig_size": "3049x4000",
+   "crop": [
+    500,
+    2350,
+    2399,
+    3849
+   ],
+   "note": "1920 px thumb; crop (315,1480,1511,2424) in thumb px; resized 1196->1600 (x1.34)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Caravaggio - La inspiración de San Mateo (San Luigi dei Francesi, Roma).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACaravaggio_-_La_inspiraci%C3%B3n_de_San_Mateo_%28San_Luigi_dei_Francesi%2C_Roma%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Caravaggio_-_La_inspiraci%C3%B3n_de_San_Mateo_%28San_Luigi_dei_Francesi%2C_Roma%29.jpg/1920px-Caravaggio_-_La_inspiraci%C3%B3n_de_San_Mateo_%28San_Luigi_dei_Francesi%2C_Roma%29.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Caravaggio",
+   "date": "circa 1602",
+   "depicts": "OIL PAINTING, 1602, Caravaggio: 'The Inspiration of Saint Matthew', the accepted SECOND version, still in the Contarelli Chapel, San Luigi dei Francesi, Rome (colour reproduction); crop of the upper part: the angel above, Matthew in an orange robe turning toward him. This is NOT the lost painting.",
+   "orig_size": "5000x7825",
+   "crop": [
+    0,
+    0,
+    5000,
+    4305
+   ],
+   "note": "1920 px thumb; crop (0,0,1920,1653) in thumb px; no resize"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:1905 Kaiser-Friedrich-Museum Monbijoubruecke.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A1905_Kaiser-Friedrich-Museum_Monbijoubruecke.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/1905_Kaiser-Friedrich-Museum_Monbijoubruecke.jpg/1920px-1905_Kaiser-Friedrich-Museum_Monbijoubruecke.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Hermann Rückwardt",
+   "date": "1905",
+   "depicts": "PHOTOGRAPH, 1905, Hermann Rückwardt: the Kaiser-Friedrich-Museum in Berlin (today the Bode-Museum), with its dome, and the Monbijou bridges over the Spree. Taken decades before the war: NOT the flak tower and not the fire; do not say the painting is visible in it.",
+   "orig_size": "2642x1975",
+   "crop": [
+    0,
+    0,
+    2642,
+    1975
+   ],
+   "note": "1920 px thumb, uncropped"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Caravaggio (Michelangelo Merisi) (1571 - 1610) - The Evangelist Matthew - 365 - Gemäldegalerie.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACaravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg/1920px-Caravaggio_%28Michelangelo_Merisi%29_%281571_-_1610%29_-_The_Evangelist_Matthew_-_365_-_Gem%C3%A4ldegalerie.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Caravaggio (photograph: Staatliche Museen zu Berlin)",
+   "date": "1602 (painting); photograph before 1945",
+   "depicts": "PHOTOGRAPH OF THE PAINTING (same archival photograph as B01): detail of the angel's face, curls and great white wing, Matthew's head at the left edge.",
+   "orig_size": "3049x4000",
+   "crop": [
+    1334,
+    397,
+    3049,
+    1763
+   ],
+   "note": "1920 px thumb; crop (840,250,1920,1110) in thumb px; resized 1080->1600 (x1.48)"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-22; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); the colourised Commons version of the lost painting was rejected. Crop boxes in images_source.crop (source px).",
+ "fixes_1222": [
+  "caption: image list now says 'a colour image of the second version' (it is in colour and is not a photograph of the lost painting)",
+  "kept 'The church refused it': Berlin's own record states the rejection; the minority dispute (Spezzaferro, 2017 argument) is noted in facts, not strong enough to soften the VO"
+ ]
+}

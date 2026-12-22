@@ -1,0 +1,228 @@
+{
+ "title": "The Prime Minister Who Went for a Swim",
+ "subtitle": "Cheviot Beach, Victoria · December 1967",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The Prime Minister of Australia went for a swim, and never came back. This is Harold Holt near Portsea, the year before.",
+   "cap": "WENT FOR\nA SWIM",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 1966, Australian News and Information Bureau (via National Archives of Australia): Prime Minister Harold Holt in a short-sleeved wetsuit, walking across a rock platform and tidal pools near Portsea, Victoria, carrying a spear gun and flippers, preparing to go spearfishing; cliffs behind. Taken the year BEFORE the disappearance: never present it as 17 December 1967 or as his last swim."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Here with President Johnson in nineteen sixty-six. In all, he led Australia less than two years.",
+   "cap": "PRIME MINISTER\nSINCE 1966",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 20 October 1966, Yoichi Okamoto (White House photographer, US Government): Harold Holt (left, laughing, holding a glass) and US President Lyndon B. Johnson (right, his arm round Holt) at a reception at Government House, Canberra, during Johnson's visit to Australia; other guests blurred behind."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "On the seventeenth of December, nineteen sixty-seven, he went into a rough sea off Point Nepean. A friend on shore watched it carry him out, until he was gone.",
+   "cap": "POINT NEPEAN,\nDECADES LATER",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (colour, modern, 21st century; amateur, released to the public domain by Wikimedia user Ottre): heavy white surf breaking over a reef off Point Nepean, Victoria, seen from the clifftop scrub. A present-day view of the coast, NOT a photograph of 17 December 1967, and the exact beach is not identified: never say it shows the moment, or name it as Cheviot Beach itself."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Searchers were there that same day. Hundreds joined. The search went on for nearly three weeks.",
+   "cap": "HUNDREDS\nSEARCHED",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 17 December 1967 (date per National Archives of Australia / Commons), photographer unknown, Commonwealth: about fifteen searchers, several in police uniform, walking along the rocks at the foot of the cliffs at Cheviot Beach after Holt disappeared, shallow water in front. Do not name anyone in it."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In two thousand and five, a coroner ruled he had drowned. Where the sea took him is still unknown.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 1 July 1966, Ronald Hall, US Department of Defense: Harold Holt seated on a leather sofa in a dark suit, smiling, at the Pentagon (cropped from a photograph of his meeting with Secretary of Defense Robert McNamara, who is cropped out). A portrait from life the year before; not connected to the inquest."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Harold Holt, Prime Minister of Australia, went swimming at Cheviot Beach on Point Nepean, near Portsea, Victoria, on Sunday 17 December 1967, and disappeared; he was never seen again ('The Prime Minister of Australia went for a swim, and never came back'; 'On the seventeenth of December, nineteen sixty-seven'; cap 'WENT FOR A SWIM', '17 DEC 1967')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt",
+    "https://www.irishtimes.com/opinion/an-irish-diary/2026/09/02/harold-holt-the-australian-prime-minister-who-disappeared-while-swimming/",
+    "https://www.sbs.com.au/language/arabic/en/article/harold-holt-the-australian-prime-minister-who-disappeared/fn5q31h1y",
+    "https://en.wikipedia.org/wiki/Cheviot_Beach"
+   ]
+  },
+  {
+   "claim": "B01 shows Holt in 1966 preparing to go spearfishing near Portsea, Victoria (Australian News and Information Bureau photo, NAA) ('This is Harold Holt near Portsea, the year before')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Harold_Holt_at_Portsea.jpg",
+    "https://www.naa.gov.au/students-and-teachers/learning-resources/learning-resource-themes/government-and-democracy/prime-ministers-and-politicians/prime-minister-harold-holt-prepares-go-spearfishing-portsea-victoria",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt"
+   ]
+  },
+  {
+   "claim": "Holt became Prime Minister on 26 January 1966, so at his disappearance (17 December 1967) he had led Australia for less than two years (about 22-23 months; Irish Times: 'elected to office just 22 months before his disappearance') ('he had led Australia for less than two years'; cap 'PRIME MINISTER SINCE 1966')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harold_Holt",
+    "https://www.irishtimes.com/opinion/an-irish-diary/2026/09/02/harold-holt-the-australian-prime-minister-who-disappeared-while-swimming/",
+    "https://www.naa.gov.au/explore-collection/australias-prime-ministers/harold-holt"
+   ]
+  },
+  {
+   "claim": "B02 shows Holt with US President Lyndon B. Johnson at a reception at Government House, Canberra, 20 October 1966, photographed by Yoichi Okamoto (LBJ Library A3338-18A) ('Here with President Johnson in 1966')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Harold_Holt_and_Lyndon_Johnson.jpg",
+    "https://en.wikipedia.org/wiki/Harold_Holt"
+   ]
+  },
+  {
+   "claim": "The sea was rough that day (Irish Times: 'heavy surf', 'rough seas', waves up to 4.5 m; SBS: 'conditions that day were especially rough'); Holt was carried out to deep water and disappeared from view, watched by Marjorie Gillespie on the shore ('like a leaf being taken out ... so quick and final'; SBS: she 'witnessed what happened') ('he went into a rough sea off Point Nepean. A friend on shore watched it carry him out, until he was gone'; cap 'POINT NEPEAN, DECADES LATER' marks B03 as a modern view, not the day). Cheviot Beach is on Point Nepean.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt",
+    "https://www.sbs.com.au/language/arabic/en/article/harold-holt-the-australian-prime-minister-who-disappeared/fn5q31h1y",
+    "https://www.irishtimes.com/opinion/an-irish-diary/2026/09/02/harold-holt-the-australian-prime-minister-who-disappeared-while-swimming/",
+    "https://en.wikipedia.org/wiki/Cheviot_Beach"
+   ]
+  },
+  {
+   "claim": "The search began the same afternoon (police alerted, search from 1:30 pm on 17 Dec; SBS: 'By evening, nearly 200 people were searching'); it grew to more than 340 personnel and was called off on 5 January 1968, i.e. nearly three weeks (Irish Times: 'an extensive search ... that lasted for three weeks'); B04 is dated 17 December 1967 on Commons/NAA ('Searchers were there that same day. Hundreds joined. The search went on for nearly three weeks'; most volunteers left within days, a beach patrol continued to 5 Jan 1968; cap 'HUNDREDS SEARCHED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt",
+    "https://www.sbs.com.au/language/arabic/en/article/harold-holt-the-australian-prime-minister-who-disappeared/fn5q31h1y",
+    "https://www.irishtimes.com/opinion/an-irish-diary/2026/09/02/harold-holt-the-australian-prime-minister-who-disappeared-while-swimming/",
+    "https://commons.wikimedia.org/wiki/File:Searching_Cheviot_Beach.jpg"
+   ]
+  },
+  {
+   "claim": "In 2005 the Victorian State Coroner, Graeme Johnstone, held an inquest and found that Holt had accidentally drowned in rough water off Cheviot Beach ('In two thousand and five, a coroner ruled he had drowned')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt",
+    "https://en.wikipedia.org/wiki/Graeme_Johnstone",
+    "https://www.irishtimes.com/opinion/an-irish-diary/2026/09/02/harold-holt-the-australian-prime-minister-who-disappeared-while-swimming/",
+    "https://www.infobae.com/2005/09/02/207948-luego-40-anos-declaran-muerto-un-ministro/"
+   ]
+  },
+  {
+   "claim": "Holt's body has never been found (status checked 2026-12-22: no recovery reported; Irish Times Sept 2026 'Holt's body was never found') ('Where the sea took him is still unknown'; cap 'NEVER FOUND'; a coroner found drowning, so the unsolved claim is only that he was never found; 'body' wording avoided per the brief's no-bodies wall; stamp 'Still unsolved.' = the claim that he was never found / what became of him is unknown, NOT that the cause is disputed)",
+   "sources": [
+    "https://www.irishtimes.com/opinion/an-irish-diary/2026/09/02/harold-holt-the-australian-prime-minister-who-disappeared-while-swimming/",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt",
+    "https://www.sbs.com.au/language/arabic/en/article/harold-holt-the-australian-prime-minister-who-disappeared/fn5q31h1y"
+   ]
+  },
+  {
+   "claim": "He was 59 (born 5 August 1908) (caption only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harold_Holt",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Harold Holt at Portsea.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHarold_Holt_at_Portsea.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Harold_Holt_at_Portsea.jpg",
+   "licence": "Public domain (PD-AustraliaGov)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-AustraliaGov",
+   "author": "Australian News and Information Bureau, via National Archives of Australia",
+   "date": "1966",
+   "depicts": "PHOTOGRAPH, 1966, Australian News and Information Bureau (via National Archives of Australia): Prime Minister Harold Holt in a short-sleeved wetsuit, walking across a rock platform and tidal pools near Portsea, Victoria, carrying a spear gun and flippers, preparing to go spearfishing; cliffs behind. Taken the year BEFORE the disappearance: never present it as 17 December 1967 or as his last swim.",
+   "orig_size": "750x953",
+   "crop": [
+    110,
+    120,
+    640,
+    620
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Harold Holt and Lyndon Johnson.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHarold_Holt_and_Lyndon_Johnson.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Harold_Holt_and_Lyndon_Johnson.jpg",
+   "licence": "Public domain (PD-USGov)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+   "author": "Yoichi Okamoto (LBJ Library, A3338-18A)",
+   "date": "20 October 1966",
+   "depicts": "PHOTOGRAPH, 20 October 1966, Yoichi Okamoto (White House photographer, US Government): Harold Holt (left, laughing, holding a glass) and US President Lyndon B. Johnson (right, his arm round Holt) at a reception at Government House, Canberra, during Johnson's visit to Australia; other guests blurred behind.",
+   "orig_size": "3000x2849",
+   "crop": [
+    0,
+    200,
+    3000,
+    2600
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Beach at Point Nepean 2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABeach_at_Point_Nepean_2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Beach_at_Point_Nepean_2.jpg",
+   "licence": "Public domain (PD-self)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "author": "Ottre (Wikimedia Commons user)",
+   "date": "undated, 21st century",
+   "depicts": "PHOTOGRAPH (colour, modern, 21st century; amateur, released to the public domain by Wikimedia user Ottre): heavy white surf breaking over a reef off Point Nepean, Victoria, seen from the clifftop scrub. A present-day view of the coast, NOT a photograph of 17 December 1967, and the exact beach is not identified: never say it shows the moment, or name it as Cheviot Beach itself.",
+   "orig_size": "3264x2448",
+   "crop": [
+    0,
+    255,
+    3264,
+    2448
+   ],
+   "note": "processed from the Commons 1280px thumbnail (crop 0,100,1280,960 in thumbnail px) because the original was rate-limited (HTTP 429)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Searching Cheviot Beach.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASearching_Cheviot_Beach.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Searching_Cheviot_Beach.jpg",
+   "licence": "Public domain (PD-Australia / PD-AustraliaGov)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-AustraliaGov",
+   "author": "National Archives of Australia (photographer unknown)",
+   "date": "17 December 1967",
+   "depicts": "PHOTOGRAPH, 17 December 1967 (date per National Archives of Australia / Commons), photographer unknown, Commonwealth: about fifteen searchers, several in police uniform, walking along the rocks at the foot of the cliffs at Cheviot Beach after Holt disappeared, shallow water in front. Do not name anyone in it.",
+   "orig_size": "700x682",
+   "crop": [
+    0,
+    60,
+    700,
+    680
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Holt-1-7-1966.JPEG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHolt-1-7-1966.JPEG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Holt-1-7-1966.JPEG",
+   "licence": "Public domain (PD-USGov-Military)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military",
+   "author": "Ronald Hall, US Department of Defense",
+   "date": "1 July 1966",
+   "depicts": "PHOTOGRAPH, 1 July 1966, Ronald Hall, US Department of Defense: Harold Holt seated on a leather sofa in a dark suit, smiling, at the Pentagon (cropped from a photograph of his meeting with Secretary of Defense Robert McNamara, who is cropped out). A portrait from life the year before; not connected to the inquest.",
+   "orig_size": "3000x2304",
+   "crop": [
+    250,
+    300,
+    1650,
+    1600
+   ]
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-22; PD only (four archival 1966-67 photographs + one modern public-domain view of the Point Nepean surf). Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source.",
+ "fixes_1222": [
+  "B02 vo: 'Here with President Johnson in nineteen sixty-six. In all, he led Australia less than two years.' (photo is Oct 1966)",
+  "B04 vo + caption: hundreds joined; the SEARCH (not the hundreds) lasted nearly three weeks",
+  "B05 vo: 'Where the sea took him is still unknown.' (coroner found drowning; unsolved = never found)",
+  "B03 cap: 'POINT NEPEAN, / DECADES LATER' so the modern photo never reads as the day",
+  "trims to hold length: B03 'A friend on shore watched it carry him out', B04 'Searchers were there that same day. Hundreds joined.', B05 'ruled he had drowned'"
+ ]
+}

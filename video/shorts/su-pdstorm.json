@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdstorm",
+ "kicker": "REMBRANDT'S STOLEN SEASCAPE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdstorm",
+   "img": "B01",
+   "vo": "Rembrandt's only known seascape was cut from its frame. Boston, nineteen ninety.",
+   "cap": "CUT FROM\nITS FRAME",
+   "amber": true
+  },
+  {
+   "src": "pdstorm",
+   "img": "B02",
+   "vo": "He painted it in sixteen thirty-three. Isabella Stewart Gardner bought it in eighteen ninety-eight, for her collection in Boston.",
+   "cap": "BOUGHT\n1898"
+  },
+  {
+   "src": "pdstorm",
+   "img": "B03",
+   "vo": "The disciples fight the storm. One man looks straight out at us. He is often said to be Rembrandt himself.",
+   "cap": "REMBRANDT\nHIMSELF?"
+  },
+  {
+   "src": "pdstorm",
+   "img": "B04",
+   "vo": "One night in nineteen ninety, two men dressed as police officers were let into the museum. They left with thirteen works.",
+   "cap": "13 WORKS\nTAKEN"
+  },
+  {
+   "src": "pdstorm",
+   "img": "B05",
+   "vo": "Its empty frame still hangs on the wall. The reward is ten million dollars. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

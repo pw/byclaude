@@ -1,0 +1,8 @@
+VERDICT: FIX
+WORDS:
+1. su vo B02: "A year later, he painted himself in his doctor's arms." -> "In eighteen twenty, he painted himself in his doctor's arms." (ill at end of 1819, painted 1820) https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta
+2. su vo B04: "A photograph from eighteen seventy-four, still on the wall, shows what look like two birds above the dog. Today they are gone." -> "In an eighteen seventy-four photo, taken on the wall, there are what look like two birds above the dog. Today those shapes are gone." (now it reads as the photo being on the wall; birds are debated) https://es.wikipedia.org/wiki/Perro_semihundido
+3. su vo B03: "In that house outside Madrid, he filled" -> "In that house outside Madrid, drawn here decades later, he filled" (the engraving shows the house after his heirs altered and enlarged it) https://dialnet.unirioja.es/descarga/articulo/9564933.pdf
+4. caption: "an 1867 engraving of the house" -> "an 1867 engraving of the house after his heirs enlarged it"
+PICTURES: none need replacing. B03 is covered by 3-4. Licences OK (PD on all five). After render, confirm the two marks near the top of B04 are inside the frame and visible.
+Stamp holds: meaning is unsettled; no 2025-26 solution found.

@@ -1,0 +1,218 @@
+{
+ "title": "Leonardo's Bones",
+ "subtitle": "Amboise, France · buried 1519 · dug up 1863 · reburied 1874",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "No one has ever proved that the bones in Leonardo da Vinci's tomb are his.",
+   "cap": "HIS BONES?",
+   "amber": true,
+   "img": "B01",
+   "picture": "RED CHALK DRAWING, c.1515-18, attributed to Francesco Melzi, Leonardo's pupil (Royal Collection RCIN 912726): Leonardo da Vinci in profile, long hair and beard, drawn in his lifetime (the sheet is inscribed 'LEONARDO VINCI' below; cropped out). A drawing, not a photograph. (The better-known Turin 'self-portrait' was not used because its identification is contested.)"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He spent his last years at Amboise, in France. He died in fifteen nineteen and was buried in a church at the royal château.",
+   "cap": "AMBOISE\n1519",
+   "img": "B02",
+   "picture": "RED CHALK DRAWING, c.1516-19, attributed to Francesco Melzi (traditionally to Leonardo; Royal Collection RCIN 912727), reproduced from a 2006 book: the château of Amboise from the south-east as it stood in Leonardo's last years; the RCT suggests it may have been drawn from the windows of his house at Clos Lucé. Not a view of his death or burial."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "After the Revolution, the church was torn down, and his grave was lost.",
+   "cap": "TORN DOWN",
+   "img": "B03",
+   "picture": "ENGRAVING, before 1579, Jacques I Androuet du Cerceau: bird's-eye view of the château of Amboise; the collegiate church of Saint-Florentin, where Leonardo was buried, is the church with the spire left of centre (no. 11 in the numbered key on Commons, 'Schloss Amboise heutiger Baubestand numeriert.jpg'). The church still stands here: not a picture of the demolition."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen sixty-three, the writer Arsène Houssaye dug where it had stood. He found bones, and broken stone lettered V-I-N-C.",
+   "cap": "\"VINC\"",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (carte de visite), between 1860 and 1890, Pierre Petit (Musée Carnavalet PH51830): Arsène Houssaye (1815-1896), writer and inspector general of fine arts, three-quarter length, bearded. A studio portrait, not taken at the excavation; nothing found in the dig is shown."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In eighteen seventy-four, they were laid in the château's chapel of Saint-Hubert. A plaque there calls them his presumed remains. It has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (glass plate), June 1909, Auguste Léon for Albert Kahn's Archives of the Planet (A72003): the château of Amboise seen from the bank of the Loire, houses along the quay below. A view of the château that holds the chapel; the chapel and the tomb are not picked out, and nothing of 1874 is shown."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Leonardo spent his last years (late 1516-1519) at Amboise, France, in the manor of Clos Lucé near the royal château, and died there on 2 May 1519 ('He spent his last years at Amboise, in France. He died in fifteen nineteen', cap 'AMBOISE 1519')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://www.rct.uk/collection/912727",
+    "https://www.britannica.com/biography/Leonardo-da-Vinci"
+   ]
+  },
+  {
+   "claim": "He was buried in the collegiate church of Saint-Florentin at the Château d'Amboise (12 August 1519) ('was buried in a church at the royal château'; B03 shows that church in du Cerceau's engraving, no. 11 in the numbered key)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://artsandculture.google.com/story/find-out-about-leonardo-da-vinci-39-s-final-resting-place-chateau-royal-d-amboise/9wUx7lJgh4sfJQ?hl=en",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Amboise",
+    "https://commons.wikimedia.org/wiki/File:Schloss_Amboise_heutiger_Baubestand_numeriert.jpg"
+   ]
+  },
+  {
+   "claim": "After the Revolution the church was demolished (dates given: 1802 en.wikipedia/Nicholl; 1807 on the chapel plaque and fr.wikipedia; 1806-1810 per the Château royal d'Amboise), and Leonardo's grave/gravestone was lost, leaving the whereabouts of his remains in dispute ('After the Revolution, the church was torn down, and his grave was lost', cap 'TORN DOWN'; no year used for that reason)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+    "https://artsandculture.google.com/story/find-out-about-leonardo-da-vinci-39-s-final-resting-place-chateau-royal-d-amboise/9wUx7lJgh4sfJQ?hl=en",
+    "https://commons.wikimedia.org/wiki/File:L%C3%A9onard_de_Vinci_tombe_2.jpg"
+   ]
+  },
+  {
+   "claim": "In 1863 the writer Arsène Houssaye, inspector general of fine arts, excavated the site and found a partial skeleton and stone fragments bearing the letters 'EO', 'AR', 'DUS' and 'VINC', read as 'Leonardus Vinci' ('In eighteen sixty-three, the writer Arsène Houssaye dug where it had stood. He found bones, and broken stone lettered V-I-N-C', cap '\"VINC\"')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://en.wikipedia.org/wiki/Ars%C3%A8ne_Houssaye",
+    "https://buffaloah.com/a/virtual/fr/amb/davinci/chapel.html",
+    "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+   ]
+  },
+  {
+   "claim": "In 1874 the bones Houssaye attributed to Leonardo were reinterred in the chapel of Saint-Hubert at the Château d'Amboise ('In eighteen seventy-four, they were laid in the château's chapel of Saint-Hubert')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://artsandculture.google.com/story/find-out-about-leonardo-da-vinci-39-s-final-resting-place-chateau-royal-d-amboise/9wUx7lJgh4sfJQ?hl=en",
+    "https://www.slate.fr/sciences/leonard-de-vinci-enterre-amboise-adn-descendants-tombeau-recherche-mystere"
+   ]
+  },
+  {
+   "claim": "A plaque in the chapel calls them his presumed remains: 'SES RESTES PRESUMES TROUVES LORS DES FOUILLES MENEES EN 1863 ONT ETE TRANSFERES DANS CETTE CHAPELLE' (read from a 2020 photograph of the plaque on Commons, CC BY-SA, used only as a source, not shown) ('A plaque there calls them his presumed remains')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:L%C3%A9onard_de_Vinci_tombe_2.jpg",
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Amboise"
+   ]
+  },
+  {
+   "claim": "The bones have never been proved to be Leonardo's: as of 2026 the Leonardo da Vinci DNA Project has traced his father's male line (Y chromosome) to living relatives (Leonardo had no known children; the relatives descend from his father's line) and is working on remains from the family tomb in Vinci; no comparison with the Amboise bones has been published and access to the tomb has been refused ('No one has ever proved that the bones in Leonardo da Vinci's tomb are his', 'It has never been proved', cap 'NEVER PROVED'; caption DNA sentence)",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2026/05/260504074826.htm",
+    "https://www.yahoo.com/news/articles/6-living-men-took-dna-124000702.html",
+    "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "https://www.slate.fr/sciences/leonard-de-vinci-enterre-amboise-adn-descendants-tombeau-recherche-mystere",
+    "https://www.iflscience.com/project-to-track-leonardo-da-vincis-dna-finds-14-living-relatives-60259"
+   ]
+  },
+  {
+   "claim": "B01: red chalk portrait of Leonardo, c.1515-18, attributed to Francesco Melzi, Royal Collection RCIN 912726; B02: 'The castle of Amboise', c.1516-19, red chalk, RCIN 912727, attributed to Melzi, possibly drawn from Leonardo's windows at Clos Lucé",
+   "sources": [
+    "https://www.rct.uk/collection/912726/a-portrait-of-leonardo",
+    "https://www.rct.uk/collection/912727",
+    "https://artsandculture.google.com/asset/the-castle-of-amboise-attributed-to-francesco-melzi/4AE5rOwi6P5udw"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:A portrait of Leonardo, by Francesco Melzi.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:A_portrait_of_Leonardo,_by_Francesco_Melzi.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/A_portrait_of_Leonardo%2C_by_Francesco_Melzi.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Attributed to Francesco Melzi",
+   "date": "c.1515-1518",
+   "depicts": "RED CHALK DRAWING, c.1515-18, attributed to Francesco Melzi, Leonardo's pupil (Royal Collection RCIN 912726): Leonardo da Vinci in profile, long hair and beard, drawn in his lifetime (the sheet is inscribed 'LEONARDO VINCI' below; cropped out). A drawing, not a photograph. (The better-known Turin 'self-portrait' was not used because its identification is contested.)",
+   "orig_size": "1274x1832",
+   "crop": [
+    0,
+    100,
+    1274,
+    1250
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Da Vinci Château d'Amboise.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Château_d'Amboise.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Da_Vinci_Ch%C3%A2teau_d%27Amboise.tif",
+   "licence": "Public domain (PD-Art, PD-old-100)",
+   "licence_url": "",
+   "author": "Leonardo da Vinci per Commons; Royal Collection attributes to Francesco Melzi",
+   "date": "1516-1519",
+   "depicts": "RED CHALK DRAWING, c.1516-19, attributed to Francesco Melzi (traditionally to Leonardo; Royal Collection RCIN 912727), reproduced from a 2006 book: the château of Amboise from the south-east as it stood in Leonardo's last years; the RCT suggests it may have been drawn from the windows of his house at Clos Lucé. Not a view of his death or burial.",
+   "orig_size": "2523x1118 (fetched as the 1920px Commons JPEG rendering; crop in those px)",
+   "crop": [
+    150,
+    0,
+    1767,
+    851
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:SchlossAmboiseStichDuCerceau.png",
+   "url": "https://commons.wikimedia.org/wiki/File:SchlossAmboiseStichDuCerceau.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/SchlossAmboiseStichDuCerceau.png",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Jacques I Androuet du Cerceau",
+   "date": "before 1579",
+   "depicts": "ENGRAVING, before 1579, Jacques I Androuet du Cerceau: bird's-eye view of the château of Amboise; the collegiate church of Saint-Florentin, where Leonardo was buried, is the church with the spire left of centre (no. 11 in the numbered key on Commons, 'Schloss Amboise heutiger Baubestand numeriert.jpg'). The church still stands here: not a picture of the demolition.",
+   "orig_size": "2325x878 (fetched as the 1920px thumbnail; crop in those px)",
+   "crop": [
+    230,
+    0,
+    1560,
+    725
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Arsène Houssaye (Arsène Housset, dit), (1815-1896), écrivain, administrateur de la Comédie-française, PH51830(2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Arsène_Houssaye_(Arsène_Housset,_dit),_(1815-1896),_écrivain,_administrateur_de_la_Comédie-française,_PH51830(2).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ars%C3%A8ne_Houssaye_%28Ars%C3%A8ne_Housset%2C_dit%29%2C_%281815-1896%29%2C_%C3%A9crivain%2C_administrateur_de_la_Com%C3%A9die-fran%C3%A7aise%2C_PH51830%282%29.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Pierre Petit (1831-1909), photographer; Paris Musées / Musée Carnavalet",
+   "date": "between 1860 and 1890",
+   "depicts": "PHOTOGRAPH (carte de visite), between 1860 and 1890, Pierre Petit (Musée Carnavalet PH51830): Arsène Houssaye (1815-1896), writer and inspector general of fine arts, three-quarter length, bearded. A studio portrait, not taken at the excavation; nothing found in the dig is shown.",
+   "orig_size": "3342x5540 (fetched as the 1920px thumbnail; crop in those px)",
+   "crop": [
+    167,
+    397,
+    1757,
+    1987
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Le château, vu depuis les bords de la Loire - A72003.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Le_château,_vu_depuis_les_bords_de_la_Loire_-_A72003.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Le_ch%C3%A2teau%2C_vu_depuis_les_bords_de_la_Loire_-_A72003.jpg",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Auguste Léon (musée départemental Albert-Kahn)",
+   "date": "June 1909",
+   "depicts": "PHOTOGRAPH (glass plate), June 1909, Auguste Léon for Albert Kahn's Archives of the Planet (A72003): the château of Amboise seen from the bank of the Loire, houses along the quay below. A view of the château that holds the chapel; the chapel and the tomb are not picked out, and nothing of 1874 is shown.",
+   "orig_size": "2560x1899 (fetched as the 1920px thumbnail; crop in those px)",
+   "crop": [
+    96,
+    320,
+    1856,
+    1365
+   ]
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-22; PD/PD-Art and CC0 only. Processing: crop + Lanczos resize only (B01 upscaled 1274->1600 px and B02/B03 ~1330-1617 px by Lanczos; no AI, no colourisation, no retouching). Crop boxes in images_source. The tomb itself is not shown: every photograph of it on Commons is CC BY/BY-SA.",
+ "fixes_1222": [
+  "caption: 'traced his father's male line to living relatives' (Leonardo had no known children)"
+ ]
+}

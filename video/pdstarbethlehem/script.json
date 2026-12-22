@@ -1,0 +1,248 @@
+{
+ "title": "The Star of Bethlehem",
+ "subtitle": "Matthew 2 · argued over since Kepler, 1614",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A star went before the wise men, the Gospel of Matthew says, and stopped over where the child was. Giotto painted it as a comet.",
+   "cap": "THE STAR\nTHAT STOPPED",
+   "amber": true,
+   "img": "B01",
+   "picture": "FRESCO, c.1304-1306, Giotto di Bondone, Scrovegni (Arena) Chapel, Padua: the Adoration of the Magi; the Star of Bethlehem painted as a blazing comet above a wooden stable roof, Mary with the child, Joseph, an angel, a kneeling king (cropped to the upper part). A 14th-century painting: never present it as the event or as a record of the sky in Jesus's time."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Astronomers have argued over it for four hundred years. Johannes Kepler thought Jupiter and Saturn's meeting could spark a new star.",
+   "cap": "400 YEARS\nOF ARGUMENT",
+   "img": "B02",
+   "picture": "ENGRAVING, between 1828 and 1853 (Rijksmuseum dates it so; plate from Meyer's Conversations-Lexicon, engraver's signature 'Barth'): Johannes Kepler (1571-1630), head and shoulders, ruff collar. A 19th-century engraving after an older portrait, made two centuries after his death: not a portrait from life."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In seven B.C. the two planets met three times. Here they are again, in twenty twenty.",
+   "cap": "THREE TIMES\nIN 7 BC",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 22 December 2020, NASA / Bill Ingalls, Arlington, Virginia: Jupiter (left) and Saturn (right) as two bright points in a night sky above the dark silhouette of a cross on a church steeple, one day after the 2020 'great conjunction'. A modern photograph of a 2020 conjunction: never present it as 7 BC or as the star itself; never name or locate the church beyond the NASA caption."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Chinese astronomers drew broom stars like these. In five B.C. they recorded one, seen for over seventy days.",
+   "cap": "A BROOM STAR\n5 BC",
+   "img": "B04",
+   "picture": "SILK MANUSCRIPT (photo of a detail), before 168 BC, unknown Han-dynasty writer: comet drawings ('broom stars') with short Chinese notes, from the Mawangdui tomb 3 'Divination by Astrological and Meteorological Phenomena', Changsha, now Hunan Museum (cropped to leave out its four-tailed figure). About 160 years older than 5 BC: these are NOT the 5 BC broom star or its record."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Others suggest an exploding star, like the one Kepler saw in sixteen oh four. Some believe it was never a natural event. Astronomers still do not agree.",
+   "cap": "STILL NO\nAGREEMENT",
+   "amber": true,
+   "img": "B05",
+   "picture": "SPACE-TELESCOPE COMPOSITE IMAGE, released 6 October 2004, NASA/ESA/JHU (R. Sankrit & W. Blair): Kepler's supernova remnant, the expanding cloud left by the 'new star' (SN 1604) Kepler watched in 1604, in false colour (Chandra X-ray blue/green, Hubble visible yellow, Spitzer infrared red); title and inset panels cropped out. A modern image of the 1604 star's remains: never present it as the Star of Bethlehem."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Gospel of Matthew (2:1-12) says a star seen 'in the east' went before the wise men (magi) and 'came and stood over where the young child was' (KJV 2:9; RSV 'came to rest over the place where the child was'); the star appears only in Matthew ('A star went before the wise men, the Gospel of Matthew says, and stopped over where the child was'; cap 'THE STAR THAT STOPPED'; Matney's 2025 paper is titled 'The star that stopped')",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Matthew%202%3A1-12&version=KJV",
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://www.skyatnightmagazine.com/news/star-of-bethlehem-stopping-comet"
+   ]
+  },
+  {
+   "claim": "Giotto painted the Star of Bethlehem as a comet in his Adoration of the Magi fresco in the Scrovegni Chapel, Padua, c.1303-1306 ('Giotto painted it as a comet'); often linked to Halley's comet of 1301, though a 2026 JBAA paper suggests one of the comets of 1304 (caption: 'perhaps modelled on a comet he had seen')",
+   "sources": [
+    "https://www.esa.int/ESA_Multimedia/Images/1998/01/The_adoration_of_the_Magi",
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://britastro.org/journal_contents_ite/what-was-the-comet-depicted-in-giottos-adoration-of-the-magi",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/giotto-di-bondone"
+   ]
+  },
+  {
+   "claim": "Astronomers have tried to explain the star for about four hundred years: Johannes Kepler in 1614 pointed to the series of three conjunctions of Jupiter and Saturn in 7 BC and argued (wrongly, by modern understanding) that such a conjunction could create a nova, a new star, which he linked to the Star of Bethlehem ('Astronomers have argued over it for four hundred years. Johannes Kepler thought Jupiter and Saturn's meeting could spark a new star'; caption 'linked it to Jupiter and Saturn ... a meeting he thought could produce a new star'; 1614 to 2026 = 412 years)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://www.farmersalmanac.com/star-bethlehem",
+    "https://www.astro.rug.nl/~vdkruit/jea3/homepage/beth.pdf",
+    "https://resolve.cambridge.org/core/journals/iraq/article/keplers-view-of-the-star-of-bethlehem-and-the-babylonian-almanac-for-76-bc/D048F44D805236B152B07165C28210BF"
+   ]
+  },
+  {
+   "claim": "In 7 BC Jupiter and Saturn were in a triple conjunction (three close passes; Cambridge: 27 May, 6 October, 1 December 7 BC; Astronomy magazine gives slightly different dates) ('In seven B.C. the two planets met three times'; cap 'THREE TIMES IN 7 BC')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://www.astronomy.com/science/the-star-of-bethlehem-can-science-explain-what-it-was/",
+    "https://www.farmersalmanac.com/star-bethlehem"
+   ]
+  },
+  {
+   "claim": "B03 is a NASA photograph of Jupiter and Saturn above a steeple, Arlington, Virginia, 22 December 2020, the day after the 2020 great conjunction ('Here they are again, in twenty twenty')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Saturn_and_Jupiter_Conjunction_(NHQ202012220001).jpg",
+    "https://www.flickr.com/photos/nasahqphoto/50748249198/",
+    "https://theconversation.com/the-christmas-star-appears-again-jupiter-and-saturn-align-in-the-great-conjunction-on-dec-21-2020-152370"
+   ]
+  },
+  {
+   "claim": "Chinese records (the Han Shu, Book of Han) describe a 'broom star' (huixing, the Chinese term for a comet) in 5 BC that stayed visible for over 70 days; some read it as a comet, some as a nova ('In five B.C. they recorded one, seen for over seventy days'; cap 'A BROOM STAR 5 BC')",
+   "sources": [
+    "https://www.skyatnightmagazine.com/news/star-of-bethlehem-stopping-comet",
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://www.nationalgeographic.com/history/article/star-of-bethlehem-gospel-of-matthew-christmas-story-birth-of-jesus"
+   ]
+  },
+  {
+   "claim": "Chinese astronomers drew comets ('broom stars'): the Mawangdui silk 'Divination by Astrological and Meteorological Phenomena', from a tomb dated 168 BC, is an atlas of comet drawings (29 comets, called huixing, 'broom stars') (B04; 'Chinese astronomers drew broom stars like these')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Divination_by_Astrological_and_Meteorological_Phenomena",
+    "https://commons.wikimedia.org/wiki/File:Mawangdui_Astrology_Comets_Ms.JPG",
+    "https://en.wikipedia.org/wiki/Historical_comet_observations_in_China"
+   ]
+  },
+  {
+   "claim": "Others propose a nova or supernova (an exploding star); Kepler himself observed the new star of 1604 (SN 1604, Kepler's supernova, a stellar explosion seen from October 1604), whose expanding remains NASA's observatories imaged (B05) ('Others suggest an exploding star, like the one Kepler saw in sixteen oh four'; caption 'an exploding star, a nova or supernova like the one Kepler saw in 1604')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://en.wikipedia.org/wiki/SN_1604",
+    "https://commons.wikimedia.org/wiki/File:NASA%27s_Great_Observatories_Provide_a_Detailed_View_of_Kepler%27s_Supernova_Remnant_(opo0429a).jpg",
+    "https://www.nationalgeographic.com/history/article/star-of-bethlehem-gospel-of-matthew-christmas-story-birth-of-jesus",
+    "https://esahubble.org/images/opo0429a/"
+   ]
+  },
+  {
+   "claim": "Many Christians believe the star was a miraculous sign, and some scholars read Matthew's star as literary/theological symbolism rather than an astronomical event ('Some believe it was never a natural event')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://www.nationalgeographic.com/history/article/star-of-bethlehem-gospel-of-matthew-christmas-story-birth-of-jesus",
+    "https://www.popsci.com/science/christmas-star-of-bethlehem-astronomy-explanation/"
+   ]
+  },
+  {
+   "claim": "There is no agreement: proposals range from conjunctions to comets to novae; in 2025 NASA scientist Mark Matney argued again for the 5 BC comet (JBAA) while other astronomers remain unconvinced ('Astronomers still do not agree'; cap 'STILL NO AGREEMENT'; status 2024-26: Matney paper Dec 2025, coverage Dec 2025-Jan 2026, no consensus)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/star-of-bethlehem-gospel-of-matthew-christmas-story-birth-of-jesus",
+    "https://www.skyatnightmagazine.com/news/star-of-bethlehem-stopping-comet",
+    "https://www.popsci.com/science/christmas-star-of-bethlehem-astronomy-explanation/",
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem"
+   ]
+  },
+  {
+   "claim": "B05 credit: the Kepler's supernova remnant composite is a NASA/ESA image (NASA, ESA, R. Sankrit and W. Blair, Johns Hopkins University); public domain on Commons, credit given as courtesy (caption 'a NASA/ESA space-telescope image')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:NASA%27s_Great_Observatories_Provide_a_Detailed_View_of_Kepler%27s_Supernova_Remnant_(opo0429a).jpg",
+    "https://esahubble.org/images/opo0429a/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Giotto di Bondone - No. 18 Scenes from the Life of Christ - 2. Adoration of the Magi - WGA09195.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Giotto di Bondone (Web Gallery of Art scan)",
+   "date": "between 1304 and 1306",
+   "depicts": "FRESCO, c.1304-1306, Giotto di Bondone, Scrovegni (Arena) Chapel, Padua: the Adoration of the Magi; the Star of Bethlehem painted as a blazing comet above a wooden stable roof, Mary with the child, Joseph, an angel, a kneeling king (cropped to the upper part). A 14th-century painting: never present it as the event or as a record of the sky in Jesus's time.",
+   "orig_size": "1000x1008",
+   "crop": [
+    200,
+    28,
+    975,
+    620
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Portret van Johannes Kepler, RP-P-1914-1102.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Portret_van_Johannes_Kepler,_RP-P-1914-1102.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Portret_van_Johannes_Kepler%2C_RP-P-1914-1102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Rijksmuseum (print; engraver signed 'Barth')",
+   "date": "between 1828 and 1853",
+   "depicts": "ENGRAVING, between 1828 and 1853 (Rijksmuseum dates it so; plate from Meyer's Conversations-Lexicon, engraver's signature 'Barth'): Johannes Kepler (1571-1630), head and shoulders, ruff collar. A 19th-century engraving after an older portrait, made two centuries after his death: not a portrait from life.",
+   "orig_size": "2192x3222",
+   "crop": [
+    696,
+    902,
+    1534,
+    1740
+   ],
+   "fetch_note": "fetched as the 1920 px Commons thumbnail (original 429); crop given in original px"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Saturn and Jupiter Conjunction (NHQ202012220001).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Saturn_and_Jupiter_Conjunction_(NHQ202012220001).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Saturn_and_Jupiter_Conjunction_%28NHQ202012220001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA / Bill Ingalls",
+   "date": "22 December 2020",
+   "depicts": "PHOTOGRAPH, 22 December 2020, NASA / Bill Ingalls, Arlington, Virginia: Jupiter (left) and Saturn (right) as two bright points in a night sky above the dark silhouette of a cross on a church steeple, one day after the 2020 'great conjunction'. A modern photograph of a 2020 conjunction: never present it as 7 BC or as the star itself; never name or locate the church beyond the NASA caption.",
+   "orig_size": "3110x3110",
+   "crop": [
+    0,
+    0,
+    3110,
+    2592
+   ],
+   "fetch_note": "fetched as the 1920 px Commons thumbnail; crop given in original px"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Mawangdui Astrology Comets Ms.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Mawangdui_Astrology_Comets_Ms.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mawangdui_Astrology_Comets_Ms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown Han-dynasty author (photo of the silk, Hunan Museum)",
+   "date": "before 168 BC",
+   "depicts": "SILK MANUSCRIPT (photo of a detail), before 168 BC, unknown Han-dynasty writer: comet drawings ('broom stars') with short Chinese notes, from the Mawangdui tomb 3 'Divination by Astrological and Meteorological Phenomena', Changsha, now Hunan Museum (cropped to leave out its four-tailed figure). About 160 years older than 5 BC: these are NOT the 5 BC broom star or its record.",
+   "orig_size": "1245x585",
+   "crop": [
+    225,
+    0,
+    1245,
+    585
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:NASA's Great Observatories Provide a Detailed View of Kepler's Supernova Remnant (opo0429a).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:NASA%27s_Great_Observatories_Provide_a_Detailed_View_of_Kepler%27s_Supernova_Remnant_(opo0429a).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/NASA%27s_Great_Observatories_Provide_a_Detailed_View_of_Kepler%27s_Supernova_Remnant_%28opo0429a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Hubble / NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Hubble",
+   "author": "NASA, ESA, R. Sankrit and W. Blair (Johns Hopkins University)",
+   "date": "2004 (released 6 October 2004)",
+   "depicts": "SPACE-TELESCOPE COMPOSITE IMAGE, released 6 October 2004, NASA/ESA/JHU (R. Sankrit & W. Blair): Kepler's supernova remnant, the expanding cloud left by the 'new star' (SN 1604) Kepler watched in 1604, in false colour (Chandra X-ray blue/green, Hubble visible yellow, Spitzer infrared red); title and inset panels cropped out. A modern image of the 1604 star's remains: never present it as the Star of Bethlehem.",
+   "orig_size": "2400x3000",
+   "crop": [
+    150,
+    250,
+    2275,
+    2225
+   ],
+   "fetch_note": "fetched as the 1920 px Commons thumbnail (original 429); crop given in original px"
+  }
+ ],
+ "images_note": "Real archival/scientific images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + page templates) on 2026-12-22; PD/CC0 only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model); B01 (1000 px source) and B04 (1245 px) Lanczos-upscaled to 1600, B02 too (734 px crop). Crop boxes in images_source (original px) and ~/byclaude/video/reels_lab/build-archival9.md.",
+ "fixes_1222": [
+  "B02 vo: 'Kepler pointed to Jupiter and Saturn' -> 'Kepler thought Jupiter and Saturn's meeting could spark a new star' (his theory was a conjunction-made nova, not the planets themselves)",
+  "B05 vo: 'a new star, like the one Kepler saw' -> 'an exploding star, like the one Kepler saw in sixteen oh four' (SN 1604 was a supernova; dates the remnant image to 1604)",
+  "caption: Kepler line now says he thought the meeting could produce a new star; 'a nova' -> 'an exploding star, a nova or supernova'; NASA/ESA credit added to the images sentence",
+  "facts updated (Kepler theory, SN 1604, NASA/ESA credit)",
+  "B04 vo 'more than seventy days' -> 'over seventy days' (word trim)"
+ ]
+}

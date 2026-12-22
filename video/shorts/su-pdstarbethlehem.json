@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdstarbethlehem",
+ "kicker": "THE STAR OF BETHLEHEM",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdstarbethlehem",
+   "img": "B01",
+   "vo": "A star went before the wise men, the Gospel of Matthew says, and stopped over where the child was. Giotto painted it as a comet.",
+   "cap": "THE STAR\nTHAT STOPPED",
+   "amber": true
+  },
+  {
+   "src": "pdstarbethlehem",
+   "img": "B02",
+   "vo": "Astronomers have argued over it for four hundred years. Johannes Kepler thought Jupiter and Saturn's meeting could spark a new star.",
+   "cap": "400 YEARS\nOF ARGUMENT"
+  },
+  {
+   "src": "pdstarbethlehem",
+   "img": "B03",
+   "vo": "In seven B.C. the two planets met three times. Here they are again, in twenty twenty.",
+   "cap": "THREE TIMES\nIN 7 BC"
+  },
+  {
+   "src": "pdstarbethlehem",
+   "img": "B04",
+   "vo": "Chinese astronomers drew broom stars like these. In five B.C. they recorded one, seen for over seventy days.",
+   "cap": "A BROOM STAR\n5 BC"
+  },
+  {
+   "src": "pdstarbethlehem",
+   "img": "B05",
+   "vo": "Others suggest an exploding star, like the one Kepler saw in sixteen oh four. Some believe it was never a natural event. Astronomers still do not agree.",
+   "cap": "STILL NO\nAGREEMENT",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

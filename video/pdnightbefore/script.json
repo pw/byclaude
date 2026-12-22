@@ -1,0 +1,260 @@
+{
+ "title": "Who Wrote 'The Night Before Christmas'?",
+ "subtitle": "Troy, New York · 23 December 1823",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The poem that gave Santa Claus his eight reindeer was first printed with no name on it.",
+   "cap": "NO NAME\nON IT",
+   "amber": true,
+   "img": "B01",
+   "picture": "ILLUSTRATION (colour), Jessie Willcox Smith, from the 1912 Houghton Mifflin edition of the poem ('Twas the Night Before Christmas, page 27 of the Commons scan, which is a modern facsimile reprint of the 1912 book): St. Nicholas's face, fur cap, white beard and a pipe, framed by a ring of pipe smoke. A storybook drawing made 89 years after the poem: never present it as the poem's first printing or as a picture by its author."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Troy, New York, December the twenty-third, eighteen twenty-three. The paper wrote: we know not to whom we are indebted.",
+   "cap": "AUTHOR\nUNKNOWN",
+   "img": "B02",
+   "picture": "NEWSPAPER (scan), Troy Sentinel, Troy, New York, 23 December 1823, page 3: the head of the poem's first printing: 'For the Sentinel.', the title 'ACCOUNT OF A VISIT FROM ST. NICHOLAS.' and its first lines (''Twas the night before Christmas, when all thro' the house...'). No author's name appears anywhere on the printing. A stray pen mark at the top left is on the original page."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Fourteen years later, a New York professor, Clement Clarke Moore, was named as its author. He said he wrote it for his children.",
+   "cap": "MOORE\nCLAIMED IT",
+   "img": "B03",
+   "picture": "WOOD ENGRAVING, by J. W. Evans, published in The Century Magazine, December 1897 (with the article 'The Author of \"A Visit from St. Nicholas\"'): Clement Clarke Moore (1779-1863) in later life, head and shoulders, dark coat and cravat. Made decades after 1823 from a portrait of Moore; not a picture from the time of the first printing."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "But the family of Henry Livingston, a farmer and poet, later said he had read it to his children years before it was printed.",
+   "cap": "OR\nLIVINGSTON?",
+   "img": "B04",
+   "picture": "PORTRAIT (reproduction of a drawn/painted profile), undated (Commons says c.1820, not established), unknown artist: Henry Livingston Jr. (1748-1828) in profile, white hair, high-collared coat. Source on Commons is only 175 px wide, so it is soft when enlarged: softness is the scan, not damage to fix."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Most still credit Moore. But some scholars argue for Livingston, and it has never been proved either way.",
+   "cap": "MOST CREDIT\nMOORE",
+   "amber": true,
+   "img": "B05",
+   "picture": "ILLUSTRATION (colour), Jessie Willcox Smith, from the same 1912 edition (page 20 of the Commons scan): St. Nicholas in his sleigh, drawn by reindeer past a chimney and snowy fir trees under a moon. Signed 'Jessie Willcox Smith'. A storybook drawing from 1912, not a picture of any real event."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The poem ('A Visit from St. Nicholas' / 'Twas the Night Before Christmas') is largely credited with the modern Christmas lore of Santa's EIGHT NAMED reindeer (an 1821 poem had one unnamed reindeer); the 1823 printing names Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Dunder and Blixem ('The poem that gave Santa Claus his eight reindeer')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Claus%27s_reindeer",
+    "https://www.snopes.com/holidays/christmas/donner.asp",
+    "https://merrycoz.org/moore/1823Troy.xhtml",
+    "https://nyshistoricnewspapers.org/lccn/sn83031777/1823-12-23/ed-1/seq-3/"
+   ]
+  },
+  {
+   "claim": "It was first printed anonymously, with no author's name, in the Troy Sentinel (Troy, New York) on 23 December 1823, under the title 'Account of a Visit from St. Nicholas' ('first printed with no name on it'; 'Troy, New York, December the twenty-third, eighteen twenty-three'; cap 'NO NAME ON IT', 'AUTHOR UNKNOWN'; checked on the scan: no name at head or foot)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
+    "https://www.history.com/this-day-in-history/a-visit-from-st-nicholas-poem-first-published",
+    "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem",
+    "https://nyshistoricnewspapers.org/lccn/sn83031777/1823-12-23/ed-1/seq-3/"
+   ]
+  },
+  {
+   "claim": "The Troy Sentinel's introduction to the poem (probably by its editor Orville L. Holley) begins 'We know not to whom we are indebted for the following description...' (read on the 1823 scan; 'The paper wrote: we know not to whom we are indebted.')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:A_Visit_From_St_Nicholas_-_Troy_Sentinel.png",
+    "https://nyshistoricnewspapers.org/lccn/sn83031777/1823-12-23/ed-1/seq-3/",
+    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+   ]
+  },
+  {
+   "claim": "In 1837 (fourteen years after 1823) Charles Fenno Hoffman's The New-York Book of Poetry publicly named Clement Clarke Moore as the author ('Fourteen years later ... was named as its author')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clement_Clarke_Moore",
+    "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem",
+    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+   ]
+  },
+  {
+   "claim": "Clement Clarke Moore (1779-1863) was a New York professor: Professor of Oriental and Greek Literature (and of Divinity and Biblical Learning) at the General Theological Seminary, New York City ('a New York professor')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clement_Clarke_Moore",
+    "https://magazine.columbia.edu/article/story-behind-most-famous-christmas-poem-all"
+   ]
+  },
+  {
+   "claim": "Moore said he wrote it for his children; he acknowledged authorship in a letter to the New York American (1 March 1844) and put it in his collection Poems (1844) ('He said he wrote it for his children'; cap 'MOORE CLAIMED IT'; caption: 'in 1844 Moore put the poem in his own book of poems')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clement_Clarke_Moore",
+    "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem",
+    "https://www.history.com/this-day-in-history/a-visit-from-st-nicholas-poem-first-published",
+    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+   ]
+  },
+  {
+   "claim": "Henry Livingston Jr. (1748-1828) of Poughkeepsie, New York, was a farmer and an occasional poet (verses printed, usually anonymously, in New York Magazine and the Poughkeepsie Journal) ('a farmer and poet'; caption 'a farmer and poet from Poughkeepsie who died in 1828')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Livingston_Jr.",
+    "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem",
+    "https://muse.jhu.edu/article/683221"
+   ]
+  },
+  {
+   "claim": "Livingston's children (sons Charles and Edwin, and Eliza, later Charles's wife) remembered him reading the poem to them as his own around 1807-08, long before its 1823 printing; the claim rests on their memories; Livingston himself never claimed it; his family has said since at least the late 19th century (public 1899-1900) that he wrote it ('the children of Henry Livingston ... remembered him reading it to them long before it was printed'; cap 'OR LIVINGSTON?') | 1222 wording: 'the family of Henry Livingston ... later said he had read it to his children years before it was printed': it rests on family recollections (sons Charles and Edwin and neighbour Eliza, around 1807); the family learned of Moore's claim in 1859 and went public in 1899-1900",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Livingston_Jr.",
+    "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem",
+    "https://www.mentalfloss.com/holidays/christmas/mystery-behind-worlds-most-famous-christmas-poem"
+   ]
+  },
+  {
+   "claim": "Scholars have studied its wording and style for decades and disagree: Don Foster (Author Unknown, 2000) and MacDonald P. Jackson (2016, computational stylistics incl. phoneme analysis) argued for Livingston; Stephen Nissenbaum, Seth Kaller and others for Moore; it is still generally credited to Moore ('Scholars have weighed its every word, and still disagree'; caption 'some make the case for Livingston, but it is still generally credited to Moore')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
+    "https://muse.jhu.edu/article/683221",
+    "https://magazine.columbia.edu/article/story-behind-most-famous-christmas-poem-all",
+    "https://historycooperative.org/who-wrote-the-night-before-christmas/"
+   ]
+  },
+  {
+   "claim": "Authorship has never been proved; still disputed as of 2024-2025: Justin Fox (Bloomberg Opinion, Dec 2024) is '97.5 percent sure' it was Moore but writes 'we don't know with absolute certainty who wrote the poem'; Plagiarism Today (22 Dec 2025) says the debate has 'no real end in sight'; National Geographic: the question 'will likely remain unanswered' without new evidence ('Who wrote it has never been proved', cap 'NEVER PROVED', end 'Still unsolved.')",
+   "sources": [
+    "https://www.heraldnet.com/opinion/comment-are-2-reindeers-names-a-clue-as-to-who-wrote-classic",
+    "https://www.plagiarismtoday.com/2025/12/22/was-the-night-before-christmas-a-plagiarism/",
+    "https://www.nationalgeographic.com/history/article/twas-the-night-before-christmas-poem"
+   ]
+  },
+  {
+   "claim": "Caption/pictures: B01 and B05 are Jessie Willcox Smith's illustrations for the 1912 Houghton Mifflin edition of the poem",
+   "sources": [
+    "https://archive.org/details/twasnightbeforec00moor_2",
+    "https://commons.wikimedia.org/wiki/File:Twas_the_night_before_Christmas_-_a_visit_from_St._Nicholas_(IA_twasnightbeforec00moor_2).pdf"
+   ]
+  },
+  {
+   "claim": "Moore's 1844 claim: in a letter dated New York, 27 February 1844, published in the New York American on 1 March 1844, Moore wrote that he wrote the lines 'not for publication, but to amuse my children'; the same year he included the poem in his collection Poems (1844) (caption: 'in 1844 Moore wrote, in a letter to a New York newspaper, that he had written it to amuse his children, and put it in his own book of poems'; B03 'He said he wrote it for his children')",
+   "sources": [
+    "https://melvilliana.blogspot.com/2017/01/clement-c-moores-published-letter-on.html",
+    "https://en.wikipedia.org/wiki/Clement_Clarke_Moore"
+   ]
+  },
+  {
+   "claim": "B05 'Most still credit Moore. But some scholars argue for Livingston, and it has never been proved either way' (cap 'MOST CREDIT MOORE'; title 'Most credit Moore; some still argue over who wrote it'): the poem is generally credited to Moore; Foster (2000) and Jackson (2016) argue for Livingston; Bloomberg's Justin Fox (Dec 2024) is '97.5 percent sure' it was Moore but 'we don't know with absolute certainty'; CBC 2017: 'The matter can never be settled'. 'Still unsolved.' = it has never been proved who wrote it, not that Livingston did",
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
+    "https://en.wikipedia.org/wiki/Henry_Livingston_Jr.",
+    "https://www.heraldnet.com/opinion/comment-are-2-reindeers-names-a-clue-as-to-who-wrote-classic",
+    "https://www.cbc.ca/news/entertainment/night-before-christmas-poem-1.4446455"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Twas the night before Christmas - a visit from St. Nicholas (IA twasnightbeforec00moor 2).pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Twas_the_night_before_Christmas_-_a_visit_from_St._Nicholas_(IA_twasnightbeforec00moor_2).pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Twas_the_night_before_Christmas_-_a_visit_from_St._Nicholas_%28IA_twasnightbeforec00moor_2%29.pdf",
+   "licence": "Public domain (PD-US-expired; PD-old-70-expired)",
+   "licence_url": "",
+   "author": "Jessie Willcox Smith (1863-1935), illustrator; Houghton Mifflin 1912 (scan of a modern facsimile reprint, Boston Public Library / Internet Archive)",
+   "date": "1912",
+   "depicts": "ILLUSTRATION (colour), Jessie Willcox Smith, from the 1912 Houghton Mifflin edition of the poem ('Twas the Night Before Christmas, page 27 of the Commons scan, which is a modern facsimile reprint of the 1912 book): St. Nicholas's face, fur cap, white beard and a pipe, framed by a ring of pipe smoke. A storybook drawing made 89 years after the poem: never present it as the poem's first printing or as a picture by its author.",
+   "orig_size": "PDF page 1418x1170 (rendered by Commons at 1920x1529, page 27)",
+   "crop": [
+    341,
+    149,
+    1451,
+    1152
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:A Visit From St Nicholas - Troy Sentinel.png",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Visit_From_St_Nicholas_-_Troy_Sentinel.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/A_Visit_From_St_Nicholas_-_Troy_Sentinel.png",
+   "licence": "Public domain (PD-US-expired; PD-old)",
+   "licence_url": "",
+   "author": "Troy Sentinel (scan via NYS Historic Newspapers)",
+   "date": "23 December 1823",
+   "depicts": "NEWSPAPER (scan), Troy Sentinel, Troy, New York, 23 December 1823, page 3: the head of the poem's first printing: 'For the Sentinel.', the title 'ACCOUNT OF A VISIT FROM ST. NICHOLAS.' and its first lines (''Twas the night before Christmas, when all thro' the house...'). No author's name appears anywhere on the printing. A stray pen mark at the top left is on the original page.",
+   "orig_size": "925x5943",
+   "crop": [
+    8,
+    1570,
+    917,
+    2065
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:The Author of 'A Visit from St. Nicholas' - Clement C. Moore.png",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore.png",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Engraved by J. W. Evans (The Century Magazine)",
+   "date": "December 1897",
+   "depicts": "WOOD ENGRAVING, by J. W. Evans, published in The Century Magazine, December 1897 (with the article 'The Author of \"A Visit from St. Nicholas\"'): Clement Clarke Moore (1779-1863) in later life, head and shoulders, dark coat and cravat. Made decades after 1823 from a portrait of Moore; not a picture from the time of the first printing.",
+   "orig_size": "836x1114",
+   "crop": [
+    60,
+    170,
+    740,
+    800
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Henry Livingston Jr.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Henry_Livingston_Jr.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Henry_Livingston_Jr.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Unknown artist",
+   "date": "c. 1820",
+   "depicts": "PORTRAIT (reproduction of a drawn/painted profile), c.1820, unknown artist: Henry Livingston Jr. (1748-1828) in profile, white hair, high-collared coat. Source on Commons is only 175 px wide, so it is soft when enlarged: softness is the scan, not damage to fix.",
+   "orig_size": "175x261",
+   "crop": [
+    0,
+    12,
+    175,
+    182
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Twas the night before Christmas - a visit from St. Nicholas (IA twasnightbeforec00moor 2).pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Twas_the_night_before_Christmas_-_a_visit_from_St._Nicholas_(IA_twasnightbeforec00moor_2).pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Twas_the_night_before_Christmas_-_a_visit_from_St._Nicholas_%28IA_twasnightbeforec00moor_2%29.pdf",
+   "licence": "Public domain (PD-US-expired; PD-old-70-expired)",
+   "licence_url": "",
+   "author": "Jessie Willcox Smith (1863-1935), illustrator; Houghton Mifflin 1912 (scan of a modern facsimile reprint)",
+   "date": "1912",
+   "depicts": "ILLUSTRATION (colour), Jessie Willcox Smith, from the same 1912 edition (page 20 of the Commons scan): St. Nicholas in his sleigh, drawn by reindeer past a chimney and snowy fir trees under a moon. Signed 'Jessie Willcox Smith'. A storybook drawing from 1912, not a picture of any real event.",
+   "orig_size": "PDF page 1418x1170 (rendered by Commons at 1920x1529, page 20)",
+   "crop": [
+    64,
+    203,
+    1877,
+    1220
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) + page templates on 2026-12-22; PD only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model). B04 source is 175 px wide (enlarged ~9x, soft). Crop boxes in ~/byclaude/video/reels_lab/build-archival9.md.",
+ "fixes_1222": [
+  "B04 vo: Livingston side attributed: 'the family of Henry Livingston ... later said he had read it to his children years before it was printed'",
+  "B05 vo: 'Most still credit Moore. But some scholars argue for Livingston, and it has never been proved either way.' (checker had 'the dispute has never been settled'; 'never been proved either way' keeps the stamp's claim exact)",
+  "B05 cap: 'NEVER PROVED' -> 'MOST CREDIT / MOORE' (not the checker's 'STILL ARGUED': the owner requires the on-screen text to say most credit Moore)",
+  "title: 'Most credit Moore; some still argue over who wrote it.'",
+  "caption: Livingston claim = what his family later said; Moore's 1844 claim = a letter to a New York newspaper (New York American, 1 Mar 1844) + his Poems (1844); 'generally credited to Moore, but a few make the case for Livingston, never settled beyond doubt'; portrait line drops 'from about 1820'",
+  "B04 picture note: date marked uncertain"
+ ]
+}

@@ -1,0 +1,7 @@
+VERDICT: FIX
+WORDS: the 1650s date is false. The Villeroys bought Bury in 1604; the statue was noted there in 1616, and Charles de Villeroy stripped it out and sold Bury on 2 Dec 1633. A 1650 text already reports it gone to Villeroy. Source: Nicole Duchon, http://www.mennecy-et-son-histoire.com/David-de-bronze.htm (archived: http://web.archive.org/web/2020/http://www.mennecy-et-son-histoire.com/David-de-bronze.htm); also https://it.wikipedia.org/wiki/David_De_Rohan
+- su vo (B04): "In the sixteen-fifties it was moved to the Château de Villeroy, south of Paris. Its trail ends there." -> "In the early sixteen hundreds it was moved to the Château de Villeroy, south of Paris. Its trail ends there."
+- caption: "In the 1650s it was moved to the Château de Villeroy" -> "In the early 1600s it was moved to the Château de Villeroy"
+("Trail ends there" is fine: last seen at Villeroy in the 1790s.)
+PICTURES: no change needed. All five are what they appear (marble David, Michelangelo c.1535, Bury, Villeroy, Louvre sheet INV 714); licences PD/CC0 and plausible.
+Checked and holds: 1502 commission for Rohan; to Robertet 1508; "thought to be" for the sketch (scholars dispute it, so keep the hedge); no clear picture (du Cerceau shows only a tiny figure on a column); no 2025-26 find reported.

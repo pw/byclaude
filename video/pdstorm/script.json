@@ -1,0 +1,226 @@
+{
+ "title": "Rembrandt's Stolen Storm",
+ "subtitle": "Isabella Stewart Gardner Museum, Boston · 18 March 1990",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Rembrandt's only known seascape was cut from its frame. Boston, nineteen ninety.",
+   "cap": "CUT FROM\nITS FRAME",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING on canvas, 1633, Rembrandt: The Storm on the Sea of Galilee (Christ in the Storm on the Sea of Galilee), as photographed while it hung at the Isabella Stewart Gardner Museum before 1990; cropped square to the boat, the torn sail, the mast and the breaking wave. This is the stolen painting itself (a photograph of it), NOT a copy and NOT the empty frame."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He painted it in sixteen thirty-three. Isabella Stewart Gardner bought it in eighteen ninety-eight, for her collection in Boston.",
+   "cap": "BOUGHT\n1898",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1888, John Singer Sargent: Portrait of Isabella Stewart Gardner (Isabella Stewart Gardner Museum), standing in a black dress with pearl rope at her waist, against a gold patterned textile; cropped from head to waist. Painted ten years before she bought the Rembrandt; NOT her at the purchase, NOT the theft."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The disciples fight the storm. One man looks straight out at us. He is often said to be Rembrandt himself.",
+   "cap": "REMBRANDT\nHIMSELF?",
+   "img": "B03",
+   "picture": "DETAIL of the same 1633 Rembrandt painting (same photograph as B01, cropped): the lower half of the boat, the disciples crowded around Christ (seated, right of centre); at left a man in a blue-green jacket holding a rope and his cap looks out at the viewer: the figure often identified as a self-portrait of Rembrandt. A detail of the painting, nothing added."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "One night in nineteen ninety, two men dressed as police officers were let into the museum. They left with thirteen works.",
+   "cap": "13 WORKS\nTAKEN",
+   "img": "B04",
+   "picture": "POSTER, 18 March 2013, US Federal Bureau of Investigation: 'SEEKING INFORMATION BY THE FBI. The FBI is seeking information in the theft of thirteen works of art from the Isabella Stewart Gardner Museum in 1990', with a photograph of the stolen Rembrandt. Cropped above the painting's title and the reward line (the 2013 poster offered $5 million; the reward was doubled to $10 million in 2017). A poster made 23 years after the theft: NOT a photograph of the night, does not show the thieves."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Its empty frame still hangs on the wall. The reward is ten million dollars. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, released by the FBI on 18 March 2013 (date taken not stated), FBI: the Dutch Room of the Isabella Stewart Gardner Museum; centre, an empty gilt frame on green damask wallpaper above three chairs; per the FBI's description, the frame where The Storm on the Sea of Galilee was displayed. Taken years after the theft: NOT the night of the theft."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Storm on the Sea of Galilee (Christ in the Storm on the Sea of Galilee), oil on canvas, 1633, is Rembrandt's only known seascape ('Rembrandt's only known seascape'; 'He painted it in sixteen thirty-three'; signed and dated on the rudder 'Rembrandt. f. 1633')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.gardnermuseum.org/theft",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
+   ]
+  },
+  {
+   "claim": "In the theft of 18 March 1990 at the Isabella Stewart Gardner Museum in Boston, the thieves cut the Storm on the Sea of Galilee from its frame (canvas cut from its stretcher with a blade) ('was cut from its frame. Boston, nineteen ninety'; cap 'CUT FROM ITS FRAME'; AP/PBS 26 Apr 2026: 'cut Vermeer's \"The Concert\" and Rembrandt's \"Christ in the Storm on the Sea of Galilee\" from their frames')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.gardnermuseum.org/theft"
+   ]
+  },
+  {
+   "claim": "Isabella Stewart Gardner bought it in 1898 (purchase negotiated by Bernard Berenson from the London dealers Colnaghi and Wertheimer, about $6,000) ('Isabella Stewart Gardner bought it in eighteen ninety-eight, for her collection in Boston'; cap 'BOUGHT 1898'); it hung in the Dutch Room of her museum until 1990",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://gardnermuseum.emuseum.com/objects/212/christ-in-the-storm-on-the-sea-of-galilee"
+   ]
+  },
+  {
+   "claim": "The painting shows Christ's disciples struggling to control their fishing boat in the storm; one figure looking directly at the viewer is commonly identified as a self-portrait of Rembrandt (stated as 'often said to be', a traditional identification, not proved) ('The disciples fight the storm. One man looks straight out at us. He is often said to be Rembrandt himself.'; cap 'REMBRANDT HIMSELF?') (Gardner Museum collection page: only one figure looks directly out at us, grasping a rope and holding his cap, his face familiar from Rembrandt's self-portraits)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee",
+    "https://gardnermuseum.emuseum.com/objects/212/christ-in-the-storm-on-the-sea-of-galilee",
+    "https://theartstory.org/amp/artist/rembrandt-van-rijn/artworks/"
+   ]
+  },
+  {
+   "claim": "In the early hours of 18 March 1990 (admitted 1:24 a.m.), two men dressed as police officers were let into the museum by a guard and left with 13 works of art ('One night in nineteen ninety, two men dressed as police officers were let into the museum. They left with thirteen works.'; cap '13 WORKS TAKEN'; the 2013 FBI poster: 'the theft of thirteen works of art from the Isabella Stewart Gardner Museum in 1990')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://commons.wikimedia.org/wiki/File:Isabella_Stewart_Gardner_Museum_theft,_FBI_%27Seeking_Information%27_poster_2013,_Rembrandt.jpg"
+   ]
+  },
+  {
+   "claim": "The empty frames of the stolen paintings still hang in the museum (the Storm's in the Dutch Room) ('Its empty frame still hangs on the wall'; AP/PBS 2026: 'The empty gilded frames of the missing paintings still hang in the museum today')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg"
+   ]
+  },
+  {
+   "claim": "The museum's reward for information leading to the recovery of the works is $10 million (raised from $5 million in 2017; AP/PBS 2026: a $5 million reward 'that they then doubled') ('The reward is ten million dollars')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.npr.org/sections/thetwo-way/2017/05/24/529848502/hot-tip-on-old-heist-could-be-worth-10-million-gardner-museum-says",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+   ]
+  },
+  {
+   "claim": "STATUS GATE (checked 2026-12-22): none of the 13 works, including the Storm, has been recovered; the case remains unsolved (AP 26 Apr 2026; Guinness World Records, March 2026: 'the greatest art robbery remains unsolved') ('It has never been found'; 'Still unsolved.')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.guinnessworldrecords.com/news/2026/3/missing-have-you-seen-this-painting-the-greatest-art-robbery-remains-unsolved",
+    "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee"
+   ]
+  },
+  {
+   "claim": "The theft happened in the night of 17-18 March 1990: the men were let in at about 1:24 a.m. on Sunday 18 March and last opened the side door at 2:45 a.m. (robbery lasted 81 minutes) ('One night in nineteen ninety'; kicker 'REMBRANDT'S STOLEN SEASCAPE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.fbi.gov/history/cases-and-criminals/isabella-stewart-gardner-museum-heist"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Rembrandt - Christ in the Storm on the Sea of Galilee.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg/3840px-Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1633",
+   "depicts": "OIL PAINTING on canvas, 1633, Rembrandt: The Storm on the Sea of Galilee (Christ in the Storm on the Sea of Galilee), as photographed while it hung at the Isabella Stewart Gardner Museum before 1990; cropped square to the boat, the torn sail, the mast and the breaking wave. This is the stolen painting itself (a photograph of it), NOT a copy and NOT the empty frame.",
+   "orig_size": "4274x5315 (fetched as 3840x4775 API thumb)",
+   "crop": [
+    384,
+    704,
+    3840,
+    4160
+   ],
+   "crop_note": "crop in the 3840x4775 thumb"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:John Singer Sargent - Isabella Stewart Gardner, 1888.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Isabella_Stewart_Gardner,_1888.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/John_Singer_Sargent_-_Isabella_Stewart_Gardner%2C_1888.jpg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "John Singer Sargent",
+   "date": "1888",
+   "depicts": "OIL PAINTING, 1888, John Singer Sargent: Portrait of Isabella Stewart Gardner (Isabella Stewart Gardner Museum), standing in a black dress with pearl rope at her waist, against a gold patterned textile; cropped from head to waist. Painted ten years before she bought the Rembrandt; NOT her at the purchase, NOT the theft.",
+   "orig_size": "2000x4694",
+   "crop": [
+    0,
+    200,
+    2000,
+    2133
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Rembrandt - Christ in the Storm on the Sea of Galilee.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg/3840px-Rembrandt_-_Christ_in_the_Storm_on_the_Sea_of_Galilee.jpeg",
+   "licence": "Public domain (PD-Art, PD-old)",
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1633",
+   "depicts": "DETAIL of the same 1633 Rembrandt painting (same photograph as B01, cropped): the lower half of the boat, the disciples crowded around Christ (seated, right of centre); at left a man in a blue-green jacket holding a rope and his cap looks out at the viewer: the figure often identified as a self-portrait of Rembrandt. A detail of the painting, nothing added.",
+   "orig_size": "4274x5315 (fetched as 3840x4775 API thumb)",
+   "crop": [
+    1472,
+    3008,
+    3008,
+    4096
+   ],
+   "crop_note": "crop in the 3840x4775 thumb; 1536 px wide resized to 1600 (Lanczos, x1.04)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Isabella Stewart Gardner Museum theft, FBI 'Seeking Information' poster 2013, Rembrandt.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Isabella_Stewart_Gardner_Museum_theft,_FBI_%27Seeking_Information%27_poster_2013,_Rembrandt.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Isabella_Stewart_Gardner_Museum_theft%2C_FBI_%27Seeking_Information%27_poster_2013%2C_Rembrandt.jpg",
+   "licence": "Public domain (PD-USGov-FBI + PD-Art for the painting)",
+   "licence_url": "",
+   "author": "Federal Bureau of Investigation (poster, unknown FBI staff); painting by Rembrandt",
+   "date": "2013-03-18",
+   "depicts": "POSTER, 18 March 2013, US Federal Bureau of Investigation: 'SEEKING INFORMATION BY THE FBI. The FBI is seeking information in the theft of thirteen works of art from the Isabella Stewart Gardner Museum in 1990', with a photograph of the stolen Rembrandt. Cropped above the painting's title and the reward line (the 2013 poster offered $5 million; the reward was doubled to $10 million in 2017). A poster made 23 years after the theft: NOT a photograph of the night, does not show the thieves.",
+   "orig_size": "2394x2994",
+   "crop": [
+    0,
+    0,
+    2394,
+    2330
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg/3840px-Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "licence": "Public domain (PD-USGov-FBI)",
+   "licence_url": "",
+   "author": "Federal Bureau of Investigation",
+   "date": "released 2013-03-18",
+   "depicts": "PHOTOGRAPH, released by the FBI on 18 March 2013 (date taken not stated), FBI: the Dutch Room of the Isabella Stewart Gardner Museum; centre, an empty gilt frame on green damask wallpaper above three chairs; per the FBI's description, the frame where The Storm on the Sea of Galilee was displayed. Taken years after the theft: NOT the night of the theft.",
+   "orig_size": "4928x3264 (fetched as 3840x2543 API thumb)",
+   "crop": [
+    1024,
+    0,
+    3840,
+    2543
+   ],
+   "crop_note": "crop in the 3840x2543 thumb"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-22; PD only (PD-Art/PD-old, PD-USGov-FBI). Processing: crop to a 1.0..1.9 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source.",
+ "fixes_1222": [
+  "su kicker 'REMBRANDT'S ONLY SEASCAPE' -> 'REMBRANDT'S STOLEN SEASCAPE' (27 chars; drops the unhedged 'only' the narration hedges as 'only known')",
+  "B04 vo 'In the early hours, two men' -> 'One night in nineteen ninety, two men' (so the heist does not read as following the 1898 purchase line; admitted 1:24 a.m. 18 March 1990)"
+ ]
+}

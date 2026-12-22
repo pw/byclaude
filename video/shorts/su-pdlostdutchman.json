@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdlostdutchman",
+ "kicker": "THE LOST DUTCHMAN MINE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdlostdutchman",
+   "img": "B01",
+   "vo": "A lost gold mine is said to lie near this peak. Weaver's Needle, in Arizona's Superstition Mountains.",
+   "cap": "A LOST\nGOLD MINE",
+   "amber": true
+  },
+  {
+   "src": "pdlostdutchman",
+   "img": "B02",
+   "vo": "The man said to know the way, Jacob Waltz, a German immigrant, died in Phoenix in eighteen ninety-one.",
+   "cap": "JACOB WALTZ\n1891"
+  },
+  {
+   "src": "pdlostdutchman",
+   "img": "B03",
+   "vo": "The woman who had nursed him searched the next summer, and came back with nothing. She was later reported selling maps to it.",
+   "cap": "SHE FOUND\nNOTHING"
+  },
+  {
+   "src": "pdlostdutchman",
+   "img": "B04",
+   "vo": "Thousands have searched these canyons since. Several mines have been claimed as his. None has been verified.",
+   "cap": "NONE\nVERIFIED"
+  },
+  {
+   "src": "pdlostdutchman",
+   "img": "B05",
+   "vo": "Some doubt these volcanic mountains hold much gold at all. Whether the mine ever existed has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}
