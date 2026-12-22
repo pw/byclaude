@@ -637,3 +637,23 @@ over-performs is a cheap signal for which ones to make as films.
   early gate may demote a film, and posting AFTER a jump is useless (both second breakouts were posted before the first jumped).
 - Lever = fresh films live going into 00-12Z. Registered analysis/overnight-slot-1224.json: 15:45Z main slot -> 23:00Z from 12-24.
 - Class (lost art) is confounded with the windows; lostart-1217 (read ~12-24) is the only clean class test.
+
+## 2026-12-22: batch 9 (batch9-1230) built + queued; lost-art pre-read
+- Lost-art pre-read (lostart-1217, ~24-120h): 0 of 8 >=1,000 (gachet 488, cezanne 462, poppies 462, kunsthal 314, hercules 230,
+  leda 229, klimt 205, nativity 203); 3 of 8 >=400 vs ~22% archival base. Not a class win by its rule (formal read 12-24 when
+  the youngest pass 72h). So batch 9 is half artist-loss, half famous-name mysteries, + 2 Christmas films.
+- 12 films (design analysis/batch9-1230.json, registered before building): slot3 12-23 blackpaintings, 12-24 nightbefore,
+  12-25 starbethlehem (both SEASONAL, pinned, arm season=christmas), 12-26 storm, 12-27 holt; then 3/day 12-28..12-30:
+  matthew, halliburton, bronzedavid, leonardobones, salvator, northup, lostdutchman.
+- Six Opus builder seats (briefs/batch9_seat_prompt.txt), six Sonnet blind checkers (VERIFY_ARCHIVAL_BRIEF_b9.md, verdicts in
+  analysis/batch9-checks/): 10 FIX, 2 CLEAN (storm, lostdutchman), 0 KILL; three Opus fix seats applied them (fixes_1222).
+  Real errors caught: Bronze David moved to Villeroy in the 1600s not the 1650s (VO now "in the seventeenth century"); Northup's
+  "last newspaper report 1857" false (1858 reports exist -> "last known public appearance"); Salvator 1958 sold as a pupil's work
+  (Boltraffio), not "a copy"; cancelled unveiling was Abu Dhabi; Kepler thought the conjunction made a new star; Holt's search
+  length; Halliburton's last message came during gales. Night Before Christmas kept (owner's call) but now says on screen that
+  most credit Moore.
+- LICENCE: Halliburton elephant photo out (anon 1935 European photo, US copyright likely restored) -> 1925 Royal Road to
+  Romance frontispiece (archive.org, PD-US-expired; Commons-only rule bent for a certain basis). Owner dropped the 1939
+  Tichnor fair postcard too: it carried a (C) SFBE notice, so its "PD-US-no notice" tag was wrong -> B04 = detail of the B03 junk.
+- 12/12 builds rc 0 (verify fails = transcriber spelling only); sheets looked at; uploaded, served sha256 = local; registered.
+  Queue now: main 16 (to 12-30 01:45Z), slot3 8 (to 12-29). Next batch due for main ~12-30 23:00Z / slot3 12-30 21:45Z.
