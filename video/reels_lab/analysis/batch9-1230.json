@@ -1,0 +1,123 @@
+{
+ "name": "batch9-1230",
+ "registered": "2026-12-22T05:0xZ by reels-owner, before any batch-9 film was built",
+ "why": "Slot3 runs dry after pdkingsford (12-22 21:45Z); main has 11 films to 12-27 23:00Z (after the registered 12-24 slot move 15:45Z->23:00Z). Batch 9 fills 12 slots 12-23 21:45Z..12-30 01:45Z, over Christmas.",
+ "lostart_preread": "lostart-1217 at ~24-120h: 0 of 8 >=1,000 (gachet 488, cezanne 462, poppies 462, kunsthal 314, hercules 230, leda 229, klimt 205, nativity 203); 3 of 8 >=400 vs ~22% archival base. Not a class win by its own rule (formal read 12-24 when the youngest reach 72h), so batch 9 is NOT all lost art: half artist-loss, half famous-name mysteries + 2 seasonal.",
+ "design": "12 archival films, same shape as batches 6-8 (Commons PD/CC0, $0 images; TTS on OpenRouter ~$2.5). The two SEASONAL films are pinned to Christmas Eve/Day slot3 (a deliberate exception to the shuffle; they are their own small arm 'season'); the other 10 = random.Random('order-batch9-1230').shuffle(sorted). Voices rejection-sampled from random.Random('flags-batch9-1230') until each multi-slot day has F and M. Titles ON, hook = detail.",
+ "subjects_note": {
+  "pdstorm": "Rembrandt, The Storm on the Sea of Galilee (1633), his only known seascape, cut from its frame in the Isabella Stewart Gardner Museum heist, Boston, 18 March 1990; never found. Single-painting telling (the 'gardner' film told the whole heist in the generated-stills era). Status gate: still missing 2026; $10M reward.",
+  "pdsalvator": "Leonardo (attributed), Salvator Mundi: sold Nov 2017 for $450.3M, the most ever paid for a painting; not publicly shown since (Louvre 2019 show went ahead without it). Tell ONLY what is honestly unknown ('where it is has never been publicly confirmed'); never name or imply the buyer (living person); attribution dispute in one line at most.",
+  "pdleonardobones": "Leonardo da Vinci died Amboise 1519; his grave was destroyed in the Revolution; the bones reburied in the chapel of Saint-Hubert (1874, Arsene Houssaye's dig) have never been proved to be his. Status gate: Leonardo DNA Project 2024-26 results; if anything confirmed identity, STOP.",
+  "pdmatthew": "Caravaggio's first Saint Matthew and the Angel (rejected by the church, 1602), in Berlin's Kaiser-Friedrich-Museum collection, stored in the Friedrichshain flak tower; fire May 1945; believed burned, never certain (Berlin's lost works list). Known from black-and-white photographs.",
+  "pdbronzedavid": "Michelangelo's bronze David (begun 1502, for the French marshal Pierre de Rohan, sent to France 1508): last recorded in the 17th century at the Chateau de Villeroy; vanished. Known from his own pen sketch (Louvre). Don't confuse with the marble David.",
+  "pdblackpaintings": "Goya's Black Paintings, painted straight onto the walls of his house, the Quinta del Sordo, about 1819-1823; he never titled them or wrote a word about them; why he painted them and what they mean has never been known (attribution dispute in one line at most). B01 = The Dog. NO Saturn (gore wall).",
+  "pdnightbefore": "SEASONAL (posts Christmas Eve). 'A Visit from St. Nicholas' ('Twas the Night Before Christmas), first printed anonymously in the Troy Sentinel, 23 Dec 1823; Clement Clarke Moore claimed it in 1837/1844; Henry Livingston Jr.'s family has said since the 1840s-60s he wrote it; never settled (Foster 2000, Nissenbaum, Jackson 2016 stylometry). Festive, not creepy: quiet and exact like the house register.",
+  "pdstarbethlehem": "SEASONAL (posts Christmas Day). The Star of Bethlehem (Matthew 2 only): astronomers have argued for 400 years what it was (Kepler's 7 BC Jupiter-Saturn conjunction, a 5 BC Chinese 'broom star', a nova, or none); still no agreement. Respectful, astronomy-puzzle frame; never mocks belief. B01 can be Giotto's Adoration of the Magi (c.1305, the star painted as a comet).",
+  "pdholt": "Harold Holt, Prime Minister of Australia, went into the sea at Cheviot Beach, Victoria, 17 Dec 1967; his body was never found (1967 inquest finding of accidental drowning, 2005 coroner). State plainly; theories (Chinese submarine etc.) one line at most as theories or not at all. PD photo: Australian photos taken before 1955 are PD.",
+  "pdnorthup": "Solomon Northup (Twelve Years a Slave, 1853): after his last public appearances (c. 1857) his life after that, his death and his grave have never been established. Image: 1853 book frontispiece engraving (PD).",
+  "pdhalliburton": "Richard Halliburton, the most famous travel writer of his day, sailed from Hong Kong in the Chinese junk Sea Dragon, March 1939, for San Francisco; last message 23-24 March; never found. Status: no wreck found. PD image needed (check US 1920s-30s publicity photos, PD-US-no-notice/expired).",
+  "pdlostdutchman": "The Lost Dutchman's Mine, Superstition Mountains, Arizona: Jacob Waltz (d. 1891) said to have known a rich gold mine; never found, and never proved it existed. NO searcher deaths (violence wall). Real PD photos of the Superstitions / Weaver's Needle."
+ },
+ "kinds": {
+  "pdstorm": "anomaly",
+  "pdsalvator": "anomaly",
+  "pdleonardobones": "person",
+  "pdmatthew": "anomaly",
+  "pdbronzedavid": "anomaly",
+  "pdblackpaintings": "anomaly",
+  "pdnightbefore": "anomaly",
+  "pdstarbethlehem": "anomaly",
+  "pdholt": "person",
+  "pdnorthup": "person",
+  "pdhalliburton": "person",
+  "pdlostdutchman": "anomaly"
+ },
+ "slots": [
+  {
+   "slot": "2026-12-23T21:45Z(slot3)",
+   "film": "pdblackpaintings",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-24T21:45Z(slot3)",
+   "film": "pdnightbefore",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-25T21:45Z(slot3)",
+   "film": "pdstarbethlehem",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-26T21:45Z(slot3)",
+   "film": "pdstorm",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-27T21:45Z(slot3)",
+   "film": "pdholt",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-28T01:45Z",
+   "film": "pdmatthew",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-28T21:45Z(slot3)",
+   "film": "pdhalliburton",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-28T23:00Z",
+   "film": "pdbronzedavid",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-29T01:45Z",
+   "film": "pdleonardobones",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-29T21:45Z(slot3)",
+   "film": "pdsalvator",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-29T23:00Z",
+   "film": "pdnorthup",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-30T01:45Z",
+   "film": "pdlostdutchman",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  }
+ ],
+ "read": "Each film on hit rate (>=400 @ first snap >=12h) and 72h plays inside the running archival series; artist-loss (6) vs famous-name (4) is descriptive only at this n. Seasonal: do Christmas-timed films hit at the ~30% rate or better? n=2, descriptive.",
+ "class_rule": "old object / sea / empty place / long-dead famous person; nothing about a living identifiable person beyond the public record; never filmed before as a single-subject archival film (gardner covered the whole 1990 heist in the generated-stills era: pdstorm is a single-painting retelling); genuinely unsolved (2024-26 status gate); a true PD/CC0 first image that reads at 270 px."
+}
