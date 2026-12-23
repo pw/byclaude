@@ -1,0 +1,10 @@
+VERDICT: CLEAN
+
+Checked hardest: (1) 1517 first record by Antonio de Beatis in the Nassau palace, a year after Bosch's 1516 death, with the "bizarre things" quote; (2) Belting's tree-man self-portrait, correctly given as one scholar's view, and the tavern inside him (visible in B04); (3) "Scholars are still divided" (warning vs paradise lost). Found no 2025-26 claim that settles the meaning; "Still unsolved." is fair for that question.
+Sources: https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights ; https://www.openculture.com/2026/02/what-did-the-instruments-in-hieronymus-boschs-garden-of-earthly-delights-sound-like.html (Prado page refused my fetch.)
+
+PICTURES: all five show what is narrated. Licence OK: one Commons file, public domain, faithful copy of a flat painting.
+Nudity: B02 has a clearly visible nude couple and figure (no genitals seen); B01/B05 are tiny nudes. Fine as museum art, though Meta's automated review could still misfire. No gore legible in the crops at phone size.
+
+OPTIONAL (not blocking):
+- B03 su vo: "two lovers kiss inside a bubble of glass" -> "two lovers lean close inside a bubble of glass" (lips do not quite touch).

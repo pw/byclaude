@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo (B05): "on hers, only a stub." -> "on hers, only dripped wax." No stub is visible: her holder is an empty socket with a wax drip. NG: one candle "snuffed out". https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
+2. caption.txt: "and the burnt-out stub on hers" -> "and the dripped wax of a spent one on hers" (same source).
+3. su cap (B03): "MARRIED\nIN 1447" -> "GIOVANNA?\nWED IN 1447". Over her face, it reads as "this woman married in 1447". https://en.wikipedia.org/wiki/Arnolfini_Portrait
+4. su cap (B04): "HIS WIFE\nDIED BY 1433" -> "IF IT'S HIM:\nWIDOWED BY 1433". The man's identity is only probable (NG), and disputed in 2026: https://www.theartnewspaper.com/2026/11/16/has-the-pair-in-jan-van-eycks-arnolfini-portrait-been-misidentified
+
+PICTURES: none need replacing. Inscription, mirror and lit candle are visible; nothing unsuitable for a feed.
+
+STAMP: honest. Kemperdick's Nov 2026 proposal (the woman is Margaret van Eyck) is called "speculative" by NG curators; no settled identification found. The caption already discloses it.
+
+LICENCE: all five are crops of one Commons file, PD-Art / PD-old-100, faithful copy of a 2D work (source: NG website). OK.
+
+WALLS: clean after fix 4.

@@ -1,0 +1,234 @@
+{
+ "title": "The Arnolfini Portrait: who is she?",
+ "subtitle": "Jan van Eyck · 1434 · National Gallery, London",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "one-picture",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Nearly six hundred years on, no one is sure who this woman is.",
+   "cap": "WHO IS\nSHE?",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). Crop of the upper three-quarters: the man in the broad black hat, raised right hand, holding the woman's hand; the woman in the white headdress and green gown; the chandelier, the inscription and the convex mirror on the back wall. The dog and the shoes at the bottom are cropped out."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Above the mirror, the painter signed the wall: Jan van Eyck was here. Fourteen thirty-four.",
+   "cap": "JAN VAN EYCK\nWAS HERE",
+   "img": "B02",
+   "picture": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the painted inscription on the back wall, \"Johannes de eyck fuit hic / 1434\", and below it the convex mirror in its frame of small Passion roundels, with prayer beads on the left and a brush on the right. In the mirror the room is reflected, with the couple seen from behind and two tiny figures (one in blue, one in red) in the doorway; do not name those figures."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "For over a century she was called Giovanna Cenami, wife of Giovanni Arnolfini. Then records showed they married in fourteen forty-seven, after van Eyck had died.",
+   "cap": "THAT COUPLE\nWED IN 1447",
+   "img": "B03",
+   "picture": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the woman's head and shoulders, white ruffled linen headdress, gold necklace, looking down to her right; red bed hangings behind. Her identity is unknown (National Gallery): never caption her as Giovanna Cenami or Costanza as fact."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Now the man is most often named as a cousin, another Giovanni Arnolfini, whose wife, Costanza, had died by fourteen thirty-three.",
+   "cap": "A COUSIN?\nWIDOWED BY 1433",
+   "img": "B04",
+   "picture": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the man's face under his very large black hat, fur collar at the bottom, one arm of the chandelier at top right. He is PROBABLY Giovanni di Nicolao Arnolfini (National Gallery: \"probably\"); not proved."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Look up. On his side, a candle burns; on hers, only dripped wax. One scholar sees a memorial. The National Gallery says: probably a second wife, name unknown.",
+   "cap": "NAME\nUNKNOWN",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the brass chandelier above the couple: on the left front holder (the man's side) one lit candle with its flame; on the right front holder (toward the woman's side) only a short pale wax stub. The memorial reading (Koster 2003) is one scholar's theory, not a fact about the picture."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Arnolfini Portrait is an oil painting on oak panel by Jan van Eyck, dated 1434, in the National Gallery, London (NG186). 'Nearly six hundred years on' = 1434 to 2026, 592 years.",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg"
+   ]
+  },
+  {
+   "claim": "The woman's identity is unknown: the National Gallery says the couple are 'probably Giovanni di Nicolao di Arnolfini ... and his wife', the woman 'probably his second wife, whose identity is unknown' ('no one is sure who this woman is'; cap 'WHO IS SHE?'; B05 'The National Gallery says: probably a second wife, name unknown'; cap 'NAME UNKNOWN'). Status 2026: still debated; in November 2026 Stephan Kemperdick (Gemäldegalerie, Berlin) proposed the couple are van Eyck and his wife Margaret, which National Gallery curators Emma Capron and Nicholas Flory called 'interesting' but 'speculative'.",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://www.theartnewspaper.com/2026/11/16/has-the-pair-in-jan-van-eycks-arnolfini-portrait-been-misidentified",
+    "https://www.smithsonianmag.com/smart-news/for-almost-600-years-this-enigmatic-jan-van-eyck-painting-has-entraced-viewers-could-it-actually-be-a-self-portrait-in-disguise-180989883/"
+   ]
+  },
+  {
+   "claim": "The painting is signed, inscribed and dated on the wall above the mirror: 'Johannes de eyck fuit hic 1434' ('Jan van Eyck was here 1434') ('Above the mirror, the painter signed the wall: Jan van Eyck was here. Fourteen thirty-four.'). Van Eyck worked in Bruges (settled there in the early 1430s).",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+   ]
+  },
+  {
+   "claim": "From 1861 (James Weale) for over a century most art historians identified the couple as Giovanni di Arrigo Arnolfini and his wife Giovanna (Jeanne) Cenami; a chance discovery published in 1997 (Jacques Paviot, in the Burgundian ducal accounts) established they married in 1447, thirteen years after the date on the painting and six years after van Eyck's death ('For over a century she was called Giovanna Cenami, wife of Giovanni Arnolfini. Then records showed they married in fourteen forty-seven, after van Eyck had died.'; cap 'MARRIED IN 1447').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://en.wikipedia.org/wiki/Giovanni_Arnolfini",
+    "https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait",
+    "https://www.theartnewspaper.com/2026/11/16/has-the-pair-in-jan-van-eycks-arnolfini-portrait-been-misidentified"
+   ]
+  },
+  {
+   "claim": "Van Eyck died in 1441 (in Bruges).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jan_van_Eyck",
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+   ]
+  },
+  {
+   "claim": "The man is now most often identified as Giovanni di Nicolao Arnolfini, cousin of Giovanni di Arrigo ('the most likely candidate', Wikipedia; 'probably', National Gallery); he married Costanza Trenta in 1426, and a letter by her mother dated 26 February 1433 mentions that she had died ('Now the man is most often named as a cousin, another Giovanni Arnolfini, whose wife, Costanza, had died by fourteen thirty-three.'; cap 'HIS WIFE DIED BY 1433'; Art Newspaper/Martens: 'whose wife had died before the painting was made').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giovanni_Arnolfini",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://about.jstor.org/blog/the-many-questions-surrounding-jan-van-eycks-arnolfini-portrait",
+    "https://www.theartnewspaper.com/2026/11/16/has-the-pair-in-jan-van-eycks-arnolfini-portrait-been-misidentified"
+   ]
+  },
+  {
+   "claim": "In the chandelier one candle is lit, on the man's side (left front holder), and on the woman's side a burnt-out / snuffed-out candle's wax stub can be seen; art historian Margaret Koster (Apollo, 2003) argues the painting is a memorial portrait of Costanza, the lit and burnt-out candles playing on 'he lives on, she is dead' ('On his side, a candle burns; on hers, only a stub. One scholar sees a memorial.').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://web.archive.org/web/20220709210111/https://www.thefreelibrary.com/The+Arnolfini+double+portrait%3A+a+simple+solution.-a0109131988"
+   ]
+  },
+  {
+   "claim": "(caption) In the convex mirror two small figures stand in the doorway; one is often taken to be the painter (National Gallery: could they be van Eyck and his servant? other readings: visitors, witnesses).",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "https://about.jstor.org/blog/the-many-questions-surrounding-jan-van-eycks-arnolfini-portrait"
+   ]
+  },
+  {
+   "claim": "(caption) She is not thought to be pregnant; the gathered-up gown was the fashion (National Gallery: 'She is not pregnant, though she might look it'; Wikipedia: art historians believe the look was fashionable).",
+   "sources": [
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+    "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+   ]
+  },
+  {
+   "claim": "The painting is in the public domain (PD-Art, PD-old-100); the Commons file is the National Gallery's macrophotograph, 25311 x 34005 px, licence read from the Commons API: 'Public domain'.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+    "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Jan van Eyck - Arnolfini Portrait - Macrophotography.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Jan van Eyck (photograph: National Gallery, London)",
+   "date": "1434",
+   "depicts": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). Crop of the upper three-quarters: the man in the broad black hat, raised right hand, holding the woman's hand; the woman in the white headdress and green gown; the chandelier, the inscription and the convex mirror on the back wall. The dog and the shoes at the bottom are cropped out.",
+   "orig_size": "25311x34005",
+   "crop": [
+    3840,
+    3360,
+    23200,
+    15840
+   ],
+   "crop_px_w": 19360
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Jan van Eyck - Arnolfini Portrait - Macrophotography.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Jan van Eyck (photograph: National Gallery, London)",
+   "date": "1434",
+   "depicts": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the painted inscription on the back wall, \"Johannes de eyck fuit hic / 1434\", and below it the convex mirror in its frame of small Passion roundels, with prayer beads on the left and a brush on the right. In the mirror the room is reflected, with the couple seen from behind and two tiny figures (one in blue, one in red) in the doorway; do not name those figures.",
+   "orig_size": "25311x34005",
+   "crop": [
+    9880,
+    7040,
+    15880,
+    12480
+   ],
+   "crop_px_w": 6000
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Jan van Eyck - Arnolfini Portrait - Macrophotography.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Jan van Eyck (photograph: National Gallery, London)",
+   "date": "1434",
+   "depicts": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the woman's head and shoulders, white ruffled linen headdress, gold necklace, looking down to her right; red bed hangings behind. Her identity is unknown (National Gallery): never caption her as Giovanna Cenami or Costanza as fact.",
+   "orig_size": "25311x34005",
+   "crop": [
+    16960,
+    6080,
+    22080,
+    10080
+   ],
+   "crop_px_w": 5120
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Jan van Eyck - Arnolfini Portrait - Macrophotography.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Jan van Eyck (photograph: National Gallery, London)",
+   "date": "1434",
+   "depicts": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the man's face under his very large black hat, fur collar at the bottom, one arm of the chandelier at top right. He is PROBABLY Giovanni di Nicolao Arnolfini (National Gallery: \"probably\"); not proved.",
+   "orig_size": "25311x34005",
+   "crop": [
+    4600,
+    4200,
+    10600,
+    9360
+   ],
+   "crop_px_w": 6000
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Jan van Eyck - Arnolfini Portrait - Macrophotography.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Jan van Eyck (photograph: National Gallery, London)",
+   "date": "1434",
+   "depicts": "OIL ON OAK PANEL, 1434, Jan van Eyck, The Arnolfini Portrait (National Gallery, London, NG186), from the National Gallery's macrophotograph. A painting, not a photograph of real people or of an event; never present it as a wedding ceremony (the National Gallery no longer reads it so). DETAIL: the brass chandelier above the couple: on the left front holder (the man's side) one lit candle with its flame; on the right front holder (toward the woman's side) only a short pale wax stub. The memorial reading (Koster 2003) is one scholar's theory, not a fact about the picture.",
+   "orig_size": "25311x34005",
+   "crop": [
+    10000,
+    2096,
+    14960,
+    5840
+   ],
+   "crop_px_w": 4960
+  }
+ ],
+ "images_note": "ONE public-domain painting: all five images are crops of a single Wikimedia Commons file (the National Gallery's macrophotograph of The Arnolfini Portrait, 25311x34005 px), licence read from the Commons API extmetadata (LicenseShortName 'Public domain'; PD-Art|PD-old-100-1923) on 2026-12-23. Processing: plain crop + Lanczos DOWNscale to 2048 px wide only (no AI, no colourisation, no retouching). Crop boxes above in source px; script /tmp/oparn_work/crop.py."
+}

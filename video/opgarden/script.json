@@ -1,0 +1,273 @@
+{
+ "title": "The Garden of Earthly Delights",
+ "subtitle": "Hieronymus Bosch · Museo del Prado, Madrid · c. 1490-1510",
+ "concept": "one-picture",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Birds taller than people. Lovers in a glass bubble. A man with an eggshell for a body. Hieronymus Bosch painted it over five hundred years ago.",
+   "cap": "BIRDS TALLER\nTHAN PEOPLE",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING on oak panels, c. 1490-1510, Hieronymus Bosch: The Garden of Earthly Delights, the whole open triptych (Museo del Prado, Madrid; Prado/Google Earth high-resolution scan). Left panel: a green paradise with God, Adam and Eve, a pink fountain, elephant and giraffe; centre: a crowded garden of nude figures, giant birds and fruit, pink and blue fantastic towers, a circular pool and a cavalcade of riders; right panel: a dark hell with burning city, the eggshell 'tree-man', giant instruments. Figures are small at this scale. The '129' numbers in the bottom corners are painted inventory marks on the panels. It is a painting, not a record of any real place or event."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Look closer. This kingfisher stands taller than the man beside it.",
+   "cap": "A GIANT\nKINGFISHER",
+   "img": "B02",
+   "picture": "DETAIL of the same painting (central panel, lower left edge, Bosch, c. 1490-1510): a huge kingfisher (blue back, green head, orange breast, long bill) standing on the feathered back of another, even larger bird; beside it a seated nude man, seen from the side, holds the face of a dark figure; other heads and a pale climbing figure at the edges; the top of an owl's head at the bottom left. Crop of one painting, plain Lanczos resize, no retouching."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Nearby, two lovers lean close inside a bubble of glass.",
+   "cap": "IN A GLASS\nBUBBLE",
+   "img": "B03",
+   "picture": "DETAIL of the same painting (central panel, left, in the water; Bosch, c. 1490-1510): the upper half of a transparent sphere; inside it a man kisses the cheek of a pale woman with long reddish-gold hair (heads and shoulders only, cropped above the chest); a red sphere behind them; the edge of a dark blue dotted flower pod at the far left. The fine network of cracks is the paint's craquelure (enlarged 1.38x), not cracks painted into the glass; do not say the bubble is shown cracking."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "On the right, it turns dark. The eggshell man has a tavern inside him, and his face turns back to us. One scholar thinks it is Bosch himself.",
+   "cap": "THE\nEGGSHELL MAN",
+   "img": "B04",
+   "picture": "DETAIL of the same painting (right, 'Hell' panel, Bosch, c. 1490-1510): the 'tree-man': a pale hollow body like a broken eggshell, open at the back, with small figures inside sitting at a table with a jug and a figure at a barrel (the 'tavern-like setting'); his human face looks out over his shoulder toward the viewer beneath a large disc on his head carrying small figures (one nude, seen from the side) around a pink bagpipe shape (only its base visible); a flag with a bagpipe emblem; bare branch-like limbs at the bottom; black background with a small flame and a figure climbing a rope at right. Cropped to leave out the knife-and-ears group above, the crawling figures and the arrow figure below. Whether the face is a self-portrait is one scholar's proposal (Hans Belting), not a fact."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Bosch left no word on what any of it means. Is this garden a warning, or a paradise lost? Scholars are still divided.",
+   "cap": "WARNING OR\nPARADISE?",
+   "amber": true,
+   "img": "B05",
+   "picture": "DETAIL of the same painting: the upper three-fifths of the central panel (Bosch, c. 1490-1510): five fantastic pink and blue towers and fountains on a lake, a blue sphere with figures, a giant strawberry-like fruit and an egg on the left bank, a cavalcade of small nude riders on horses, camels and other animals circling a round pool of bathing women; a flying figure on a fish-bird in the sky. Figures are small. Cropped above the crowded foreground figures."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Garden of Earthly Delights (Museo del Prado, Madrid) is a triptych painted by Hieronymus Bosch, dated c. 1490-1510 (Wikipedia: twentieth-century consensus 1503-04 or later; dendrochronology dates the oak 1460-66; Commons: between 1490 and 1500); every possible date is more than five hundred years ago ('Hieronymus Bosch painted it over five hundred years ago'; title 'around 1500'; caption 'around 1490 to 1510').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.artble.com/artists/hieronymus_bosch/paintings/the_garden_of_earthly_delights",
+    "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+    "https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights-triptych/02388242-6d6a-4e9e-a992-e1311eab3609"
+   ]
+  },
+  {
+   "claim": "The central panel shows gigantic birds beside small humans ('gigantic ducks playing with tiny humans'), oversized fruit ('ordinary fruits appear engorged to a gigantic size'); B01/B02 show a kingfisher (identified by its plumage and bill) standing taller than the seated man beside it ('Birds taller than people', 'This kingfisher stands taller than the man beside it', cap 'A GIANT KINGFISHER').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+    "https://www.artble.com/artists/hieronymus_bosch/paintings/the_garden_of_earthly_delights"
+   ]
+  },
+  {
+   "claim": "In the central panel a couple are enclosed in a transparent sphere ('a passionate couple encased in an amniotic fluid bubble' - Wikipedia; 'the glass sphere that encompasses some canoodling lovers' - Mental Floss) ('Lovers in a glass bubble', 'two lovers kiss inside a bubble of glass').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.mentalfloss.com/article/65670/15-things-you-should-know-about-boschs-garden-earthly-delights",
+    "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg"
+   ]
+  },
+  {
+   "claim": "In the right (Hell) panel the 'tree-man' has a torso formed from a broken eggshell; inside its cavity figures sit 'in a tavern-like setting'; he 'gazes outwards beyond the viewer' ('A man with an eggshell for a body', 'The eggshell man has a tavern inside him, and his face turns back to us').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.mentalfloss.com/article/65670/15-things-you-should-know-about-boschs-garden-earthly-delights",
+    "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg"
+   ]
+  },
+  {
+   "claim": "The art historian Hans Belting proposed that the tree-man's face is a self-portrait of Bosch ('One scholar thinks it is Bosch himself'; caption names Belting). A proposal, not established.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.mentalfloss.com/article/65670/15-things-you-should-know-about-boschs-garden-earthly-delights"
+   ]
+  },
+  {
+   "claim": "The left panel is usually read as Eden/paradise and the right as Hell (sequential reading) (caption).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.mentalfloss.com/article/65670/15-things-you-should-know-about-boschs-garden-earthly-delights"
+   ]
+  },
+  {
+   "claim": "Bosch left behind no letters or diaries; nothing is known of his thoughts on the meaning of his art; 'There is no surviving record of Bosch's thoughts' ('Bosch left no word on what any of it means'; caption 'left no letters or writings explaining it').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hieronymus_Bosch",
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights"
+   ]
+  },
+  {
+   "claim": "Twentieth-century art historians are divided as to whether the central panel is a moral warning or a panorama of the paradise lost; scholars 'have often arrived at contradictory interpretations'; Artble: art historians 'cannot agree'; 2025 coverage still calls its meaning unresolved ('Is this garden a warning, or a paradise lost? Scholars are still divided.', cap 'WARNING OR PARADISE?', title 'What it means has never been settled').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.artble.com/artists/hieronymus_bosch/paintings/the_garden_of_earthly_delights",
+    "https://www.dailyartmagazine.com/?p=113687"
+   ]
+  },
+  {
+   "claim": "The painting was first documented in 1517, one year after Bosch's death (1516), when Antonio de Beatis described it in the Nassau palace in Brussels, writing of 'some panels on which bizarre things have been painted' (caption).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.artble.com/artists/hieronymus_bosch/paintings/the_garden_of_earthly_delights",
+    "https://www.mentalfloss.com/article/65670/15-things-you-should-know-about-boschs-garden-earthly-delights",
+    "https://en.wikipedia.org/wiki/Hieronymus_Bosch"
+   ]
+  },
+  {
+   "claim": "Who commissioned it is not known for certain: Engelbrecht II of Nassau or his successor Henry III of Nassau-Breda are proposed/probable, not documented (caption 'who commissioned it is not known for certain').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.artble.com/artists/hieronymus_bosch/paintings/the_garden_of_earthly_delights",
+    "https://www.stedelijkmuseumbreda.nl/en/see-do/de-lusten-van-engelbrecht/research"
+   ]
+  },
+  {
+   "claim": "The image file is public domain (PD-Art; PD-US-expired), read from the Commons API (LicenseShortName 'Public domain'; templates PD-Art, PD-US-expired-text) on 2026-12-23.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+    "https://commons.wikimedia.org/w/api.php?action=query&titles=File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg&prop=imageinfo|templates&iiprop=extmetadata&format=json"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:The Garden of Earthly Delights by Bosch High Resolution.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Hieronymus Bosch (painting); Museo del Prado / Google Earth scan",
+   "date": "c. 1490-1510 (Commons: between 1490 and 1500)",
+   "depicts": "OIL PAINTING on oak panels, c. 1490-1510, Hieronymus Bosch: The Garden of Earthly Delights, the whole open triptych (Museo del Prado, Madrid; Prado/Google Earth high-resolution scan). Left panel: a green paradise with God, Adam and Eve, a pink fountain, elephant and giraffe; centre: a crowded garden",
+   "orig_size": "30000x17078",
+   "crop": [
+    0,
+    0,
+    30000,
+    17078
+   ],
+   "crop_src_px": [
+    30000,
+    17078
+   ],
+   "out_px": [
+    2048,
+    1166
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:The Garden of Earthly Delights by Bosch High Resolution.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Hieronymus Bosch (painting); Museo del Prado / Google Earth scan",
+   "date": "c. 1490-1510 (Commons: between 1490 and 1500)",
+   "depicts": "DETAIL of the same painting (central panel, lower left edge, Bosch, c. 1490-1510): a huge kingfisher (blue back, green head, orange breast, long bill) standing on the feathered back of another, even larger bird; beside it a seated nude man, seen from the side, holds the face of a dark figure; other ",
+   "orig_size": "30000x17078",
+   "crop": [
+    7369,
+    9000,
+    9375,
+    10875
+   ],
+   "crop_src_px": [
+    2006,
+    1875
+   ],
+   "out_px": [
+    2006,
+    1875
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:The Garden of Earthly Delights by Bosch High Resolution.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Hieronymus Bosch (painting); Museo del Prado / Google Earth scan",
+   "date": "c. 1490-1510 (Commons: between 1490 and 1500)",
+   "depicts": "DETAIL of the same painting (central panel, left, in the water; Bosch, c. 1490-1510): the upper half of a transparent sphere; inside it a man kisses the cheek of a pale woman with long reddish-gold hair (heads and shoulders only, cropped above the chest); a red sphere behind them; the edge of a dark",
+   "orig_size": "30000x17078",
+   "crop": [
+    8716,
+    10881,
+    9876,
+    11501
+   ],
+   "crop_src_px": [
+    1160,
+    620
+   ],
+   "out_px": [
+    1600,
+    855
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:The Garden of Earthly Delights by Bosch High Resolution.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Hieronymus Bosch (painting); Museo del Prado / Google Earth scan",
+   "date": "c. 1490-1510 (Commons: between 1490 and 1500)",
+   "depicts": "DETAIL of the same painting (right, 'Hell' panel, Bosch, c. 1490-1510): the 'tree-man': a pale hollow body like a broken eggshell, open at the back, with small figures inside sitting at a table with a jug and a figure at a barrel (the 'tavern-like setting'); his human face looks out over his shoulde",
+   "orig_size": "30000x17078",
+   "crop": [
+    24661,
+    5796,
+    27938,
+    7674
+   ],
+   "crop_src_px": [
+    3277,
+    1878
+   ],
+   "out_px": [
+    2048,
+    1174
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:The Garden of Earthly Delights by Bosch High Resolution.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+   "licence": "Public domain (PD-Art, PD-US-expired)",
+   "licence_url": "",
+   "author": "Hieronymus Bosch (painting); Museo del Prado / Google Earth scan",
+   "date": "c. 1490-1510 (Commons: between 1490 and 1500)",
+   "depicts": "DETAIL of the same painting: the upper three-fifths of the central panel (Bosch, c. 1490-1510): five fantastic pink and blue towers and fountains on a lake, a blue sphere with figures, a giant strawberry-like fruit and an egg on the left bank, a cavalcade of small nude riders on horses, camels and o",
+   "orig_size": "30000x17078",
+   "crop": [
+    7465,
+    150,
+    22725,
+    8599
+   ],
+   "crop_src_px": [
+    15260,
+    8449
+   ],
+   "out_px": [
+    2048,
+    1134
+   ]
+  }
+ ],
+ "images_note": "ONE painting: all five images are crops of a single Commons file (Prado/Google Earth scan, 30000x17078 original fetched in full), licence read from the Commons API extmetadata + templates on 2026-12-23 (PD-Art / PD-US-expired). Processing: plain crop + Lanczos resize only (no AI, no retouching); detail crops chosen to avoid prominent nudity and the hell panel's torture scenes. Crop boxes in images_source and ~/byclaude/video/reels_lab/build-onepicture.md."
+}

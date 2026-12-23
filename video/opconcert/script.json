@@ -1,0 +1,229 @@
+{
+ "title": "Vermeer's Stolen Concert",
+ "subtitle": "Isabella Stewart Gardner Museum, Boston · 18 March 1990",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This painting has been missing since nineteen ninety. It is often called the most valuable stolen painting in the world.",
+   "cap": "MISSING\nSINCE 1990",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). The WHOLE painting, cropped to a square (a little of the plain wall at the top and of the floor at the bottom trimmed): a room with two framed pictures on the back wall, an open harpsichord with a painted lid, a woman playing it, a man seated with his back to us, a standing woman holding a sheet of paper, a rug-covered table at left and a viola da gamba on the chequered floor. A reproduction of the painting, not the painting's current state or location; it does not show the theft."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Johannes Vermeer painted it in the sixteen sixties: a woman at the harpsichord, a man with a lute, his back to us, a woman singing.",
+   "cap": "VERMEER\n1660s",
+   "img": "B02",
+   "picture": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). DETAIL of the same painting: the three musicians. Left: a young woman in a yellow jacket and white satin skirt seated at the harpsichord, in profile. Centre: a man with long dark hair, seen from behind on a chair with a red back, the neck and pegbox of his lute just visible to the left of his head. Right: a standing woman in a grey-blue jacket and skirt, one hand raised, holding a sheet of paper and looking down at it. The painted harpsichord lid (a landscape) is behind them. Do not name the sitters: their identities are unknown and the film does not claim any."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Look at the wall behind them. That painting is real: Dirck van Baburen's The Procuress. Vermeer's mother-in-law probably owned a copy. A version still hangs in Boston.",
+   "cap": "A VERSION\nIN BOSTON",
+   "img": "B03",
+   "picture": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). DETAIL of the same painting: the upper right of the back wall. Vermeer's painted rendering of Dirck van Baburen's The Procuress (c.1622) in a dark frame (a man in a dark hat between a woman and an older figure), the slanted edge of the harpsichord lid with its painted landscape at left, the top of the seated man's head at bottom left and the singer's head and pearl necklace at bottom right. This is Vermeer's painted copy inside The Concert, NOT the Boston MFA canvas itself, and not necessarily the very copy his mother-in-law owned."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "At their feet, a viola da gamba rests on the floor, unplayed.",
+   "cap": "RESTS\nUNPLAYED",
+   "img": "B04",
+   "picture": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). DETAIL of the same painting: the lower foreground. A viola da gamba lying on its back on the black-and-white chequered floor, its bow across it, the dark leg of the rug-covered table at left and the legs of the man's chair at top right. No people in the crop."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In March nineteen ninety, two men dressed as police officers took it from Boston's Gardner Museum. It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). The painting again, a wider band (full width; the floor below the musicians' feet cropped off): both framed pictures on the wall, the harpsichord and its lid, the three musicians and the rug-covered table. A reproduction made before 1990; it does not show the museum, the frame, the theft or anyone involved."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Concert is an oil painting by Johannes Vermeer, c.1664 (catalogue range c.1663-1666; scholars' dates run 1662-1666), from the Isabella Stewart Gardner Museum, Boston ('Johannes Vermeer painted it in the sixteen sixties'; cap 'VERMEER 1660s'; caption 'around 1664')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Concert_(Vermeer)",
+    "https://www.essentialvermeer.com/catalogue/concert.html",
+    "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg"
+   ]
+  },
+  {
+   "claim": "It was stolen in 1990 and has never been recovered; status checked 2024-2026: no recovery or arrest reported (A&E Nov 2025: none of the art recovered; WCVB 18 Mar 2026 + AP/PBS Apr 2026: still missing, empty frames hang; a 2026 Epstein-files claim about the works was debunked) ('missing since nineteen ninety', 'MISSING SINCE 1990', 'It has never been found', 'NEVER FOUND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.wcvb.com/article/gardner-museum-stolen-art-10-million-reward-36-years/70772960",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.aetv.com/articles/the-unsolved-heist-at-isabella-stewart-gardner-museum"
+   ]
+  },
+  {
+   "claim": "The Concert is often called the most valuable stolen (unrecovered) painting in the world (Wikipedia: 'thought to be the most valuable work currently unrecovered', est. $250M; artnet: 'The World's Most Valuable Stolen Painting'; Daily Beast: 'the world's most expensive missing work of art') ('It is often called the most valuable stolen painting in the world')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Concert_(Vermeer)",
+    "https://news.artnet.com/art-world/the-hunt-vermeer-the-concert-heist-2451948",
+    "https://thedailybeast.com/most-wanted-vermeers-the-concert-the-worlds-most-expensive-missing-work-of-art"
+   ]
+  },
+  {
+   "claim": "The painting shows three musicians: a young woman seated at a harpsichord, a man seen from behind playing a lute (EV: 'appears to be a theorbo-lute, with only a portion of its neck and the dual pegboxes in sight'), and a standing woman singing, her gaze on a music sheet she holds (B02) ('a woman at the harpsichord, a man with a lute, his back to us, a woman singing')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Concert_(Vermeer)",
+    "https://www.essentialvermeer.com/catalogue/concert.html"
+   ]
+  },
+  {
+   "claim": "The picture on the right of the back wall is Vermeer's rendering of Dirck van Baburen's The Procuress (c.1622), a real painting; one copy of it was owned by Vermeer's mother-in-law, Maria Thins (EV: 'most likely belonged to'; Wikipedia Baburen: 'One copy of the painting was owned by Maria Thins'); it also appears in Vermeer's Lady Seated at a Virginal ('That painting is real: Dirck van Baburen's The Procuress. Vermeer's mother-in-law probably owned a copy.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Procuress_(Dirck_van_Baburen)",
+    "https://en.wikipedia.org/wiki/The_Concert_(Vermeer)",
+    "https://www.essentialvermeer.com/catalogue/concert.html"
+   ]
+  },
+  {
+   "claim": "A version of Baburen's The Procuress (c.1622, oil on canvas) is in the Museum of Fine Arts, Boston (another in the Rijksmuseum); which copy Maria Thins owned is not established, so the VO says 'A version still hangs in Boston', never that it is the same canvas ('A version still hangs in Boston', cap 'IN BOSTON TODAY')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Procuress_(Dirck_van_Baburen)",
+    "https://collections.mfa.org/objects/33414",
+    "https://essentialvermeer.com/dutch-painters/baburen.html"
+   ]
+  },
+  {
+   "claim": "A viola da gamba lies on the floor in the painting, not being played (EV: Vermeer 'never depicts the instrument in action. Instead, it rests, untouched'; Wikipedia: 'can be seen lying on the floor') (B04: 'a viola da gamba rests on the floor, unplayed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Concert_(Vermeer)",
+    "https://www.essentialvermeer.com/catalogue/concert.html"
+   ]
+  },
+  {
+   "claim": "On 18 March 1990 two men dressed as police officers were let into the Isabella Stewart Gardner Museum in Boston and left with 13 works of art, The Concert among them ('In March nineteen ninety, two men dressed as police officers took it from Boston's Gardner Museum'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+   ]
+  },
+  {
+   "claim": "(caption) No one has ever been charged with the theft",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.bostonglobe.com/2025/03/18/metro/gardner-museum-heist-thieves-rembrandt-reward/"
+   ]
+  },
+  {
+   "claim": "All five images are crops of one Commons file, a pre-1990 photographic reproduction of Vermeer's The Concert, public domain (PD-Art; PD-old-100-expired: Vermeer died 1675) (caption last line; footer 'one painting · public domain')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+    "https://commons.wikimedia.org/wiki/Template:PD-Art"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Johannes Vermeer (1632-1675)",
+   "date": "c. 1663-1666",
+   "depicts": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). The WHOLE painting, cropped to a square (a little of the plain wall at the top and of the floor at the bottom trimmed): a room with two framed pictures on the back wall, an open harpsichord with a painted lid, a woman playing it, a man seated with his back to us, a standing woman holding a sheet of paper, a rug-covered table at left and a viola da gamba on the chequered floor. A reproduction of the painting, not the painting's current state or location; it does not show the theft.",
+   "orig_size": "2138x2400",
+   "crop": [
+    0,
+    130,
+    2138,
+    2268
+   ],
+   "out_size": "2048x2048"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Johannes Vermeer (1632-1675)",
+   "date": "c. 1663-1666",
+   "depicts": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). DETAIL of the same painting: the three musicians. Left: a young woman in a yellow jacket and white satin skirt seated at the harpsichord, in profile. Centre: a man with long dark hair, seen from behind on a chair with a red back, the neck and pegbox of his lute just visible to the left of his head. Right: a standing woman in a grey-blue jacket and skirt, one hand raised, holding a sheet of paper and looking down at it. The painted harpsichord lid (a landscape) is behind them. Do not name the sitters: their identities are unknown and the film does not claim any.",
+   "orig_size": "2138x2400",
+   "crop": [
+    620,
+    690,
+    1980,
+    1720
+   ],
+   "out_size": "1800x1363"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Johannes Vermeer (1632-1675)",
+   "date": "c. 1663-1666",
+   "depicts": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). DETAIL of the same painting: the upper right of the back wall. Vermeer's painted rendering of Dirck van Baburen's The Procuress (c.1622) in a dark frame (a man in a dark hat between a woman and an older figure), the slanted edge of the harpsichord lid with its painted landscape at left, the top of the seated man's head at bottom left and the singer's head and pearl necklace at bottom right. This is Vermeer's painted copy inside The Concert, NOT the Boston MFA canvas itself, and not necessarily the very copy his mother-in-law owned.",
+   "orig_size": "2138x2400",
+   "crop": [
+    1120,
+    235,
+    2138,
+    935
+   ],
+   "out_size": "1800x1238"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Johannes Vermeer (1632-1675)",
+   "date": "c. 1663-1666",
+   "depicts": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). DETAIL of the same painting: the lower foreground. A viola da gamba lying on its back on the black-and-white chequered floor, its bow across it, the dark leg of the rug-covered table at left and the legs of the man's chair at top right. No people in the crop.",
+   "orig_size": "2138x2400",
+   "crop": [
+    430,
+    1720,
+    1530,
+    2400
+   ],
+   "out_size": "1800x1113"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Johannes Vermeer (1632-1675)",
+   "date": "c. 1663-1666",
+   "depicts": "OIL PAINTING, c.1664 (dated c.1663-66), Johannes Vermeer, The Concert (Isabella Stewart Gardner Museum, Boston; stolen 18 March 1990). Photographic reproduction made before the theft (Commons scan, 2138x2400). The painting again, a wider band (full width; the floor below the musicians' feet cropped off): both framed pictures on the wall, the harpsichord and its lid, the three musicians and the rug-covered table. A reproduction made before 1990; it does not show the museum, the frame, the theft or anyone involved.",
+   "orig_size": "2138x2400",
+   "crop": [
+    0,
+    190,
+    2138,
+    1750
+   ],
+   "out_size": "2048x1494"
+  }
+ ],
+ "images_note": "ONE PICTURE: all five images are crops of one Wikimedia Commons file (File:Vermeer The Concert.jpg, 2138x2400, the largest PD copy; the painting was stolen in 1990, so no modern museum scan exists). Licence read from the Commons API extmetadata (LicenseShortName 'Public domain'; templates PD-Art + PD-old-100-expired) on 2026-12-23. Processing: crop + Lanczos resize only (no AI, no colour change, no retouching; scan dust specks left as found). Crop boxes in images_source and ~/byclaude/video/reels_lab/build-onepicture.md."
+}

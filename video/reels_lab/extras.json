@@ -43,6 +43,63 @@
     "voice": "none",
     "length": "short"
    }
+  },
+  "1881266589688825": {
+   "name": "opconcert",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "archival",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "one-picture",
+    "test": "onepicture-1226",
+    "kind": "anomaly",
+    "voice": "male",
+    "class": "lostart"
+   }
+  },
+  "1595102945688556": {
+   "name": "oparnolfini",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "archival",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "one-picture",
+    "test": "onepicture-1226",
+    "kind": "person",
+    "voice": "female",
+    "class": "enigma"
+   }
+  },
+  "2078129552900277": {
+   "name": "opgarden",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "archival",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "one-picture",
+    "test": "onepicture-1226",
+    "kind": "anomaly",
+    "voice": "male",
+    "class": "enigma"
+   }
   }
  },
  "graded": {

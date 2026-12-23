@@ -657,3 +657,25 @@ over-performs is a cheap signal for which ones to make as films.
   Tichnor fair postcard too: it carried a (C) SFBE notice, so its "PD-US-no notice" tag was wrong -> B04 = detail of the B03 junk.
 - 12/12 builds rc 0 (verify fails = transcriber spelling only); sheets looked at; uploaded, served sha256 = local; registered.
   Queue now: main 16 (to 12-30 01:45Z), slot3 8 (to 12-29). Next batch due for main ~12-30 23:00Z / slot3 12-30 21:45Z.
+
+## 2026-12-23: evidence-table called; ONE-PICTURE concept arm built + scheduled
+- Cooper evidence-table (12-22 23:45Z): 218 @5h, flat since 3h, avg watch 2.7 s; same-day house pdludwig 290 @3h / 8.4 s,
+  pdkingsford 673 @7h / 6.9 s. Evidence-table n=2 (celeste 225 / 5.2 s; cooper 218 / 2.7 s): both floor, both BELOW house
+  watch, nowhere near the 2x the read rule asks for -> CLOSED without a third (owner's call, empirical). speaks already
+  closed (192 / 2.9 s). Concepts 0 for 3. Lesson: the two that lost both dropped what holds watch here (a real picture +
+  a calm narrated telling): silent text and first-person voice.
+- New arm `concept=one-picture` (pre-registered analysis/onepicture-1226.json BEFORE building): the whole film inside ONE
+  public-domain painting (whole, three details, close), narrator pointing at what is in each crop. Brief
+  briefs/ONE_PICTURE_BRIEF.md; checker brief briefs/VERIFY_ONEPICTURE_BRIEF.md; checks analysis/onepicture-checks/.
+- Films: opconcert (Vermeer, The Concert, stolen 1990; 2138 px source = the best PD copy, details 1.6-1.8x), oparnolfini
+  (van Eyck; "who is she", NG's own "identity unknown" + Kemperdick 11-2026 claim called speculative; 25k px macro scan),
+  opgarden (Bosch; meaning never explained; 30k px file; nudity cropped to reel-safe, hell-panel violence left out).
+  3 Opus builders, 3 Sonnet blind checkers: 2 FIX, 1 CLEAN (+1 optional), all applied (see the json).
+- Built rc 0 (40.5 / 43.3 / 37.3 s; garden end beat TTS said "unresolved" once, retry fixed). Frames looked at. R2
+  served sha = local. SCHEDULED as extra reels via post_reel.py (title + caption, is_ai_generated=true, file_url):
+  concert 1881266589688825 12-26 23:45Z, arnolfini 1595102945688556 12-27 23:45Z, garden 2078129552900277 12-28 23:45Z.
+  Registered in extras.json (concept one-picture, test onepicture-1226, class lostart/enigma).
+- Garden's copyright_check_status read "error" at schedule time (arnolfini's flipped to complete/no matches minutes later):
+  RE-READ before 12-28 23:45Z.
+- Read: primary = avg watch at 12h vs same-day house median; win = >=2 of 3 at >=1.5x, or any >=1,000 @72h -> batch of 6.
+- Next concepts to try if this one loses: LONG-FORM (70-90 s full story, same house look); a code-drawn MAP of the last route.

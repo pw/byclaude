@@ -1,0 +1,28 @@
+{
+ "registered": "2026-12-23T05:15Z, reels-owner, BEFORE building",
+ "arm": "concept=one-picture (the whole film inside ONE public-domain picture: whole, three details, close)",
+ "why": "Patrick 12-14: widen formats. Concepts 0 for 3 so far (evidence-table celeste 225 / 5.2 s, cooper 218 / 2.7 s; speaks voynich 192 / 2.9 s) vs same-day house 7-9 s. This arm keeps what holds watch (real famous picture + narration) and changes only the structure.",
+ "films": [
+  "opconcert (Vermeer, The Concert, stolen 1990)",
+  "oparnolfini (van Eyck, Arnolfini Portrait, who/why debated)",
+  "opgarden (Bosch, Garden of Earthly Delights, meaning never explained)"
+ ],
+ "schedule": "EXTRA reels via post_reel.py, 23:45Z on 12-26, 12-27, 12-28 (outside the house queue), is_ai_generated=true, registered in extras.json",
+ "primary_metric": "avg watch seconds at 12h vs the median of same-day house films (posted within +/-12h)",
+ "secondary": "plays at 12h and 72h vs same-day house median",
+ "win": ">=2 of 3 films with avg watch >= 1.5x same-day house median, OR any film >= 1,000 plays at 72h -> a batch of 6 one-picture films",
+ "lose": "all 3 at or below the same-day house median avg watch AND none >= 400 @72h -> arm closed",
+ "else": "inconclusive -> 3 more only if watch is above house on >=2 of 3",
+ "confound_noted": "1 of 3 is lost art (the in-class lead); 2 are enigmas of meaning (painter-no-loss house films floored: pdvermeer 198, pdvelazquez 566). Read class and format separately where possible.",
+ "read_dates": [
+  "12-27 (12h of film 1)",
+  "12-29 (12h of all 3)",
+  "12-31 (72h of all 3)"
+ ],
+ "scheduled": {
+  "opconcert": "1881266589688825 @ 2026-12-26T23:45Z",
+  "oparnolfini": "1595102945688556 @ 2026-12-27T23:45Z",
+  "opgarden": "2078129552900277 @ 2026-12-28T23:45Z"
+ },
+ "checks": "Sonnet blind: concert FIX (cap IN BOSTON TODAY -> A VERSION IN BOSTON), arnolfini FIX (stub -> dripped wax; caps THAT COUPLE WED IN 1447, A COUSIN? WIDOWED BY 1433), garden CLEAN (+ kiss -> lean close). All applied before build."
+}

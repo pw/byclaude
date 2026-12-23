@@ -1,0 +1,49 @@
+{
+ "out": "short-su-opgarden",
+ "concept": "one-picture",
+ "kicker": "GARDEN OF EARTHLY DELIGHTS",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "opgarden",
+   "img": "B01",
+   "vo": "Birds taller than people. Lovers in a glass bubble. A man with an eggshell for a body. Hieronymus Bosch painted it over five hundred years ago.",
+   "cap": "BIRDS TALLER\nTHAN PEOPLE",
+   "amber": true
+  },
+  {
+   "src": "opgarden",
+   "img": "B02",
+   "vo": "Look closer. This kingfisher stands taller than the man beside it.",
+   "cap": "A GIANT\nKINGFISHER"
+  },
+  {
+   "src": "opgarden",
+   "img": "B03",
+   "vo": "Nearby, two lovers lean close inside a bubble of glass.",
+   "cap": "IN A GLASS\nBUBBLE"
+  },
+  {
+   "src": "opgarden",
+   "img": "B04",
+   "vo": "On the right, it turns dark. The eggshell man has a tavern inside him, and his face turns back to us. One scholar thinks it is Bosch himself.",
+   "cap": "THE\nEGGSHELL MAN"
+  },
+  {
+   "src": "opgarden",
+   "img": "B05",
+   "vo": "Bosch left no word on what any of it means. Is this garden a warning, or a paradise lost? Scholars are still divided.",
+   "cap": "WARNING OR\nPARADISE?",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "one painting · public domain"
+}
