@@ -119,5 +119,22 @@
   "pdkunsthal": "anomaly",
   "pdpoppies": "anomaly",
   "pdhercules": "anomaly"
+ },
+ "result_2026-12-24": {
+  "plays_72h": {
+   "pdgachet": 488,
+   "pdklimt": 205,
+   "pdnativity": 203,
+   "pdcezanne": 462,
+   "pdleda": 229,
+   "pdkunsthal": 321,
+   "pdpoppies": 463,
+   "pdhercules": 234
+  },
+  "primary": "0 of 8 >= 1,000 @72h (class-wins bar was >=3)",
+  "secondary": "3 of 8 >= 400 (class-loses bar was <=1) -> BETWEEN",
+  "harm": "lost-art median 275 vs same-window batch 7/8 median 331 (n=17): 1.2x below, under the 1.5x harm line -> no harm",
+  "control": "pdnativity 203 vs caravaggio 206: the archival lost-art telling did not lift the subject (<600)",
+  "call": "BETWEEN: keep ~half of slots lost-art, re-read at n=16. Batch 9 (6 lost-art of 12) already satisfies it. Breakouts read as page-level overnight events (12-19 model), not a subject class."
  }
 }
