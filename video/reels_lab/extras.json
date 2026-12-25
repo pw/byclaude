@@ -193,6 +193,19 @@
     "format": "reel",
     "series": "reupload-of-cx-guess-eggs"
    }
+  },
+  "1597773478756856": {
+   "name": "cx-guess-apples",
+   "arms": {
+    "concept": "quiz",
+    "voice": "none",
+    "length": "short",
+    "upload": "url",
+    "answer": "real-pair",
+    "format": "reel",
+    "art": "code-drawn",
+    "side": "B"
+   }
   }
  }
 }
