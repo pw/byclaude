@@ -24,5 +24,12 @@
   "style_confound": "Batch 5's slot4 film (pdvermeer) is archival like slot3; regular slots 12-10..12-12 are archival too (batch5 is all archival), so style is constant across arms on those days. Later 4th films should match the day's regular-slot style.",
   "decision_now": "Supersedes 'decision': KEEP 4/day if the regular films' median on 4-slot days is >0.8x the 3-slot days' AND their hit rate is not lower by more than 1 hit in 7 days (then each extra film is a free extra ticket for expansion/breakout). HARM (<=0.8x, or 2+ fewer hits) -> back to 3/day. Page reach reported, not decided on."
  },
- "amendment_1207": "2026-12-07 reels-owner: slot4.json days now also list 2026-12-07 and 2026-12-08 (films pdmallory2, pdraphael2 = second tellings of the 12-05 breakouts, posted at 18:45Z while the breakout is live). Both days are BEFORE the 12-10..12-23 window, so they are not test days and are excluded from every volume read; four_slot_days unchanged; slot4 film for 12-12 = pdvermeer as registered in batch5-1210."
+ "amendment_1207": "2026-12-07 reels-owner: slot4.json days now also list 2026-12-07 and 2026-12-08 (films pdmallory2, pdraphael2 = second tellings of the 12-05 breakouts, posted at 18:45Z while the breakout is live). Both days are BEFORE the 12-10..12-23 window, so they are not test days and are excluded from every volume read; four_slot_days unchanged; slot4 film for 12-12 = pdvermeer as registered in batch5-1210.",
+ "result_1226": {
+  "read_at": "2026-12-26 reels-owner step-back (all films >=72h)",
+  "registered_verdict": "HARM by the rule: regular films on 4-slot days median p24 239 (n=21) vs 281 (n=20) = 0.85x (passes), hits >=400@12h 3 vs 8 (fails: 2+ fewer). -> 3/day (already the posture since 12-22).",
+  "challenger": "Blind Opus: numbers reproduced; but ~2 of the 5-hit gap are 01:45Z films whose 12h snap came BEFORE that day's 18:45Z extra existed (chance, not harm); counting the films that actually overlapped the extra, exposed 6/21 vs unexposed 5/20. Under no effect the rule calls HARM on ~22% of random day draws. Total hits 7 in 7 four-slot days vs 7 in 6 three-slot days; a full extra ticket (~10.5) is not excluded beyond p~0.18. Verdict = a rule outcome, not a measured cannibalization.",
+  "what_we_learned": "The extras themselves went 4/7 hits incl. pdvangogh (37.9k). Whether a 4th film adds expansions is UNPROVEN either way. Follow-up registered: analysis/slot1845-1229.json (randomized 18:45 vs 21:45 for slot3).",
+  "files": "analysis/stepback-1226/"
+ }
 }

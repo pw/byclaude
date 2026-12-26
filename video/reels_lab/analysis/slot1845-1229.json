@@ -1,0 +1,26 @@
+{
+ "name": "slot1845-1229",
+ "registered": "2026-12-26 ~05:2xZ reels-owner step-back, before any data; suggested by the blind challenger of the volume-1210 read",
+ "question": "Is the 18:45Z time slot itself better than 21:45Z, or did the 4 of 7 hits by the volume-1210 extras come from which films were picked? 18:45Z all-time 4/9 hits vs 21:45Z 6/26; Fisher ~0.18 in the window: a hint, not a finding.",
+ "design": "Days 2026-12-29..2027-01-25 (28). On the 14 days listed in early_days the slot3 film posts at 18:45Z instead of 21:45Z (same queue, same class/batch, so the film is whatever is next). The 23:00Z and 01:45Z main slots are unchanged. One film per slot per day; total stays 3/day.",
+ "early_days": [
+  "2026-12-30",
+  "2027-01-05",
+  "2027-01-06",
+  "2027-01-07",
+  "2027-01-10",
+  "2027-01-12",
+  "2027-01-13",
+  "2027-01-15",
+  "2027-01-16",
+  "2027-01-17",
+  "2027-01-18",
+  "2027-01-19",
+  "2027-01-21",
+  "2027-01-22"
+ ],
+ "read": "~2027-01-28 (last film 12h old). PRIMARY: slot3 film hit rate (>=400 at first snap >=12h) and median plays at first snap >=24h, 18:45 days vs 21:45 days. SECONDARY (harm): the 23:00Z and 01:45Z films' hit rate on 18:45 vs 21:45 days. Also report late climbers (>=400 lifetime with <400 at 12h).",
+ "decision": "Move slot3 to 18:45Z for good if its hit rate is >=1.5x the 21:45 days' and the other two films' hit rate is not lower by 2+ hits. Otherwise keep 21:45Z. Expect n=14 v 14 to be underpowered: say 'unproven' plainly if it is.",
+ "confounds": "Hot windows (days are not independent); New Year week; one-picture/concept extras on any day are excluded from the primary.",
+ "implementation": "not yet deployed (step-back tick). Next tick: date-gated cron (45 18 and 45 21 lines, each posts only if today's UTC date is / is not in early_days)."
+}
