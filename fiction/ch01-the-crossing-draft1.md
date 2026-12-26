@@ -119,7 +119,7 @@ It's true.
 
 ---
 
-The kitchen window looks west, and the light is still going out there, the long gray going-out of a Northwest evening, so the room isn't dark exactly; it's the color of the inside of a shell. The table. The chairs, four, though there were never more than three of them. The stove, which is the stove. The kettle on the stove, which her mother would have left there because that's where the kettle lives, and did.
+The kitchen window looks west, and the light is still going out there, the long gray going-out of a Northwest evening, so the room isn't dark exactly; it's the color of the inside of a shell. The table. The chairs, four, though for most of her life there were three of them. The stove, which is the stove. The kettle on the stove, which her mother would have left there because that's where the kettle lives, and did.
 
 She sits down at the table in her wet clothes. She should change. She should turn on the heat, which is a thing she knows how to do, in this house, the way she knows how to do everything in this house, and she should find sheets, and she should eat something, having eaten a bag of almonds over Nebraska and nothing since. She does none of these things. She sits at her mother's kitchen table with the rain on the window and her shin aching and a suitcase wheel in her jacket pocket in the hall, and she takes the phone out and puts it on the table face up, and the phone, after a moment, finds a bar.
 
