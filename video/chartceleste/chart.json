@@ -1,0 +1,550 @@
+{
+ "name": "chartceleste",
+ "cartouche": {
+  "title": "MARY CELESTE",
+  "lines": [
+   "Brigantine · New York for Genoa",
+   "November – December 1872"
+  ]
+ },
+ "points": {
+  "P24": {
+   "lon": -27.3333,
+   "lat": 36.9333,
+   "precise": true,
+   "src": "log book, 24 Nov 1872: 36°56'N 27°20'W (as transcribed; maryceleste.net, Cape Gazette)"
+  },
+  "P25": {
+   "lon": -24.9643,
+   "lat": 37.0416,
+   "approx_nmi": 4,
+   "src": "slate, 25 Nov 1872 8 a.m.: 'At 8, Eastern point bore SSW. 6 miles distant.' (slate wording, marycelestemystery.blogspot.com/2010/04/theory.html; maryceleste.net paraphrases it with 'St. Mary's') => ship ~6 nmi NNE of the island's eastern point (NE coastline vertex -25.0122, 36.9492), plotted at -24.964, 37.042 with a 4 nmi ring; the commonly quoted 37°01'N 25°01'W (Wikipedia; maryceleste.net 'would appear to be') lies ~3 nmi from it, inside the ring"
+  },
+  "FOUND": {
+   "lon": -17.25,
+   "lat": 38.3333,
+   "precise": true,
+   "src": "Dei Gratia, 4 Dec 1872 ~1 p.m.: 38°20'N 17°15'W (Wikipedia, maryceleste.net)"
+  }
+ },
+ "places": {
+  "NY": {
+   "lon": -73.982,
+   "lat": 40.752,
+   "name": "New York"
+  },
+  "GENOA": {
+   "lon": 8.93,
+   "lat": 44.41,
+   "name": "Genoa"
+  },
+  "GIB": {
+   "lon": -5.378,
+   "lat": 36.132,
+   "name": "Gibraltar"
+  },
+  "LISBON": {
+   "lon": -9.147,
+   "lat": 38.725,
+   "name": "Lisbon"
+  },
+  "PDL": {
+   "lon": -25.667,
+   "lat": 37.748,
+   "name": "Ponta Delgada"
+  },
+  "SMEAST": {
+   "lon": -25.0122,
+   "lat": 36.9492,
+   "name": "eastern point",
+   "kind": "cape"
+  }
+ },
+ "lines": {
+  "route": {
+   "pts": [
+    [
+     -73.85,
+     40.45
+    ],
+    [
+     -27.3333,
+     36.9333
+    ]
+   ],
+   "style": "amber_dash",
+   "note": "approximate: her daily positions before 24 Nov are not published"
+  },
+  "rec": {
+   "pts": [
+    [
+     -27.3333,
+     36.9333
+    ],
+    [
+     -24.9643,
+     37.0416
+    ]
+   ],
+   "style": "amber_dash",
+   "note": "approximate: only the two end positions (24 Nov log, 25 Nov slate) are recorded; the line between them is not a recorded track"
+  },
+  "gap": {
+   "pts": [
+    [
+     -24.9643,
+     37.0416
+    ],
+    [
+     -17.25,
+     38.3333
+    ]
+   ],
+   "style": "ivory_dot"
+  },
+  "bearing": {
+   "pts": [
+    [
+     -25.0122,
+     36.9492
+    ],
+    [
+     -24.9643,
+     37.0416
+    ]
+   ],
+   "style": "bearing",
+   "note": "the slate's bearing: eastern point SSW 6 nmi, i.e. the ship 6 nmi NNE of it"
+  }
+ },
+ "frames": [
+  {
+   "img": "B01",
+   "center": [
+    -24.6,
+    36.72
+   ],
+   "span": 7.5,
+   "grid": 1,
+   "lines": [
+    "route",
+    "rec"
+   ],
+   "texts": [
+    {
+     "lon": -25.5,
+     "lat": 38.05,
+     "text": "São Miguel",
+     "style": "note",
+     "scale": 0.95
+    },
+    {
+     "lon": -25.62,
+     "lat": 36.8,
+     "text": "Santa Maria",
+     "style": "note",
+     "scale": 0.95
+    },
+    {
+     "lon": -27.0,
+     "lat": 38.3,
+     "text": "Azores",
+     "style": "sea",
+     "scale": 1.1
+    }
+   ],
+   "points": [
+    {
+     "id": "P24",
+     "label": {
+      "dx": 36,
+      "dy": -178,
+      "align": "left",
+      "lines": [
+       [
+        "24 NOV · LOG",
+        "date"
+       ],
+       [
+        "36°56′N 27°20′W",
+        "coord"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "P25",
+     "focus": true,
+     "label": {
+      "dx": 70,
+      "dy": 90,
+      "head_scale": 1.0,
+      "lines": [
+       [
+        "LAST WRITTEN",
+        "head"
+       ],
+       [
+        "POSITION",
+        "head"
+       ],
+       [
+        "25 NOV 1872 · 8 A.M.",
+        "date"
+       ],
+       [
+        "6 miles off Santa Maria · approx.",
+        "coord"
+       ],
+       [
+        "from the ship's slate",
+        "note"
+       ]
+      ]
+     }
+    }
+   ],
+   "scale_x": 150,
+   "grid_skip": [
+    "37°N"
+   ]
+  },
+  {
+   "img": "B02",
+   "center": [
+    -48.0,
+    41.6
+   ],
+   "span": 64,
+   "grid": 10,
+   "rose": [
+    1610,
+    1000,
+    78
+   ],
+   "lines": [
+    "route",
+    "rec"
+   ],
+   "texts": [
+    {
+     "lon": -60,
+     "lat": 36.0,
+     "text": "North Atlantic Ocean",
+     "style": "sea",
+     "scale": 0.9
+    }
+   ],
+   "places": [
+    {
+     "id": "NY",
+     "dx": 22,
+     "dy": 44,
+     "anchor": "la",
+     "big": true,
+     "sea_side": true
+    }
+   ],
+   "points": [
+    {
+     "id": "P24"
+    },
+    {
+     "id": "P25",
+     "focus": true,
+     "label": {
+      "dx": -40,
+      "dy": 80,
+      "align": "right",
+      "lines": [
+       [
+        "25 NOV · LAST ENTRY",
+        "date"
+       ],
+       [
+        "off the Azores",
+        "note"
+       ]
+      ]
+     }
+    }
+   ],
+   "boxes": [
+    {
+     "x": 470,
+     "y": 330,
+     "lines": [
+      "SAILED NOVEMBER 1872",
+      "New York for Genoa",
+      "10 aboard: the captain, his wife,",
+      "their daughter, aged two, 7 crew"
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "tr",
+   "line_labels": [
+    {
+     "line": "route",
+     "at": 0.52,
+     "text": "route approx.",
+     "off": 44
+    }
+   ]
+  },
+  {
+   "img": "B03",
+   "center": [
+    -24.93,
+    37.0
+   ],
+   "span": 0.95,
+   "grid": 0.16666667,
+   "no_waterlines": false,
+   "waterline_scale": 1.6,
+   "lines": [
+    "rec",
+    "bearing"
+   ],
+   "texts": [
+    {
+     "lon": -25.11,
+     "lat": 36.965,
+     "text": "Santa Maria",
+     "style": "land",
+     "scale": 1.0
+    }
+   ],
+   "places": [
+    {
+     "id": "SMEAST",
+     "dx": 14,
+     "dy": 30,
+     "anchor": "lm",
+     "sea_side": true
+    }
+   ],
+   "points": [
+    {
+     "id": "P25",
+     "focus": true,
+     "label": {
+      "dx": 190,
+      "dy": -360,
+      "gap": 175,
+      "head_scale": 1.0,
+      "lines": [
+       [
+        "LAST ENTRY",
+        "head"
+       ],
+       [
+        "25 NOV 1872 · 8 A.M.",
+        "date"
+       ],
+       [
+        "“At 8, Eastern point bore SSW.",
+        "note"
+       ],
+       [
+        "6 miles distant.”",
+        "note"
+       ],
+       [
+        "position approx.",
+        "coord"
+       ],
+       [
+        "often given as 37°01′N 25°01′W",
+        "coord"
+       ]
+      ]
+     }
+    }
+   ],
+   "cartouche_pos": "bl"
+  },
+  {
+   "img": "B04",
+   "center": [
+    -17.0,
+    38.3
+   ],
+   "span": 20,
+   "grid": 2,
+   "lines": [
+    "route",
+    "rec",
+    "gap"
+   ],
+   "texts": [
+    {
+     "lon": -24.1,
+     "lat": 39.05,
+     "text": "Azores",
+     "style": "sea"
+    }
+   ],
+   "places": [
+    {
+     "id": "LISBON",
+     "dx": -22,
+     "dy": 0,
+     "anchor": "rm",
+     "sea_side": true
+    }
+   ],
+   "points": [
+    {
+     "id": "P25",
+     "label": {
+      "dx": -10,
+      "dy": 62,
+      "align": "left",
+      "lines": [
+       [
+        "25 NOV · LAST ENTRY",
+        "date"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "FOUND",
+     "focus": true,
+     "label": {
+      "dx": 40,
+      "dy": 100,
+      "lines": [
+       [
+        "FOUND",
+        "head"
+       ],
+       [
+        "NO ONE ABOARD",
+        "head"
+       ],
+       [
+        "4 DEC 1872 · ABOUT 1 P.M.",
+        "date"
+       ],
+       [
+        "38°20′N 17°15′W",
+        "coord"
+       ],
+       [
+        "by the brigantine Dei Gratia",
+        "note"
+       ]
+      ]
+     }
+    }
+   ],
+   "cartouche_pos": "tr",
+   "line_labels": [
+    {
+     "line": "gap",
+     "at": 0.5,
+     "text": "9 days · no entries",
+     "off": -52,
+     "scale": 1.15
+    },
+    {
+     "line": "gap",
+     "at": 0.5,
+     "text": "nearly 400 nautical miles",
+     "off": 60,
+     "scale": 1.15
+    }
+   ],
+   "grid_skip": [
+    "36°N",
+    "38°N"
+   ]
+  },
+  {
+   "img": "B05",
+   "center": [
+    -32.0,
+    40.0
+   ],
+   "span": 88,
+   "grid": 10,
+   "rose": [
+    330,
+    790,
+    110
+   ],
+   "lines": [
+    "route",
+    "rec",
+    "gap"
+   ],
+   "texts": [
+    {
+     "lon": -31,
+     "lat": 47.0,
+     "text": "North Atlantic Ocean",
+     "style": "sea",
+     "scale": 1.05
+    }
+   ],
+   "places": [
+    {
+     "id": "NY",
+     "dx": 18,
+     "dy": 36,
+     "anchor": "la",
+     "sea_side": true
+    },
+    {
+     "id": "GENOA",
+     "dx": -14,
+     "dy": -14,
+     "anchor": "rd"
+    }
+   ],
+   "points": [
+    {
+     "id": "P25"
+    },
+    {
+     "id": "FOUND",
+     "focus": true,
+     "label": {
+      "dx": -60,
+      "dy": -200,
+      "align": "right",
+      "lines": [
+       [
+        "FOUND ADRIFT",
+        "date"
+       ],
+       [
+        "4 DEC 1872",
+        "coord"
+       ]
+      ]
+     }
+    }
+   ],
+   "boxes": [
+    {
+     "x": 655,
+     "y": 790,
+     "lines": [
+      "THE TEN",
+      "Her one boat was missing.",
+      "None of the ten was",
+      "ever seen again."
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "tr",
+   "grid_skip": [
+    "40°N"
+   ]
+  }
+ ]
+}

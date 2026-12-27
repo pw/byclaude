@@ -679,3 +679,13 @@ over-performs is a cheap signal for which ones to make as films.
   RE-READ before 12-28 23:45Z.
 - Read: primary = avg watch at 12h vs same-day house median; win = >=2 of 3 at >=1.5x, or any >=1,000 @72h -> batch of 6.
 - Next concepts to try if this one loses: LONG-FORM (70-90 s full story, same house look); a code-drawn MAP of the last route.
+
+## 2026-12-27: batch 10 queued; slot1845 deployed; CHART concept arm built + scheduled
+- slot1845-1229 DEPLOYED (tools/slot_gate.py early|late gates the 18:45Z and 21:45Z slot3 crons; first early day 12-30).
+- Batch 10 (analysis/batch10-0103.json): 12 films, main to 01-03 01:45Z, slot3 to 01-02. Substitutions: pdpearl -> pdmoliere (dup of posted
+  pdvermeer), pdflorentine -> pdattila (diamond found 2025). pdbosch moved to last slot3 (same painting as opgarden 12-28). 11/12 checker FIX,
+  all applied; pdbosch B01 tiny nudes in the 500-year-old painting left as is (deviation, logged).
+- Concept arm `chart` (analysis/chart-0103.json): code-drawn sea charts (tools/chart.py, Natural Earth) carry the telling. chartceleste
+  2608872226285345 12-29, chartbaychimo 1728903668595120 12-31, chartwaratah 3804924062999428 01-02, all 23:45Z, AI label, registered in
+  extras.json (concept chart, imagery chart). Read on avg watch vs the same-day house median (win 2 of 3 >= median; lose all three < 5 s).
+- Garden's copyright re-read 12-27: complete, no matches.

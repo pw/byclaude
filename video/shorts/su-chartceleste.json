@@ -1,0 +1,49 @@
+{
+ "out": "short-su-chartceleste",
+ "concept": "chart",
+ "kicker": "THE MARY CELESTE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "chartceleste",
+   "img": "B01",
+   "vo": "This is the last place anyone wrote down the Mary Celeste's position: eight in the morning, the twenty-fifth of November, eighteen seventy-two.",
+   "cap": "LAST WRITTEN\nPOSITION",
+   "amber": true
+  },
+  {
+   "src": "chartceleste",
+   "img": "B02",
+   "vo": "She had sailed from New York for Genoa with ten aboard: the captain, his wife, their two-year-old daughter and seven crew.",
+   "cap": "TEN\nABOARD"
+  },
+  {
+   "src": "chartceleste",
+   "img": "B03",
+   "vo": "The entry, on the ship's slate, put an island of the Azores six miles off. It was the last entry.",
+   "cap": "6 MILES OFF\nSANTA MARIA"
+  },
+  {
+   "src": "chartceleste",
+   "img": "B04",
+   "vo": "Nine days later, another ship found her nearly four hundred miles east, under sail and empty. Her one boat was gone.",
+   "cap": "NO ONE\nABOARD"
+  },
+  {
+   "src": "chartceleste",
+   "img": "B05",
+   "vo": "None of the ten was ever seen again. Why they left her has never been proved.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "charts drawn from the record · Natural Earth"
+}

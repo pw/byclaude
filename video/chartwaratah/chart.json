@@ -1,0 +1,597 @@
+{
+ "name": "chartwaratah",
+ "cartouche": {
+  "title": "WARATAH",
+  "lines": [
+   "Blue Anchor Line steamer",
+   "Durban for Cape Town · July 1909"
+  ]
+ },
+ "points": {
+  "SIGHT": {
+   "lon": 29.0661,
+   "lat": -32.3678,
+   "approx_nmi": 8,
+   "src": "About 9:30 a.m. 27 July 1909 the Clan MacIntyre lost sight of the Waratah, about abeam the Mbashe (Bashee) River, about 12 miles out (Chief Officer Phillips's statement, per Waratah Revisited 2026; Wikipedia: '10 miles abeam of the Mbashe River delta'; 1909 press: about 15 miles off the Bashee). No sea coordinates published (Wikipedia's 31°21'S 29°03'E is inland, not used). Ring = ~11 nmi SE of the Mbashe mouth (-32.25, 28.90), 8 nmi radius, approx."
+  },
+  "SIGNAL": {
+   "lon": 29.95,
+   "lat": -31.62,
+   "approx_nmi": 7,
+   "src": "About 6 a.m. 27 July 1909 the Waratah overtook the Clan MacIntyre and the ships exchanged names by lamp, while approaching Cape Hermes (Port St. Johns); the Clan MacIntyre was abeam Cape Hermes at 7:11, 13.5 miles off (Chief Officer Phillips's statement, per Waratah Revisited 2026; Wikipedia: overtook near Port St. Johns). Mark = roughly an hour's steaming NE of a point 13.5 nmi SE of Cape Hermes; 7 nmi radius, approx."
+  }
+ },
+ "places": {
+  "DURBAN": {
+   "lon": 31.03,
+   "lat": -29.87,
+   "name": "Durban"
+  },
+  "CAPETOWN": {
+   "lon": 18.42,
+   "lat": -33.92,
+   "name": "Cape Town"
+  },
+  "PSJ": {
+   "lon": 29.54,
+   "lat": -31.63,
+   "name": "Port St. Johns"
+  },
+  "EL": {
+   "lon": 27.89,
+   "lat": -33.02,
+   "name": "East London"
+  },
+  "PE": {
+   "lon": 25.6,
+   "lat": -33.96,
+   "name": "Port Elizabeth"
+  },
+  "PSHEP": {
+   "lon": 30.45,
+   "lat": -30.74,
+   "name": "Port Shepstone"
+  },
+  "MBASHE": {
+   "lon": 28.9,
+   "lat": -32.25,
+   "name": "Mbashe River mouth",
+   "kind": "cape"
+  },
+  "AGULHAS": {
+   "lon": 20.01,
+   "lat": -34.83,
+   "name": "Cape Agulhas",
+   "kind": "cape"
+  }
+ },
+ "lines": {
+  "route": {
+   "pts": [
+    [
+     31.1,
+     -29.92
+    ],
+    [
+     31.0,
+     -30.25
+    ],
+    [
+     30.65,
+     -30.85
+    ],
+    [
+     30.25,
+     -31.3
+    ],
+    [
+     29.95,
+     -31.62
+    ],
+    [
+     29.6,
+     -31.95
+    ],
+    [
+     29.0661,
+     -32.3678
+    ]
+   ],
+   "style": "amber_dash",
+   "note": "approximate: her track is not published; drawn offshore through the approx. 6 a.m. and 9:30 a.m. marks"
+  },
+  "planned": {
+   "pts": [
+    [
+     29.0661,
+     -32.3678
+    ],
+    [
+     28.2,
+     -33.05
+    ],
+    [
+     27.0,
+     -33.55
+    ],
+    [
+     25.95,
+     -34.25
+    ],
+    [
+     24.0,
+     -34.45
+    ],
+    [
+     22.0,
+     -34.45
+    ],
+    [
+     20.0,
+     -35.05
+    ],
+    [
+     18.25,
+     -34.55
+    ],
+    [
+     18.2,
+     -34.1
+    ],
+    [
+     18.33,
+     -33.86
+    ],
+    [
+     18.42,
+     -33.9
+    ]
+   ],
+   "style": "ivory_dot",
+   "note": "intended passage to Cape Town, never made: illustrative course only"
+  }
+ },
+ "frames": [
+  {
+   "img": "B01",
+   "center": [
+    29.0,
+    -32.55
+   ],
+   "span": 1.7,
+   "grid": 0.25,
+   "lines": [
+    "route",
+    "planned"
+   ],
+   "texts": [
+    {
+     "lon": 29.47,
+     "lat": -32.44,
+     "text": "Indian Ocean",
+     "style": "sea",
+     "scale": 0.9
+    }
+   ],
+   "places": [
+    {
+     "id": "MBASHE",
+     "dx": -16,
+     "dy": -4,
+     "anchor": "rm"
+    }
+   ],
+   "points": [
+    {
+     "id": "SIGHT",
+     "focus": true,
+     "label": {
+      "dx": -40,
+      "dy": 150,
+      "align": "left",
+      "head_scale": 0.92,
+      "lines": [
+       [
+        "LAST CONFIRMED",
+        "head"
+       ],
+       [
+        "SIGHTING",
+        "head"
+       ],
+       [
+        "27 JULY 1909 · ABOUT 9:30 A.M.",
+        "date"
+       ],
+       [
+        "off the Mbashe River · approx.",
+        "coord"
+       ],
+       [
+        "seen from the Clan MacIntyre",
+        "note"
+       ]
+      ]
+     }
+    }
+   ],
+   "cartouche_pos": "bl",
+   "scale_x": 1330,
+   "scale_y": 150,
+   "line_labels": [
+    {
+     "line": "planned",
+     "at_ll": [
+      28.72,
+      -32.62
+     ],
+     "text": "intended course",
+     "off": 44
+    }
+   ]
+  },
+  {
+   "img": "B02",
+   "center": [
+    30.0,
+    -31.35
+   ],
+   "span": 6.2,
+   "grid": 1,
+   "lines": [
+    "route"
+   ],
+   "rose": [
+    1620,
+    880,
+    70
+   ],
+   "texts": [
+    {
+     "lon": 31.55,
+     "lat": -31.1,
+     "text": "Indian Ocean",
+     "style": "sea"
+    }
+   ],
+   "places": [
+    {
+     "id": "DURBAN",
+     "dx": -18,
+     "dy": 0,
+     "anchor": "rm",
+     "big": true
+    },
+    {
+     "id": "PSJ",
+     "dx": -14,
+     "dy": 0,
+     "anchor": "rm"
+    }
+   ],
+   "points": [
+    {
+     "id": "SIGHT",
+     "focus": true,
+     "label": {
+      "dx": 60,
+      "dy": -70,
+      "align": "left",
+      "lines": [
+       [
+        "27 JULY · MORNING",
+        "date"
+       ],
+       [
+        "last seen · approx.",
+        "coord"
+       ]
+      ]
+     }
+    }
+   ],
+   "boxes": [
+    {
+     "x": 110,
+     "y": 330,
+     "scale": 0.9,
+     "lines": [
+      "26 JULY 1909 · EVENING",
+      "Durban for Cape Town",
+      "211 aboard:",
+      "92 passengers, 119 crew"
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "tl",
+   "scale_x": 1220,
+   "scale_y": 130
+  },
+  {
+   "img": "B03",
+   "center": [
+    29.5,
+    -32.08
+   ],
+   "span": 3.0,
+   "grid": 0.5,
+   "lines": [
+    "route",
+    "planned"
+   ],
+   "texts": [
+    {
+     "lon": 30.45,
+     "lat": -32.35,
+     "text": "Indian Ocean",
+     "style": "sea",
+     "scale": 0.9
+    }
+   ],
+   "places": [
+    {
+     "id": "MBASHE",
+     "dx": -16,
+     "dy": -4,
+     "anchor": "rm"
+    },
+    {
+     "id": "PSJ",
+     "dx": -14,
+     "dy": 0,
+     "anchor": "rm"
+    }
+   ],
+   "points": [
+    {
+     "id": "SIGNAL",
+     "label": {
+      "dx": 80,
+      "dy": -30,
+      "align": "left",
+      "lines": [
+       [
+        "6 A.M. · SIGNALS",
+        "date"
+       ],
+       [
+        "names by lamp",
+        "coord"
+       ],
+       [
+        "approx.",
+        "coord"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "SIGHT",
+     "focus": true,
+     "label": {
+      "dx": 90,
+      "dy": 30,
+      "align": "left",
+      "lines": [
+       [
+        "ABOUT 9:30 · LAST SEEN",
+        "date"
+       ],
+       [
+        "off the Mbashe River · approx.",
+        "coord"
+       ]
+      ]
+     }
+    }
+   ],
+   "boxes": [
+    {
+     "x": 110,
+     "y": 90,
+     "lines": [
+      "27 JULY 1909",
+      "She overtook the",
+      "Clan MacIntyre."
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "tl",
+   "scale_x": 150,
+   "scale_y": 740,
+   "line_labels": [
+    {
+     "line": "planned",
+     "at_ll": [
+      28.85,
+      -32.52
+     ],
+     "text": "intended course",
+     "off": -40
+    }
+   ],
+   "cartouche": false
+  },
+  {
+   "img": "B04",
+   "center": [
+    24.9,
+    -33.3
+   ],
+   "span": 16.5,
+   "grid": 2,
+   "lines": [
+    "route",
+    "planned"
+   ],
+   "texts": [
+    {
+     "lon": 28.4,
+     "lat": -35.3,
+     "text": "Indian Ocean",
+     "style": "sea",
+     "scale": 1.1
+    },
+    {
+     "lon": 25.6,
+     "lat": -32.1,
+     "text": "South Africa",
+     "style": "land"
+    }
+   ],
+   "places": [
+    {
+     "id": "DURBAN",
+     "dx": -16,
+     "dy": 0,
+     "anchor": "rm"
+    },
+    {
+     "id": "EL",
+     "dx": 10,
+     "dy": 40,
+     "anchor": "la",
+     "sea_side": true
+    },
+    {
+     "id": "PE",
+     "dx": -16,
+     "dy": -26,
+     "anchor": "rb"
+    },
+    {
+     "id": "CAPETOWN",
+     "dx": 18,
+     "dy": -16,
+     "anchor": "lb",
+     "big": true
+    }
+   ],
+   "points": [
+    {
+     "id": "SIGHT",
+     "focus": true,
+     "label": {
+      "dx": 40,
+      "dy": 40,
+      "align": "left",
+      "lines": [
+       [
+        "9:30 · last seen",
+        "coord"
+       ]
+      ]
+     }
+    }
+   ],
+   "boxes": [
+    {
+     "x": 150,
+     "y": 905,
+     "lines": [
+      "CAPE TOWN · DUE 29 JULY",
+      "She never arrived."
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "tl",
+   "scale_x": 1260,
+   "scale_y": 140,
+   "line_labels": [
+    {
+     "line": "planned",
+     "at": 0.5,
+     "text": "intended course",
+     "off": 40,
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "img": "B05",
+   "center": [
+    27.0,
+    -31.5
+   ],
+   "span": 36,
+   "grid": 5,
+   "lines": [
+    "route",
+    "planned"
+   ],
+   "texts": [
+    {
+     "lon": 35.5,
+     "lat": -35.6,
+     "text": "Indian Ocean",
+     "style": "sea",
+     "scale": 1.1
+    },
+    {
+     "lon": 17.0,
+     "lat": -38.3,
+     "text": "Atlantic Ocean",
+     "style": "sea"
+    },
+    {
+     "lon": 25.0,
+     "lat": -26.5,
+     "text": "Africa",
+     "style": "land"
+    }
+   ],
+   "places": [
+    {
+     "id": "DURBAN",
+     "dx": -16,
+     "dy": 0,
+     "anchor": "rm"
+    },
+    {
+     "id": "CAPETOWN",
+     "dx": -16,
+     "dy": 0,
+     "anchor": "rm",
+     "sea_side": true
+    }
+   ],
+   "points": [
+    {
+     "id": "SIGHT",
+     "focus": true
+    }
+   ],
+   "boxes": [
+    {
+     "x": 1740,
+     "y": 360,
+     "anchor": "right",
+     "amber": true,
+     "lines": [
+      "THE 211",
+      "No confirmed trace of",
+      "the ship, or of anyone",
+      "aboard, has ever",
+      "been found."
+     ]
+    }
+   ],
+   "cartouche_pos": "tr",
+   "scale_x": 1180,
+   "scale_y": 200,
+   "line_labels": [
+    {
+     "line": "planned",
+     "at": 0.4,
+     "text": "intended course",
+     "off": 44,
+     "scale": 1.1
+    }
+   ]
+  }
+ ],
+ "borders": false
+}

@@ -1,0 +1,201 @@
+{
+ "title": "The Baychimo (chart)",
+ "subtitle": "Arctic Alaska · 1931–1969",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "code-drawn navigator's charts from the published positions (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A cargo ship left in the Arctic ice was seen drifting, empty, for thirty-eight years. Alaska, nineteen thirty-one.",
+   "cap": "SEEN FOR\n38 YEARS",
+   "amber": true,
+   "img": "B01",
+   "picture": "CODE-DRAWN CHART (2026, Claude), Mercator, Natural Earth coastline: the coast at Barrow (Utqiaġvik) and Point Barrow, Chukchi and Beaufort Seas; an amber dashed ring labelled 'LEFT IN THE ICE / OCT – NOV 1931 / off Barrow · approx. / her hold full of furs'. The ring is an approximate area, not her exact position; a modern drawing, not a period chart."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The Baychimo, her hold full of furs, was trapped near Barrow. Her remaining crew camped nearby. After a November blizzard, she was gone.",
+   "cap": "GONE IN\nA BLIZZARD",
+   "img": "B02",
+   "picture": "CODE-DRAWN CHART (2026): wider view around Barrow; the approx. 1931 ring plus two faint ivory dashed circles, drawn on the sea only, at 45 and 70 statute miles (39 and 61 nmi) from it, labelled '45 mi' and '70 mi', a scale bar in statute miles, and a box '24 NOV 1931 · BLIZZARD / After it, she was gone. / Days later: seen 45 – 70 miles away / accounts differ · no exact spot'. The circles show distance only, not where she was."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Days later, a hunter saw her miles away. In nineteen thirty-three, she was sighted again off Wainwright.",
+   "cap": "OFF\nWAINWRIGHT",
+   "img": "B03",
+   "picture": "CODE-DRAWN CHART (2026): the coast from Icy Cape to Barrow; an amber dashed circle 12 statute miles (10.4 nmi) around Wainwright, drawn on the sea only, labelled 'AUG 1933 / about 12 miles off Wainwright / locked in the ice · approx.' (the circle is the 12-mile distance, the side and exact spot are not recorded); the 1931 ring small near Barrow; labels Wainwright, Barrow, Icy Cape, Alaska."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "For decades, hunters, travellers and passing ships kept reporting her. Some climbed aboard. No one ever brought her in.",
+   "cap": "NEVER\nBROUGHT IN",
+   "img": "B04",
+   "picture": "CODE-DRAWN CHART (2026): northern Alaska from Icy Cape's longitude past Barrow, Chukchi and Beaufort Seas, the two earlier rings small (sea only) with Barrow and Wainwright named, a box 'SIGHTED AGAIN AND AGAIN / 1932 – 1962: hunters, travellers, ships / some climbed aboard / most give no exact position'. Later sightings are not plotted because most have no exact position."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The last report, in nineteen sixty-nine, put her in the ice between Icy Cape and Point Barrow. She has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "CODE-DRAWN CHART (2026): the coast from Icy Cape to Point Barrow with a soft, wide amber wash on the sea only, lying between the two capes, labelled 'somewhere in here · approx.' (no line, no point), and a box '1969 · LAST REPORTED / frozen in the pack ice / between Icy Cape and Point Barrow'. The wash marks the stretch named in the report, not a track or a wreck site."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "SS Baychimo, a Hudson's Bay Company cargo steamer, became trapped in pack ice off northern Alaska near Barrow in autumn 1931 (1 Oct per Wikipedia; crew walked ~1/2 mile of ice to Barrow; ADN: reached Barrow 18 Sept, close to shore), with a cargo of furs (chart ring 'off Barrow · approx.', 'her hold full of furs'; 'A cargo ship left in the Arctic ice', 'Alaska, nineteen thirty-one', 'her hold full of furs, was trapped near Barrow')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/"
+   ]
+  },
+  {
+   "claim": "She was reported seen, crewless, until 1969, 38 years after she was abandoned (cap 'SEEN FOR 38 YEARS'; 'seen drifting, empty, for thirty-eight years')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://www.historicmysteries.com/ss-baychimo/",
+    "https://boingboing.net/2026/01/16/the-ghost-ship-that-drifted-the-arctic-for-38-years.html"
+   ]
+  },
+  {
+   "claim": "Most crew were flown out (22 on 15 Oct 1931); the captain and remaining men (15) built a shelter and camped to wait near the ship (Wikipedia: wooden shelter 'some distance away'; ADN: 'a shelter on land'; ExplorersWeb: on the ice near the ship — accounts differ, so VO says only 'camped nearby') ('Her remaining crew camped nearby')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/"
+   ]
+  },
+  {
+   "claim": "After a blizzard on 24 November 1931 the ship was gone from where she had been held ('After a November blizzard, she was gone'; box '24 NOV 1931 · BLIZZARD / After it, she was gone.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/"
+   ]
+  },
+  {
+   "claim": "Days later an Inuk (Inuit) hunter reported her some distance away: 45 mi (Wikipedia, '45 mi south'), 72 km 'south' (ExplorersWeb), about 70 miles from the crew's shelter (ADN, trappers). Chart: ivory distance circles at 45 and 70 statute miles, sea only, labelled '45 mi'/'70 mi', statute-mile scale bar, box 'accounts differ · no exact spot' ('Days later, a hunter saw her miles away')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/"
+   ]
+  },
+  {
+   "claim": "In August 1933 she was sighted near / about 12 miles off Wainwright, Alaska, locked in ice (Wikipedia: 11 Aug 1933, 12 mi off Wainwright; ADN: Aug 1933 'locked in ice near Wainwright'). Chart: amber dashed circle of 12 statute miles (10.4 nmi) around Wainwright (Natural Earth populated place 70.637N 160.038W), drawn on the sea only, labelled approx. ('In nineteen thirty-three, she was sighted again off Wainwright')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/"
+   ]
+  },
+  {
+   "claim": "Sightings continued for decades (1932 Leslie Melvin travelling by dog sled; 1932/1933 Inupiat boarded her; 1934 the schooner Trader's crew boarded; 1935; 1939 Capt. Hugh Polson's reported boarding, ADN 'dubious'; 1962 Inuit), some boarding her, but she was never recovered; most give no exact position (the 1933 Wainwright report, plotted on B03, is the exception), so no later sighting is plotted ('For decades, hunters, travellers and passing ships kept reporting her. Some climbed aboard. No one ever brought her in.'; box 'most give no exact position')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/"
+   ]
+  },
+  {
+   "claim": "The last reported sighting, 1969 (by Inupiat), had her frozen in the pack ice between Icy Cape and Point Barrow (ADN 'between Icy Cape and Point Barrow'; Wikipedia, tagged citation needed; HistoricMysteries). Chart: soft amber wash on the sea only, clipped between the meridians of the two capes, labelled 'somewhere in here · approx.', no line (Icy Cape 70.330N 161.874W, Point Barrow 71.389N 156.479W, Wikipedia coordinates), no point ('The last report, in nineteen sixty-nine, put her in the ice between Icy Cape and Point Barrow')",
+   "sources": [
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://www.historicmysteries.com/ss-baychimo/"
+   ]
+  },
+  {
+   "claim": "She has never been found; a 2006 Alaskan effort to locate her found nothing; no wreck reported 2024-2026 (Boing Boing Jan 2026 retelling still unfound) ('She has never been found', cap 'NEVER FOUND', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Baychimo",
+    "https://explorersweb.com/exploration-mysteries-baychimo-ghost-ship/",
+    "https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/",
+    "https://boingboing.net/2026/01/16/the-ghost-ship-that-drifted-the-arctic-for-38-years.html"
+   ]
+  },
+  {
+   "claim": "Charts: coastline/land Natural Earth 10m (public domain), drawn in code (Mercator) by reels_lab/tools/chart.py; all sighting areas are approximate and labelled so",
+   "sources": [
+    "https://www.naturalearthdata.com/about/terms-of-use/",
+    "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartbaychimo/images/B01.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartbaychimo/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Baychimo), Anchorage Daily News 2023, ExplorersWeb: CODE-DRAWN CHART (2026, Claude), Mercator, Natural Earth coastline: the coast at Barrow (Utqiaġvik) and Point Barrow, Chukchi and Beaufort Seas; an amber dashed ring labelled 'LEFT IN THE ICE / OCT – NOV 1931 / off Barrow · approx. / her hold full of furs'. The ring is an approximate area, not her exact position; a modern drawing, not a period chart.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B02",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartbaychimo/images/B02.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartbaychimo/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Baychimo), Anchorage Daily News 2023, ExplorersWeb: CODE-DRAWN CHART (2026): wider view around Barrow; the approx. 1931 ring plus two faint ivory dashed circles, drawn on the sea only, at 45 and 70 statute miles (39 and 61 nmi) from it, labelled '45 mi' and '70 mi', a scale bar in statute miles, and a box '24 NOV 1931 · BLIZZARD / After it, she was gone. / Days later: seen 45 – 70 miles away / accounts differ · no exact spot'. The circles show distance only, not where she was.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B03",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartbaychimo/images/B03.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartbaychimo/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Baychimo), Anchorage Daily News 2023, ExplorersWeb: CODE-DRAWN CHART (2026): the coast from Icy Cape to Barrow; an amber dashed circle 12 statute miles (10.4 nmi) around Wainwright, drawn on the sea only, labelled 'AUG 1933 / about 12 miles off Wainwright / locked in the ice · approx.' (the circle is the 12-mile distance, the side and exact spot are not recorded); the 1931 ring small near Barrow; labels Wainwright, Barrow, Icy Cape, Alaska.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B04",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartbaychimo/images/B04.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartbaychimo/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Baychimo), Anchorage Daily News 2023, ExplorersWeb: CODE-DRAWN CHART (2026): northern Alaska from Icy Cape's longitude past Barrow, Chukchi and Beaufort Seas, the two earlier rings small (sea only) with Barrow and Wainwright named, a box 'SIGHTED AGAIN AND AGAIN / 1932 – 1962: hunters, travellers, ships / some climbed aboard / most give no exact position'. Later sightings are not plotted because most have no exact position.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B05",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartbaychimo/images/B05.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartbaychimo/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Baychimo), Anchorage Daily News 2023, ExplorersWeb: CODE-DRAWN CHART (2026): the coast from Icy Cape to Point Barrow with a soft, wide amber wash on the sea only, lying between the two capes, labelled 'somewhere in here · approx.' (no line, no point), and a box '1969 · LAST REPORTED / frozen in the pack ice / between Icy Cape and Point Barrow'. The wash marks the stretch named in the report, not a track or a wreck site.",
+   "orig_size": "1800x1200",
+   "crop": null
+  }
+ ],
+ "images_note": "No photographs or generated images: five charts drawn in code (Mercator) by reels_lab/tools/chart.py from chart.json, over Natural Earth 10m coastlines (public domain); no Baychimo sighting has an exact recorded position, so every one is drawn as a labelled approximate ring or band."
+}

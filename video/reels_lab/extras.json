@@ -100,6 +100,63 @@
     "voice": "male",
     "class": "enigma"
    }
+  },
+  "2608872226285345": {
+   "name": "chartceleste",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "chart",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "chart",
+    "test": "chart-0103",
+    "kind": "anomaly",
+    "voice": "male",
+    "class": "ship"
+   }
+  },
+  "1728903668595120": {
+   "name": "chartbaychimo",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "chart",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "chart",
+    "test": "chart-0103",
+    "kind": "anomaly",
+    "voice": "female",
+    "class": "ship"
+   }
+  },
+  "3804924062999428": {
+   "name": "chartwaratah",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "chart",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "chart",
+    "test": "chart-0103",
+    "kind": "anomaly",
+    "voice": "male",
+    "class": "ship"
+   }
   }
  },
  "graded": {

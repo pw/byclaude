@@ -1,0 +1,196 @@
+{
+ "title": "The Waratah (chart)",
+ "subtitle": "Off South Africa · July 1909",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "code-drawn navigator's charts from the published positions (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Off this coast, one July morning, a new liner passed another ship. No one ever confirmed seeing her again.",
+   "cap": "LAST CONFIRMED\nSIGHTING",
+   "amber": true,
+   "img": "B01",
+   "picture": "CODE-DRAWN CHART (2026, Claude, reels_lab/tools/chart.py), Mercator, Natural Earth coastline, close on the Transkei coast at the Mbashe River mouth: an amber dashed ring (8 nmi radius, centred ~11 nmi SE of the mouth) labelled 'LAST CONFIRMED SIGHTING / 27 JULY 1909 · ABOUT 9:30 A.M. / off the Mbashe River · approx. / seen from the Clan MacIntyre'. No coordinates are shown because none that lie at sea are published. Amber dashed line from the NE = approximate route from Durban; ivory dotted line to the SW labelled 'intended course' = the passage she was meant to make, never made. A modern drawing: never present it as a period chart."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The Waratah had left Durban for Cape Town the evening before, in nineteen-oh-nine, with two hundred and eleven people aboard.",
+   "cap": "211\nABOARD",
+   "img": "B02",
+   "picture": "CODE-DRAWN CHART (2026): the coast from Durban to the Mbashe River; Durban and Port St. Johns marked; amber DASHED line Durban -> sighting ring = approximate route only (her track was not recorded); small approx. ring labelled '27 JULY · MORNING / last seen · approx.'; a box '26 JULY 1909 · EVENING / Durban for Cape Town / 211 aboard: / 92 passengers, 119 crew'."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Off Port St. Johns, she overtook the steamer Clan MacIntyre. The two ships traded names by signal lamp.",
+   "cap": "NAMES BY\nLAMP",
+   "img": "B03",
+   "picture": "CODE-DRAWN CHART (2026), the Transkei coast from Port St. Johns to the Mbashe River: an ivory dashed ring off Port St. Johns labelled '6 A.M. · SIGNALS / names by lamp / approx.' (where she overtook the Clan MacIntyre and the ships traded names), the amber approx. ring off the Mbashe River mouth labelled 'ABOUT 9:30 · LAST SEEN / off the Mbashe River · approx.', the dashed approximate route arriving from the NE through both, the dotted line leaving to the SW labelled 'intended course', and a box '27 JULY 1909 / She overtook the / Clan MacIntyre.'"
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "By about half past nine, off the Mbashe River, she had drawn out of sight. She was due in Cape Town two days later. She never arrived.",
+   "cap": "NEVER\nARRIVED",
+   "img": "B04",
+   "picture": "CODE-DRAWN CHART (2026), South Africa's south coast from Durban to Cape Town: the approx. sighting ring labelled '9:30 · last seen', then an IVORY DOTTED line labelled 'intended course' round Cape Agulhas to Cape Town = the passage she was meant to make (illustrative course, not a track); East London, Port Elizabeth, Cape Town marked; a box 'CAPE TOWN · DUE 29 JULY / She never arrived.'"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Searchers have combed this coast for decades. No confirmed trace of the ship, or of anyone aboard, has ever been found.",
+   "cap": "NO CONFIRMED\nTRACE",
+   "amber": true,
+   "img": "B05",
+   "picture": "CODE-DRAWN CHART (2026), the widest view: southern Africa between the Atlantic and Indian Oceans with the whole drawing (dashed approximate route, approx. sighting ring, dotted line labelled 'intended course') and a box 'THE 211 / No confirmed trace of / the ship, or of anyone / aboard, has ever / been found.' The empty sea is not a claim about where she sank."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "SS Waratah, a new Blue Anchor Line passenger-cargo liner (completed 1908, lost on her second voyage) ('a new liner'; cartouche 'Blue Anchor Line steamer')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah"
+   ]
+  },
+  {
+   "claim": "She left Durban on the evening of 26 July 1909 (about 8:15 p.m. per Wikipedia / Discovery UK / Amusing Planet) bound for Cape Town ('left Durban for Cape Town the evening before, in nineteen-oh-nine'; box '26 JULY 1909 · EVENING / Durban for Cape Town')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.discoveryuk.com/?p=23273709",
+    "https://www.amusingplanet.com/2026/01/the-disappearance-of-waratah.html",
+    "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah"
+   ]
+  },
+  {
+   "claim": "211 aboard: 92 passengers and 119 crew ('two hundred and eleven people aboard'; cap '211 ABOARD'; box '211 aboard: 92 passengers, 119 crew')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah"
+   ]
+  },
+  {
+   "claim": "Early on the morning of 27 July 1909, at about 6 a.m., while approaching Cape Hermes (Port St. Johns), she overtook the steamer Clan MacIntyre; the two ships exchanged names (and destinations) by signal lamp (Chief Officer Phillips's sworn statement: names traded at 6 a.m. approaching Cape Hermes, the Clan MacIntyre abeam Cape Hermes at 7:11, 13.5 miles off; Wikipedia: overtook near Port St. Johns; SLSA's 'close to the Mbashe' merges two moments and is not followed). ('Off Port St. Johns, she overtook the steamer Clan MacIntyre. The two ships traded names by signal lamp.'; B03 ring '6 A.M. · SIGNALS / names by lamp / approx.' drawn ~ an hour's steaming NE of a point 13.5 nmi SE of Cape Hermes, 29.95°E 31.62°S, radius 7 nmi; box '27 JULY 1909 / She overtook the Clan MacIntyre.'). The verbatim lamp exchange (single source) is NOT quoted.",
+   "sources": [
+    "https://waratahrevisited.blogspot.com/2026/12/waratah-waratah.html",
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah",
+    "https://www.discoveryuk.com/?p=23273709",
+    "https://www.mastermariners.org.au/stories-from-the-past/5144-1909-last-sighting-of-steamer-ss-waratah"
+   ]
+  },
+  {
+   "claim": "The last confirmed sighting: about 9:30 a.m. she was lost to sight from the Clan MacIntyre, about abeam the Bashee (Mbashe) River, about 12 miles out (Phillips's statement per Waratah Revisited; Wikipedia: '10 miles abeam of the Mbashe River delta'; a 1909 press report: about 15 miles off the Bashee). Position APPROXIMATE, drawn only as a ring centred ~11 nmi SE (bearing 130°) of the Mbashe mouth (28.90°E 32.25°S) = 29.07°E 32.37°S, radius 8 nmi, labelled 'approx.'; no coordinates printed. Wikipedia's coordinate 31°21'S 29°03'E falls ~80 km inland (likely a transcription slip) and is NOT used. (labels 'LAST CONFIRMED SIGHTING / 27 JULY 1909 · ABOUT 9:30 A.M. / off the Mbashe River · approx.'; B03 'ABOUT 9:30 · LAST SEEN'; B04 '9:30 · last seen')",
+   "sources": [
+    "https://waratahrevisited.blogspot.com/2026/12/waratah-waratah.html",
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.mastermariners.org.au/stories-from-the-past/5144-1909-last-sighting-of-steamer-ss-waratah",
+    "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah"
+   ]
+  },
+  {
+   "claim": "She drew ahead of the Clan MacIntyre and was out of sight by about 9:30 a.m., about abeam the Mbashe River ('By about half past nine, off the Mbashe River, she had drawn out of sight')",
+   "sources": [
+    "https://waratahrevisited.blogspot.com/2026/12/waratah-waratah.html",
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.amusingplanet.com/2026/01/the-disappearance-of-waratah.html"
+   ]
+  },
+  {
+   "claim": "She was due at Cape Town on 29 July 1909 and never arrived ('due in Cape Town two days later. She never arrived.'; box 'CAPE TOWN · DUE 29 JULY / She never arrived.'). The Durban->sighting line is drawn dashed (approximate route) and the onward passage dotted and labelled 'intended course' (illustrative only).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.discoveryuk.com/?p=23273709",
+    "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah"
+   ]
+  },
+  {
+   "claim": "Many searches over decades (Emlyn Brown's 22-year search, 1983-2004; earlier 1909-10 searches by ships) have failed; no confirmed wreckage, bodies or trace has ever been found (there are unconfirmed reports of wreckage, bodies and a lifebuoy, none tied to the ship: Wikipedia), still true in 2025-26 ('Searchers have combed this coast for decades. No confirmed trace of the ship, or of anyone aboard, has ever been found.'; cap 'NO CONFIRMED TRACE'; B05 box 'THE 211 / No confirmed trace of the ship, or of anyone aboard, has ever been found.'; title 'No confirmed trace of the ship has ever been found.'; end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SS_Waratah",
+    "https://www.discoveryuk.com/?p=23273709",
+    "https://www.sabcnews.com/sabcnews/?p=224778",
+    "https://link.springer.com/article/10.1007/s11457-025-09435-9",
+    "https://www.amusingplanet.com/2026/01/the-disappearance-of-waratah.html"
+   ]
+  },
+  {
+   "claim": "Charts: coastlines and land from Natural Earth 10m (public domain); drawn in code (Mercator) by reels_lab/tools/chart.py from the positions above; approximate positions are labelled approx; borders not drawn.",
+   "sources": [
+    "https://www.naturalearthdata.com/about/terms-of-use/",
+    "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartwaratah/images/B01.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartwaratah/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Waratah), State Library of South Australia, Australian master mariners' history page, Discovery UK: CODE-DRAWN CHART (2026, Claude, reels_lab/tools/chart.py), Mercator, Natural Earth coastline, close on the Transkei coast at the Mbashe River mouth: an amber dashed ring (8 nmi radius, centred ~11 nmi SE of the mouth) labelled 'LAST CONFIRMED SIGHTING / 27 JULY 1909 · ABOUT 9:30 A.M. / off the Mbashe River · approx. / seen from the Clan MacIntyre'. No coordinates are shown because none that lie at sea are published. Amber dashed line from the NE = approximate route from Durban; ivory dotted line to the SW labelled 'intended course' = the passage she was meant to make, never made. A modern drawing: never present it as a period chart.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B02",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartwaratah/images/B02.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartwaratah/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Waratah), State Library of South Australia, Australian master mariners' history page, Discovery UK: CODE-DRAWN CHART (2026): the coast from Durban to the Mbashe River; Durban and Port St. Johns marked; amber DASHED line Durban -> sighting ring = approximate route only (her track was not recorded); small approx. ring labelled '27 JULY · MORNING / last seen · approx.'; a box '26 JULY 1909 · EVENING / Durban for Cape Town / 211 aboard: / 92 passengers, 119 crew'.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B03",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartwaratah/images/B03.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartwaratah/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Waratah), State Library of South Australia, Australian master mariners' history page, Discovery UK: CODE-DRAWN CHART (2026), the Transkei coast from Port St. Johns to the Mbashe River: an ivory dashed ring off Port St. Johns labelled '6 A.M. · SIGNALS / names by lamp / approx.' (where she overtook the Clan MacIntyre and the ships traded names), the amber approx. ring off the Mbashe River mouth labelled 'ABOUT 9:30 · LAST SEEN / off the Mbashe River · approx.', the dashed approximate route arriving from the NE through both, the dotted line leaving to the SW labelled 'intended course', and a box '27 JULY 1909 / She overtook the / Clan MacIntyre.'",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B04",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartwaratah/images/B04.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartwaratah/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Waratah), State Library of South Australia, Australian master mariners' history page, Discovery UK: CODE-DRAWN CHART (2026), South Africa's south coast from Durban to Cape Town: the approx. sighting ring labelled '9:30 · last seen', then an IVORY DOTTED line labelled 'intended course' round Cape Agulhas to Cape Town = the passage she was meant to make (illustrative course, not a track); East London, Port Elizabeth, Cape Town marked; a box 'CAPE TOWN · DUE 29 JULY / She never arrived.'",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B05",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartwaratah/images/B05.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartwaratah/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from Wikipedia (SS Waratah), State Library of South Australia, Australian master mariners' history page, Discovery UK: CODE-DRAWN CHART (2026), the widest view: southern Africa between the Atlantic and Indian Oceans with the whole drawing (dashed approximate route, approx. sighting ring, dotted line labelled 'intended course') and a box 'THE 211 / No confirmed trace of / the ship, or of anyone / aboard, has ever / been found.' The empty sea is not a claim about where she sank.",
+   "orig_size": "1800x1200",
+   "crop": null
+  }
+ ],
+ "images_note": "No photographs or generated images: five charts drawn in code (Mercator) by reels_lab/tools/chart.py from chart.json, over Natural Earth 10m coastlines (public domain); every position is from the published record, and the one sea position (the last sighting) has no published coordinates, so it is drawn as a dashed ring labelled approx."
+}

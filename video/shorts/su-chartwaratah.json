@@ -1,0 +1,49 @@
+{
+ "out": "short-su-chartwaratah",
+ "concept": "chart",
+ "kicker": "THE WARATAH",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "chartwaratah",
+   "img": "B01",
+   "vo": "Off this coast, one July morning, a new liner passed another ship. No one ever confirmed seeing her again.",
+   "cap": "LAST CONFIRMED\nSIGHTING",
+   "amber": true
+  },
+  {
+   "src": "chartwaratah",
+   "img": "B02",
+   "vo": "The Waratah had left Durban for Cape Town the evening before, in nineteen-oh-nine, with two hundred and eleven people aboard.",
+   "cap": "211\nABOARD"
+  },
+  {
+   "src": "chartwaratah",
+   "img": "B03",
+   "vo": "Off Port St. Johns, she overtook the steamer Clan MacIntyre. The two ships traded names by signal lamp.",
+   "cap": "NAMES BY\nLAMP"
+  },
+  {
+   "src": "chartwaratah",
+   "img": "B04",
+   "vo": "By about half past nine, off the Mbashe River, she had drawn out of sight. She was due in Cape Town two days later. She never arrived.",
+   "cap": "NEVER\nARRIVED"
+  },
+  {
+   "src": "chartwaratah",
+   "img": "B05",
+   "vo": "Searchers have combed this coast for decades. No confirmed trace of the ship, or of anyone aboard, has ever been found.",
+   "cap": "NO CONFIRMED\nTRACE",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "charts drawn from the record · Natural Earth"
+}

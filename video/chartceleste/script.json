@@ -1,0 +1,199 @@
+{
+ "title": "The Mary Celeste (chart)",
+ "subtitle": "The North Atlantic · November–December 1872",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "code-drawn navigator's charts from the published positions (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This is the last place anyone wrote down the Mary Celeste's position: eight in the morning, the twenty-fifth of November, eighteen seventy-two.",
+   "cap": "LAST WRITTEN\nPOSITION",
+   "amber": true,
+   "img": "B01",
+   "picture": "CODE-DRAWN CHART (2026, Claude, reels_lab/tools/chart.py), Mercator, Natural Earth coastline: the Azores (São Miguel, Santa Maria) with the 24 Nov 1872 log position (36°56'N 27°20'W, fix mark) joined by an amber DASHED line (only the two end positions are recorded; not a recorded track) to the 25 Nov 8 a.m. slate position, drawn as an amber dashed ring labelled approx. (about 6 nmi NNE of Santa Maria's eastern point). The dashed line from the west = approximate route. A modern drawing: never present it as a period chart or the ship's own plot."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "She had sailed from New York for Genoa with ten aboard: the captain, his wife, their two-year-old daughter and seven crew.",
+   "cap": "TEN\nABOARD",
+   "img": "B02",
+   "picture": "CODE-DRAWN CHART (2026): the North Atlantic from New York to the Azores; New York marked; a DASHED amber line New York -> 24 Nov position labelled 'route approx.' (her daily positions before 24 Nov are not published), then a dashed segment to the approx. 25 Nov ring; a box: 'SAILED NOVEMBER 1872 / New York for Genoa / 10 aboard: the captain, his wife, their daughter, aged two, 7 crew'. The dashed line is not her actual track."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The entry, on the ship's slate, put an island of the Azores six miles off. It was the last entry.",
+   "cap": "6 MILES OFF\nSANTA MARIA",
+   "img": "B03",
+   "picture": "CODE-DRAWN CHART (2026), close on Santa Maria (Natural Earth 10m coastline, coarse at this scale): a dashed bearing line from the island's eastern point running NNE 6 nmi (the slate's 'At 8, Eastern point bore SSW. 6 miles distant.'), ending in an amber dashed ring of 4 nmi labelled 'position approx.' and 'often given as 37°01'N 25°01'W' (that point lies ~3 nmi from the bearing end, inside the ring); the 24->25 Nov line is dashed (end positions only)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Nine days later, another ship found her nearly four hundred miles east, under sail and empty. Her one boat was gone.",
+   "cap": "NO ONE\nABOARD",
+   "img": "B04",
+   "picture": "CODE-DRAWN CHART (2026): Azores to Portugal; the approx. 25 Nov ring, an IVORY DOTTED line (= unknown: nine days, no entries; not a track) labelled '9 days · no entries' / 'nearly 400 nautical miles' to the fix mark at 38°20'N 17°15'W labelled 'FOUND / NO ONE ABOARD / 4 DEC 1872 · ABOUT 1 P.M. / 38°20'N 17°15'W / by the brigantine Dei Gratia'; Lisbon marked."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "None of the ten was ever seen again. Why they left her has never been proved.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true,
+   "img": "B05",
+   "picture": "CODE-DRAWN CHART (2026), the widest view: North Atlantic from New York to Genoa with the whole drawing (dashed approximate route, dashed segment between the two recorded positions, dotted unknown gap, found point labelled 'FOUND ADRIFT / 4 DEC 1872') and a box 'THE TEN / Her one boat was missing. / None of the ten was ever seen again.' The empty sea is not a claim about where the boat went."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Mary Celeste's last known written position was an entry on the ship's log slate at 8 a.m. on 25 November 1872, off Santa Maria Island in the Azores; the slate read 'At 8, Eastern point bore SSW. 6 miles distant.' (quoted verbatim on the B03 chart; maryceleste.net paraphrases it as 'Eastern point of St. Mary's bore SSW 6 miles') (B01 'the last place anyone wrote down the Mary Celeste's position: eight in the morning, the twenty-fifth of November, eighteen seventy-two'; B03 'The entry, on the ship's slate, put an island of the Azores six miles off. It was the last entry.'; cap '6 MILES OFF SANTA MARIA')",
+   "sources": [
+    "https://marycelestemystery.blogspot.com/2010/04/theory.html",
+    "https://maryceleste.net/facts.htm",
+    "https://findingaids.library.dal.ca/uploads/r/dalhousie-university-archives/4/0/6/406f350931dfe9db69ee4326246c77c1df2d9b1bf1945e5532659f2fe2bb4855/b1326dd6-cef4-4643-8641-e7aeaf9fcd49-MS-2-518_1_11_2.pdf",
+    "https://en.wikipedia.org/wiki/Mary_Celeste"
+   ]
+  },
+  {
+   "claim": "Chart position for 25 Nov is APPROXIMATE: the slate gives a bearing, not coordinates. Plotted 6 nmi NNE (bearing 022.5°) of Santa Maria's easternmost Natural Earth coastline vertex (25.012°W 36.949°N) = 24.964°W 37.042°N, ringed 4 nmi and labelled 'position approx.'. The commonly published figure 37°01'N 25°01'W (Wikipedia; Dalhousie archive document; maryceleste.net: coordinates 'not given in the testimony' and 'would appear to be') lies ~3 nmi away inside the ring and is quoted on B03 as 'often given as'. American Heritage: six miles north-east of Santa Maria (consistent direction). The line drawn between the 24 Nov log fix and the 25 Nov slate position is DASHED: only its two end positions are recorded.",
+   "sources": [
+    "https://maryceleste.net/facts.htm",
+    "https://findingaids.library.dal.ca/uploads/r/dalhousie-university-archives/4/0/6/406f350931dfe9db69ee4326246c77c1df2d9b1bf1945e5532659f2fe2bb4855/b1326dd6-cef4-4643-8641-e7aeaf9fcd49-MS-2-518_1_11_2.pdf",
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.americanheritage.com/mystery-mary-celeste"
+   ]
+  },
+  {
+   "claim": "The last entry in the log book proper, 24 November 1872, gave 36°56'N 27°20'W (plotted as a fix mark labelled '24 NOV · LOG'; as transcribed; one 1923 newspaper OCR gives 27°25'W, treated as an error)",
+   "sources": [
+    "https://maryceleste.net/facts.htm",
+    "https://capegazette.com/node/181816",
+    "https://findingaids.library.dal.ca/uploads/r/dalhousie-university-archives/4/0/6/406f350931dfe9db69ee4326246c77c1df2d9b1bf1945e5532659f2fe2bb4855/b1326dd6-cef4-4643-8641-e7aeaf9fcd49-MS-2-518_1_11_2.pdf"
+   ]
+  },
+  {
+   "claim": "She sailed from New York for Genoa in November 1872 (left her pier 5 Nov, put to sea 7 Nov per Wikipedia/RMG; maryceleste.net gives 4 Nov; the chart says only 'SAILED NOVEMBER 1872'); the route New York -> 24 Nov position is drawn DASHED as approximate because her earlier positions are not published",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://maryceleste.net/facts.htm"
+   ]
+  },
+  {
+   "claim": "Ten aboard: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia Matilda and seven crew ('ten aboard: the captain, his wife, their two-year-old daughter and seven crew', cap 'TEN ABOARD')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.britannica.com/topic/Mary-Celeste"
+   ]
+  },
+  {
+   "claim": "Nine days later (4 December 1872, about 1 p.m. land time; 5 Dec sea time) the brigantine Dei Gratia found her at 38°20'N 17°15'W, nearly 400 nautical miles from the last-entry position, under partial sail, with no one aboard ('Nine days later, another ship found her nearly four hundred miles east, under sail and empty'; chart label '4 DEC 1872 · ABOUT 1 P.M. / 38°20'N 17°15'W / by the brigantine Dei Gratia'). Computed distance from the plotted 25 Nov position: ~375 nmi, ENE.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://maryceleste.net/facts.htm",
+    "https://www.britannica.com/topic/Mary-Celeste"
+   ]
+  },
+  {
+   "claim": "Her only boat (a yawl) was missing ('Her one boat was gone'; chart box 'Her one boat was missing. / None of the ten was ever seen again.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.britannica.com/topic/Mary-Celeste"
+   ]
+  },
+  {
+   "claim": "None of the ten was ever found or seen again; why they abandoned the ship has never been established (theories only; a 2026 ethanol-vapour study/documentary is a proposal, not proof) ('None of the ten was ever seen again. Why they left her has never been proved.', cap 'NEVER SEEN AGAIN', end 'Still unsolved.')",
+   "sources": [
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.smithsonianmag.com/smart-news/an-abandoned-merchant-ship-was-discovered-floating-in-the-atlantic-1872-the-mystery-its-crew-never-solved-180985547/",
+    "https://en.wikipedia.org/wiki/Mary_Celeste"
+   ]
+  },
+  {
+   "claim": "Caption: she was found seaworthy",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.smithsonianmag.com/smart-news/an-abandoned-merchant-ship-was-discovered-floating-in-the-atlantic-1872-the-mystery-its-crew-never-solved-180985547/"
+   ]
+  },
+  {
+   "claim": "Charts: coastlines and land from Natural Earth 10m (public domain); drawn in code (Mercator) by reels_lab/tools/chart.py from the positions above; approximate positions are labelled approx.",
+   "sources": [
+    "https://www.naturalearthdata.com/about/terms-of-use/",
+    "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartceleste/images/B01.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartceleste/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from maryceleste.net facts, Dalhousie University Archives transcription, Wikipedia (Mary Celeste), Cape Gazette: CODE-DRAWN CHART (2026, Claude, reels_lab/tools/chart.py), Mercator, Natural Earth coastline: the Azores (São Miguel, Santa Maria) with the 24 Nov 1872 log position (36°56'N 27°20'W, fix mark) joined by an amber DASHED line (only the two end positions are recorded; not a recorded track) to the 25 Nov 8 a.m. slate position, drawn as an amber dashed ring labelled approx. (about 6 nmi NNE of Santa Maria's eastern point). The dashed line from the west = approximate route. A modern drawing: never present it as a period chart or the ship's own plot.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B02",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartceleste/images/B02.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartceleste/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from maryceleste.net facts, Dalhousie University Archives transcription, Wikipedia (Mary Celeste), Cape Gazette: CODE-DRAWN CHART (2026): the North Atlantic from New York to the Azores; New York marked; a DASHED amber line New York -> 24 Nov position labelled 'route approx.' (her daily positions before 24 Nov are not published), then a dashed segment to the approx. 25 Nov ring; a box: 'SAILED NOVEMBER 1872 / New York for Genoa / 10 aboard: the captain, his wife, their daughter, aged two, 7 crew'. The dashed line is not her actual track.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B03",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartceleste/images/B03.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartceleste/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from maryceleste.net facts, Dalhousie University Archives transcription, Wikipedia (Mary Celeste), Cape Gazette: CODE-DRAWN CHART (2026), close on Santa Maria (Natural Earth 10m coastline, coarse at this scale): a dashed bearing line from the island's eastern point running NNE 6 nmi (the slate's 'At 8, Eastern point bore SSW. 6 miles distant.'), ending in an amber dashed ring of 4 nmi labelled 'position approx.' and 'often given as 37°01'N 25°01'W' (that point lies ~3 nmi from the bearing end, inside the ring); the 24->25 Nov line is dashed (end positions only).",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B04",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartceleste/images/B04.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartceleste/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from maryceleste.net facts, Dalhousie University Archives transcription, Wikipedia (Mary Celeste), Cape Gazette: CODE-DRAWN CHART (2026): Azores to Portugal; the approx. 25 Nov ring, an IVORY DOTTED line (= unknown: nine days, no entries; not a track) labelled '9 days · no entries' / 'nearly 400 nautical miles' to the fix mark at 38°20'N 17°15'W labelled 'FOUND / NO ONE ABOARD / 4 DEC 1872 · ABOUT 1 P.M. / 38°20'N 17°15'W / by the brigantine Dei Gratia'; Lisbon marked.",
+   "orig_size": "1800x1200",
+   "crop": null
+  },
+  {
+   "img": "B05",
+   "commons_file": "",
+   "url": "https://www.naturalearthdata.com/",
+   "file_url": "~/byclaude/video/chartceleste/images/B05.png",
+   "licence": "Public domain (Natural Earth data); drawing made by Claude",
+   "licence_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "author": "Claude (code-drawn, ~/byclaude/video/reels_lab/tools/chart.py, data ~/byclaude/video/chartceleste/chart.json)",
+   "date": "2026-12-27",
+   "depicts": "code-drawn chart, Natural Earth coastline (public domain), positions from maryceleste.net facts, Dalhousie University Archives transcription, Wikipedia (Mary Celeste), Cape Gazette: CODE-DRAWN CHART (2026), the widest view: North Atlantic from New York to Genoa with the whole drawing (dashed approximate route, dashed segment between the two recorded positions, dotted unknown gap, found point labelled 'FOUND ADRIFT / 4 DEC 1872') and a box 'THE TEN / Her one boat was missing. / None of the ten was ever seen again.' The empty sea is not a claim about where the boat went.",
+   "orig_size": "1800x1200",
+   "crop": null
+  }
+ ],
+ "images_note": "No photographs or generated images: five charts drawn in code (Mercator) by reels_lab/tools/chart.py from chart.json, over Natural Earth 10m coastlines (public domain); every position is from the published record and approximate ones are drawn as dashed rings labelled approx."
+}

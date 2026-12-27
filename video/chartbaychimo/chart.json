@@ -1,0 +1,520 @@
+{
+ "name": "chartbaychimo",
+ "cartouche": {
+  "title": "BAYCHIMO",
+  "lines": [
+   "Hudson's Bay Company steamer",
+   "Arctic Alaska · 1931 – 1969"
+  ]
+ },
+ "points": {
+  "LEFT1931": {
+   "lon": -156.92,
+   "lat": 71.33,
+   "approx_nmi": 5,
+   "src": "1 Oct 1931 trapped in pack ice; crew walked ~1/2 mile of ice to Barrow (Wikipedia); Sept 1931 reached Barrow, close to shore (ADN). Ring = approx. 'off Barrow'"
+  }
+ },
+ "places": {
+  "BARROW": {
+   "lon": -156.789,
+   "lat": 71.291,
+   "name": "Barrow (Utqiaġvik)"
+  },
+  "PTBARROW": {
+   "lon": -156.479,
+   "lat": 71.389,
+   "name": "Point Barrow",
+   "kind": "cape"
+  },
+  "WAIN": {
+   "lon": -160.038,
+   "lat": 70.637,
+   "name": "Wainwright"
+  },
+  "ICY": {
+   "lon": -161.874,
+   "lat": 70.33,
+   "name": "Icy Cape",
+   "kind": "cape"
+  },
+  "PRUDHOE": {
+   "lon": -148.669,
+   "lat": 70.292,
+   "name": "Prudhoe Bay"
+  },
+  "PTHOPE": {
+   "lon": -166.808,
+   "lat": 68.348,
+   "name": "Point Hope"
+  }
+ },
+ "lines": {},
+ "frames": [
+  {
+   "img": "B01",
+   "center": [
+    -157.25,
+    71.42
+   ],
+   "span": 3.0,
+   "grid": 0.5,
+   "texts": [
+    {
+     "lon": -158.1,
+     "lat": 71.62,
+     "text": "Chukchi Sea",
+     "style": "sea"
+    },
+    {
+     "lon": -156.2,
+     "lat": 71.56,
+     "text": "Beaufort Sea",
+     "style": "sea",
+     "scale": 0.9
+    }
+   ],
+   "places": [
+    {
+     "id": "BARROW",
+     "dx": 8,
+     "dy": 40,
+     "anchor": "la"
+    },
+    {
+     "id": "PTBARROW",
+     "dx": 16,
+     "dy": -14,
+     "anchor": "ld",
+     "sea_side": true
+    }
+   ],
+   "points": [
+    {
+     "id": "LEFT1931",
+     "focus": true,
+     "label": {
+      "dx": -90,
+      "dy": -470,
+      "align": "right",
+      "head_scale": 1.1,
+      "lines": [
+       [
+        "LEFT IN THE ICE",
+        "head"
+       ],
+       [
+        "OCT – NOV 1931",
+        "date"
+       ],
+       [
+        "off Barrow · approx.",
+        "coord"
+       ],
+       [
+        "her hold full of furs",
+        "note"
+       ]
+      ]
+     },
+     "sea_only": true
+    }
+   ],
+   "cartouche_pos": "tr",
+   "scale_x": 150,
+   "scale_y": 200
+  },
+  {
+   "img": "B02",
+   "center": [
+    -157.5,
+    71.32
+   ],
+   "span": 6.5,
+   "grid": 1,
+   "texts": [
+    {
+     "lon": -158.0,
+     "lat": 71.51,
+     "text": "Chukchi Sea",
+     "style": "sea",
+     "scale": 0.85
+    },
+    {
+     "lon": -155.4,
+     "lat": 71.66,
+     "text": "Beaufort Sea",
+     "style": "sea"
+    }
+   ],
+   "places": [
+    {
+     "id": "BARROW",
+     "dx": -70,
+     "dy": 100,
+     "anchor": "la"
+    }
+   ],
+   "rings": [
+    {
+     "center": [
+      -156.92,
+      71.33
+     ],
+     "r_nmi": [
+      39,
+      61
+     ],
+     "alpha": 230,
+     "width": 2.6,
+     "sea_only": true,
+     "ring_labels": [
+      {
+       "r_nmi": 39,
+       "angle": 270,
+       "text": "45 mi"
+      },
+      {
+       "r_nmi": 61,
+       "angle": 270,
+       "text": "70 mi"
+      }
+     ]
+    }
+   ],
+   "points": [
+    {
+     "id": "LEFT1931",
+     "focus": true,
+     "sea_only": true
+    }
+   ],
+   "boxes": [
+    {
+     "x": 1740,
+     "anchor": "right",
+     "y": 800,
+     "lines": [
+      "24 NOV 1931 · BLIZZARD",
+      "After it, she was gone.",
+      "Days later: seen 45 – 70 miles away",
+      "accounts differ · no exact spot"
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "tl",
+   "scale_x": 150,
+   "scale_y": 200,
+   "scale_unit": "mi"
+  },
+  {
+   "img": "B03",
+   "center": [
+    -159.4,
+    70.88
+   ],
+   "span": 7.5,
+   "grid": 1,
+   "texts": [
+    {
+     "lon": -158.7,
+     "lat": 71.5,
+     "text": "Chukchi Sea",
+     "style": "sea"
+    },
+    {
+     "lon": -158.4,
+     "lat": 70.62,
+     "text": "Alaska",
+     "style": "land",
+     "scale": 1.2
+    }
+   ],
+   "places": [
+    {
+     "id": "BARROW",
+     "dx": 16,
+     "dy": 26,
+     "anchor": "la",
+     "name": "Barrow"
+    },
+    {
+     "id": "WAIN",
+     "dx": 18,
+     "dy": 26,
+     "anchor": "la"
+    },
+    {
+     "id": "ICY",
+     "dx": -14,
+     "dy": -40,
+     "anchor": "rd",
+     "sea_side": true
+    }
+   ],
+   "rings": [
+    {
+     "center": [
+      -160.038,
+      70.637
+     ],
+     "r_nmi": [
+      10.4
+     ],
+     "amber": true,
+     "alpha": 255,
+     "label": {
+      "dx": -20,
+      "dy": -450,
+      "align": "right",
+      "gap": 140,
+      "head_scale": 1.0,
+      "lines": [
+       [
+        "AUG 1933",
+        "head"
+       ],
+       [
+        "about 12 miles off Wainwright",
+        "coord"
+       ],
+       [
+        "locked in the ice · approx.",
+        "note"
+       ]
+      ]
+     },
+     "sea_only": true,
+     "fill": 30
+    }
+   ],
+   "points": [
+    {
+     "id": "LEFT1931",
+     "sea_only": true
+    }
+   ],
+   "cartouche_pos": "tl",
+   "scale_x": 1110,
+   "scale_y": 210,
+   "grid_skip": [
+    "71°N",
+    "162°W"
+   ]
+  },
+  {
+   "img": "B04",
+   "center": [
+    -157.0,
+    71.3
+   ],
+   "span": 22.0,
+   "grid": 2,
+   "rose": [
+    1590,
+    620,
+    80
+   ],
+   "texts": [
+    {
+     "lon": -163.2,
+     "lat": 71.45,
+     "text": "Chukchi Sea",
+     "style": "sea"
+    },
+    {
+     "lon": -151.0,
+     "lat": 72.1,
+     "text": "Beaufort Sea",
+     "style": "sea"
+    },
+    {
+     "lon": -156.5,
+     "lat": 69.6,
+     "text": "Alaska",
+     "style": "land",
+     "scale": 1.3
+    }
+   ],
+   "places": [
+    {
+     "id": "BARROW",
+     "name": "Barrow",
+     "dx": -40,
+     "dy": -8,
+     "anchor": "rm",
+     "sea_side": true
+    },
+    {
+     "id": "WAIN",
+     "dx": 14,
+     "dy": 22,
+     "anchor": "la"
+    }
+   ],
+   "rings": [
+    {
+     "center": [
+      -160.038,
+      70.637
+     ],
+     "r_nmi": [
+      10.4
+     ],
+     "amber": true,
+     "alpha": 200,
+     "sea_only": true
+    }
+   ],
+   "points": [
+    {
+     "id": "LEFT1931",
+     "sea_only": true
+    }
+   ],
+   "boxes": [
+    {
+     "x": 150,
+     "y": 110,
+     "lines": [
+      "SIGHTED AGAIN AND AGAIN",
+      "1932 – 1962: hunters, travellers, ships",
+      "some climbed aboard",
+      "most give no exact position"
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "br",
+   "scale_x": 150,
+   "scale_y": 230
+  },
+  {
+   "img": "B05",
+   "center": [
+    -159.25,
+    71.1
+   ],
+   "span": 8.5,
+   "grid": 1,
+   "texts": [
+    {
+     "lon": -161.0,
+     "lat": 71.5,
+     "text": "Chukchi Sea",
+     "style": "sea"
+    },
+    {
+     "lon": -157.6,
+     "lat": 70.85,
+     "text": "Alaska",
+     "style": "land",
+     "scale": 1.2
+    },
+    {
+     "lon": -159.35,
+     "lat": 71.2,
+     "text": "somewhere in here · approx.",
+     "style": "note"
+    }
+   ],
+   "places": [
+    {
+     "id": "PTBARROW",
+     "dx": -24,
+     "dy": 6,
+     "anchor": "rm",
+     "sea_side": true
+    },
+    {
+     "id": "ICY",
+     "dx": -14,
+     "dy": -30,
+     "anchor": "rd",
+     "sea_side": true
+    }
+   ],
+   "points": [],
+   "boxes": [
+    {
+     "x": 1740,
+     "anchor": "right",
+     "y": 100,
+     "lines": [
+      "1969 · LAST REPORTED",
+      "frozen in the pack ice",
+      "between Icy Cape and Point Barrow"
+     ],
+     "amber": true
+    }
+   ],
+   "cartouche_pos": "br",
+   "scale_x": 150,
+   "scale_y": 1060,
+   "areas": [
+    {
+     "pts": [
+      [
+       -162.1,
+       70.42
+      ],
+      [
+       -161.0,
+       70.58
+      ],
+      [
+       -160.2,
+       70.74
+      ],
+      [
+       -159.2,
+       70.93
+      ],
+      [
+       -158.3,
+       71.03
+      ],
+      [
+       -157.4,
+       71.25
+      ],
+      [
+       -156.75,
+       71.42
+      ],
+      [
+       -156.45,
+       71.47
+      ]
+     ],
+     "width_nmi": 44,
+     "alpha": 0.55,
+     "close_inlets_px": 40,
+     "clip_poly": [
+      [
+       -161.874,
+       69.0
+      ],
+      [
+       -161.874,
+       73.5
+      ],
+      [
+       -156.479,
+       73.5
+      ],
+      [
+       -156.479,
+       69.0
+      ]
+     ],
+     "clip_blur_px": 22
+    }
+   ],
+   "grid_skip": [
+    "162°W"
+   ]
+  }
+ ]
+}

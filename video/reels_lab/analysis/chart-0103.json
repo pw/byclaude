@@ -8,5 +8,11 @@
   "chartwaratah": "SS Waratah, Durban -> Cape Town July 1909, last sighted / signalled off the Transkei coast; never found (waratah 968, waratahsearch 923)."
  },
  "posting": "Extras at 23:45Z via the Graph API scheduler, like the one-picture films (after opgarden 12-28): 12-29, 12-31, 01-02 if built and checked.",
- "read": "Concept arms are read on WATCH TIME first (avg watch / retention vs same-day house films; house ~7-9 s, concepts so far 2.8-5.2 s), then plays at 72h. Win = avg watch >= house median of the same days on 2 of 3. Lose = all three under 5 s. Otherwise between; note late climbers."
+ "read": "Concept arms are read on WATCH TIME first (avg watch / retention vs same-day house films; house ~7-9 s, concepts so far 2.8-5.2 s), then plays at 72h. Win = avg watch >= house median of the same days on 2 of 3. Lose = all three under 5 s. Otherwise between; note late climbers.",
+ "scheduled": {
+  "chartceleste": "2608872226285345 2026-12-29T23:45Z",
+  "chartbaychimo": "1728903668595120 2026-12-31T23:45Z",
+  "chartwaratah": "3804924062999428 2027-01-02T23:45Z"
+ },
+ "built": "2026-12-27: all checker fixes applied (build-chart.md FIXES lines), rc 0 (37.9/40.8/40.1 s; baychimo beat 2 whisper heard Wainwright as \"Wayne Rate\", accepted), frames + end stamp looked at, R2 sha = local, copyright clean"
 }

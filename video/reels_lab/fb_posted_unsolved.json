@@ -280,6 +280,14 @@
   "fb_published_at": "2026-10-25T15:45:39+00:00",
   "fb_video_id": "1849813716363549"
  },
+ "pdagatha": {
+  "fb_published_at": "2026-12-24T23:00:32+00:00",
+  "fb_video_id": "4752927488298151"
+ },
+ "pdalexandria": {
+  "fb_published_at": "2026-12-25T23:00:46+00:00",
+  "fb_video_id": "1195349329666532"
+ },
  "pdamundsen": {
   "fb_published_at": "2026-12-06T21:45:34+00:00",
   "fb_video_id": "1439899131268255"
@@ -291,6 +299,10 @@
  "pdandree": {
   "fb_published_at": "2026-11-27T21:45:37+00:00",
   "fb_video_id": "2378931002647622"
+ },
+ "pdausten": {
+  "fb_published_at": "2026-12-27T01:45:41+00:00",
+  "fb_video_id": "1513931154249253"
  },
  "pdbayeux": {
   "fb_published_at": "2026-12-15T15:45:29+00:00",
@@ -304,6 +316,10 @@
   "fb_published_at": "2026-11-26T21:45:34+00:00",
   "fb_video_id": "2113709199333966"
  },
+ "pdblackpaintings": {
+  "fb_published_at": "2026-12-23T21:45:27+00:00",
+  "fb_video_id": "1170409929033825"
+ },
  "pdboone": {
   "fb_published_at": "2026-12-09T15:45:39+00:00",
   "fb_video_id": "1172188738508743"
@@ -315,6 +331,10 @@
  "pdcezanne": {
   "fb_published_at": "2026-12-19T01:45:33+00:00",
   "fb_video_id": "1183244837519645"
+ },
+ "pdcolossus": {
+  "fb_published_at": "2026-12-26T23:00:29+00:00",
+  "fb_video_id": "1799319551752590"
  },
  "pdcrater": {
   "fb_published_at": "2026-12-05T21:47:50+00:00",
@@ -379,6 +399,10 @@
  "pdgreekfire": {
   "fb_published_at": "2026-12-17T21:45:34+00:00",
   "fb_video_id": "1151026807711731"
+ },
+ "pdhauser": {
+  "fb_published_at": "2026-12-26T01:45:30+00:00",
+  "fb_video_id": "1180153691075764"
  },
  "pdhemingway": {
   "fb_published_at": "2026-12-16T01:45:32+00:00",
@@ -476,6 +500,10 @@
   "fb_published_at": "2026-12-07T21:45:51+00:00",
   "fb_video_id": "29699982566298165"
  },
+ "pdnightbefore": {
+  "fb_published_at": "2026-12-24T21:45:35+00:00",
+  "fb_video_id": "2230467607681593"
+ },
  "pdnightwatch": {
   "fb_published_at": "2026-12-16T18:45:38+00:00",
   "fb_video_id": "1690868105976842"
@@ -540,6 +568,22 @@
   "fb_published_at": "2026-12-22T15:45:36+00:00",
   "fb_video_id": "934696656398262"
  },
+ "pdslocum": {
+  "fb_published_at": "2026-12-25T01:45:36+00:00",
+  "fb_video_id": "1694967988827678"
+ },
+ "pdstarbethlehem": {
+  "fb_published_at": "2026-12-25T21:45:32+00:00",
+  "fb_video_id": "2524265281444482"
+ },
+ "pdstgermain": {
+  "fb_published_at": "2026-12-24T01:45:34+00:00",
+  "fb_video_id": "1563588189166805"
+ },
+ "pdstorm": {
+  "fb_published_at": "2026-12-26T21:45:34+00:00",
+  "fb_video_id": "1510434687892903"
+ },
  "pdsweating": {
   "fb_published_at": "2026-12-20T21:45:33+00:00",
   "fb_video_id": "4168258076809311"
@@ -563,6 +607,10 @@
  "pdvermeer": {
   "fb_published_at": "2026-12-12T18:45:29+00:00",
   "fb_video_id": "1202142668814625"
+ },
+ "pdvivaldi": {
+  "fb_published_at": "2026-12-23T15:45:38+00:00",
+  "fb_video_id": "1175190171823135"
  },
  "pdwallenberg": {
   "fb_published_at": "2026-12-22T01:45:34+00:00",

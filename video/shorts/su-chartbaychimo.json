@@ -1,0 +1,49 @@
+{
+ "out": "short-su-chartbaychimo",
+ "concept": "chart",
+ "kicker": "THE BAYCHIMO",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "chartbaychimo",
+   "img": "B01",
+   "vo": "A cargo ship left in the Arctic ice was seen drifting, empty, for thirty-eight years. Alaska, nineteen thirty-one.",
+   "cap": "SEEN FOR\n38 YEARS",
+   "amber": true
+  },
+  {
+   "src": "chartbaychimo",
+   "img": "B02",
+   "vo": "The Baychimo, her hold full of furs, was trapped near Barrow. Her remaining crew camped nearby. After a November blizzard, she was gone.",
+   "cap": "GONE IN\nA BLIZZARD"
+  },
+  {
+   "src": "chartbaychimo",
+   "img": "B03",
+   "vo": "Days later, a hunter saw her miles away. In nineteen thirty-three, she was sighted again off Wainwright.",
+   "cap": "OFF\nWAINWRIGHT"
+  },
+  {
+   "src": "chartbaychimo",
+   "img": "B04",
+   "vo": "For decades, hunters, travellers and passing ships kept reporting her. Some climbed aboard. No one ever brought her in.",
+   "cap": "NEVER\nBROUGHT IN"
+  },
+  {
+   "src": "chartbaychimo",
+   "img": "B05",
+   "vo": "The last report, in nineteen sixty-nine, put her in the ice between Icy Cape and Point Barrow. She has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "charts drawn from the record · Natural Earth"
+}
