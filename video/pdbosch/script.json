@@ -1,0 +1,230 @@
+{
+ "title": "The Garden of Earthly Delights",
+ "subtitle": "Hieronymus Bosch · c.1490-1510 · Prado, Madrid",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A man whose body is a broken eggshell, and whose legs are trees. Hieronymus Bosch painted him more than five hundred years ago.",
+   "cap": "A BODY OF\nBROKEN EGG",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING (detail), Hieronymus Bosch, c.1490-1510, The Garden of Earthly Delights, right (Hell) panel, Prado, Madrid: the 'Tree Man', a pale figure whose torso is a broken eggshell with a tiny tavern scene inside, resting on two tree-trunk legs, a man's face looking back over its shoulder, a round disc on his head (its rim at the top edge). A detail of a painting, not a real creature or a photograph; tiny figures in the tavern are too small to show anatomy; nudes elsewhere in the panel are cropped out."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He is one small part of The Garden of Earthly Delights. Closed, its shutters show the world inside a clear globe.",
+   "cap": "EARTHLY\nDELIGHTS",
+   "img": "B02",
+   "picture": "OIL PAINTING in grisaille, Hieronymus Bosch, c.1490-1510: the two outer shutters of The Garden of Earthly Delights, closed, showing the Earth inside a transparent sphere (usually read as the world on the Third Day of Creation), a tiny God at upper left and a Latin inscription along the top. The real painted shutters, not a later copy."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Open, it runs from paradise, through a garden of strange pleasures, to hell.",
+   "cap": "PARADISE\nTO HELL",
+   "img": "B03",
+   "picture": "OIL PAINTING (detail), Hieronymus Bosch, c.1490-1510, The Garden of Earthly Delights, left (Eden / paradise) panel: the pink 'Fountain of Life' with an owl looking out of a round hole, exotic birds and a dark heap of glittering stones at its foot. One detail of paradise only; not the garden or the hell panel."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Bosch left no letters and no diary. Even who ordered it is not certain.",
+   "cap": "NO LETTERS.\nNO DIARY.",
+   "img": "B04",
+   "picture": "DRAWING (chalk), c.1550, attributed to Jacques Le Boucq, Recueil d'Arras (Arras, Bibliothèque municipale, ms. 266, fol. 275): portrait of an old man in a cap and buttoned jacket, inscribed below (cropped out here) 'Jeronimus Bos paintre'. Made decades after Bosch died in 1516: not drawn from life by a witness we can name, and not a self-portrait."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A warning against sin? A celebration of pleasure? Five hundred years on, what it means has never been settled.",
+   "cap": "NEVER\nSETTLED",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING (detail), Hieronymus Bosch, c.1490-1510, The Garden of Earthly Delights, top of the right (Hell) panel (Web Gallery of Art scan): dark cities burning at night, beams of light, a small boat, a lit gate with tiny far-off figures. A painted imagining of hell, not a real event or place."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The 'Tree Man' in the Hell (right) panel of Bosch's Garden of Earthly Delights has a torso formed from a broken / cracked eggshell, supported by tree-trunk-like legs (Wikipedia: 'The tree-man's torso is formed from a broken eggshell' on 'rotting tree trunks'; Sotheby's: 'decaying trunks and a cracked egg') ('A man whose body is a broken eggshell, and whose legs are trees', cap 'A BODY OF BROKEN EGG'). Belting's idea that the face is a self-portrait is a theory and is NOT said in vo/cap.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.sothebys.com/en/videos/hieronymus-bosch-the-garden-of-earthly-delights",
+    "https://smarthistory.org/bosch-the-garden-of-earthly-delights"
+   ]
+  },
+  {
+   "claim": "Hieronymus Bosch painted The Garden of Earthly Delights between about 1490 and 1510 (Prado record 1490-1500), i.e. more than five hundred years ago ('Hieronymus Bosch painted him more than five hundred years ago'; 'Five hundred years on'); Bosch died in 1516",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch",
+    "https://www.dailyartmagazine.com/garden-earthly-delights-fascinating-world-hieronymus-bosch/"
+   ]
+  },
+  {
+   "claim": "When the triptych is closed, its outer shutters show the world encased in a clear / transparent globe, probably the Third Day of Creation, in grisaille ('Closed, its shutters show the world inside a clear globe'; mymodernmet: 'encased in a clear globe')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch"
+   ]
+  },
+  {
+   "claim": "Open, the three inner panels run left to right from paradise (the Garden of Eden), through the central 'garden' of strange earthly pleasures, to Hell ('Open, it runs from paradise, through a garden of strange pleasures, to hell', cap 'PARADISE TO HELL')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch",
+    "https://bigthink.com/high-culture/garden-delights-hieronymus-bosch/"
+   ]
+  },
+  {
+   "claim": "Bosch left no written records, letters or diaries; nothing survives of his own thoughts about his work (Wikipedia: 'There is no surviving record of Bosch's thoughts'; mymodernmet: 'left behind no written records or diaries') ('Bosch left no letters and no diary', cap 'NO LETTERS. NO DIARY.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch"
+   ]
+  },
+  {
+   "claim": "Who commissioned the painting is not certain: Henry III of Nassau 'may have been the patron', Engelbrecht II of Nassau is another candidate; it is not known whether it was meant as an altarpiece ('Even who ordered it is not certain')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch",
+    "https://www.dailyartmagazine.com/garden-earthly-delights-fascinating-world-hieronymus-bosch/"
+   ]
+  },
+  {
+   "claim": "Its meaning has never been settled: art historians are divided over whether it is a moral warning against sin or a celebration of pleasure / innocence; experts 'still haven't reached a definitive conclusion' (Daily Art, Nov 2025); 'We may never fully know what it means' (mymodernmet); still debated in 2025 ('A warning against sin? A celebration of pleasure? ... what it means has never been settled', cap 'NEVER SETTLED', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://www.dailyartmagazine.com/garden-earthly-delights-fascinating-world-hieronymus-bosch/",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch",
+    "https://bigthink.com/high-culture/garden-delights-hieronymus-bosch/",
+    "https://eclecticlight.co/2025/11/30/the-earthly-delights-of-hieronymus-bosch-2/"
+   ]
+  },
+  {
+   "claim": "B05: the top of the Hell panel shows cities on fire at night with beams of light (Wikipedia: 'depicts cities on fire in the background'; Commons file description of WGA2526: 'long beams of light emitted from the burning city')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_-_Triptych_of_Garden_of_Earthly_Delights_(detail)_-_WGA2526.jpg"
+   ]
+  },
+  {
+   "claim": "Caption: the painting was first documented in 1517, one year after Bosch's death, in the palace of the Counts of Nassau in Brussels",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch"
+   ]
+  },
+  {
+   "claim": "Caption: it is in the Museo del Prado, Madrid (since 1939)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "https://mymodernmet.com/garden-of-earthly-delights-bosch"
+   ]
+  },
+  {
+   "claim": "B04 / caption: the portrait is a chalk drawing of c.1550 from the Recueil d'Arras, attributed to Jacques Le Boucq, inscribed 'Jeronimus Bos paintre', made decades after Bosch's death",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch.jpg",
+    "https://rkd.nl/explore/images/147204"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:J. Bosch The Garden of Earthly Delights (detail 6).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:J._Bosch_The_Garden_of_Earthly_Delights_(detail_6).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/J._Bosch_The_Garden_of_Earthly_Delights_%28detail_6%29.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Hieronymus Bosch",
+   "date": "between 1480 and 1505 (Commons); c.1490-1510",
+   "depicts": "OIL PAINTING (detail), Hieronymus Bosch, c.1490-1510, The Garden of Earthly Delights, right (Hell) panel, Prado, Madrid: the 'Tree Man', a pale figure whose torso is a broken eggshell with a tiny tavern scene inside, resting on two tree-trunk legs, a man's face looking back over its shoulder, a round disc on his head (its rim at the top edge). A detail of a painting, not a real creature or a photograph; tiny figures in the tavern are too small to show anatomy; nudes elsewhere in the panel are cropped out.",
+   "orig_size": "958x1249",
+   "crop": [
+    75,
+    458,
+    815,
+    1078
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:El Bosco - Tríptico del Jardín de las delicias.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:El_Bosco_-_Tr%C3%ADptico_del_Jard%C3%ADn_de_las_delicias.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/El_Bosco_-_Tr%C3%ADptico_del_Jard%C3%ADn_de_las_delicias.jpg",
+   "licence": "Public domain (PD-Art | PD-old-auto-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Hieronymus Bosch",
+   "date": "1490 - 1500",
+   "depicts": "OIL PAINTING in grisaille, Hieronymus Bosch, c.1490-1510: the two outer shutters of The Garden of Earthly Delights, closed, showing the Earth inside a transparent sphere (usually read as the world on the Third Day of Creation), a tiny God at upper left and a Latin inscription along the top. The real painted shutters, not a later copy.",
+   "orig_size": "1806x1920",
+   "crop": [
+    0,
+    40,
+    1806,
+    1846
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Bosch, Hieronymus - The Garden of Earthly Delights, left panel - Detail Fountain Of Life with owl (center).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bosch,_Hieronymus_-_The_Garden_of_Earthly_Delights,_left_panel_-_Detail_Fountain_Of_Life_with_owl_(center).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bosch%2C_Hieronymus_-_The_Garden_of_Earthly_Delights%2C_left_panel_-_Detail_Fountain_Of_Life_with_owl_%28center%29.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Hieronymus Bosch",
+   "date": "c.1490-1510",
+   "depicts": "OIL PAINTING (detail), Hieronymus Bosch, c.1490-1510, The Garden of Earthly Delights, left (Eden / paradise) panel: the pink 'Fountain of Life' with an owl looking out of a round hole, exotic birds and a dark heap of glittering stones at its foot. One detail of paradise only; not the garden or the hell panel.",
+   "orig_size": "2974x2076",
+   "crop": [
+    0,
+    0,
+    2974,
+    2076
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Jheronimus Bosch.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Jheronimus_Bosch.jpg",
+   "licence": "Public domain (PD-Art | PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Attributed to Jacques Le Boucq",
+   "date": "circa 1550",
+   "depicts": "DRAWING (chalk), c.1550, attributed to Jacques Le Boucq, Recueil d'Arras (Arras, Bibliothèque municipale, ms. 266, fol. 275): portrait of an old man in a cap and buttoned jacket, inscribed below (cropped out here) 'Jeronimus Bos paintre'. Made decades after Bosch died in 1516: not drawn from life by a witness we can name, and not a self-portrait.",
+   "orig_size": "2492x3508",
+   "crop": [
+    263,
+    131,
+    2282,
+    2150
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Hieronymus Bosch - Triptych of Garden of Earthly Delights (detail) - WGA2526.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_-_Triptych_of_Garden_of_Earthly_Delights_(detail)_-_WGA2526.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hieronymus_Bosch_-_Triptych_of_Garden_of_Earthly_Delights_%28detail%29_-_WGA2526.jpg",
+   "licence": "Public domain (PD-Art | PD-old-auto-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Hieronymus Bosch",
+   "date": "c.1490-1510",
+   "depicts": "OIL PAINTING (detail), Hieronymus Bosch, c.1490-1510, The Garden of Earthly Delights, top of the right (Hell) panel (Web Gallery of Art scan): dark cities burning at night, beams of light, a small boat, a lit gate with tiny far-off figures. A painted imagining of hell, not a real event or place.",
+   "orig_size": "1116x860",
+   "crop": [
+    8,
+    0,
+    1088,
+    570
+   ]
+  }
+ ],
+ "images_note": "Real public-domain images from Wikimedia Commons (details of Bosch's painting + a c.1550 drawing), licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-27; PD only. Processing: crop + Lanczos resize to 1600 px wide only (no AI, no colourisation, no upscaler model). B03 and B04 were cut from the Commons 1920-px thumbnails (crop boxes given in original-file px). Nudes in the panels were cropped out of every frame."
+}

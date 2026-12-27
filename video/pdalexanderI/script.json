@@ -1,0 +1,256 @@
+{
+ "title": "The Tsar and the Hermit",
+ "subtitle": "Taganrog 1825 · Tomsk 1864",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Russia buried this emperor in a closed coffin. A legend says he was never inside.",
+   "cap": "CLOSED\nCOFFIN",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING (oil), 19th century, manner of George Dawe (after Dawe's official portrait type of the 1820s; sold at Bruun Rasmussen 2014): Tsar Alexander I of Russia, head and shoulders, in a dark uniform with gold collar, epaulettes and the blue sash. A painted portrait from his lifetime's type, not a photograph; it shows the man, not the coffin or the funeral."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Alexander the First died here, at Taganrog, in eighteen twenty-five. He had spoken of giving up his throne.",
+   "cap": "TAGANROG\n1825",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (hand-coloured postcard), 1910-1914, unknown photographer: the palace of Emperor Alexander I in Taganrog, a long two-storey house on a cobbled street with sentry boxes and a few people outside. The house where he died, photographed about 85 years later: not the scene in 1825; the people in it are not named."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Eleven years later, a stranger with no papers appeared in Perm province, calling himself Feodor Kuzmich. He never said where he came from.",
+   "cap": "NO PAPERS",
+   "img": "B03",
+   "picture": "PAINTING, 19th century (after 1864), unidentified Tomsk painter (the portrait made for the merchant Semyon Khromov, Tomsk Regional Museum): Feodor Kuzmich as an old hermit with a long white beard, in a white shirt, hand on his chest, standing in his log cell with an icon. A posthumous painted likeness, not a photograph, and not evidence of his identity; it does not show him in 1836."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In Siberia he lived as a hermit near Tomsk. People recalled him speaking French and describing the war of eighteen twelve.",
+   "cap": "A HERMIT\nIN SIBERIA",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (postcard), 1904-1911, unknown photographer: the outside of Feodor Kuzmich's log cell on Khromov's farmstead about four versts from Tomsk, among trees, three people standing at the door (Khromov's daughter and her husband and a Tomsk admirer of the hermit, per the Commons description; not named in the film). Taken some forty years after his death: none of the people is the hermit."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He died in eighteen sixty-four. A bag by his bed held two notes in code. Whether he was the Tsar has never been proved, or disproved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPHIC COPY of Feodor Kuzmich's coded notes (the 'secret of Feodor Kuzmich'): narrow paper strips written in a cramped hand, mounted in rows, the last reading '1837 ... Мар. 26' (as reproduced in M. Evgeneva, 'History of the Romanov family', Moscow 1991). A copy: the original strips were lost in 1909. Do not claim it shows the Tsar's handwriting or a solved cipher."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Alexander I was Emperor (Tsar) of Russia; he led Russia against Napoleon (French invasion 1812, campaigns to Paris 1814) (caption 'who had led his country against Napoleon')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+    "https://prlib.ru/en/news/1722971"
+   ]
+  },
+  {
+   "claim": "Alexander I died at Taganrog on 1 December 1825 (19 November Old Style), officially of a fever, in the Alexander I palace there (B02 'died here, at Taganrog, in eighteen twenty-five'; cap 'TAGANROG 1825'; B02 photo is that palace, 1910-14)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+    "https://orthochristian.com/80900.html",
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_I,_1910-1914.jpg"
+   ]
+  },
+  {
+   "claim": "His body was taken to St Petersburg and buried in the Peter and Paul Cathedral on 13 March 1826 (caption 'buried in March 1826', title 'buried in 1826')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+    "https://www.findagrave.com/memorial/52462952"
+   ]
+  },
+  {
+   "claim": "He was buried in a closed coffin: the coffin was quickly sealed and almost no one saw his face (RBTH: 'closed coffin'; Siberian Times via OrthoChristian: coffin 'quickly sealed'; Tolstoy cites the quickly sealed coffin) (B01 'Russia buried this emperor in a closed coffin', cap 'CLOSED COFFIN')",
+   "sources": [
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://orthochristian.com/80900.html",
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich"
+   ]
+  },
+  {
+   "claim": "A popular legend says he faked (staged) his death and lived on as the hermit Feodor Kuzmich, i.e. that he was never in the coffin (B01 'A legend says he was never inside'; told as legend only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://www.themoscowtimes.com/archive/investigating-the-disappearance-of-a-tsar"
+   ]
+  },
+  {
+   "claim": "Alexander had voiced a wish to give up the throne and retire (Moscow Times: 'his desire to abandon the throne and retire quietly'; Tolstoy cites 'his stated wish to leave his post') (B02 'He had spoken of giving up his throne')",
+   "sources": [
+    "https://www.themoscowtimes.com/archive/investigating-the-disappearance-of-a-tsar",
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich"
+   ]
+  },
+  {
+   "claim": "In 1836 (eleven years after 1825), a man with no documents was detained in Perm province (at Krasnoufimsk, Perm province) as a vagrant; he called himself Feodor Kuzmich and would not / could not say where he came from (B03)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich",
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://www.themoscowtimes.com/archive/investigating-the-disappearance-of-a-tsar"
+   ]
+  },
+  {
+   "claim": "He never revealed who he was or where he came from (Vokrug Sveta: he revealed to no one who he was and whence; he never said a definite 'no') (B03 'never said where he came from')",
+   "sources": [
+    "https://www.vokrugsveta.ru/telegraph/history/1019",
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich"
+   ]
+  },
+  {
+   "claim": "He was sent to Siberia and lived as a hermit (starets) near Tomsk, latterly in a cell on the merchant Semyon Khromov's farmstead outside Tomsk (B04 'In Siberia he lived as a hermit near Tomsk'; B04 photo is that cell, 1904-11)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich",
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://orthochristian.com/80900.html",
+    "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B8%D0%B4_%D0%BA%D0%B5%D0%BB%D1%8C%D0%B8_%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%80%D0%B0_%D0%9A%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%D1%87%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%B8%D0%BC%D0%BA%D0%B5_%D0%A5%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0.png"
+   ]
+  },
+  {
+   "claim": "He spoke French and told stories of the war of 1812 and of life in St Petersburg (enwiki: knew French, discussed the War of 1812; ruwiki: spoke French with Bishop Athanasius, told of the 1812 war and Petersburg; OrthoChristian: foreign languages) (B04 'speaking French, telling stories of the war of eighteen twelve')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich",
+    "https://ru.wikipedia.org/wiki/%D0%A4%D1%91%D0%B4%D0%BE%D1%80_%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D1%87",
+    "https://orthochristian.com/80900.html"
+   ]
+  },
+  {
+   "claim": "He died near Tomsk in 1864 (1 February 1864 New Style / 20 January Old Style) (B05 'He died in eighteen sixty-four')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich",
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://www.themoscowtimes.com/archive/investigating-the-disappearance-of-a-tsar"
+   ]
+  },
+  {
+   "claim": "After his death a small bag by (hanging over) his bed was found to hold two small notes written in code ('the secret of Feodor Kuzmich'); their meaning is obscure; the originals were lost in 1909 and only photocopies survive (B05 'A bag by his bed held two notes in code'; B05 image is a copy of the notes)",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/%D0%A4%D1%91%D0%B4%D0%BE%D1%80_%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D1%87",
+    "https://www.vokrugsveta.ru/telegraph/history/1019",
+    "https://paperspast.natlib.govt.nz/newspapers/KCC19150203.2.36"
+   ]
+  },
+  {
+   "claim": "Whether Feodor Kuzmich was Alexander I has never been proved or disproved; no DNA test has been done (the tomb has not been opened for one) (RBTH 2017: nobody has 'either proved or refuted'; Moscow Times: evidence circumstantial; no 2024-2026 test or result found in news search 2026-12-27) (B05 'Whether he was the Tsar has never been proved, or disproved', cap 'NEVER PROVED', end 'Still unsolved.'; caption 'no DNA comparison has ever been published')",
+   "sources": [
+    "https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382",
+    "https://www.themoscowtimes.com/archive/investigating-the-disappearance-of-a-tsar",
+    "https://ru.wikipedia.org/wiki/%D0%A4%D1%91%D0%B4%D0%BE%D1%80_%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D1%87"
+   ]
+  },
+  {
+   "claim": "Caption: he was canonised by the Russian Orthodox Church in 1984 as the Righteous Feodor (Theodore) of Tomsk",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feodor_Kuzmich",
+    "https://www.historicmysteries.com/history/tsar-alexander-i/29842/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:George Dawe (manner of) - Portrait of Tsar Alexander I of Russia.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Dawe_(manner_of)_-_Portrait_of_Tsar_Alexander_I_of_Russia.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/George_Dawe_%28manner_of%29_-_Portrait_of_Tsar_Alexander_I_of_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-art-category, PD-old-100)",
+   "licence_url": "",
+   "author": "Manner of George Dawe",
+   "date": "",
+   "depicts": "PAINTING (oil), 19th century, manner of George Dawe (after Dawe's official portrait type of the 1820s; sold at Bruun Rasmussen 2014): Tsar Alexander I of Russia, head and shoulders, in a dark uniform with gold collar, epaulettes and the blue sash. A painted portrait from his lifetime's type, not a photograph; it shows the man, not the coffin or the funeral.",
+   "orig_size": "3312x3976",
+   "crop": [
+    400,
+    450,
+    2900,
+    2600
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Дворец Александра I, 1910-1914.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_I,_1910-1914.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_I%2C_1910-1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-old-70-1923, PD-old-70-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1910―1914",
+   "depicts": "PHOTOGRAPH (hand-coloured postcard), 1910-1914, unknown photographer: the palace of Emperor Alexander I in Taganrog, a long two-storey house on a cobbled street with sentry boxes and a few people outside. The house where he died, photographed about 85 years later: not the scene in 1825; the people in it are not named.",
+   "orig_size": "1600x1012",
+   "crop": [
+    0,
+    140,
+    1600,
+    1012
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Feodor Kuzmich (portret).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Feodor_Kuzmich_(portret).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Feodor_Kuzmich_%28portret%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-Art-100, PD-Art-old-100, PD-art-category, PD-old-100)",
+   "licence_url": "",
+   "author": "Unidentified painter",
+   "date": "late 19th centurydate QS:P571,+1850-00-00T00:00:00Z/7",
+   "depicts": "PAINTING, 19th century (after 1864), unidentified Tomsk painter (the portrait made for the merchant Semyon Khromov, Tomsk Regional Museum): Feodor Kuzmich as an old hermit with a long white beard, in a white shirt, hand on his chest, standing in his log cell with an icon. A posthumous painted likeness, not a photograph, and not evidence of his identity; it does not show him in 1836.",
+   "orig_size": "1940x2566",
+   "crop": [
+    300,
+    120,
+    1700,
+    1320
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Наружный вид кельи Феодора Козьмича на заимке Хромова.png",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B8%D0%B4_%D0%BA%D0%B5%D0%BB%D1%8C%D0%B8_%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%80%D0%B0_%D0%9A%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%D1%87%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%B8%D0%BC%D0%BA%D0%B5_%D0%A5%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%9D%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B8%D0%B4_%D0%BA%D0%B5%D0%BB%D1%8C%D0%B8_%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%80%D0%B0_%D0%9A%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%D1%87%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%B8%D0%BC%D0%BA%D0%B5_%D0%A5%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-RusEmpire)",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "between 1904 and 1911date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1904-00-00T00:00:00Z/9,P1326,+1911-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH (postcard), 1904-1911, unknown photographer: the outside of Feodor Kuzmich's log cell on Khromov's farmstead about four versts from Tomsk, among trees, three people standing at the door (Khromov's daughter and her husband and a Tomsk admirer of the hermit, per the Commons description; not named in the film). Taken some forty years after his death: none of the people is the hermit.",
+   "orig_size": "1634x1032",
+   "crop": [
+    0,
+    0,
+    1634,
+    920
+   ],
+   "crop_note_1227": "owner re-crop after blind check: (660,110,1634,920) of the previous 1634x920 frame, removes Ivan Chistyakov (d.1911) at the door so no person reads as Kuzmich"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Secret of Feodor Kuzmich.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Secret_of_Feodor_Kuzmich.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Secret_of_Feodor_Kuzmich.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Feodor Kuzmich (deaths in 1864)",
+   "date": "before 1864date QS:P,+1864-00-00T00:00:00Z/7,P1326,+1864-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPHIC COPY of Feodor Kuzmich's coded notes (the 'secret of Feodor Kuzmich'): narrow paper strips written in a cramped hand, mounted in rows, the last reading '1837 ... Мар. 26' (as reproduced in M. Evgeneva, 'History of the Romanov family', Moscow 1991). A copy: the original strips were lost in 1909. Do not claim it shows the Tsar's handwriting or a solved cipher.",
+   "orig_size": "814x544",
+   "crop": [
+    0,
+    0,
+    814,
+    505
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + PD templates) on 2026-12-27; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); printed postcard titles cropped off B02/B04 and the book caption off B05. Crop boxes in images_source and ~/byclaude/video/reels_lab/build-archival10.md."
+}

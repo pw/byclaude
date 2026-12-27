@@ -1,0 +1,27 @@
+VERDICT: FIX
+
+The signal exchange is in the wrong place. Chief Officer Phillips's sworn statement (verified by Capt. Weir): names traded at 6 a.m. while APPROACHING CAPE HERMES (Port St. Johns; abeam 7:11, 13.5 mi), about 50+ nmi NE of the Mbashe. About 9:30 she was lost to sight, about abeam the Bashee/Mbashe, 12 miles out.
+https://waratahrevisited.blogspot.com/2026/12/waratah-waratah.html (also https://en.wikipedia.org/wiki/SS_Waratah: overtook near Port St. Johns). SLSA's summary says "close to the Mbashe", merging the two moments.
+
+WORDS
+- su vo B03: "Off the Mbashe River, she overtook the steamer Clan MacIntyre." -> "Off Port St. Johns, she overtook the steamer Clan MacIntyre."
+- su vo B04: "By about half past nine she had drawn out of sight." -> "By about half past nine, off the Mbashe River, she had drawn out of sight."
+- caption.txt: "Early the next morning, off the Mbashe River on the Transkei coast, she overtook" -> "Early the next morning, off Port St. Johns on the Transkei coast, she overtook"; and "By about half past nine she had drawn out of sight." -> "By about half past nine, off the Mbashe River, she had drawn out of sight."
+- su vo B05 + B05 chart box + title.txt: "No trace of the ship" -> "No confirmed trace of the ship"; cap "NO TRACE\nEVER FOUND" -> "NO CONFIRMED\nTRACE" (unconfirmed wreckage/body/lifebuoy reports exist; Wikipedia)
+
+PICTURES
+- B03: the only marker is the Mbashe ring, so the signal exchange reads as happening there. Add a point near 29.95E 31.62S, "6 a.m. · signals · approx.", label the ring "about 9:30 · last seen · approx.", and recentre (about 29.4E 32.0S) so both show.
+- B01, B03-B05: dotted line has no label and can read as her actual track. Label it "intended course".
+- B03: scale bar runs off the right edge. Move it left.
+- B02, B04, B05: inland borders render as broken chords/triangles (Lesotho, Botswana). Remove borders.
+- B05: "Durban" label has a muddy outline. Use the normal label style.
+Checked OK: Mbashe ring (about 11 nmi off the mouth, approx.), Durban, Port St. Johns, East London, Port Elizabeth, Cape Town, coastline, 26 July, 92+119=211, due 29 July.
+
+PHONE LEGIBILITY (390 px wide)
+B01: headline and date readable; the two small lines and axes marginal.
+B02: date boxes readable but small; fine print marginal.
+B03: three-line box small, marginal.
+B04: "Cape Town due 29 July" readable but small.
+B05: "THE 211" box small, marginal; "Durban" muddy.
+
+Stamp: still unsolved; no 2025-26 discovery found. No wall problems.

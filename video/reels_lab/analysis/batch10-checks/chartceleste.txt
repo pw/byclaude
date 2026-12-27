@@ -1,0 +1,13 @@
+VERDICT: FIX
+
+WORDS: none required in su vo/cap, caption or title. Stamp holds (RMG: never solved; the April 2026 ethanol-vapour explosion work is a proposal: chemistryworld.com, via en.wikipedia.org/wiki/Mary_Celeste). No walls hit.
+
+PICTURES (edit chart.json, re-render):
+1. B03, required: the quoted entry is not the slate's wording. “Eastern point of St. Mary’s / bore SSW 6 miles.” -> “At 8, Eastern point bore SSW. / 6 miles distant.” (marycelestemystery.blogspot.com/2010/04/theory.html; maryceleste.net/facts.htm paraphrases it with "St. Mary's").
+2. B01-B05, recommended: the solid amber 24-25 Nov line reads as a recorded track; only the two end positions are known from these entries. Make it dashed like the NY leg. Optionally add "route approx." on B02.
+3. Cosmetic: B03 title box covers the 36°50′ label (stray "36" shows); B04 34°N label collides with the scale box; "Lisbon" runs over the coast. B05 "No one aboard was ever seen again." -> "None of the ten was ever seen again."
+
+CHECKED OK: 24 Nov 36°56′N 27°20′W; 25 Nov 8 a.m. point (6 miles NNE of the eastern end, marked approx., about 3 miles from the quoted 37°01′N 25°01′W); found 4 Dec about 1 p.m., 38°20′N 17°15′W; about 375 nmi on the chart ("nearly 400"); ten aboard, daughter two; one boat missing; coastlines right.
+
+LEGIBILITY at phone size (headlines read; small type is about 7 pt, scale and degree labels unreadable):
+B01 legible. B02 legible, box text small. B03 legible, quote small. B04 legible, coordinates small. B05 legible, box text small.

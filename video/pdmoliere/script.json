@@ -1,0 +1,268 @@
+{
+ "title": "Molière's Tomb",
+ "subtitle": "Paris · 1673 / 1792 / 1817",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Molière, France's most famous playwright, may not lie in his own tomb.",
+   "cap": "IS HE IN\nHIS TOMB?",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING, oil on canvas, c. 1658, Pierre Mignard (Musée Condé, Chantilly; photographed for Google Art Project, oval cropped to a square): head-and-shoulders portrait of Molière in a long curled wig and brown coat, painted at Avignon some fifteen years before his death. A painted portrait, not a photograph."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He died in Paris in sixteen seventy-three, hours after playing in his last comedy, The Imaginary Invalid, shown here a year later.",
+   "cap": "HIS PLAY,\nIN 1674",
+   "img": "B02",
+   "picture": "ENGRAVING, 1676, Jean Le Pautre (Gallica / BnF): detail of the stage of 'Le Malade imaginaire' performed in the gardens of Versailles before the Grotto during the fêtes of 1674 — Argan seated in his armchair centre stage among actors, chandeliers above. This performance took place in 1674, AFTER Molière's death, by his troupe: never present it as his last performance or as Molière on stage; it shows the play, not him."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Because he had not renounced acting, he was refused a church funeral. The archbishop allowed a grave only after dark.",
+   "cap": "BURIED\nAFTER DARK",
+   "img": "B03",
+   "picture": "ENGRAVING, 1673, Robert Nanteuil (National Gallery of Art, Washington): portrait of François de Harlay de Champvallon, archbishop of Paris, in an oval with a Latin inscription naming him archbishop of Paris. He is the archbishop who allowed the burial; the engraving is not of the burial."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In seventeen ninety-two, revolutionaries dug up bones they believed were his, though no one could be sure where he lay. A museum tomb declared: Molière is in this tomb.",
+   "cap": "\"MOLIERE IS\nIN THIS TOMB\"",
+   "img": "B04",
+   "picture": "DRAWING, pencil, pen and grey-brown wash, 10 June 1811, C.W. Eckersberg (Statens Museum for Kunst, Copenhagen): the raised sarcophagus on four pillars made for Molière's presumed remains in the Elysée garden of Alexandre Lenoir's Musée des monuments français (Petits-Augustins), inscribed 'MOLIERE EST DANS CE TOMBEAU'; a woman and child walk past. Drawn on the spot in 1811, between the 1792 exhumation and the 1817 transfer; not Père Lachaise."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In eighteen seventeen it was moved to Père Lachaise. Whether the bones inside are really his has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (press photo), 1926, Agence Meurisse (Gallica / BnF): the same raised tomb, inscribed 'MOLIERE', in the Père Lachaise cemetery, Paris, a carved palm on one pillar, railings behind. Taken more than a century after the 1817 transfer (the monuments were restored in 1875); it shows the tomb, not any remains."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Molière is France's most famous playwright: his plays are performed at the Comédie-Française more often than any other playwright's and French is called 'the language of Molière' ('Molière, France's most famous playwright')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Poquelin_dit_Moli%C3%A8re/133609"
+   ]
+  },
+  {
+   "claim": "B01 is Pierre Mignard's portrait of Molière, painted at Avignon c. 1658, Musée Condé, Chantilly (caption: 'Pierre Mignard's portrait of Molière, painted about 1658')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg",
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re"
+   ]
+  },
+  {
+   "claim": "Molière died in Paris on the evening of 17 February 1673, a few hours after the fourth performance of his last play, Le Malade imaginaire (The Imaginary Invalid), in which he played the lead role, Argan; he died at home in the rue de Richelieu, not on stage ('He died in Paris in sixteen seventy-three, hours after playing in his last comedy, The Imaginary Invalid', cap 'PARIS 1673'; caption '17 February 1673 ... playing the lead')",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://en.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://www.paris.fr/pages/sur-traces-de-moliere-comedien-et-dramaturge-de-genie-21032",
+    "https://blog.oup.com/2013/02/tragic-death-of-an-actor-moliere/",
+    "https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Poquelin_dit_Moli%C3%A8re/133609"
+   ]
+  },
+  {
+   "claim": "B02 is Jean Le Pautre's 1676 engraving of Le Malade imaginaire performed before the Grotto in the gardens of Versailles during the 1674 fêtes, i.e. after Molière's death (caption: 'a 1676 engraving of The Imaginary Invalid staged at Versailles in 1674, after his death')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Troisi%C3%A8me_journ%C3%A9e._Le_malade_imaginaire,_com%C3%A9die_repr%C3%A9sent%C3%A9e_dans_le_Jardin_de_Versailles_devant_la_Grotte.jpg",
+    "https://gallica.bnf.fr/ark:/12148/btv1b84052009"
+   ]
+  },
+  {
+   "claim": "Because Molière had not signed a renunciation of his profession as an actor, he could not receive a religious funeral (the diocese of Paris required actors to renounce acting; two priests refused to come to his deathbed, a third came too late) ('Because he had not renounced acting, he was refused a church funeral')",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://www.paris.fr/pages/sur-traces-de-moliere-comedien-et-dramaturge-de-genie-21032",
+    "https://neh.gov/humanities/2010/mayjune/feature/burying-moli%C3%A8re",
+    "https://en.wikipedia.org/wiki/Moli%C3%A8re"
+   ]
+  },
+  {
+   "claim": "His widow Armande Béjart petitioned the archbishop of Paris (18 February) and appealed to Louis XIV; the archbishop, François de Harlay de Champvallon, then allowed the curé of Saint-Eustache to bury him without pomp, with two priests only, outside daylight hours and with no service; he was buried on the night of 21 February 1673 (about nine in the evening) in the cemetery of the Saint-Joseph chapel ('The archbishop allowed a grave only after dark', cap 'BURIED AFTER DARK'; caption)",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://neh.gov/humanities/2010/mayjune/feature/burying-moli%C3%A8re",
+    "https://www.paris.fr/pages/sur-traces-de-moliere-comedien-et-dramaturge-de-genie-21032",
+    "https://archive.org/details/oeuvresdemoli10moliuoft"
+   ]
+  },
+  {
+   "claim": "B03 is Robert Nanteuil's 1673 engraved portrait of François de Harlay (de Champvallon), archbishop of Paris (archbishop from 1671; inscription names him archbishop of Paris) (caption: 'Robert Nanteuil's 1673 engraving of the archbishop')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Robert_Nanteuil,_Francois_de_Harlay,_1673,_NGA_9287.jpg",
+    "https://purl.org/nga/collection/artobject/9287",
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Harlay_de_Champvallon"
+   ]
+  },
+  {
+   "claim": "On 6 July 1792 revolutionary authorities had the presumed remains of Molière exhumed at the Saint-Joseph cemetery ('In seventeen ninety-two, revolutionaries dug up bones they believed were his'; FR wiki: 'restes présumés'; Mesnard 1889: 'des restes de Molière, ou de ce qu'il plut d'accepter pour tels')",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/le-mystere-des-tombes-de-moliere-et-la-fontaine/",
+    "https://archive.org/details/oeuvresdemoli10moliuoft",
+    "https://en.wikipedia.org/wiki/Moli%C3%A8re"
+   ]
+  },
+  {
+   "claim": "No one could be sure where in the cemetery he lay: there were conflicting accounts (at the foot of the cross per the 1673 burial letter; 'in a more distant spot next to the chaplain's house' per an old chaplain quoted by Titon du Tillet, 1732), no written document proves the original grave's location, and the 1792 diggers took bones 'evidently at random' ('though no one could be sure where he lay')",
+   "sources": [
+    "https://www.paris.fr/pages/sur-traces-de-moliere-comedien-et-dramaturge-de-genie-21032",
+    "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/le-mystere-des-tombes-de-moliere-et-la-fontaine/",
+    "https://archive.org/details/oeuvresdemoli10moliuoft"
+   ]
+  },
+  {
+   "claim": "The remains were later (1799, an VII) placed in a raised sarcophagus/mausoleum built by Alexandre Lenoir in the Elysée garden of his Musée des monuments français (Petits-Augustins), where they stayed until 1817; it bore the inscription 'MOLIERE EST DANS CE TOMBEAU' ('Molière is in this tomb'), as Eckersberg drew it on the spot on 10 June 1811 ('A museum tomb declared: Molière is in this tomb', cap '\"MOLIERE IS IN THIS TOMB\"')",
+   "sources": [
+    "https://neh.gov/humanities/2010/mayjune/feature/burying-moli%C3%A8re",
+    "https://archive.org/details/oeuvresdemoli10moliuoft",
+    "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Ved_Moli%C3%A8res_gravm%C3%A6le_i_Jardin_Elys%C3%A9e_des_Petits_Augustins,_Paris_10_Juni_1811_,_1811,_KKS1988-59,_Statens_Museum_for_Kunst.jpg",
+    "https://open.smk.dk/artwork/image/KKS1988-59",
+    "https://goodjesuitbadjesuit.blogspot.com/2010/02/cimetiere-du-pere-lachaise.html"
+   ]
+  },
+  {
+   "claim": "In 1817 the tomb (Lenoir's mausoleum with the remains) was moved to the Père Lachaise cemetery (transported 2 May 1817; the new cemetery, opened 1804 and unpopular, used famous remains to raise its prestige); it stands beside La Fontaine's in division 25 ('In eighteen seventeen it was moved to Père Lachaise')",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+    "https://archive.org/details/oeuvresdemoli10moliuoft",
+    "https://www.mentalfloss.com/history/pere-lachaise-cemetery-history-celebrity-remains",
+    "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/le-mystere-des-tombes-de-moliere-et-la-fontaine/",
+    "https://en.wikipedia.org/wiki/Moli%C3%A8re"
+   ]
+  },
+  {
+   "claim": "Whether the bones in the tomb at Père Lachaise are really Molière's has never been proved; the city of Paris (2023) says the remains there 'may just as well be those of unknown people'; Mesnard (1889) calls Lenoir's mausoleums cenotaphs; Mental Floss (2024) says it cannot be stated with certainty they are genuine; no DNA or other identification has been published (searched 2024-26, nothing found) ('Whether the bones inside are really his has never been proved', cap 'NEVER PROVED', end 'Still unsolved.')",
+   "sources": [
+    "https://www.paris.fr/pages/sur-traces-de-moliere-comedien-et-dramaturge-de-genie-21032",
+    "https://www.mentalfloss.com/history/pere-lachaise-cemetery-history-celebrity-remains",
+    "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/le-mystere-des-tombes-de-moliere-et-la-fontaine/",
+    "https://archive.org/details/oeuvresdemoli10moliuoft"
+   ]
+  },
+  {
+   "claim": "B05 is a 1926 Agence Meurisse press photograph of Molière's tomb at Père Lachaise (the monuments were restored in 1875) (caption: 'a 1926 press photograph of the tomb at Père Lachaise')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_du_P%C3%A8re_Lachaise_-_la_tombe_de_Moli%C3%A8re_(Btv1b9026294g_f1).jpg",
+    "https://gallica.bnf.fr/ark:/12148/btv1b9026294g",
+    "https://archive.org/details/oeuvresdemoli10moliuoft"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_%281622-1673%29_-_Google_Art_Project_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_short_api": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-art-old-100-expired",
+   "author": "Pierre Mignard",
+   "date": "c. 1658",
+   "depicts": "PAINTING, oil on canvas, c. 1658, Pierre Mignard (Musée Condé, Chantilly; photographed for Google Art Project, oval cropped to a square): head-and-shoulders portrait of Molière in a long curled wig and brown coat, painted at Avignon some fifteen years before his death. A painted portrait, not a photograph.",
+   "orig_size": "3716x4214",
+   "crop": [
+    0,
+    194,
+    3716,
+    3910
+   ],
+   "crop_note": "crop box in source px (worked on the 1920-px-wide Commons thumbnail and scaled); plain crop + Lanczos resize only"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Troisième journée. Le malade imaginaire, comédie représentée dans le Jardin de Versailles devant la Grotte.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Troisi%C3%A8me_journ%C3%A9e._Le_malade_imaginaire,_com%C3%A9die_repr%C3%A9sent%C3%A9e_dans_le_Jardin_de_Versailles_devant_la_Grotte.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Troisi%C3%A8me_journ%C3%A9e._Le_malade_imaginaire%2C_com%C3%A9die_repr%C3%A9sent%C3%A9e_dans_le_Jardin_de_Versailles_devant_la_Grotte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-old-100-1923)",
+   "licence_short_api": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100-1923",
+   "author": "Jean Le Pautre",
+   "date": "1676 (engraving of the 1674 Versailles performance)",
+   "depicts": "ENGRAVING, 1676, Jean Le Pautre (Gallica / BnF): detail of the stage of 'Le Malade imaginaire' performed in the gardens of Versailles before the Grotto during the fêtes of 1674 — Argan seated in his armchair centre stage among actors, chandeliers above. This performance took place in 1674, AFTER Molière's death, by his troupe: never present it as his last performance or as Molière on stage; it shows the play, not him.",
+   "orig_size": "6720x4604",
+   "crop": [
+    1750,
+    788,
+    4988,
+    2888
+   ],
+   "crop_note": "crop box in source px (worked on the 3840-px-wide Commons thumbnail and scaled); plain crop + Lanczos resize only"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Robert Nanteuil, Francois de Harlay, 1673, NGA 9287.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Robert_Nanteuil,_Francois_de_Harlay,_1673,_NGA_9287.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Robert_Nanteuil%2C_Francois_de_Harlay%2C_1673%2C_NGA_9287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0 (National Gallery of Art open access)",
+   "licence_short_api": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Robert Nanteuil",
+   "date": "1673",
+   "depicts": "ENGRAVING, 1673, Robert Nanteuil (National Gallery of Art, Washington): portrait of François de Harlay de Champvallon, archbishop of Paris, in an oval with a Latin inscription naming him archbishop of Paris. He is the archbishop who allowed the burial; the engraving is not of the burial.",
+   "orig_size": "3340x4000",
+   "crop": [
+    0,
+    139,
+    3340,
+    3479
+   ],
+   "crop_note": "crop box in source px (worked on the 1920-px-wide Commons thumbnail and scaled); plain crop + Lanczos resize only"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:CW Eckersberg, Ved Molières gravmæle i Jardin Elysée des Petits Augustins, Paris 10 Juni 1811 , 1811, KKS1988-59, Statens Museum for Kunst.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Ved_Moli%C3%A8res_gravm%C3%A6le_i_Jardin_Elys%C3%A9e_des_Petits_Augustins,_Paris_10_Juni_1811_,_1811,_KKS1988-59,_Statens_Museum_for_Kunst.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/CW_Eckersberg%2C_Ved_Moli%C3%A8res_gravm%C3%A6le_i_Jardin_Elys%C3%A9e_des_Petits_Augustins%2C_Paris_10_Juni_1811_%2C_1811%2C_KKS1988-59%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired, deathyear 1853) + CC0 (Statens Museum for Kunst)",
+   "licence_short_api": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-auto-expired",
+   "author": "Christoffer Wilhelm Eckersberg",
+   "date": "10 June 1811",
+   "depicts": "DRAWING, pencil, pen and grey-brown wash, 10 June 1811, C.W. Eckersberg (Statens Museum for Kunst, Copenhagen): the raised sarcophagus on four pillars made for Molière's presumed remains in the Elysée garden of Alexandre Lenoir's Musée des monuments français (Petits-Augustins), inscribed 'MOLIERE EST DANS CE TOMBEAU'; a woman and child walk past. Drawn on the spot in 1811, between the 1792 exhumation and the 1817 transfer; not Père Lachaise.",
+   "orig_size": "5581x4254",
+   "crop": [
+    58,
+    58,
+    5523,
+    4328
+   ],
+   "crop_note": "crop box in source px (worked on the 3840-px-wide Commons thumbnail and scaled); plain crop + Lanczos resize only"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Cimetière du Père Lachaise - la tombe de Molière (Btv1b9026294g f1).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_du_P%C3%A8re_Lachaise_-_la_tombe_de_Moli%C3%A8re_(Btv1b9026294g_f1).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Cimeti%C3%A8re_du_P%C3%A8re_Lachaise_-_la_tombe_de_Moli%C3%A8re_%28Btv1b9026294g_f1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-old-70-1923; published 1926)",
+   "licence_short_api": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-1923",
+   "author": "Agence de presse Meurisse",
+   "date": "1926",
+   "depicts": "PHOTOGRAPH (press photo), 1926, Agence Meurisse (Gallica / BnF): the same raised tomb, inscribed 'MOLIERE', in the Père Lachaise cemetery, Paris, a carved palm on one pillar, railings behind. Taken more than a century after the 1817 transfer (the monuments were restored in 1875); it shows the tomb, not any remains.",
+   "orig_size": "5216x7000",
+   "crop": [
+    408,
+    1834,
+    5026,
+    6452
+   ],
+   "crop_note": "crop box in source px (worked on the 3840-px-wide Commons thumbnail and scaled); plain crop + Lanczos resize only"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-27; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler). Crop boxes in images_source (source px) and in ~/byclaude/video/reels_lab/build-archival10.md."
+}

@@ -1,0 +1,6 @@
+VERDICT: FIX (one caption)
+WORDS:
+- su cap, beat 4: "ONE HAND\n1950" -> "A PALM\n1950". Only the palm (and part of a finger) turned up in 1950; the thumb and the rest of that finger were found in 1875, and the picture shows the joined hand. The narration is correct as is. https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory
+PICTURES:
+- none. No nudity (the torso is draped in all shots). All five are CC0/PD on Commons; B02's PD basis (1889 photograph) is sound.
+Checked hardest: about 110 pieces with no head or arms, and Champoiseau's fruitless return (Louvre: 1879); found 1863, carved about 190 BC; head still missing, with no 2025-26 claim of a find in searches. "Still unsolved." holds for the missing head.

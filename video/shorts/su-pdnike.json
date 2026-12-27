@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdnike",
+ "kicker": "THE WINGED VICTORY",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdnike",
+   "img": "B01",
+   "vo": "One of the most famous statues in the world has no head.",
+   "cap": "NO HEAD",
+   "amber": true
+  },
+  {
+   "src": "pdnike",
+   "img": "B02",
+   "vo": "The Winged Victory of Samothrace. Carved in marble about two thousand two hundred years ago.",
+   "cap": "ABOUT\n190 BC"
+  },
+  {
+   "src": "pdnike",
+   "img": "B03",
+   "vo": "In eighteen sixty-three, a French diplomat found her on the Greek island of Samothrace, in about a hundred and ten pieces. No head. No arms. He went back to search for them, in vain.",
+   "cap": "110\nPIECES"
+  },
+  {
+   "src": "pdnike",
+   "img": "B04",
+   "vo": "In nineteen fifty, the palm of her right hand turned up. It sits in a glass case near her.",
+   "cap": "A PALM\n1950"
+  },
+  {
+   "src": "pdnike",
+   "img": "B05",
+   "vo": "She stands at the top of the Louvre's great staircase. Her head has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

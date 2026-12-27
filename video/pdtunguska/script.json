@@ -1,0 +1,261 @@
+{
+ "title": "Tunguska: No Crater",
+ "subtitle": "Central Siberia · 30 June 1908",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Something knocked down millions of trees in Siberia, and left no crater. June the thirtieth, nineteen oh eight.",
+   "cap": "TREES DOWN.\nNO CRATER.",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, May 1929, Leonid Kulik's expedition (published in Vokrug Sveta, 1931): trees lying flattened in rows across a slope in the Tunguska blast area, a few bare trunks still upright, patches of snow. Taken about 21 years AFTER the event: never present it as the moment of the blast or as 1908."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "No scientist reached the place for nineteen years. Then Leonid Kulik came looking for a giant meteorite.",
+   "cap": "KULIK\n1927",
+   "img": "B02",
+   "picture": "POSTAGE STAMP, USSR 1958 (40 kopecks), marking 50 years since the Tunguska 'meteorite' of 30 June 1908: a printed portrait of Leonid Kulik (1883-1942) in a fur hat and round glasses beside a stylised forest and bright streak in the sky. A 1958 stamp design, not a photograph and not a picture of the event; the sky streak is the stamp artist's imagining."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He reached a land of marshes. At the centre, trees still stood, stripped bare. Around them, the forest lay flat.",
+   "cap": "LAND OF\nMARSHES",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, between 1927 and 1930 (probably 1930), photographer not named (published in Vokrug Sveta, 1931): the snow-covered Tunguska marshes in the area of the event, dark open water channels, a shrub in the foreground, low hills behind. Sepia print scan. Shows the marshes, NOT the standing trees or the flattened forest; never say it shows the epicentre exactly."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "For years he searched the bogs he took for craters. He never found the meteorite.",
+   "cap": "NO\nMETEORITE",
+   "img": "B04",
+   "picture": "SKETCH MAP, drawn between 1927 and 1930, maker not named (published in Vokrug Sveta, 1931), cropped: the heart of the Tunguska site with Russian labels: Northern swamp, Southern swamp, 'Suslov crater' and 'Cranberry crater' (bog hollows Kulik suspected were craters), 'Kulik's lodge', hills. A period sketch, not a survey; the 'crater' labels are Kulik-era names, not proof of craters."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Today the forest is green again. Most scientists think a rock from space burst in the air above it. But no piece of it has ever been confirmed.",
+   "cap": "NO PIECE\nCONFIRMED",
+   "amber": true,
+   "img": "B05",
+   "picture": "SATELLITE IMAGE, Landsat 8 (OLI), 6 July 2024, NASA Earth Observatory (Michala Garrison, USGS data): part of the area affected by the 1908 explosion from above, green forest, marshes and a winding river. A modern image, 116 years after the event; shows no visible sign of the blast."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Tunguska event happened on the morning of 30 June 1908 over central Siberia (Podkamennaya Tunguska River basin, now Evenkiysky District, Krasnoyarsk Krai) ('June the thirtieth, nineteen oh eight'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/",
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+   ]
+  },
+  {
+   "claim": "It knocked down millions of trees ('millions of trees knocked over', NASA History; Wikipedia: 'several million trees'; the older 80-million figure is described by Wikipedia as an overestimate, so not used) over an area of about 2,150 km2 / 830 sq mi ('more than 2,000 square kilometres' in caption) (vo B01, cap 'TREES DOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
+   ]
+  },
+  {
+   "claim": "It left no crater: no impact crater was found at ground zero ('left no crater', cap 'NO CRATER'; APS: Kulik 'was surprised ... to see that there was no impact crater'; NASA EO: 'direct evidence of craters ... remains elusive'; Lake Cheko crater proposal is contested and dated older than 1908 by 2017 Russian work)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://aps.org/apsnews/2018/06/tunguska-event",
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+   ]
+  },
+  {
+   "claim": "It was an explosion in the air (airburst) about 6-10 km above the ground ('burst in the air'; caption 'exploded in the air')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+   ]
+  },
+  {
+   "claim": "No scientist reached the site for nineteen years: Kulik's 1921 survey did not reach the central area; he first reached it in 1927 ('No scientist reached the place for nineteen years'; NASA History: 'Not until 1927 did Kulik succeed in reaching his goal'; cap 'KULIK 1927')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
+   ]
+  },
+  {
+   "claim": "Leonid Kulik, a Russian/Soviet mineralogist, believed a giant meteorite had caused the event and hoped to find it / meteoric iron ('came looking for a giant meteorite'; APS: 'Believing it had been caused by a giant meteorite, he convinced the Soviet government to fund an expedition')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://aps.org/apsnews/2018/06/tunguska-event"
+   ]
+  },
+  {
+   "claim": "The site is a land of marshes (Northern and Southern swamps; the 1931 Vokrug Sveta photo and sketch map show the marshes of the area; NASA EO: the area today shows 'healthy pine forests, marshes, and rivers') ('He reached a land of marshes')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
+    "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D1%81%D1%85%D0%B5%D0%BC%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B0_%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D0%92%D0%A11931.JPG",
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+   ]
+  },
+  {
+   "claim": "At the centre trees were still standing but stripped of their branches (and bark); further out the trees had been knocked down away from the centre in a radial pattern ('At the centre, trees still stood, stripped bare. Around them, the forest lay flat.' (stripped = branches and bark gone); cap 'STILL STANDING'; APS: 'a five-mile swath of trees was scorched, all their branches blown off, yet still standing upright. Further away, trees had fallen away from the center of the blast in a radial pattern'; NASA History: 'Near the epicenter, trees remained standing but with broken branches and stripped of bark')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://aps.org/apsnews/2018/06/tunguska-event",
+    "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
+   ]
+  },
+  {
+   "claim": "Over the following decade Kulik searched small pothole bogs he suspected were meteorite craters (draining one, 'Suslov's crater', which held an old tree stump); he never found the meteorite / physical evidence of the bolide ('For years he searched the bogs he took for craters. He never found the meteorite.'; cap 'NO METEORITE'; NASA History: 'he failed to find physical evidence of the bolide')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://aps.org/apsnews/2018/06/tunguska-event",
+    "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
+   ]
+  },
+  {
+   "claim": "Today the forest is green again: the 2024 Landsat image 'shows no visible signs of the impact or damage - just healthy pine forests, marshes, and rivers' ('Today the forest is green again')",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/",
+    "https://commons.wikimedia.org/wiki/File:A_Cosmic_Explosion_Over_Siberia_(154488_-_russia_tunguskablast_oli_20240706_lrg).jpg"
+   ]
+  },
+  {
+   "claim": "Most scientists now think it was an asteroid (a rock from space) that burst in the air ('Most scientists think a rock from space burst in the air above it'; NASA History: 'most scientists today believe it was an asteroid'; APS: 'strong consensus that the body ... was most likely an asteroid-like object'; Wikipedia: asteroid vs comet 'still debated') - phrased as what most scientists think, not as proved",
+   "sources": [
+    "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/",
+    "https://aps.org/apsnews/2018/06/tunguska-event",
+    "https://en.wikipedia.org/wiki/Tunguska_event"
+   ]
+  },
+  {
+   "claim": "No piece of the object has ever been confirmed: Wikipedia 'no fragment has been formally identified'; NASA EO: 'Direct evidence of craters or the bolide that caused the explosion remains elusive'; microscopic spheres and a 2013 analysis of fragments are argued to be extraterrestrial but none is accepted as a confirmed piece ('no piece of it has ever been confirmed', cap 'NO PIECE CONFIRMED', title, stamp 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/",
+    "https://www.popsci.com/science/article/2013-05/are-these-fragments-forest-flattening-1908-tunguska-impactor"
+   ]
+  },
+  {
+   "claim": "Caption: a man at the Vanavara trading post, about 65 km from the epicentre, said the heat felt as though his shirt was on fire (S. Semyonov's account; translations vary: 'as if my shirt was on fire', 'almost burned the shirt off me')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tunguska_event",
+    "https://www.popsci.com/science/article/2013-05/are-these-fragments-forest-flattening-1908-tunguska-impactor",
+    "https://www.slate.com/blogs/the_vault/2013/02/15/tunguska_event_eyewitness_accounts_from_the_last_time_a_heavenly_body_burned.html"
+   ]
+  },
+  {
+   "claim": "Caption/images: B01 photographed in May 1929 on Kulik's expedition; B02 a 1958 USSR stamp of Kulik for the 50th anniversary; B03 photo and B04 sketch map published in Vokrug Sveta 1931 (made 1927-1930); B05 Landsat 8, 6 July 2024",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+    "https://commons.wikimedia.org/wiki/File:1958_CPA_2196.jpg",
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: no news reports the Tunguska object identified or a fragment confirmed; NASA EO (story dated 30 June 2025) calls direct evidence of craters or the bolide 'elusive' and 'a topic of ongoing study and debate'",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/",
+    "https://en.wikipedia.org/wiki/Tunguska_event"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Tunguska Ereignis-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Tunguska_Ereignis-1.jpg/3840px-Tunguska_Ereignis-1.jpg",
+   "licence": "Public domain (PD-Russia-2008 + PD-old-70; Kulik d. 1942)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+   "author": "Leonid Kulik's expedition (Kulik d. 1942)",
+   "date": "May 1929 (taken) / 1931 (published)",
+   "depicts": "PHOTOGRAPH, May 1929, Leonid Kulik's expedition (published in Vokrug Sveta, 1931): trees lying flattened in rows across a slope in the Tunguska blast area, a few bare trunks still upright, patches of snow. Taken about 21 years AFTER the event: never present it as the moment of the blast or as 1908.",
+   "orig_size": "5218x3543 (3840x2607 thumb used)",
+   "crop": [
+    0,
+    0,
+    3840,
+    2607
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:1958 CPA 2196.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:1958_CPA_2196.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/1958_CPA_2196.jpg",
+   "licence": "Public domain (PD-RU-exempt: Soviet postage stamp)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-RU-exempt",
+   "author": "Post of the USSR",
+   "date": "1958",
+   "depicts": "POSTAGE STAMP, USSR 1958 (40 kopecks), marking 50 years since the Tunguska 'meteorite' of 30 June 1908: a printed portrait of Leonid Kulik (1883-1942) in a fur hat and round glasses beside a stylised forest and bright streak in the sky. A 1958 stamp design, not a photograph and not a picture of the event; the sky streak is the stamp artist's imagining.",
+   "orig_size": "1824x1256",
+   "crop": [
+    0,
+    0,
+    1715,
+    1256
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG/1920px-%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
+   "licence": "Public domain (PD-Russia-1996 / PD-Russia-2008 / PD-old-70)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Russia-1996",
+   "author": "Not named in source (Vokrug Sveta, 1931)",
+   "date": "1927-1930 (probably 1930), published 1931",
+   "depicts": "PHOTOGRAPH, between 1927 and 1930 (probably 1930), photographer not named (published in Vokrug Sveta, 1931): the snow-covered Tunguska marshes in the area of the event, dark open water channels, a shrub in the foreground, low hills behind. Sepia print scan. Shows the marshes, NOT the standing trees or the flattened forest; never say it shows the epicentre exactly.",
+   "orig_size": "3094x1957 (1920x1214 thumb used)",
+   "crop": [
+    8,
+    20,
+    1912,
+    1200
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG/1920px-%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
+   "licence": "Public domain (PD-Russia-1996 / PD-Russia-2008 / PD-old-70)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Russia-1996",
+   "author": "Not named in source (Vokrug Sveta, 1931)",
+   "date": "1927-1930 (probably 1930), published 1931",
+   "depicts": "PHOTOGRAPH, between 1927 and 1930 (probably 1930), photographer not named (published in Vokrug Sveta, 1931): the snow-covered Tunguska marshes in the area of the event, dark open water channels, a shrub in the foreground, low hills behind. Sepia print scan. Shows the marshes, NOT the standing trees or the flattened forest; never say it shows the epicentre exactly.",
+   "orig_size": "3094x1957 (1920x1214 thumb used)",
+   "crop": [
+    8,
+    20,
+    1912,
+    1200
+   ],
+   "crop_note": "tighter crop of the same 1931 marsh photograph as B03, box (95, 141, 1428, 1038) of the 1904x1180 frame, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:A Cosmic Explosion Over Siberia (154488 - russia tunguskablast oli 20240706 lrg).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Cosmic_Explosion_Over_Siberia_(154488_-_russia_tunguskablast_oli_20240706_lrg).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/A_Cosmic_Explosion_Over_Siberia_%28154488_-_russia_tunguskablast_oli_20240706_lrg%29.jpg/960px-A_Cosmic_Explosion_Over_Siberia_%28154488_-_russia_tunguskablast_oli_20240706_lrg%29.jpg",
+   "licence": "Public domain (PD-USGov-NASA + PD-USGov-USGS)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA Earth Observatory image by Michala Garrison, using Landsat data from the U.S. Geological Survey",
+   "date": "6 July 2024",
+   "depicts": "SATELLITE IMAGE, Landsat 8 (OLI), 6 July 2024, NASA Earth Observatory (Michala Garrison, USGS data): part of the area affected by the 1908 explosion from above, green forest, marshes and a winding river. A modern image, 116 years after the event; shows no visible sign of the blast.",
+   "orig_size": "1122x1091 (960x933 thumb used; original rate-limited 429)",
+   "crop": [
+    0,
+    0,
+    960,
+    933
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-27; PD only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model); B04 and B05 are 960-px Commons thumbs upscaled 1.67x by Lanczos because the originals were rate-limited (429). Crop boxes above and in ~/byclaude/video/reels_lab/build-archival10.md. 12-27 owner fix after blind check: the sketch map was dropped (weak date/licence basis, contradicted the 'trees still stood' line); B03 and B04 are both the 1931 marsh photograph (B04 a tighter crop)."
+}

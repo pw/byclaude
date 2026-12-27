@@ -1,0 +1,10 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B03: "The only surviving account of his funeral came a century later, from Jordanes" -> "The earliest surviving account of his funeral came a century later, from Jordanes"
+2. caption.txt: "The only surviving account of his funeral was written" -> "The earliest surviving account of his funeral was written"
+Why: later medieval Hungarian tradition also tells of his burial (beside the captain Keve: https://en.wikipedia.org/wiki/Keve), and B01's chronicle belongs to that tradition. Jordanes is the only early written source (https://www.livescience.com/where-is-attila-the-hun-buried), so "earliest" is safe.
+
+PICTURES: no change. No nudity (B02 far right has one bare shoulder). Woodcuts read as later art, and vo + caption say so. No violence spoken or depicted; the small German text in B03 mentions weapons won through enemies' death, and the gravediggers' killing is not in frame. All five PD (B05's bare PD-old tag is thinner, but it is a flat 1493 woodcut).
+
+Checked hardest: three coffins (Latin "copercula", usually rendered coffins, Getica 258, https://www.thelatinlibrary.com/iordanes1.html; "one account says" covers it); Leo 452 / death 453; no 2025-26 confirmed grave find, so "Still unsolved." holds.

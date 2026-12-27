@@ -1,0 +1,246 @@
+{
+ "title": "Rembrandt's Lost Grave",
+ "subtitle": "Westerkerk, Amsterdam · October 1669",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Rembrandt's grave has never been found. He painted this face in sixteen sixty-nine, the year he died.",
+   "cap": "GRAVE\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "OIL PAINTING on canvas, 1669, Rembrandt van Rijn: Self-portrait (Mauritshuis, The Hague, inv. 840), inscribed 'Rembrandt f.1669', the year of his death; an old man in a brown-gold cap, head and shoulders. A painting, not a photograph. Cropped to head and shoulders."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "On October the eighth, he was buried in Amsterdam's Westerkerk, painted here in those same years.",
+   "cap": "BURIED\n8 OCT 1669",
+   "img": "B02",
+   "picture": "OIL PAINTING on panel, about 1667-70, Jan van der Heyden: View of the Westerkerk, Amsterdam (Museum of Fine Arts, Boston, van Otterloo collection, promised gift): the church and its tower beside a canal and bridge, a few townspeople. Painted in Rembrandt's last years; it does NOT show his funeral. Gallery photograph of the panel, frame cropped off."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His son Titus had been buried in the same church just a year before, at twenty-six.",
+   "cap": "HIS SON\nTITUS",
+   "img": "B03",
+   "picture": "OIL PAINTING on canvas, 1655, Rembrandt: Titus at his Desk (Museum Boijmans Van Beuningen, Rotterdam): his son Titus, probably about fourteen, chin on his thumb, papers and an inkwell. Painted thirteen years before Titus died; not a picture of him at twenty-six."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Rembrandt died poor. His grave was rented and unmarked, and no record says where it lay.",
+   "cap": "RENTED,\nUNMARKED",
+   "img": "B04",
+   "picture": "ENGRAVING, between about 1680 and 1731 (Rijksmuseum dating), signed J. Goeree: the interior of the Westerkerk looking east, its floor laid with grave slabs, visitors walking. Made after Rembrandt's death; NO slab in it is identified as his, and it must not be presented as showing his grave."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In nineteen eighty-nine, scientists dug beneath the floor at his son's grave. They did not find him. No one has found the spot since.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "OIL PAINTING on canvas, 1669, Rembrandt: Self-Portrait at the Age of 63 (National Gallery, London, NG221): an old man in a cap, looking out. A painting, not a photograph. Cropped to the face."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The exact location of Rembrandt's grave in the Westerkerk is unknown; it has never been found (Westerkerk wiki: 'The exact location of the grave is unknown'; AP/NYT 1989, architect Willem van Stigt: buried in the Westerkerk 'but the location of his remains is unknown'; NYT 2019: 'no lasting marker of his resting place'; no 2024-26 report of it being found; a May 2026 NH Nieuws item on a new crypt still speaks of the grave loosely) ('Rembrandt's grave has never been found.', cap 'GRAVE NEVER FOUND'; B05 'No one has found the spot since.', cap 'NEVER FOUND', end 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands",
+    "https://www.theleidencollection.com/wp-content/uploads/2019/02/2.27.2019_New-York-Times.pdf",
+    "https://bobwessels.nl/?p=914",
+    "https://www.nhnieuws.nl/nieuws/359988/je-urn-naast-het-graf-van-rembrandt-een-plekje-in-de-crypte-van-de-westerkerk-voor-10000-euro"
+   ]
+  },
+  {
+   "claim": "B01 is Rembrandt's Self-portrait in the Mauritshuis, inscribed 'Rembrandt f.1669', painted in 1669, the year he died ('He painted this face in sixteen sixty-nine, the year he died.')",
+   "sources": [
+    "https://www.mauritshuis.nl/en/our-collection/artworks/840-self-portrait",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Mauritshuis).jpg",
+    "https://en.wikipedia.org/wiki/Self-portraits_by_Rembrandt"
+   ]
+  },
+  {
+   "claim": "Rembrandt died on 4 October 1669 and was buried in the Westerkerk, Amsterdam, on 8 October 1669 ('On October the eighth, he was buried in Amsterdam's Westerkerk', cap 'BURIED 8 OCT 1669')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rembrandt",
+    "https://www.rembrandthuis.nl/de/?p=538",
+    "https://en.wikipedia.org/wiki/Westerkerk"
+   ]
+  },
+  {
+   "claim": "B02 is Jan van der Heyden's View of the Westerkerk, Amsterdam, about 1667-70 (MFA Boston, promised gift of Rose-Marie and Eijk van Otterloo) ('painted here in those same years')",
+   "sources": [
+    "https://collections.mfa.org/objects/333599",
+    "https://commons.wikimedia.org/wiki/File:The_Wasterkerk,_Amsterdam_by_Jan_van_der_Heyden,_c._1667-1670.jpg"
+   ]
+  },
+  {
+   "claim": "Rembrandt's son Titus died on 4 September 1668, aged 26, and was buried (three days later) in the Westerkerk ('His son Titus had been buried in the same church just a year before, at twenty-six.', cap 'HIS SON TITUS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Titus_van_Rijn",
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands"
+   ]
+  },
+  {
+   "claim": "B03 is Rembrandt's Titus at his Desk, signed and dated 1655, Museum Boijmans Van Beuningen, probably Titus at about fourteen",
+   "sources": [
+    "https://www.boijmans.nl/en/collection/artworks/101465/titus-at-his-desk",
+    "https://artsandculture.google.com/asset/KwEx0M8TF4uCTg",
+    "https://en.wikipedia.org/wiki/Titus_at_a_Lectern"
+   ]
+  },
+  {
+   "claim": "Rembrandt died poor and was buried in a rented, unmarked grave (NYT 2019: 'living on a pittance. He was buried in a rented, unmarked grave'; Wikipedia: 'buried four days later in a rented grave in the Westerkerk'; AP 1989: 'he had no money for a tombstone'; Westerkerk wiki: 'buried as a poor man') ('Rembrandt died poor. His grave was rented and unmarked', cap 'RENTED, UNMARKED')",
+   "sources": [
+    "https://www.theleidencollection.com/wp-content/uploads/2019/02/2.27.2019_New-York-Times.pdf",
+    "https://en.wikipedia.org/wiki/Rembrandt",
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands",
+    "https://en.wikipedia.org/wiki/Westerkerk"
+   ]
+  },
+  {
+   "claim": "No record says where in the church the grave lay (bobwessels: not indicated in the records of burial plots and not specified in the Register of Deaths; Westerkerk wiki: 'the number of his grave was lost') ('and no record says where it lay')",
+   "sources": [
+    "https://bobwessels.nl/?p=914",
+    "https://en.wikipedia.org/wiki/Westerkerk"
+   ]
+  },
+  {
+   "claim": "Caption: some years later his remains were removed (NYT 2019: 'Later, his remains were dug up and destroyed'; Westerkerk wiki: 'After twenty years, his remains were taken away and destroyed. That was customary with the remains of poor people'); caption says 'are thought to have been removed ... as was usual for rented graves'",
+   "sources": [
+    "https://www.theleidencollection.com/wp-content/uploads/2019/02/2.27.2019_New-York-Times.pdf",
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://www.iamexpat.nl/lifestyle/lifestyle-news/rembrandt-and-his-connection-amsterdam"
+   ]
+  },
+  {
+   "claim": "In September 1989, during restoration of the Westerkerk, Leiden University scientists dug beneath the nave floor at the site of Titus's grave hoping to find Rembrandt; a skeleton found there was 'definitely not Rembrandt' (architect Willem van Stigt, AP/NYT, 27-29 Sept 1989) ('In nineteen eighty-nine, scientists dug beneath the floor at his son's grave. They did not find him.')",
+   "sources": [
+    "https://www.waymarking.com/waymarks/wmHBZW_Hunting_For_Rembrandts_Skeleton_Amsterdam_Netherlands",
+    "https://coord.info/WMHBRG"
+   ]
+  },
+  {
+   "claim": "Caption: a memorial plaque in the church honours Rembrandt (Westerkerk wiki: memorial marker on the north wall; sources differ on 1906 vs 1909, so no date given)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Westerkerk",
+    "https://bobwessels.nl/?p=914"
+   ]
+  },
+  {
+   "claim": "B04 is an engraving of the Westerkerk interior looking east, Rijksmuseum RP-P-1905-454, dated between 1680 and 1731, signed J. Goeree; B05 is Self-Portrait at the Age of 63, 1669, National Gallery London NG221",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Interieur_van_de_Amsterdamse_Westerkerk,_gezien_naar_het_oosten,_RP-P-1905-454.jpg",
+    "http://hdl.handle.net/10934/RM0001.COLLECT.117404",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt,_Self_Portrait_at_the_Age_of_63.jpg",
+    "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-63"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Rembrandt Self-portrait (Mauritshuis).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Mauritshuis).jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rembrandt_Self-portrait_%28Mauritshuis%29.jpg/3840px-Rembrandt_Self-portrait_%28Mauritshuis%29.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Rembrandt van Rijn",
+   "date": "1669",
+   "depicts": "OIL PAINTING on canvas, 1669, Rembrandt van Rijn: Self-portrait (Mauritshuis, The Hague, inv. 840), inscribed 'Rembrandt f.1669', the year of his death; an old man in a brown-gold cap, head and shoulders. A painting, not a photograph. Cropped to head and shoulders.",
+   "orig_size": "5540x6000",
+   "crop": [
+    792,
+    395,
+    4907,
+    3973
+   ],
+   "note": "cut from the 3840-px thumbnail; crop given in original px"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:The Wasterkerk, Amsterdam by Jan van der Heyden, c. 1667-1670.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Wasterkerk,_Amsterdam_by_Jan_van_der_Heyden,_c._1667-1670.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/The_Wasterkerk%2C_Amsterdam_by_Jan_van_der_Heyden%2C_c._1667-1670.jpg",
+   "licence": "CC0 (photograph by Hiart) of a public-domain painting",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Jan van der Heyden (painting); photo Hiart",
+   "date": "about 1667-1670",
+   "depicts": "OIL PAINTING on panel, about 1667-70, Jan van der Heyden: View of the Westerkerk, Amsterdam (Museum of Fine Arts, Boston, van Otterloo collection, promised gift): the church and its tower beside a canal and bridge, a few townspeople. Painted in Rembrandt's last years; it does NOT show his funeral. Gallery photograph of the panel, frame cropped off.",
+   "orig_size": "1832x1606",
+   "crop": [
+    288,
+    309,
+    1557,
+    1335
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Rembrandt van Rijn - Titus at his Desk - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Titus_at_his_Desk_-_Google_Art_Project.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Rembrandt_van_Rijn_-_Titus_at_his_Desk_-_Google_Art_Project.jpg/3840px-Rembrandt_van_Rijn_-_Titus_at_his_Desk_-_Google_Art_Project.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100)",
+   "licence_url": "",
+   "author": "Rembrandt van Rijn",
+   "date": "1655",
+   "depicts": "OIL PAINTING on canvas, 1655, Rembrandt: Titus at his Desk (Museum Boijmans Van Beuningen, Rotterdam): his son Titus, probably about fourteen, chin on his thumb, papers and an inkwell. Painted thirteen years before Titus died; not a picture of him at twenty-six.",
+   "orig_size": "3971x4884",
+   "crop": [
+    680,
+    737,
+    3517,
+    3177
+   ],
+   "note": "cut from the 3840-px thumbnail; crop given in original px"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Interieur van de Amsterdamse Westerkerk, gezien naar het oosten, RP-P-1905-454.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Interieur_van_de_Amsterdamse_Westerkerk,_gezien_naar_het_oosten,_RP-P-1905-454.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Interieur_van_de_Amsterdamse_Westerkerk%2C_gezien_naar_het_oosten%2C_RP-P-1905-454.jpg/3840px-Interieur_van_de_Amsterdamse_Westerkerk%2C_gezien_naar_het_oosten%2C_RP-P-1905-454.jpg",
+   "licence": "CC0 (Rijksmuseum)",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "J. Goeree (engraver); Rijksmuseum",
+   "date": "between 1680 and 1731",
+   "depicts": "ENGRAVING, between about 1680 and 1731 (Rijksmuseum dating), signed J. Goeree: the interior of the Westerkerk looking east, its floor laid with grave slabs, visitors walking. Made after Rembrandt's death; NO slab in it is identified as his, and it must not be presented as showing his grave.",
+   "orig_size": "4370x6554",
+   "crop": [
+    0,
+    2747,
+    4370,
+    6118
+   ],
+   "note": "cut from the 3840-px thumbnail; crop given in original px; title line cropped off"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Rembrandt, Self Portrait at the Age of 63.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt,_Self_Portrait_at_the_Age_of_63.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg/3840px-Rembrandt%2C_Self_Portrait_at_the_Age_of_63.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Rembrandt van Rijn",
+   "date": "1669",
+   "depicts": "OIL PAINTING on canvas, 1669, Rembrandt: Self-Portrait at the Age of 63 (National Gallery, London, NG221): an old man in a cap, looking out. A painting, not a photograph. Cropped to the face.",
+   "orig_size": "3417x4227",
+   "crop": [
+    732,
+    391,
+    2539,
+    1952
+   ],
+   "note": "Wikimedia served the 3840-px thumbnail slightly enlarged from the 3417-px original; crop given in original px"
+  }
+ ],
+ "images_note": "Public-domain paintings and prints from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-27; PD/CC0 only. Processing: crop to a 1.15..1.3 band + Lanczos resize only (no AI, no colourisation, no upscaler model). Crop boxes in images_source."
+}

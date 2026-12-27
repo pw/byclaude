@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmajorana",
+ "kicker": "THE PHYSICIST WHO VANISHED",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmajorana",
+   "img": "B01",
+   "vo": "\"The sea has rejected me,\" Ettore Majorana, thirty-one, wrote in March, nineteen thirty-eight. Then he vanished.",
+   "cap": "THEN HE\nVANISHED",
+   "amber": true
+  },
+  {
+   "src": "pdmajorana",
+   "img": "B02",
+   "vo": "The great physicist Enrico Fermi ranked him with Galileo and Newton.",
+   "cap": "LIKE GALILEO,\nLIKE NEWTON"
+  },
+  {
+   "src": "pdmajorana",
+   "img": "B03",
+   "vo": "He had emptied his bank account and written of a decision that had become unavoidable. The next day came this letter. He was coming back.",
+   "cap": "HE WAS\nCOMING BACK"
+  },
+  {
+   "src": "pdmajorana",
+   "img": "B04",
+   "vo": "He booked the boat back to Naples. He never returned. \"Who has seen him?\" a missing notice asked.",
+   "cap": "WHO HAS\nSEEN HIM?"
+  },
+  {
+   "src": "pdmajorana",
+   "img": "B05",
+   "vo": "In twenty fifteen, Rome prosecutors concluded he was living in Venezuela in the fifties, a finding still disputed. Why he vanished, and how his life ended, have never been established.",
+   "cap": "NEVER\nESTABLISHED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdboudica",
+ "kicker": "BOUDICA'S LOST GRAVE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdboudica",
+   "img": "B01",
+   "vo": "This queen is said to have had a costly burial. It has never been found.",
+   "cap": "HER GRAVE\nNEVER FOUND",
+   "amber": true
+  },
+  {
+   "src": "pdboudica",
+   "img": "B02",
+   "vo": "Boudica, queen of the Iceni in eastern Britain, led a revolt against Roman rule around the year sixty.",
+   "cap": "QUEEN OF\nTHE ICENI"
+  },
+  {
+   "src": "pdboudica",
+   "img": "B03",
+   "vo": "In the end, Rome won, and she died soon after. Even where the revolt ended has never been proved.",
+   "cap": "WHERE IT ENDED:\nUNKNOWN"
+  },
+  {
+   "src": "pdboudica",
+   "img": "B04",
+   "vo": "A Roman historian wrote that the Britons \"mourned her deeply and gave her a costly burial.\" He never said where.",
+   "cap": "MOURNED\nDEEPLY"
+  },
+  {
+   "src": "pdboudica",
+   "img": "B05",
+   "vo": "Legends have put her grave at Stonehenge, under a hill in London, even beneath a railway platform. None has ever been proved.",
+   "cap": "NONE\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

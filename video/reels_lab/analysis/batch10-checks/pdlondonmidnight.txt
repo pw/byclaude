@@ -1,0 +1,8 @@
+VERDICT: FIX (one small caption.txt edit)
+WORDS:
+- caption.txt: "a 1930 photograph of a cinema showing the film" -> "a period photograph of a cinema showing the film". The 1930 date rests only on a fan site (waterwinterwonderland.com/movietheaters.aspx?id=1280&Type=5); the film opened Dec 1927, and a search snippet of a Grand Rapids Public Museum record dates a Regent marquee photo of it c.1928 (https://grpmcollections.org/Detail/objects/154650, page itself not readable).
+PICTURES:
+- No blocker. No nudity in B01-B05.
+- B03: weak PD basis (photographer and first publication unknown; "Doug Taylor" appears to be the modern contributor). Low risk for a c.1928-30 theatre view; keep.
+- B05: a hand grips Chaney's throat (publicity pose, no injury). Crop above the collar if wanted.
+CLEAN otherwise: no confirmed print found as of Dec 2026, so "Still unsolved" holds (https://en.wikipedia.org/wiki/London_After_Midnight_(film)); 1965 fire is properly hedged; own make-up, teeth and eye wires, $152k cost and about $1M rentals check out. All five Commons files are tagged public domain.

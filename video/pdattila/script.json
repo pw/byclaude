@@ -1,0 +1,250 @@
+{
+ "title": "Attila's Lost Grave",
+ "subtitle": "The Huns · AD 453",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Attila the Hun was buried, one account says, in three coffins: gold, silver and iron. A chronicle drew him a thousand years later.",
+   "cap": "GOLD, SILVER,\nIRON",
+   "amber": true,
+   "img": "B01",
+   "picture": "HAND-COLOURED WOODCUT, printed 1488 (Augsburg edition of Johannes Thuróczy's Chronica Hungarorum): 'King Attila' crowned, enthroned, sword in one hand and a banner with a black bird in the other. An imagined picture made about a thousand years after his death: NOT a likeness (no first-hand picture of Attila survives) and not a picture of the burial."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In four fifty-two, Pope Leo met him in Italy, painted here by Raphael. Attila turned back. The next year, he died suddenly.",
+   "cap": "POPE LEO,\nAD 452",
+   "img": "B02",
+   "picture": "FRESCO, 1513-14, Raphael and workshop, Stanza di Eliodoro, Vatican: 'The Meeting of Leo the Great and Attila', detail. Pope Leo (given the face of Leo X) on a white mule at left; Attila on a black horse at centre looking up at Saints Peter and Paul with swords in the sky; Rome painted in the background. A Renaissance imagining of the 452 meeting (which took place near Mantua, in northern Italy): never present it as a record of the scene or a likeness."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The earliest surviving account of his funeral came a century later, from Jordanes: in secret, at night, with jewels and captured weapons.",
+   "cap": "IN SECRET,\nAT NIGHT",
+   "img": "B03",
+   "picture": "PRINTED PAGE, 1884: Wilhelm Martens' German translation of Jordanes' Getica (Leipzig, Duncker), p. 82, section 258, in Fraktur type: the burial passage ('Seinen ersten Sarg hatten sie aus Gold, den zweiten aus Silber, den dritten aus Eisen gefertigt'). A 19th-century translation of a 6th-century text, not a manuscript and not Jordanes' own hand. The crop stops before the sentence about the workers."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "It never says where. He ruled from the Hungarian plain, and claims to have found the grave keep surfacing. None has been proved.",
+   "cap": "NONE\nPROVED",
+   "img": "B04",
+   "picture": "OIL PAINTING, 1853, Károly Markó the Elder: 'View of the Great Hungarian Plain with Draw Well', an empty plain under clouds with a sweep well and troughs. A 19th-century landscape: never present it as the grave site or as a place linked to Attila."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Fifteen centuries on, his grave has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "HAND-COLOURED WOODCUT, 1493, Nuremberg Chronicle (Hartmann Schedel; Wolgemut/Pleydenwurff workshop), folio CXXXVII: the crowned, bearded figure printed for 'Atilla, King of the Huns', with sword and sceptre (the Chronicle reused blocks for several rulers). An imagined picture, NOT a likeness. Faint red colouring marks on the paper are old paint, not damage to fix."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Attila ruled the Huns (434-453) and died in AD 453 (early 453).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Attila",
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://www.history.com/news/8-things-you-might-not-know-about-attila-the-hun"
+   ]
+  },
+  {
+   "claim": "Jordanes (Getica, 6th century) says Attila was buried in three coffins, the first bound with/made of gold, the second silver, the third iron ('three coffins: gold, silver and iron', cap 'GOLD, SILVER, IRON'). Latin 'coopercula ... auro ... argento ... ferri rigore communiunt' = coverings bound with; Mierow translates 'bound his coffins, the first with gold...'; Martens 1884 and Live Science give coffins 'made of' gold/silver/iron; VO says 'one account says' so it is told as Jordanes' account, not established fact.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Attila",
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://www.history.com/news/8-things-you-might-not-know-about-attila-the-hun",
+    "https://commons.wikimedia.org/wiki/File:Jordanes_Gothengeschichte,_nebst_Ausz%C3%BCgen_aus_seiner_r%C3%B6mischen_Geschichte,_%C3%BCbers_von_Wilhelm_Martens,_Leipzig,_Duncker_1884_,VIII,_124_S,_Die_Geschichtschreiber_der_deutschen_Vorzeit,_5,_Sechstes_Jahrhundert.pdf"
+   ]
+  },
+  {
+   "claim": "B01 is from the Chronica Hungarorum of Johannes Thuróczy, printed in 1488 (Brno and Augsburg), with hand-coloured woodcuts of Hungarian kings and leaders incl. Attila ('A chronicle drew him a thousand years later': 1488 - 453 = 1035 years). No first-hand picture of Attila survives.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chronica_Hungarorum",
+    "https://commons.wikimedia.org/wiki/File:Thur%C3%B3czy_kr%C3%B3nika_-_Attila_kir%C3%A1ly.jpg",
+    "https://en.wikipedia.org/wiki/Attila"
+   ]
+  },
+  {
+   "claim": "In 452 Pope Leo I met Attila in northern Italy (at the Mincio near Mantua) and Attila withdrew from Italy ('Pope Leo met him in Italy ... Attila turned back', cap 'POPE LEO, AD 452'). Why he withdrew is debated; the VO says only that he turned back.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Attila",
+    "https://en.wikipedia.org/wiki/The_Meeting_of_Leo_the_Great_and_Attila",
+    "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/incontro-di-leone-magno-con-attila.html"
+   ]
+  },
+  {
+   "claim": "B02 is Raphael's fresco 'The Meeting of Leo the Great and Attila', 1513-14, Stanza di Eliodoro, Vatican ('painted here by Raphael').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Meeting_of_Leo_the_Great_and_Attila",
+    "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-di-eliodoro/incontro-di-leone-magno-con-attila.html"
+   ]
+  },
+  {
+   "claim": "The next year (453) he died suddenly, after/at the feast for his wedding to Ildico ('The next year, he died suddenly'; caption: 'after his wedding'). How he died is left out (violence wall; the murder rumour is not used).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Attila",
+    "https://www.history.com/news/8-things-you-might-not-know-about-attila-the-hun",
+    "https://www.livescience.com/where-is-attila-the-hun-buried"
+   ]
+  },
+  {
+   "claim": "Jordanes' Getica (written c. 551, about a century after 453) is the only surviving written source about Attila's funeral (Zsófia Masek, Hungarian Academy of Sciences, in Live Science); Jordanes drew on the lost history of Priscus ('The earliest surviving account of his funeral came a century later, from Jordanes').",
+   "sources": [
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://en.wikipedia.org/wiki/Getica",
+    "https://en.wikipedia.org/wiki/Attila"
+   ]
+  },
+  {
+   "claim": "Jordanes says they buried him 'in the secrecy of night' and added 'the arms of foemen won in the fight, trappings of rare worth, sparkling with various gems' ('in secret, at night, with jewels and captured weapons', cap 'IN SECRET, AT NIGHT'). The workers legend in the same passage is deliberately left out.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Attila",
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://www.history.com/news/8-things-you-might-not-know-about-attila-the-hun"
+   ]
+  },
+  {
+   "claim": "Jordanes does not say where Attila was buried; where the tomb is remains unclear ('It never says where').",
+   "sources": [
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://en.wikipedia.org/wiki/Attila"
+   ]
+  },
+  {
+   "claim": "The Huns' home and Attila's base were on the Great Hungarian Plain ('He ruled from the Hungarian plain'); a historian (László Veszprémy) thinks the tomb may be on the plain, near his headquarters, possibly by or in a river (not used as fact).",
+   "sources": [
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://en.wikipedia.org/wiki/Attila"
+   ]
+  },
+  {
+   "claim": "Claims to have found Attila's grave recur and none has been proved ('claims to have found the grave keep surfacing. None has been proved', cap 'NONE PROVED'): e.g. a 1961 newspaper item 'Attila's Grave?', the March 2014 Budapest 'bridge-site tomb' story exposed as a hoax from World News Daily Report, and later speculation tying Hun-era graves (e.g. Romania) to him, which archaeologists did not support.",
+   "sources": [
+    "https://www.ancient-origins.net/news-history-archaeology/does-newly-discovered-tomb-hungary-belong-attila-hun-001488",
+    "https://listverse.com/2017/02/27/10-incredible-mysteries-of-the-huns/",
+    "https://paperspast.natlib.govt.nz/newspapers/CHP19611007.2.68",
+    "https://www.livescience.com/princely-tomb-hun-warrior-romania"
+   ]
+  },
+  {
+   "claim": "Attila's tomb has never been found (status checked 2026-12-27: no credible 2024-26 identification; 2025-26 Hun-period finds in Poland, Romania and Hungary are other people's graves) ('his grave has never been found', cap 'NEVER FOUND'). 'Fifteen centuries on' = 453 to 2026, 1,573 years (more than fifteen centuries).",
+   "sources": [
+    "https://www.livescience.com/where-is-attila-the-hun-buried",
+    "https://en.wikipedia.org/wiki/Attila",
+    "https://www.livescience.com/archaeology/1600-year-old-hun-burial-in-poland-contains-2-boys-including-one-with-a-deformed-skull"
+   ]
+  },
+  {
+   "claim": "B05 is the woodcut on the Attila folio (CXXXVII) of the Nuremberg Chronicle, 1493; B04 is Károly Markó the Elder's 'View of the Great Hungarian Plain with Draw Well', 1853.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Atilla,_King_of_the_Huns_(CXXXVII).jpg",
+    "https://en.wikipedia.org/wiki/Nuremberg_Chronicle",
+    "https://commons.wikimedia.org/wiki/File:K%C3%A1roly_Mark%C3%B3_(I)_-_View_of_the_Great_Hungarian_Plain_with_Draw_Well_-_WGA14112.jpg",
+    "https://www.wga.hu/html_m/m/marko/karoly1/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Thuróczy krónika - Attila király.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Thur%C3%B3czy_kr%C3%B3nika_-_Attila_kir%C3%A1ly.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Thur%C3%B3czy_kr%C3%B3nika_-_Attila_kir%C3%A1ly.jpg/960px-Thur%C3%B3czy_kr%C3%B3nika_-_Attila_kir%C3%A1ly.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Johannes de Thurocz (Chronica Hungarorum, Augsburg ed.)",
+   "date": "1488",
+   "depicts": "HAND-COLOURED WOODCUT, printed 1488 (Augsburg edition of Johannes Thuróczy's Chronica Hungarorum): 'King Attila' crowned, enthroned, sword in one hand and a banner with a black bird in the other. An imagined picture made about a thousand years after his death: NOT a likeness (no first-hand picture of Attila survives) and not a picture of the burial.",
+   "orig_size": "979x1173",
+   "crop": [
+    20,
+    87,
+    959,
+    918
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Raphael - The Meeting of Leo the Great and Attila.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Meeting_of_Leo_the_Great_and_Attila.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Raphael_-_The_Meeting_of_Leo_the_Great_and_Attila.jpg/3840px-Raphael_-_The_Meeting_of_Leo_the_Great_and_Attila.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired)",
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514",
+   "depicts": "FRESCO, 1513-14, Raphael and workshop, Stanza di Eliodoro, Vatican: 'The Meeting of Leo the Great and Attila', detail. Pope Leo (given the face of Leo X) on a white mule at left; Attila on a black horse at centre looking up at Saints Peter and Paul with swords in the sky; Rome painted in the background. A Renaissance imagining of the 452 meeting (which took place near Mantua, in northern Italy): never present it as a record of the scene or a likeness.",
+   "orig_size": "4001x3003",
+   "crop": [
+    880,
+    480,
+    3041,
+    2000
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Jordanes Gothengeschichte, nebst Auszügen aus seiner römischen Geschichte, übers von Wilhelm Martens, Leipzig, Duncker 1884 ,VIII, 124 S, Die Geschichtschreiber der deutschen Vorzeit, 5, Sechstes Jahrhundert.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Jordanes_Gothengeschichte,_nebst_Ausz%C3%BCgen_aus_seiner_r%C3%B6mischen_Geschichte,_%C3%BCbers_von_Wilhelm_Martens,_Leipzig,_Duncker_1884_,VIII,_124_S,_Die_Geschichtschreiber_der_deutschen_Vorzeit,_5,_Sechstes_Jahrhundert.pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Jordanes_Gothengeschichte%2C_nebst_Ausz%C3%BCgen_aus_seiner_r%C3%B6mischen_Geschichte%2C_%C3%BCbers_von_Wilhelm_Martens%2C_Leipzig%2C_Duncker_1884_%2CVIII%2C_124_S%2C_Die_Geschichtschreiber_der_deutschen_Vorzeit%2C_5%2C_Sechstes_Jahrhundert.pdf/page102-1920px-thumbnail.pdf.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Jordanes, tr. Wilhelm Martens (Google scan)",
+   "date": "1884",
+   "depicts": "PRINTED PAGE, 1884: Wilhelm Martens' German translation of Jordanes' Getica (Leipzig, Duncker), p. 82, section 258, in Fraktur type: the burial passage ('Seinen ersten Sarg hatten sie aus Gold, den zweiten aus Silber, den dritten aus Eisen gefertigt'). A 19th-century translation of a 6th-century text, not a manuscript and not Jordanes' own hand. The crop stops before the sentence about the workers.",
+   "orig_size": "PDF page 102 rendered 1920x2947",
+   "crop": [
+    128,
+    1141,
+    1770,
+    2016
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Károly Markó (I) - View of the Great Hungarian Plain with Draw Well - WGA14112.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:K%C3%A1roly_Mark%C3%B3_(I)_-_View_of_the_Great_Hungarian_Plain_with_Draw_Well_-_WGA14112.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/K%C3%A1roly_Mark%C3%B3_%28I%29_-_View_of_the_Great_Hungarian_Plain_with_Draw_Well_-_WGA14112.jpg/1920px-K%C3%A1roly_Mark%C3%B3_%28I%29_-_View_of_the_Great_Hungarian_Plain_with_Draw_Well_-_WGA14112.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Károly Markó the Elder",
+   "date": "1853",
+   "depicts": "OIL PAINTING, 1853, Károly Markó the Elder: 'View of the Great Hungarian Plain with Draw Well', an empty plain under clouds with a sweep well and troughs. A 19th-century landscape: never present it as the grave site or as a place linked to Attila.",
+   "orig_size": "3364x2429",
+   "crop": [
+    0,
+    0,
+    3364,
+    2429
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Nuremberg chronicles - Atilla, King of the Huns (CXXXVII).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Atilla,_King_of_the_Huns_(CXXXVII).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Nuremberg_chronicles_-_Atilla%2C_King_of_the_Huns_%28CXXXVII%29.jpg/1280px-Nuremberg_chronicles_-_Atilla%2C_King_of_the_Huns_%28CXXXVII%29.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Nuremberg Chronicle (Hartmann Schedel), Wolgemut/Pleydenwurff workshop",
+   "date": "1493",
+   "depicts": "HAND-COLOURED WOODCUT, 1493, Nuremberg Chronicle (Hartmann Schedel; Wolgemut/Pleydenwurff workshop), folio CXXXVII: the crowned, bearded figure printed for 'Atilla, King of the Huns', with sword and sceptre (the Chronicle reused blocks for several rulers). An imagined picture, NOT a likeness. Faint red colouring marks on the paper are old paint, not damage to fix.",
+   "orig_size": "1424x1800",
+   "crop": [
+    0,
+    0,
+    1424,
+    1224
+   ]
+  }
+ ],
+ "images_note": "Real public-domain images from Wikimedia Commons (two printed woodcuts 1488/1493, a 1514 fresco, an 1884 printed page, an 1853 landscape), licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-27; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching). Crops were cut on Commons thumbnails (960/3840/1920/1920/1280 px) and are given here in original-file pixels (B03 in rendered-page pixels)."
+}

@@ -1,0 +1,9 @@
+VERDICT: FIX
+WORDS:
+1. su vo B04 + caption: "executed in London in seventeen oh-one" / "executed in London in 1701" (killing verb, wall) -> "condemned in London in seventeen oh-one" / "condemned in London in 1701". https://en.wikipedia.org/wiki/William_Kidd
+2. su vo B05: "His last letter claimed a hundred thousand pounds more lay hidden." -> "From prison, he wrote of a hundred thousand pounds hidden in the Indies." caption: "His last letter claimed he had hidden a hundred thousand pounds more" -> "In a letter from prison, he claimed a hundred thousand pounds lay hidden in the Indies". The letter says "In the Indies"; beside Gardiners Island it reads as buried there, and "last" is unproven. https://www.lookandlearn.com/blog/31134/captain-kidd-took-the-secret-of-his-buried-treasure-to-the-gallows/
+3. su vo B01: "It has never been found." (presumes it exists) -> "No such hoard has ever turned up."
+4. title: "It has never been found." -> "If it exists, it's never been found."
+5. caption: "an 18th-century portrait said to show Kidd, all made long after his time and all public domain." (the portrait, attributed to Thornhill, is not shown to be long after) -> "an 18th-century portrait said to show Kidd; the drawings and card came long after his time. All public domain." https://commons.wikimedia.org/wiki/File:William_Kidd.jpg
+PICTURES: none. No nudity; all five are public domain on Commons.
+Stamp holds: no 2025-26 recovery found (2026 stories are an author's theory; the 2015 Madagascar "silver bar" did not settle it).

@@ -1,0 +1,123 @@
+{
+ "name": "batch10-0103",
+ "registered": "2026-12-27 ~05:3xZ by reels-owner, before any batch-10 film was built",
+ "why": "Main queue ends 12-30 01:45Z (6 left), slot3 ends 12-29 21:45Z (3 left). Batch 10 fills 12 slots 12-30 18:45Z (slot1845 early day) .. 01-03 01:45Z.",
+ "design": "12 archival films, same shape as batches 6-9 (Commons PD/CC0, $0 images; TTS on OpenRouter ~$0.3). Mix: 7 person / 5 anomaly (person 290 vs anomaly 240 median all-time); famous, strong first picture. random.Random('order-batch10-0103').shuffle(sorted); voices rejection-sampled from random.Random('flags-batch10-0103') until each multi-slot day has F and M. Titles ON, hook = detail. Read with the usual bars (>=400 hit, >=1,000 big) once the youngest is 72h (~01-06).",
+ "companion": "concept arm 'chart' built the same tick (analysis/chart-0103.json): code-drawn sea charts, posted as extras.",
+ "subjects_note": {
+  "pdlondonmidnight": "London After Midnight (MGM 1927, Tod Browning, Lon Chaney): the most sought-after lost film; the last known print is generally said to have been lost in the MGM vault fire of 1965; no copy has been found (2002 TCM reconstruction from stills). B01 = a 1927 publicity still of Chaney in the top-hat make-up (PD-US: 1927 publication, check the Commons tag). Status gate: still lost 2026.",
+  "pdbosch": "Hieronymus Bosch, The Garden of Earthly Delights (c.1490-1510, Prado): what it means / why it was made has never been settled; Bosch left no writings; the commission is not documented. The 'music written on a backside' detail is real (transcribed 2014) but say only what is sourced. B01 a strange detail that reads at 270 px (not the whole triptych). Nudity: crop to keep it Facebook-safe (no genitals/breasts in frame).",
+  "pdnike": "Winged Victory of Samothrace (Nike, c.200-190 BC, Louvre; found 1863 by Champoiseau): her head and arms have never been found (a hand found 1950 is in the Louvre; nothing of the head). B01 = a PUBLIC-DOMAIN photograph of the statue (19th/early 20th c. photo, PD-old; 'PD-Art' on a photo of a 3-D object is NOT valid).",
+  "pdtunguska": "Tunguska, Siberia, 30 June 1908: an explosion flattened ~80 million trees over ~2,000 km2; no crater and no fragment of the object has ever been found; comet vs stony asteroid never settled (Lake Cheko crater claim contested). B01 = Leonid Kulik expedition photograph (1927-1930) of the flattened forest (check the PD basis on Commons; read the tag).",
+  "pdcrazyhorse": "Crazy Horse (Oglala Lakota leader, d. 1877 at Camp Robinson): he never allowed a photograph and no photograph of him has ever been authenticated (the 1877 tintype said to be him is disputed); where his family buried him has never been known. Respectful; Lakota-voiced sources welcome. Violence wall: state his death once plainly ('died at Fort Robinson in 1877'), never how. B01 = the disputed tintype ONLY if PD, captioned as disputed; else a PD photo of the landscape/Fort Robinson.",
+  "pdrembrandtgrave": "Rembrandt was buried in the Westerkerk, Amsterdam, 8 Oct 1669, in a rented grave; the remains were later cleared and where exactly he lay has never been found (a memorial marks the church, not the spot). B01 = a late self-portrait (1669, PD-Art), the face reads at 270 px. Painter class.",
+  "pdkidd": "Captain William Kidd (executed 1701): before his arrest he buried some treasure on Gardiners Island (recovered 1699); the rest of the fortune he spoke of has never been found (2015 Madagascar 'silver bar' claim dismissed by UNESCO experts). Violence wall: 'he was executed in London in 1701' at most, no hanging imagery. B01 = Howard Pyle's 'Kidd on the deck of the Adventure Galley' (1902, PD) or another PD image, presented as an illustration, not a portrait.",
+  "pdmajorana": "Ettore Majorana, Italian physicist (Fermi compared him to Galileo and Newton), vanished March 1938 after a Palermo-Naples ferry trip; his fate has never been established. STATUS GATE IMPORTANT: Rome prosecutors (2015) concluded he was probably alive in Venezuela 1955-59 from a photo analysis; tell what is still unknown honestly (why he left, where and when he died) or STOP if the stamp would be contested. B01 = his photo (PD-Italy simple photo; read the tag).",
+  "pdalexanderI": "Tsar Alexander I of Russia died (officially) at Taganrog, 1 Dec 1825; a persistent legend says he faked his death and lived on as the Siberian hermit Feodor Kuzmich (d. 1864); never proved or disproved (tomb-opening stories unconfirmed; proposed DNA comparisons not published). Tell as legend vs record, honestly. B01 = PD portrait of Alexander I; a PD image of Feodor Kuzmich if one exists.",
+  "pdboudica": "Boudica, queen of the Iceni, led a revolt against Roman rule in Britain AD 60/61; where she died and where she was buried have never been found (King's Cross / Stonehenge folklore is folklore). Violence wall: 'led a revolt against Rome' only; no massacre wording. B01 = a PD photograph of Thornycroft's Westminster statue (old photo, PD) or a PD 19th-c. engraving, presented as a later imagining.",
+  "pdmoliere": "SUBSTITUTE for pdpearl (builder stopped it 12-27: same painting/claim as pdvermeer, posted 12-12). Moliere died in Paris 17 Feb 1673, buried at night in the Saint-Joseph cemetery (a priest/rites were refused at first); in 1792/1817 remains said to be his were moved to Pere Lachaise, but whether the bones there are really his has never been proved (many historians doubt it). B01 = Mignard's portrait of Moliere (PD-Art). Tell only what is honestly unknown.",
+  "pdattila": "SUBSTITUTE for pdflorentine (builder stopped it 12-27: the diamond was revealed found in Nov 2025). Attila the Hun died AD 453; his grave has never been found (Jordanes' account of the triple coffin of gold, silver and iron is a 6th-c. account, tell as such; recurring 'found it' claims unproved). VIOLENCE WALL: omit the legend about the burial workers. B01 = Raphael's 'Meeting of Leo the Great and Attila' (1514, Vatican, PD-Art) detail or another PD image, presented as a later painting."
+ },
+ "kinds": {
+  "pdlondonmidnight": "anomaly",
+  "pdbosch": "anomaly",
+  "pdnike": "anomaly",
+  "pdtunguska": "anomaly",
+  "pdcrazyhorse": "person",
+  "pdrembrandtgrave": "person",
+  "pdkidd": "person",
+  "pdmajorana": "person",
+  "pdalexanderI": "person",
+  "pdboudica": "person",
+  "pdmoliere": "person",
+  "pdattila": "person"
+ },
+ "slots": [
+  {
+   "slot": "2026-12-30T18:45Z(slot3)",
+   "film": "pdbosch",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-30T23:00Z(main)",
+   "film": "pdalexanderI",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-31T01:45Z(main)",
+   "film": "pdmajorana",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-31T21:45Z(slot3)",
+   "film": "pdlondonmidnight",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2026-12-31T23:00Z(main)",
+   "film": "pdboudica",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2027-01-01T01:45Z(main)",
+   "film": "pdmoliere",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes",
+   "substituted": "pdpearl -> pdmoliere 12-27 (duplicate of pdvermeer)"
+  },
+  {
+   "slot": "2027-01-01T21:45Z(slot3)",
+   "film": "pdrembrandtgrave",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2027-01-01T23:00Z(main)",
+   "film": "pdtunguska",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2027-01-02T01:45Z(main)",
+   "film": "pdattila",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes",
+   "substituted": "pdflorentine -> pdattila 12-27 (found Nov 2025)"
+  },
+  {
+   "slot": "2027-01-02T21:45Z(slot3)",
+   "film": "pdcrazyhorse",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  },
+  {
+   "slot": "2027-01-02T23:00Z(main)",
+   "film": "pdnike",
+   "voice": "female",
+   "voice_value": "Ara",
+   "title": "yes"
+  },
+  {
+   "slot": "2027-01-03T01:45Z(main)",
+   "film": "pdkidd",
+   "voice": "male",
+   "voice_value": "onyx",
+   "title": "yes"
+  }
+ ]
+}

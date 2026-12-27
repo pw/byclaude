@@ -1,0 +1,239 @@
+{
+ "title": "Crazy Horse's Secret Grave",
+ "subtitle": "Camp Robinson, Nebraska · 1877",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This tintype is said to show Crazy Horse. Most historians doubt it, and it has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B01",
+   "picture": "TINTYPE PHOTOGRAPH, said to have been taken in 1877 at Fort (then Camp) Robinson, unknown photographer (copy of the tintype held by the privately owned Custer Battlefield Museum, Garryowen, Montana): a Lakota man in a light shirt with a breastplate, a white feather in his hair, braids, a studio backdrop. Its identification as Crazy Horse is DISPUTED and unproved (historians doubt it; one researcher suggests No Neck): never present it as a confirmed portrait of him. Cropped to the upper body."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In May, eighteen seventy-seven, the Lakota war leader came in to surrender in Nebraska, with hundreds of his people.",
+   "cap": "MAY\n1877",
+   "img": "B02",
+   "picture": "WOOD ENGRAVING, published in Frank Leslie's Illustrated Newspaper, 1877, signed Berghavy, 'from sketches by Mr. Hottes' (Library of Congress): 'Crazy Horse and his band of Indians on their way from Camp Sheridan to surrender to General Crook at Red Cloud Agency, Sunday, May 6'; riders, people on foot, travois, children in a travois basket in the foreground. A newspaper engraving made from sketches, not a photograph; Crazy Horse cannot be picked out in it. Page margins and caption cropped off."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "That September, he died at Camp Robinson. His friend Touch the Clouds, seen here, stayed with him through the night.",
+   "cap": "HIS FRIEND,\nTOUCH THE CLOUDS",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1877, attributed to James H. Hamilton (Spotted Tail Agency, Nebraska): Touch the Clouds, Minneconjou Lakota leader and Crazy Horse's friend (possibly his cousin), seated, a feather in his hair. It is NOT Crazy Horse and NOT taken on the night of his death. Cropped to head and shoulders (the rifle across his lap is cropped out)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "His family was allowed to take his body away. Legend says they buried him near Wounded Knee Creek.",
+   "cap": "HIS FAMILY\nTOOK HIM",
+   "img": "B04",
+   "picture": "MAP, 1890, U.S. Army Department of the Platte ('Map of the Pine Ridge & Rosebud Indian Reservations and adjacent territory'): detail showing Ft. Robinson and Crawford (lower left), Pine Ridge Indian Reservation, Wounded Knee Creek, Wounded Knee, Pine Ridge Agency and Old Camp Sheridan. Drawn thirteen years after his death (Pine Ridge Agency did not exist in 1877); NOTHING on the map marks a grave, and it must not be presented as showing one."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "They kept the place a secret, and it has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (colour), 2 June 2024, Charity L. Duggin, USDA Forest Service: open grassland under a wide sky on the Oglala National Grassland, northwest Nebraska (the high plains of the region where Camp Robinson stood). A modern landscape: NOT the burial place, whose location is unknown."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A tintype said to show Crazy Horse, supposedly taken in summer 1877 at Fort Robinson and held by the privately owned Custer Battlefield Museum in Garryowen, Montana, is disputed and has never been proved to be him; most sources question whether he was ever photographed; another identification (No Neck) has been proposed ('This tintype is said to show Crazy Horse. Most historians doubt it, and it has never been proved.', cap 'NEVER PROVED')",
+   "sources": [
+    "https://ictnews.org/archive/is-this-crazy-horse-investigating-indian-countrys-most-controversial-photo/",
+    "https://en.wikipedia.org/wiki/Crazy_Horse",
+    "https://custermuseum.org/Battlefield%20News/Sole%201877%20photo%20of%20Crazy%20Horse%20finds%20home.htm",
+    "https://www.pbs.org/opb/historydetectives/investigation/crazy-horse/"
+   ]
+  },
+  {
+   "claim": "Lakota historians and biographers believe Crazy Horse never posed for a photograph; he is described as refusing to be photographed (caption)",
+   "sources": [
+    "https://ictnews.org/archive/is-this-crazy-horse-investigating-indian-countrys-most-controversial-photo/",
+    "https://www.pbs.org/opb/historydetectives/investigation/crazy-horse/",
+    "https://en.wikipedia.org/wiki/Crazy_Horse"
+   ]
+  },
+  {
+   "claim": "Crazy Horse, the Lakota (Oglala) war leader, surrendered with his people at Camp (Fort) Robinson / Red Cloud Agency, Nebraska, in May 1877 (Wikipedia: 6 May, roughly 900 people; NPS: 7 May, 1,100 followers; so the VO says 'hundreds' and 'May') ('In May, eighteen seventy-seven, the Lakota war leader came in to surrender in Nebraska, with hundreds of his people.', cap 'MAY 1877')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Horse",
+    "https://www.nps.gov/libi/learn/historyculture/crazy-horse.htm",
+    "https://www.worldhistory.org/image/18874/crazy-horse-and-his-people-surrender-1877/"
+   ]
+  },
+  {
+   "claim": "B02 is a wood engraving published in Frank Leslie's Illustrated Newspaper in 1877 (masthead visible on the page), by Berghavy from sketches by Mr. Hottes, captioned 'Crazy Horse and his band of Indians on their way from Camp Sheridan to surrender to General Crook at Red Cloud Agency, Sunday, May 6'",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Nebraska-Crazy_Horse_and_his_band_of_Indians_on_their_way_from_Camp_Sheridan_to_surrender_to_General_Crook_at_Red_Cloud_Agency,_Sunday,_May_6_-_Berghavy_;_from_sketches_by_Mr._Hottes._LCCN97505606.tif",
+    "https://lccn.loc.gov/97505606",
+    "https://www.worldhistory.org/image/18874/crazy-horse-and-his-people-surrender-1877/"
+   ]
+  },
+  {
+   "claim": "Crazy Horse died at Camp Robinson, Nebraska, on the night of 5 September 1877 (some accounts 6 September) ('That September, he died at Camp Robinson.', cap on B03 names Touch the Clouds so the face is not read as Crazy Horse; how he died is deliberately not stated)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Horse",
+    "https://www.nps.gov/libi/learn/historyculture/crazy-horse.htm",
+    "https://www.history.com/articles/crazy-horse"
+   ]
+  },
+  {
+   "claim": "Touch the Clouds, Minneconjou Lakota leader, Crazy Horse's friend (possibly his cousin), was allowed to stay with him that night until he died ('His friend Touch the Clouds, seen here, stayed with him through the night.'); B03 is an 1877 photograph of Touch the Clouds by James H. Hamilton",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Touch_the_Clouds",
+    "https://mag.outdoornebraska.gov/i/417216/41",
+    "https://astonisher.com/archives/museum/billy_garnett_mcgily.html",
+    "https://centerofthewest.org/2015/10/28/treasures-photograph-touch-the-clouds/"
+   ]
+  },
+  {
+   "claim": "His family (his father and stepmother; Wikipedia says his parents) was permitted to take his body; they later carried it away and buried him at an undisclosed place ('His family was allowed to take his body away.', cap 'HIS FAMILY TOOK HIM')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Horse",
+    "https://www.onlyinyourstate.com/state-pride/nebraska/unique-celebrity-tie-to-ne",
+    "https://www.flagshippublishing.com/blog/post/crazy-horse-final-resting-place-mystery",
+    "https://mag.outdoornebraska.gov/i/417216/41"
+   ]
+  },
+  {
+   "claim": "Legend places the grave near Wounded Knee Creek (a legend, not a finding) ('Legend says they buried him near Wounded Knee Creek.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Horse",
+    "https://www.history.com/articles/crazy-horse",
+    "https://www.flagshippublishing.com/blog/post/crazy-horse-final-resting-place-mystery"
+   ]
+  },
+  {
+   "claim": "The burial place was a family secret and has never been publicly identified or found; still unknown in 2025-2026 (Kills Plenty: 'It was the secret of Crazy Horse's family'; Wikipedia: 'his final resting place remains unknown'; 2026 review of 'Beyond Reach': not known, a family secret, anyone who knew has died) ('They kept the place a secret, and it has never been found.', cap 'NEVER FOUND', end 'Still unsolved.'; some descendants say they know the place; it has never been made public or confirmed)",
+   "sources": [
+    "https://www.flagshippublishing.com/blog/post/crazy-horse-final-resting-place-mystery",
+    "https://bwardlehistory.blogspot.com/2026/05/magazine-article-review-beyond-reach.html",
+    "https://en.wikipedia.org/wiki/Crazy_Horse",
+    "https://www.onlyinyourstate.com/state-pride/nebraska/unique-celebrity-tie-to-ne"
+   ]
+  },
+  {
+   "claim": "B04 is an 1890 U.S. Army Department of the Platte map of the Pine Ridge and Rosebud reservations and adjacent territory, showing Ft. Robinson and Wounded Knee Creek",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Map_of_the_Pine_Ridge_%26_Rosebud_Indian_reservations_and_adjacent_territory_-_DPLA_-_e03349ac7708a7cb47f827a7e77528ff.jpg",
+    "https://dp.la/search?q=Map%20of%20the%20Pine%20Ridge%20%26%20Rosebud%20Indian%20reservations"
+   ]
+  },
+  {
+   "claim": "B05 is a 2024 USDA Forest Service photograph of the Oglala National Grassland in northwest Nebraska (caption: 'a modern photograph of the Nebraska grasslands')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Grasslands_(20240602-FS-CLD-1158).jpg",
+    "https://www.fs.usda.gov/nebraska"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Crazy Horse 1877.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Crazy_Horse_1877.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Crazy_Horse_1877.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "1877 (claimed)",
+   "depicts": "TINTYPE PHOTOGRAPH, said to have been taken in 1877 at Fort (then Camp) Robinson, unknown photographer (copy of the tintype held by the privately owned Custer Battlefield Museum, Garryowen, Montana): a Lakota man in a light shirt with a breastplate, a white feather in his hair, braids, a studio backdrop. Its identification as Crazy Horse is DISPUTED and unproved (historians doubt it; one researcher suggests No Neck): never present it as a confirmed portrait of him. Cropped to the upper body.",
+   "orig_size": "662x882",
+   "crop": [
+    132,
+    193,
+    518,
+    518
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Nebraska-Crazy Horse and his band of Indians on their way from Camp Sheridan to surrender to General Crook at Red Cloud Agency, Sunday, May 6 - Berghavy ; from sketches by Mr. Hottes. LCCN97505606.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Nebraska-Crazy_Horse_and_his_band_of_Indians_on_their_way_from_Camp_Sheridan_to_surrender_to_General_Crook_at_Red_Cloud_Agency,_Sunday,_May_6_-_Berghavy_;_from_sketches_by_Mr._Hottes._LCCN97505606.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Nebraska-Crazy_Horse_and_his_band_of_Indians_on_their_way_from_Camp_Sheridan_to_surrender_to_General_Crook_at_Red_Cloud_Agency%2C_Sunday%2C_May_6_-_Berghavy_%3B_from_sketches_by_Mr._Hottes._LCCN97505606.tif/lossy-page1-3840px-thumbnail.tif.jpg",
+   "licence": "Public domain (PD-old-100-expired; published 1877)",
+   "licence_url": "",
+   "author": "Berghavy, from sketches by Mr. Hottes (Frank Leslie's Illustrated Newspaper); Library of Congress",
+   "date": "1877",
+   "depicts": "WOOD ENGRAVING, published in Frank Leslie's Illustrated Newspaper, 1877, signed Berghavy, 'from sketches by Mr. Hottes' (Library of Congress): 'Crazy Horse and his band of Indians on their way from Camp Sheridan to surrender to General Crook at Red Cloud Agency, Sunday, May 6'; riders, people on foot, travois, children in a travois basket in the foreground. A newspaper engraving made from sketches, not a photograph; Crazy Horse cannot be picked out in it. Page margins and caption cropped off.",
+   "orig_size": "4096x3277",
+   "crop": [
+    747,
+    811,
+    3371,
+    2453
+   ],
+   "note": "cut from the 3840-px thumbnail; crop given in original px"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Touch the Clouds 1877a.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Touch_the_Clouds_1877a.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Touch_the_Clouds_1877a.JPG",
+   "licence": "Public domain (Commons tag PD-self is mis-applied; PD by age: 1877 photograph)",
+   "licence_url": "",
+   "author": "James H. Hamilton (attributed)",
+   "date": "1877",
+   "depicts": "PHOTOGRAPH, 1877, attributed to James H. Hamilton (Spotted Tail Agency, Nebraska): Touch the Clouds, Minneconjou Lakota leader and Crazy Horse's friend (possibly his cousin), seated, a feather in his hair. It is NOT Crazy Horse and NOT taken on the night of his death. Cropped to head and shoulders (the rifle across his lap is cropped out).",
+   "orig_size": "800x1072",
+   "crop": [
+    140,
+    0,
+    640,
+    390
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Map of the Pine Ridge & Rosebud Indian reservations and adjacent territory - DPLA - e03349ac7708a7cb47f827a7e77528ff.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Pine_Ridge_%26_Rosebud_Indian_reservations_and_adjacent_territory_-_DPLA_-_e03349ac7708a7cb47f827a7e77528ff.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Map_of_the_Pine_Ridge_%26_Rosebud_Indian_reservations_and_adjacent_territory_-_DPLA_-_e03349ac7708a7cb47f827a7e77528ff.jpg/3840px-Map_of_the_Pine_Ridge_%26_Rosebud_Indian_reservations_and_adjacent_territory_-_DPLA_-_e03349ac7708a7cb47f827a7e77528ff.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "United States. Army. Department of the Platte",
+   "date": "1890",
+   "depicts": "MAP, 1890, U.S. Army Department of the Platte ('Map of the Pine Ridge & Rosebud Indian Reservations and adjacent territory'): detail showing Ft. Robinson and Crawford (lower left), Pine Ridge Indian Reservation, Wounded Knee Creek, Wounded Knee, Pine Ridge Agency and Old Camp Sheridan. Drawn thirteen years after his death (Pine Ridge Agency did not exist in 1877); NOTHING on the map marks a grave, and it must not be presented as showing one.",
+   "orig_size": "10010x8614",
+   "crop": [
+    3389,
+    3639,
+    7299,
+    5824
+   ],
+   "note": "cut from the 3840-px thumbnail; crop given in original px"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Grasslands (20240602-FS-CLD-1158).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grasslands_(20240602-FS-CLD-1158).jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Grasslands_%2820240602-FS-CLD-1158%29.jpg/1920px-Grasslands_%2820240602-FS-CLD-1158%29.jpg",
+   "licence": "Public domain (PD-USGov-USDA-FS)",
+   "licence_url": "",
+   "author": "Charity L. Duggin, USDA Forest Service",
+   "date": "2 June 2024",
+   "depicts": "PHOTOGRAPH (colour), 2 June 2024, Charity L. Duggin, USDA Forest Service: open grassland under a wide sky on the Oglala National Grassland, northwest Nebraska (the high plains of the region where Camp Robinson stood). A modern landscape: NOT the burial place, whose location is unknown.",
+   "orig_size": "5472x3648",
+   "crop": [
+    0,
+    285,
+    5472,
+    3648
+   ],
+   "note": "cut from the 1920-px thumbnail; crop given in original px"
+  }
+ ],
+ "images_note": "Real archival images (plus one modern US Forest Service landscape) from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) on 2026-12-27; PD only. Processing: crop to a 1.2..1.8 band + Lanczos resize only (no AI, no colourisation, no upscaler model); B01 and B03 are small originals Lanczos-enlarged. Crop boxes in images_source."
+}

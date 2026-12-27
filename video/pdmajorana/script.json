@@ -1,0 +1,222 @@
+{
+ "title": "The Physicist Who Vanished",
+ "subtitle": "Ettore Majorana · Palermo–Naples · March 1938",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "\"The sea has rejected me,\" Ettore Majorana, thirty-one, wrote in March, nineteen thirty-eight. Then he vanished.",
+   "cap": "THEN HE\nVANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 1930s, unknown photographer (Mondadori collection): studio portrait of Ettore Majorana, head and shoulders, dark hair, dark suit and tie, vignetted oval background. A portrait from before he vanished, not taken in March 1938."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The great physicist Enrico Fermi ranked him with Galileo and Newton.",
+   "cap": "LIKE GALILEO,\nLIKE NEWTON",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, between 1943 and 1949, US Department of Energy (NARA 558578, restoration on Commons): Enrico Fermi in a herringbone jacket and striped tie standing beside a laboratory instrument panel. Taken in America years after 1938: it shows Fermi, not Majorana, and not any scene of the disappearance."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He had emptied his bank account and written of a decision that had become unavoidable. The next day came this letter. He was coming back.",
+   "cap": "HE WAS\nCOMING BACK",
+   "img": "B03",
+   "picture": "HANDWRITTEN LETTER (scan, crop), Ettore Majorana to Antonio Carrelli, Palermo, 26 March 1938: the date line, 'Il mare mi ha rifiutato e ritornerò domani all'albergo Bologna' and the signature 'E. Majorana'; the left edge of the lines is cropped. Small source scan enlarged about 4x with plain Lanczos: soft, not retouched. This is the SECOND letter (the 'sea rejected me' one), not the first ('unavoidable decision') letter."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He booked the boat back to Naples. He never returned. \"Who has seen him?\" a missing notice asked.",
+   "cap": "WHO HAS\nSEEN HIM?",
+   "img": "B04",
+   "picture": "NEWSPAPER NOTICE, 1938, La Domenica del Corriere (weekly, Milan): headline 'Chi l'ha visto?' ('Who has seen him?') beside a photograph of Majorana, describing him as professor of theoretical physics at Naples, missing since the end of March, aged 31, 1.70 m, with a long scar on the back of one hand, and asking anyone with news to write to an address in Rome."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In twenty fifteen, Rome prosecutors concluded he was living in Venezuela in the fifties, a finding still disputed. Why he vanished, and how his life ended, have never been established.",
+   "cap": "NEVER\nESTABLISHED",
+   "amber": true,
+   "img": "B05",
+   "picture": "HANDWRITTEN NOTES (scan, crop), Ettore Majorana, 1930s: equations from his preparatory notes for the 'equation with infinite components', with a boxed equation and the note 'carica delle particelle'. His own physics notes from before 1938: not a document of the disappearance and not evidence about Venezuela."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ettore Majorana (born Catania, 5 August 1906), Italian theoretical physicist, disappeared in March 1938 (25-27 March) aged 31, on a sea trip between Palermo and Naples ('a young physicist ... Then he vanished'; 'He was Ettore Majorana, thirty-one'; cap 'THEN HE VANISHED')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_6c485163-dc86-4c62-816a-c6273723d5b1.html",
+    "https://inference-review.com/article/lost-at-sea"
+   ]
+  },
+  {
+   "claim": "In a letter (express letter) from Palermo dated 26 March 1938 to Antonio Carrelli, Majorana wrote 'Il mare mi ha rifiutato' ('The sea has rejected me' / 'has refused me') and that he would return the next day to the Hotel Bologna (in Naples) ('\"The sea has rejected me,\" a young physicist wrote in March, nineteen thirty-eight'; 'The next day came this letter. He was coming back.'; cap 'HE WAS COMING BACK')",
+   "sources": [
+    "https://inference-review.com/article/lost-at-sea",
+    "https://electramagazine.fundacaoedp.pt/en/editions/issue-26/disappearance-ettore-majorana",
+    "https://global.ilmanifesto.it/a-philosophical-disappearance",
+    "https://commons.wikimedia.org/wiki/File:Majorana_Last_letter.jpg"
+   ]
+  },
+  {
+   "claim": "Enrico Fermi placed Majorana among the geniuses 'like Galilei and Newton' ('Enrico Fermi ranked him with Galileo and Newton', cap 'LIKE GALILEO, LIKE NEWTON')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_6c485163-dc86-4c62-816a-c6273723d5b1.html"
+   ]
+  },
+  {
+   "claim": "Before the trip he withdrew all his money from his bank account, and on 25 March he wrote from Palermo to Carrelli 'I made a decision that has become unavoidable' (Inference translates 'inevitable'); a telegram and the 26 March letter followed ('He had emptied his bank account and written of a decision that had become unavoidable. The next day came this letter.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://inference-review.com/article/lost-at-sea",
+    "https://electramagazine.fundacaoedp.pt/en/editions/issue-26/disappearance-ettore-majorana"
+   ]
+  },
+  {
+   "claim": "He bought a ticket for the ship from Palermo back to Naples and did not return; two witnesses later claimed to have seen him on the boat, from published descriptions ('He booked the boat back to Naples. He never returned.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://inference-review.com/article/lost-at-sea",
+    "https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_6c485163-dc86-4c62-816a-c6273723d5b1.html"
+   ]
+  },
+  {
+   "claim": "In 1938 the weekly La Domenica del Corriere published a missing notice headed 'Chi l'ha visto?' ('Who has seen him?') with his photograph and description ('\"Who has seen him?\" a missing notice asked', cap 'WHO HAS SEEN HIM?'; B04 is the notice itself)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Annonce_de_la_disparition_de_Majorana.JPG",
+    "https://it.wikipedia.org/wiki/Ettore_Majorana"
+   ]
+  },
+  {
+   "claim": "On 4 February 2015 the Rome prosecutor's office concluded Majorana had been alive in 1955-1959, living (probably voluntarily, under the name 'Bini') in Valencia, Venezuela, based on a 1955 photograph and a witness; it closed the case finding no crime ('In twenty fifteen, Rome prosecutors concluded he had probably lived in Venezuela in the fifties')",
+   "sources": [
+    "https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_6c485163-dc86-4c62-816a-c6273723d5b1.html",
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://inference-review.com/article/lost-at-sea"
+   ]
+  },
+  {
+   "claim": "Why he vanished (left) and what became of him (where and when he died) have never been established: the prosecutors' motive was 'the most likely hypothesis', no records after 1959 were found, Inference: 'Nothing else is known about Majorana's disappearance, or his life after 1938'; theories (suicide, monastery, Argentina, Venezuela) remain unconfirmed; the Court of Rome's decree (published 17 Jan 2025) declared him presumed dead, fixing his disappearance date as the legal date of death, which is a legal presumption, not a finding ('Why he vanished, and how his life ended, have never been established', cap 'NEVER ESTABLISHED', end 'Still unsolved.')",
+   "sources": [
+    "https://inference-review.com/article/lost-at-sea",
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_6c485163-dc86-4c62-816a-c6273723d5b1.html"
+   ]
+  },
+  {
+   "claim": "Caption: neutral particles that are their own antiparticles are called Majorana fermions, after him",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ettore_Majorana",
+    "https://en.wikipedia.org/wiki/Majorana_fermion"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Ettore Majorana.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ettore_Majorana.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ettore_Majorana.jpg",
+   "licence": "Public domain (PD-Italy + PD-1996 country=IT)",
+   "licence_url": "",
+   "author": "Unknown author / Mondadori Collection",
+   "date": "1930s",
+   "depicts": "PHOTOGRAPH, 1930s, unknown photographer (Mondadori collection): studio portrait of Ettore Majorana, head and shoulders, dark hair, dark suit and tie, vignetted oval background. A portrait from before he vanished, not taken in March 1938.",
+   "orig_size": "736x941",
+   "crop": [
+    0,
+    30,
+    736,
+    643
+   ],
+   "fetched": "original"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Enrico Fermi 1943-49.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/1920px-Enrico_Fermi_1943-49.jpg",
+   "licence": "Public domain (PD-USGov-DOE)",
+   "licence_url": "",
+   "author": "US Department of Energy, Office of Public Affairs (NARA 558578; restored on Commons by Yann)",
+   "date": "between 1943 and 1949",
+   "depicts": "PHOTOGRAPH, between 1943 and 1949, US Department of Energy (NARA 558578, restoration on Commons): Enrico Fermi in a herringbone jacket and striped tie standing beside a laboratory instrument panel. Taken in America years after 1938: it shows Fermi, not Majorana, and not any scene of the disappearance.",
+   "orig_size": "2368x2927",
+   "crop": [
+    407,
+    74,
+    2257,
+    1456
+   ],
+   "fetched": "1920px thumb; thumb crop 330,60,1830,1180"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Majorana Last letter.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Majorana_Last_letter.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Majorana_Last_letter.jpg/500px-Majorana_Last_letter.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Ettore Majorana",
+   "date": "26 March 1938",
+   "depicts": "HANDWRITTEN LETTER (scan, crop), Ettore Majorana to Antonio Carrelli, Palermo, 26 March 1938: the date line, 'Il mare mi ha rifiutato e ritornerò domani all'albergo Bologna' and the signature 'E. Majorana'; the left edge of the lines is cropped. Small source scan enlarged about 4x with plain Lanczos: soft, not retouched. This is the SECOND letter (the 'sea rejected me' one), not the first ('unavoidable decision') letter.",
+   "orig_size": "505x200",
+   "crop": [
+    0,
+    0,
+    500,
+    198
+   ],
+   "fetched": "500px thumb (original 429); thumb crop 120,0,496,198; enlarged ~4.3x Lanczos",
+   "crop_note_1227": "owner fix after blind check: the WHOLE letter (Commons 500px thumb of the 505x200 original), white padding top/bottom to w/h 1.9, Lanczos to 1600; the earlier crop cut 'Caro Carrelli' and the line starts"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Annonce de la disparition de Majorana.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Annonce_de_la_disparition_de_Majorana.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Annonce_de_la_disparition_de_Majorana.JPG/960px-Annonce_de_la_disparition_de_Majorana.JPG",
+   "licence": "Public domain (PD-Italy)",
+   "licence_url": "",
+   "author": "La Domenica del Corriere",
+   "date": "1938",
+   "depicts": "NEWSPAPER NOTICE, 1938, La Domenica del Corriere (weekly, Milan): headline 'Chi l'ha visto?' ('Who has seen him?') beside a photograph of Majorana, describing him as professor of theoretical physics at Naples, missing since the end of March, aged 31, 1.70 m, with a long scar on the back of one hand, and asking anyone with news to write to an address in Rome.",
+   "orig_size": "909x923",
+   "crop": [
+    0,
+    9,
+    909,
+    909
+   ],
+   "fetched": "960px server render (original 429); render crop 0,10,960,960"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Majorana Equazinfcomp.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Majorana_Equazinfcomp.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Majorana_Equazinfcomp.jpg/960px-Majorana_Equazinfcomp.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Ettore Majorana",
+   "date": "1930s",
+   "depicts": "HANDWRITTEN NOTES (scan, crop), Ettore Majorana, 1930s: equations from his preparatory notes for the 'equation with infinite components', with a boxed equation and the note 'carica delle particelle'. His own physics notes from before 1938: not a document of the disappearance and not evidence about Venezuela.",
+   "orig_size": "1270x1861",
+   "crop": [
+    0,
+    1032,
+    1250,
+    1706
+   ],
+   "fetched": "960px thumb; thumb crop 0,780,945,1290"
+  }
+ ],
+ "images_note": "Real public-domain images from Wikimedia Commons (1930s portrait, DOE photo of Fermi, Majorana's 26 March 1938 letter, the 1938 Domenica del Corriere notice, his handwritten notes), licence read from the Commons API extmetadata + page wikitext on 2026-12-27; PD only. Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching by us; the Fermi file is a Commons restoration). Originals rate-limited (429), so thumbnails/server renders used. Crops in ~/byclaude/video/reels_lab/build-archival10.md."
+}

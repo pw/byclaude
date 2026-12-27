@@ -1,0 +1,11 @@
+VERDICT: FIX (one beat, B02; the stamp and facts hold)
+
+WORDS:
+1. su cap (B02): "PARIS\n1673" -> "HIS PLAY,\nIN 1674". The picture is Versailles 1674, not Paris 1673. https://commons.wikimedia.org/wiki/File:Troisi%C3%A8me_journ%C3%A9e._Le_malade_imaginaire,_com%C3%A9die_repr%C3%A9sent%C3%A9e_dans_le_Jardin_de_Versailles_devant_la_Grotte.jpg
+2. su vo (B02): "his last comedy, The Imaginary Invalid." -> "his last comedy, The Imaginary Invalid, shown here a year later." Otherwise the man in the armchair (the lead role) reads as Moliere; he had died. Keep the year 1673 in the vo. caption.txt already discloses this.
+
+PICTURES: none to replace. B02 is fine once relabelled. Licences OK (B01, B02, B04, B05 public domain; B03 CC0). No nudity that matters: B02 has only tiny decorative cherubs/fountain statuary, illegible at phone size.
+
+TOMB INSCRIPTION: sourced. "MOLIERE EST DANS CE TOMBEAU" is legible in Eckersberg's 1811 drawing (B04), and fr.wikipedia says the Pere Lachaise tomb carries it: https://fr.wikipedia.org/wiki/Mort_de_Moli%C3%A8re
+
+CHECKED HARDEST: refused without renunciation, night burial by the archbishop's order (fr.wikipedia above); 6 July 1792 exhumation of presumed remains, doubts over which grave, 1817 move (https://www.tombes-sepultures.com/crbst_626.html, https://ahavparis.com/moliere-enterre-un-parcours-en-4-actes/). "Never proved": searched, found no 2025-26 DNA or identification claim. No wall problems.

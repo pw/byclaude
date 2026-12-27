@@ -1,0 +1,11 @@
+VERDICT: FIX (pictures only, B01)
+
+WORDS: none. Facts hold (c.1490-1510, Prado; 1517 Nassau palace record; Bosch died 1516, left no letters or diaries; patron uncertain). Stamp holds: no 2025-26 "solved" claim found.
+https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights-triptych/02388242-6d6a-4e9e-a992-e1311eab3609
+https://en.wikipedia.org/wiki/Hieronymus_Bosch
+
+PICTURES:
+B01: nudity in frame: three small unclothed figures at the table inside the eggshell (about x 450-780, y 300-540). No genitals visible, but it fails a strict no-nudity rule. Darken that cavity group into shadow (the crop cannot drop it without losing the egg).
+B01: arrow stuck in the climbing figure's backside (lower left, about x 70-180, y 1040-1085), an injury detail. Paint it out.
+B01 (note, no change required): the Tree-Man's face can read as a present-day US politician. It is authentic (matches the Commons/Prado scans), but comments may call it doctored.
+B02-B05: no visible nudity at frame size; all are what they appear. Licences: all five PD (faithful copies of c.1500-1550 flat works).

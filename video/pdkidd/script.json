@@ -1,0 +1,222 @@
+{
+ "title": "Captain Kidd's Treasure",
+ "subtitle": "Gardiners Island · 1699 · London · 1701",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Captain William Kidd said he had hidden a fortune. No such hoard has ever turned up.",
+   "cap": "A HIDDEN\nFORTUNE",
+   "amber": true,
+   "img": "B01",
+   "picture": "ILLUSTRATION, colour, by Howard Pyle (made before 1911; printed in Howard Pyle's Book of Pirates, 1921, p. 84), titled 'Kidd on the Deck of the Adventure Galley': an imagined Kidd in a black hat, red headscarf and red sash leaning on a ship's rail, a town on the shore behind. An artist's imagining made some 200 years later: never present it as a portrait or a likeness of Kidd."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In sixteen ninety-six, he sailed under a royal commission to hunt pirates. Within two years, he was accused of piracy himself.",
+   "cap": "SENT TO\nHUNT PIRATES",
+   "img": "B02",
+   "picture": "OIL PAINTING, 18th century, attributed on Commons to Sir James Thornhill (1675-1734), traditionally identified as William Kidd: head and shoulders of a man in a long curled wig, white cravat and dark coat, a coat of arms at upper left. The identification and attribution are traditional, not proved: do not call it a photograph or a certain likeness."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Sailing home in sixteen ninety-nine, he buried gold, silver and jewels on Gardiners Island, off Long Island.",
+   "cap": "GARDINERS\nISLAND",
+   "img": "B03",
+   "picture": "ILLUSTRATION, halftone, by Howard Pyle (made before 1911; printed in Howard Pyle's Book of Pirates, 1921, p. 108), titled 'Kidd at Gardiner's Island': two men digging in sand by the sea while a captain stands over a chest. An artist's imagining of the 1699 burial, not a record of it."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "That cache was found and sent to England as evidence. Kidd was questioned before Parliament, and died in London in seventeen oh-one.",
+   "cap": "SENT AS\nEVIDENCE",
+   "img": "B04",
+   "picture": "CIGARETTE CARD, colour print, W.D. & H.O. Wills 1925 ('Pirates & Highwaymen' no. 12, 'Captain Kidd. At the Bar of the House of Commons'): an imagined scene of Kidd, in a blue coat, standing at a bar before the seated members of the House of Commons. A 1925 imagining of the 1701 appearance; the printed card title at the foot is cropped out. Shows no execution and must not be paired with any."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "From prison, he wrote of a hundred thousand pounds hidden in the Indies. If it exists, it has never been found.",
+   "cap": "£100,000\nNEVER FOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "ILLUSTRATION, colour, by Howard Pyle (made before 1911; printed in Howard Pyle's Book of Pirates, 1921, p. 76), titled 'Buried Treasure', detail: a sea chest marked 'W.K.' and '1004', a strongbox and a sack half-buried in sand, a man's shoe at the top edge. An artist's invention: never present it as a real chest, a find, or the treasure itself."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "William Kidd was a privateer commissioned in 1695-96 to hunt pirates: King William III signed his letter of marque; the venture was backed by English peers and the Earl of Bellomont; he sailed in the Adventure Galley in 1696 ('In sixteen ninety-six, he sailed under a royal commission to hunt pirates', cap 'SENT TO HUNT PIRATES')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Kidd",
+    "https://www.history.com/articles/captain-kidd-treasure",
+    "https://newhistories.sites.sheffield.ac.uk/volumes/2011-12/volume-3/issue-7-open-theme/the-case-of-captain-william-kidd-a-300-year-old-miscarriage-of-justice"
+   ]
+  },
+  {
+   "claim": "Kidd captured the Quedagh Merchant on 30 January 1698 and was then accused of / declared a pirate himself ('Within two years, he was accused of piracy himself')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Kidd",
+    "https://www.history.com/articles/captain-kidd-treasure"
+   ]
+  },
+  {
+   "claim": "Returning in 1699 (June), Kidd buried treasure on Gardiners Island, off the east end of Long Island, New York: gold (gold dust), silver bars, Spanish dollars, rubies and diamonds ('Sailing home in sixteen ninety-nine, he buried gold, silver and jewels on Gardiners Island, off Long Island', cap 'GARDINERS ISLAND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gardiners_Island",
+    "https://www.history.com/articles/captain-kidd-treasure",
+    "https://en.wikipedia.org/wiki/William_Kidd"
+   ]
+  },
+  {
+   "claim": "After Kidd's arrest (Boston, 6 July 1699), Governor Bellomont had the Gardiners Island cache surrendered/found and sent to England as evidence for the trial ('That cache was found and sent to England as evidence', cap 'SENT AS EVIDENCE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Kidd",
+    "https://en.wikipedia.org/wiki/Gardiners_Island",
+    "https://www.history.com/articles/captain-kidd-treasure"
+   ]
+  },
+  {
+   "claim": "Kidd was examined at the bar of the House of Commons (27 March 1701), where Tories hoped he would implicate his Whig backers; he was then tried and executed at Execution Dock, Wapping, London, on 23 May 1701 ('Kidd was questioned before Parliament, and executed in London in seventeen oh-one'; death stated once, plainly, never how)",
+   "sources": [
+    "https://newhistories.sites.sheffield.ac.uk/volumes/2011-12/volume-3/issue-7-open-theme/the-case-of-captain-william-kidd-a-300-year-old-miscarriage-of-justice",
+    "https://www.exclassics.com/newgate/ng89.htm",
+    "https://en.wikipedia.org/wiki/William_Kidd"
+   ]
+  },
+  {
+   "claim": "Kidd's last letter (to Robert Harley, May 1701, shown at the Museum of London Docklands 2011 exhibition) claimed he had hidden £100,000 of treasure in a secret location; the offer did not save him ('His last letter claimed a hundred thousand pounds more lay hidden', cap '£100,000')",
+   "sources": [
+    "https://www.thehistoryblog.com/archives/11179",
+    "https://www.foxnews.com/world/was-captain-kidd-set-up-new-exhibit-airs-doubts",
+    "https://amdigital.co.uk/insights/blog/captain-kidds-lost-treasure"
+   ]
+  },
+  {
+   "claim": "No treasure beyond the Gardiners Island cache has ever been confirmed found: History.com (updated 26 Oct 2026) says nobody knows whether the remaining treasure has been found; the 2015 Madagascar 'silver bar' was 95% lead and the site port construction (UNESCO); the 2007 Quedagh Merchant wreck held no treasure ('If it exists, it has never been found', 'It has never been found', cap 'NEVER FOUND', end 'Still unsolved.')",
+   "sources": [
+    "https://www.history.com/articles/captain-kidd-treasure",
+    "https://en.wikipedia.org/wiki/William_Kidd",
+    "https://www.ibtimes.co.uk/pirate-captain-kidd-silver-treasure-shipwreck-discovery-just-broken-part-port-construction-1510954"
+   ]
+  },
+  {
+   "claim": "Caption: Kidd's treasure legend inspired centuries of treasure hunts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Kidd",
+    "https://www.thehistoryblog.com/archives/11179"
+   ]
+  },
+  {
+   "claim": "Image provenance: B01, B03, B05 are Howard Pyle illustrations printed in Howard Pyle's Book of Pirates (1921); B02 an 18th-century portrait attributed to James Thornhill; B04 a 1925 W.D. & H.O. Wills cigarette card (caption: 'illustrations and a portrait made long after his time')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg",
+    "https://archive.org/details/howardpylesbooko00pyle",
+    "https://commons.wikimedia.org/wiki/File:William_Kidd.jpg",
+    "https://commons.wikimedia.org/wiki/File:At_the_Bar_of_the_House_of_Commons.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Pg 084 - Kidd on the Deck of the Adventure Galley.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg/1280px-Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Howard Pyle (1853-1911)",
+   "date": "before 1911 (printed 1921)",
+   "depicts": "ILLUSTRATION, colour, by Howard Pyle (made before 1911; printed in Howard Pyle's Book of Pirates, 1921, p. 84), titled 'Kidd on the Deck of the Adventure Galley': an imagined Kidd in a black hat, red headscarf and red sash leaning on a ship's rail, a town on the shore behind. An artist's imagining made some 200 years later: never present it as a portrait or a likeness of Kidd.",
+   "orig_size": "1356x2126",
+   "crop": [
+    127,
+    286,
+    1229,
+    1017
+   ],
+   "fetched": "1280px thumb; crop given in source px (thumb crop 120,270,1160,960)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:William Kidd.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Kidd.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/William_Kidd.jpg/960px-William_Kidd.jpg",
+   "licence": "Public domain (PD-Art, PD-old-auto-expired, deathyear 1734)",
+   "licence_url": "",
+   "author": "James Thornhill (attributed)",
+   "date": "18th century",
+   "depicts": "OIL PAINTING, 18th century, attributed on Commons to Sir James Thornhill (1675-1734), traditionally identified as William Kidd: head and shoulders of a man in a long curled wig, white cravat and dark coat, a coat of arms at upper left. The identification and attribution are traditional, not proved: do not call it a photograph or a certain likeness.",
+   "orig_size": "882x1183",
+   "crop": [
+    0,
+    101,
+    882,
+    818
+   ],
+   "fetched": "960px server render (original 429); crop given in source px (render crop 0,110,960,890)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Pg 108 - Kidd at Gardiner's Island.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pg_108_-_Kidd_at_Gardiner's_Island.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Pg_108_-_Kidd_at_Gardiner%27s_Island.jpg/1280px-Pg_108_-_Kidd_at_Gardiner%27s_Island.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Howard Pyle (1853-1911)",
+   "date": "before 1911 (printed 1921)",
+   "depicts": "ILLUSTRATION, halftone, by Howard Pyle (made before 1911; printed in Howard Pyle's Book of Pirates, 1921, p. 108), titled 'Kidd at Gardiner's Island': two men digging in sand by the sea while a captain stands over a chest. An artist's imagining of the 1699 burial, not a record of it.",
+   "orig_size": "1442x2186",
+   "crop": [
+    0,
+    394,
+    1442,
+    1464
+   ],
+   "fetched": "1280px thumb; thumb crop 0,350,1280,1300"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:At the Bar of the House of Commons.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:At_the_Bar_of_the_House_of_Commons.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/At_the_Bar_of_the_House_of_Commons.jpg/1920px-At_the_Bar_of_the_House_of_Commons.jpg",
+   "licence": "Public domain (PD-UK-unknown; published 1925, so also PD in the US)",
+   "licence_url": "",
+   "author": "W.D. & H.O. Wills",
+   "date": "1925",
+   "depicts": "CIGARETTE CARD, colour print, W.D. & H.O. Wills 1925 ('Pirates & Highwaymen' no. 12, 'Captain Kidd. At the Bar of the House of Commons'): an imagined scene of Kidd, in a blue coat, standing at a bar before the seated members of the House of Commons. A 1925 imagining of the 1701 appearance; the printed card title at the foot is cropped out. Shows no execution and must not be paired with any.",
+   "orig_size": "4737x2356",
+   "crop": [
+    565,
+    0,
+    4737,
+    2196
+   ],
+   "fetched": "1920px thumb; thumb crop 229,0,1920,890 (card title cropped)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Pg 076 - Buried Treasure.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pg_076_-_Buried_Treasure.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Pg_076_-_Buried_Treasure.jpg/1280px-Pg_076_-_Buried_Treasure.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "",
+   "author": "Howard Pyle (1853-1911)",
+   "date": "before 1911 (printed 1921)",
+   "depicts": "ILLUSTRATION, colour, by Howard Pyle (made before 1911; printed in Howard Pyle's Book of Pirates, 1921, p. 76), titled 'Buried Treasure', detail: a sea chest marked 'W.K.' and '1004', a strongbox and a sack half-buried in sand, a man's shoe at the top edge. An artist's invention: never present it as a real chest, a find, or the treasure itself.",
+   "orig_size": "1364x2158",
+   "crop": [
+    0,
+    1194,
+    1364,
+    2131
+   ],
+   "fetched": "1280px thumb; thumb crop 0,1120,1280,2000"
+  }
+ ],
+ "images_note": "Real public-domain images from Wikimedia Commons (three Howard Pyle illustrations, an 18th-c. portrait, a 1925 cigarette card), licence read from the Commons API extmetadata + page templates on 2026-12-27; PD only. Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching). Fetched as Commons thumbnails (originals rate-limited 429). Crops in ~/byclaude/video/reels_lab/build-archival10.md."
+}

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdcrazyhorse",
+ "kicker": "CRAZY HORSE'S SECRET GRAVE",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdcrazyhorse",
+   "img": "B01",
+   "vo": "This tintype is said to show Crazy Horse. Most historians doubt it, and it has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "src": "pdcrazyhorse",
+   "img": "B02",
+   "vo": "In May, eighteen seventy-seven, the Lakota war leader came in to surrender in Nebraska, with hundreds of his people.",
+   "cap": "MAY\n1877"
+  },
+  {
+   "src": "pdcrazyhorse",
+   "img": "B03",
+   "vo": "That September, he died at Camp Robinson. His friend Touch the Clouds, seen here, stayed with him through the night.",
+   "cap": "HIS FRIEND,\nTOUCH THE CLOUDS"
+  },
+  {
+   "src": "pdcrazyhorse",
+   "img": "B04",
+   "vo": "His family was allowed to take his body away. Legend says they buried him near Wounded Knee Creek.",
+   "cap": "HIS FAMILY\nTOOK HIM"
+  },
+  {
+   "src": "pdcrazyhorse",
+   "img": "B05",
+   "vo": "They kept the place a secret, and it has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

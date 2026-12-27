@@ -1,0 +1,12 @@
+VERDICT: FIX
+
+WORDS:
+- su vo B04: "In Siberia he lived as a hermit near Tomsk, speaking French, telling stories of the war of eighteen twelve." -> "In Siberia he lived as a hermit near Tomsk. People recalled him speaking French and describing the war of eighteen twelve." (recollections, not record) https://www.rbth.com/politics_and_society/2017/08/23/did-tsar-alexander-i-leave-his-throne-for-a-solitary-life-in-siberia_827382
+- caption: "spoke French, told stories of the war of 1812," -> "was remembered speaking French and telling stories of the war of 1812," (same source)
+- caption: "officially of typhus" -> "officially of a fever" (sources split: typhus / typhoid) https://en.wikipedia.org/wiki/Alexander_I_of_Russia vs the RBTH link above
+- su vo B03 (minor): "appeared near Perm" -> "appeared in Perm province" (Krasnoufimsk, far from Perm city); caption: "detained near Perm" -> "detained in Perm province" https://en.wikipedia.org/wiki/Feodor_Kuzmich
+
+PICTURES:
+- B04: the white-bearded man at the door will read as Kuzmich. He is Ivan Chistyakov (died 1911), photographed 1904-1911, per the Commons description. Re-crop to remove all the people: from the 1634x920 B04.png take 974x810 at x=660, y=110 (tested: cabin, window and trees remain). https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D1%8B%D0%B9_%D0%B2%D0%B8%D0%B4_%D0%BA%D0%B5%D0%BB%D1%8C%D0%B8_%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%80%D0%B0_%D0%9A%D0%BE%D0%B7%D1%8C%D0%BC%D0%B8%D1%87%D0%B0_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%B8%D0%BC%D0%BA%D0%B5_%D0%A5%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0.png
+
+Stamp holds: no published DNA result found (searched through Dec 2026). Licences all public domain, bases plausible. No nudity in any frame.

@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdattila",
+ "kicker": "ATTILA'S LOST GRAVE",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdattila",
+   "img": "B01",
+   "vo": "Attila the Hun was buried, one account says, in three coffins: gold, silver and iron. A chronicle drew him a thousand years later.",
+   "cap": "GOLD, SILVER,\nIRON",
+   "amber": true
+  },
+  {
+   "src": "pdattila",
+   "img": "B02",
+   "vo": "In four fifty-two, Pope Leo met him in Italy, painted here by Raphael. Attila turned back. The next year, he died suddenly.",
+   "cap": "POPE LEO,\nAD 452"
+  },
+  {
+   "src": "pdattila",
+   "img": "B03",
+   "vo": "The earliest surviving account of his funeral came a century later, from Jordanes: in secret, at night, with jewels and captured weapons.",
+   "cap": "IN SECRET,\nAT NIGHT"
+  },
+  {
+   "src": "pdattila",
+   "img": "B04",
+   "vo": "It never says where. He ruled from the Hungarian plain, and claims to have found the grave keep surfacing. None has been proved.",
+   "cap": "NONE\nPROVED"
+  },
+  {
+   "src": "pdattila",
+   "img": "B05",
+   "vo": "Fifteen centuries on, his grave has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

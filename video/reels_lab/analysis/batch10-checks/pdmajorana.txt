@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B02 reads as naming the man pictured (Fermi): "He was Ettore Majorana, thirty-one. Enrico Fermi ranked him with Galileo and Newton." -> "The great physicist Enrico Fermi ranked him with Galileo and Newton."
+2. su vo B01 (carries the name moved from B02): "\"The sea has rejected me,\" a young physicist wrote in March, nineteen thirty-eight. Then he vanished." -> "\"The sea has rejected me,\" Ettore Majorana, thirty-one, wrote in March, nineteen thirty-eight. Then he vanished."
+3. su vo B05, prosecutors did not say "probably": "concluded he had probably lived in Venezuela in the fifties." -> "concluded he was living in Venezuela in the fifties, a finding still disputed."
+4. caption.txt: "concluded he had probably been living in Venezuela in the late 1950s, but" -> "concluded he had been living in Venezuela between 1955 and 1959, a finding still disputed; " (then "why he vanished...").
+Sources: https://it.wikipedia.org/wiki/Ettore_Majorana (family disputes it) ; https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_6c485163-dc86-4c62-816a-c6273723d5b1.html
+
+PICTURES:
+B03: crop cuts the left quarter of the letter ("Caro Carrelli" and line starts lost). Re-fit the whole of File:Majorana Last letter.jpg (500x198) with white padding.
+No nudity in any picture. Licences all PD on Commons; no blocker.
+
+Checked hardest: the 25/26 March letters and ticket; 2015 Rome finding; no 2025-26 solution (the January 2025 presumed-death decree is a legal formality, not an answer).

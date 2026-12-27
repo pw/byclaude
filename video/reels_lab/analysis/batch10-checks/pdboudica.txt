@@ -1,0 +1,10 @@
+VERDICT: FIX (pdboudica, checked 2026-12-27)
+
+WORDS:
+- su vo beat 1: "This queen was given a costly burial. It has never been found." -> "This queen is said to have had a costly burial. It has never been found." Only Cassius Dio, writing over a century later, reports it; as worded it is stated as fact. https://en.wikipedia.org/wiki/Boudica
+- title.txt: "...around AD 60 and was given a costly burial. It has never been found." -> "...around AD 60. One Roman wrote she had a costly burial. It has never been found." Same reason.
+
+PICTURES: none need replacing. Nudity: no genitals, breasts or buttocks visible. B02's small horse handler (left) has a bare leg and hip (1821 costume plate); B03 warriors are bare-chested. B01-B05 read as later artworks and a statue; caption.txt says so. Licences on Commons: four PD (pre-1871 artworks), B04 CC0 own work of a 19th-century statue. All OK.
+
+Stamp holds: no 2025-26 report of a grave. Late-2026 battle-site claims (Mancetter paper, St Albans roundabout) are unconfirmed and do not concern the grave. https://www.livescience.com/archaeology/where-is-queen-boudica-buried
+Checked: Dio burial report; Stonehenge/Parliament Hill/King's Cross legends; "probably never be found" (Aldhouse-Green). No walls otherwise.

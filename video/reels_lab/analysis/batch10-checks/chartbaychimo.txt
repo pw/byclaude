@@ -1,0 +1,21 @@
+VERDICT: FIX (story and stamp hold; no wreck or find reported as of 2026-12-27; fixes are on the charts, chart.json)
+
+WORDS:
+- B04 box "no usable position recorded" -> "most give no exact position". False as drawn: Aug 1933 (12 mi off Wainwright, shown on B03) is inside 1932-1962. https://en.wikipedia.org/wiki/SS_Baychimo
+- caption.txt "none of the sightings has an exact position, so each is marked approximate" -> "the positions are not exact, so the charts show them as approximate". Same source.
+- su vo/cap and title: no change.
+
+PICTURES:
+- B05: the dashed, glowing centre line from Icy Cape to Point Barrow reads as her drift track, at a set distance offshore; the record says only "between". It also brushes land near 159.5W. Remove the line; use a soft, wide, sea-only area labelled "somewhere in here - approx.". Move the box off "CHUKCHI SEA" (letters collide). https://www.adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades/
+- B03: scale bar is printed over "Alaska" (garbled); move one. Clip the 1933 ring to sea (half of it is on land).
+- B02: orphan dot bottom left (off-frame Wainwright, label lost): remove. Clip the 45-70 rings to sea (they put her inland); box "45 - 70 miles" is statute, scale bar is nautical (rings are converted correctly).
+- B04: box for "70°N" is hidden under the title cartouche (reads "70"); move cartouche. Prudhoe Bay dot is unrelated and can read as a sighting; drop.
+
+CHECKED OK: Barrow, Point Barrow, Wainwright, Icy Cape coordinates and coastline; trapped Oct 1931; 24 Nov blizzard; 45 mi (Wikipedia) vs about 70 (ADN), honestly shown as a range; 12 mi off Wainwright, Aug 1933; 1969 last report; B01 ring is marked approx.
+
+PHONE (frames viewed at 390 px wide):
+B01: headline and date legible; small "off Barrow - approx.", scale and grid are faint.
+B02: title and box heading legible; box body marginal; thin rings faint.
+B03: "AUG 1933" legible; two sub-lines marginal; "Alaska" garbled.
+B04: heading legible; box body marginal; map labels small.
+B05: heading legible; body marginal; title collision visible.

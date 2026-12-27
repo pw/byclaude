@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS:
+- su cap B03 "STILL\nSTANDING" -> "LAND OF\nMARSHES" (no B03 option shows the centre's standing trees). VO holds: https://en.wikipedia.org/wiki/Tunguska_event
+- caption.txt "a photograph and a sketch map of the site's marshes published in 1931" -> "a photograph of the site's marshes published in 1931" (if the map is dropped).
+
+PICTURES:
+- B03: a drawn map (little live firs, hills, huts) under "trees still stood... forest lay flat / STILL STANDING" reads as contradicting it. Use the marsh photo (now B04.png) here.
+- B03.png map, licence/date weak: its uniform typeset lettering looks like a later book redraw, not a 1931 magazine (my judgment; Commons rests on an uploader's snapshot citing Vokrug Sveta 1931, no author; I could not trace it). Drop it.
+- B04: use a tighter, different crop of the marsh photo (dark bog pools).
+
+Otherwise OK: B01, B02, B05 are what they look like; PD bases plausible; no nudity in any picture; no living persons or violence.
+Stamp: "Still unsolved" holds for "no piece confirmed"; I found no 2025-26 confirmed fragment.
+Checked hardest: Kulik reaching the centre in 1927 and finding standing stripped trees; bog holes he took for craters; Semyonov's shirt-on-fire account at Vanavara, ~65 km.

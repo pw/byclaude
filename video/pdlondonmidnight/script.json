@@ -1,0 +1,225 @@
+{
+ "title": "London After Midnight",
+ "subtitle": "MGM · Lon Chaney · 1927",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This face survives. The film it comes from is lost. Lon Chaney, in London After Midnight, nineteen twenty-seven.",
+   "cap": "THE FILM\nIS LOST",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (studio publicity still), 1927, Metro-Goldwyn-Mayer, photographer unknown: Lon Chaney in his London After Midnight make-up, head and shoulders, top hat, long hair, staring eyes, a mouth of sharp false teeth, white bow at the collar. A promotional portrait, not a frame from the film."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Chaney did his own make-up: sharpened teeth, and wires at his eyes for a hypnotic stare. Tod Browning directed.",
+   "cap": "HIS OWN\nMAKE-UP",
+   "img": "B02",
+   "picture": "PHOTOGRAPH (publicity still), 1927, Metro-Goldwyn-Mayer, photographer unknown: Chaney in the same make-up and top hat, arms raised, hands clawed, inside a huge bat-wing cape, in a panelled room with an oval mirror. A posed still, not a frame from the film."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It was a hit for MGM. People lined up to see it.",
+   "cap": "A HIT",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, dated 1930 on Commons (via Doug Taylor / waterwinterwonderland.com): the Regent Theatre, Grand Rapids, Michigan, its marquee reading 'LON CHANEY in LONDON AFTER MIDNIGHT', a long queue of people in caps and coats along the pavement. A later run of the film, about three years after release, not its premiere; do not name anyone in it."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The last known print was kept in an MGM vault. It is generally said to have been lost in a vault fire in nineteen sixty-five.",
+   "cap": "VAULT FIRE\n1965",
+   "img": "B04",
+   "picture": "LOBBY CARD (colour-tinted printed card), 1927, Metro-Goldwyn-Mayer: 'LON CHANEY in London After Midnight', a scene still of three men in a hallway (caption 'They were trapped!') and a drawing of the top-hatted vampire at lower left. A cinema advertisement: it shows nothing of the vault or the fire."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "No copy has been found since. It may be the most famous lost film of the silent era.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (studio publicity still), c.1927, Metro-Goldwyn-Mayer, photographer unknown (MGM still number '330-X-29' at lower left): Chaney in the vampire make-up and top hat, one hand clawed beside his face, staring at the camera, a wall lamp behind. A still photograph, not footage."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "London After Midnight is a lost 1927 MGM silent mystery-horror film directed by Tod Browning and starring Lon Chaney; released in the US on 3 December 1927 ('The film it comes from is lost. Lon Chaney, in London After Midnight, nineteen twenty-seven.'; 'Tod Browning directed.'; cap 'THE FILM IS LOST')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://blogs.loc.gov/now-see-hear/2014/05/copyright-descriptive-records-london-after-midnight-edition/",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema"
+   ]
+  },
+  {
+   "claim": "Stills of Chaney in the make-up survive ('This face survives'): the LoC blog reproduces a promotional still; Slashfilm: 'All that's left ... is a screenplay and a few stills'; the 2002 reconstruction was built from stills and the script",
+   "sources": [
+    "https://blogs.loc.gov/now-see-hear/2014/05/copyright-descriptive-records-london-after-midnight-edition/",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema",
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)"
+   ]
+  },
+  {
+   "claim": "Chaney did his own make-up (he was famous as the 'Man of a Thousand Faces' for creating his own make-ups) ('Chaney did his own make-up', cap 'HIS OWN MAKE-UP'); his make-up case appears on screen in the film's last scene (Wikipedia)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lon_Chaney",
+    "https://www.history.com/articles/lon-chaney-sr-horror-movie-makeup",
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)"
+   ]
+  },
+  {
+   "claim": "The make-up included sharpened teeth and a hypnotic eye effect made with wire fittings worn like monocles ('sharpened teeth, and wires at his eyes for a hypnotic stare'). Wikipedia: 'sharpened teeth and the hypnotic eye effect, achieved with special wire fittings'; Flavorwire: 'sharpened teeth and monocle wire fittings, which gave him that chilling, glowing-eyes look'; Slashfilm: 'a shark-like set of tiny, sharpened teeth'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://www.flavorwire.com/381319/a-crash-course-in-lon-chaney-the-man-of-a-thousand-faces",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema"
+   ]
+  },
+  {
+   "claim": "It was a commercial hit for MGM: cost about $152,000, grossed about $1 million, profit $540,000 (Wikipedia); 'the highest grossing collaboration between the actor and ... Tod Browning' (Flavorwire) ('It was a hit for MGM', cap 'A HIT')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://www.flavorwire.com/381319/a-crash-course-in-lon-chaney-the-man-of-a-thousand-faces"
+   ]
+  },
+  {
+   "claim": "Cinemas drew queues for it: B03 shows a queue under the Regent Theatre marquee reading 'LON CHANEY in LONDON AFTER MIDNIGHT' (Commons file description: theatre queue, Regent Theatre, Grand Rapids, 1930) ('People lined up to see it')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:London_after_midnight_1930_photo_from_doug_taylor.jpg",
+    "http://www.waterwinterwonderland.com/movietheaters.aspx?id=1280&Type=5"
+   ]
+  },
+  {
+   "claim": "The last known print was in an MGM vault (1955 MGM inventory lists the print in Vault #7) and is generally said to have been destroyed in the MGM vault fire of 1965 (Slashfilm: the fire of 10 August 1965; Wikipedia: 'The last known copy of the film was destroyed in the 1965 MGM vault fire'); the Library of Congress blog gives 1967, so VO says 'is generally said to have been lost', and the caption notes 1967 ('The last known print was kept in an MGM vault. It is generally said to have been lost in a vault fire in nineteen sixty-five.', cap 'VAULT FIRE 1965')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema",
+    "https://faroutmagazine.co.uk/most-sought-after-lost-movie-of-all-time/",
+    "https://blogs.loc.gov/now-see-hear/2014/05/copyright-descriptive-records-london-after-midnight-edition/"
+   ]
+  },
+  {
+   "claim": "No copy (print) has been found since; rumours (a 2017 claim of a print in Spain) were never confirmed; Wikipedia (read 2026-12-27) still calls it lost, with only a 'very faint possibility' that a copy survives privately; Titley (2022) presented nitrate elements (fragments, not a print) ('No copy has been found since', cap 'NEVER FOUND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema",
+    "https://dreadcentral.com/news/214519/london-midnight-finally-found",
+    "https://medium.com/writing-for-your-life/the-legend-and-mystique-of-london-after-midnight-d5dca35d41dd"
+   ]
+  },
+  {
+   "claim": "It may be the most famous lost film of the silent era (LoC: 'perhaps the most famous \"lost\" silent feature'; Wikipedia: 'one of the most sought-after lost silent films'; Slashfilm headline: 'the Holy Grail of lost cinema') ('It may be the most famous lost film of the silent era')",
+   "sources": [
+    "https://blogs.loc.gov/now-see-hear/2014/05/copyright-descriptive-records-london-after-midnight-edition/",
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema"
+   ]
+  },
+  {
+   "claim": "In 2002 Turner Classic Movies aired a reconstruction by Rick Schmidlin made from the original script and surviving stills (caption only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_After_Midnight_(film)",
+    "https://slashfilm.com/754548/why-lon-chaneys-london-after-midnight-is-the-holy-grail-of-lost-cinema"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Lon Chaney London After Midnight Portrait.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lon_Chaney_London_After_Midnight_Portrait.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lon_Chaney_London_After_Midnight_Portrait.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "",
+   "author": "Metro-Goldwyn-Mayer (promotional studio photograph; photographer unknown)",
+   "date": "1927",
+   "depicts": "PHOTOGRAPH (studio publicity still), 1927, Metro-Goldwyn-Mayer, photographer unknown: Lon Chaney in his London After Midnight make-up, head and shoulders, top hat, long hair, staring eyes, a mouth of sharp false teeth, white bow at the collar. A promotional portrait, not a frame from the film.",
+   "orig_size": "680x850",
+   "crop": [
+    0,
+    0,
+    680,
+    680
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Lon Chaney London After Midnight Vampire Bat Cape.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lon_Chaney_London_After_Midnight_Vampire_Bat_Cape.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lon_Chaney_London_After_Midnight_Vampire_Bat_Cape.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "",
+   "author": "Unknown author (MGM promotional studio photograph)",
+   "date": "1927",
+   "depicts": "PHOTOGRAPH (publicity still), 1927, Metro-Goldwyn-Mayer, photographer unknown: Chaney in the same make-up and top hat, arms raised, hands clawed, inside a huge bat-wing cape, in a panelled room with an oval mirror. A posed still, not a frame from the film.",
+   "orig_size": "2289x2753",
+   "crop": [
+    0,
+    250,
+    2289,
+    2539
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:London after midnight 1930 photo from doug taylor.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:London_after_midnight_1930_photo_from_doug_taylor.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/London_after_midnight_1930_photo_from_doug_taylor.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "",
+   "author": "Doug Taylor (per Commons; source waterwinterwonderland.com)",
+   "date": "1930",
+   "depicts": "PHOTOGRAPH, dated 1930 on Commons (via Doug Taylor / waterwinterwonderland.com): the Regent Theatre, Grand Rapids, Michigan, its marquee reading 'LON CHANEY in LONDON AFTER MIDNIGHT', a long queue of people in caps and coats along the pavement. A later run of the film, about three years after release, not its premiere; do not name anyone in it.",
+   "orig_size": "600x472",
+   "crop": [
+    0,
+    0,
+    600,
+    472
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:London After Midnight lobby card.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:London_After_Midnight_lobby_card.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/London_After_Midnight_lobby_card.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "",
+   "author": "Metro-Goldwyn-Mayer",
+   "date": "1927",
+   "depicts": "LOBBY CARD (colour-tinted printed card), 1927, Metro-Goldwyn-Mayer: 'LON CHANEY in London After Midnight', a scene still of three men in a hallway (caption 'They were trapped!') and a drawing of the top-hatted vampire at lower left. A cinema advertisement: it shows nothing of the vault or the fire.",
+   "orig_size": "2239x1713",
+   "crop": [
+    105,
+    44,
+    2133,
+    1607
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:LONDONAFTERMIDNIGHT 00444693 1079x1353 092220061645.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:LONDONAFTERMIDNIGHT_00444693_1079x1353_092220061645.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/LONDONAFTERMIDNIGHT_00444693_1079x1353_092220061645.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "",
+   "author": "Unknown author (MGM studio still; Commons credit tcm.com)",
+   "date": "circa 1927",
+   "depicts": "PHOTOGRAPH (studio publicity still), c.1927, Metro-Goldwyn-Mayer, photographer unknown (MGM still number '330-X-29' at lower left): Chaney in the vampire make-up and top hat, one hand clawed beside his face, staring at the camera, a wall lamp behind. A still photograph, not footage.",
+   "orig_size": "1079x1353",
+   "crop": [
+    0,
+    60,
+    1079,
+    1139
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates: PD-US-expired on all five) on 2026-12-27; PD only. Processing: crop + Lanczos resize only (no AI, no colourisation, no upscaler model); B01 680->1600, B03 600->1600 and B05 1079->1600 are plain Lanczos upscales of small originals. Crop boxes above and in ~/byclaude/video/reels_lab/build-archival10.md."
+}

@@ -1,0 +1,215 @@
+{
+ "title": "The Winged Victory's Missing Head",
+ "subtitle": "Samothrace, 1863 · the Louvre, Paris",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One of the most famous statues in the world has no head.",
+   "cap": "NO HEAD",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (colour), 29 January 2024, Wilfredo Rodríguez (Wilfredor), released CC0: the upper half of the marble Winged Victory of Samothrace in the Louvre, seen from below: the broken neck where the head should be, both wings spread, wind-pressed drapery over the torso. A modern photo of the real statue (not a copy, not a drawing)."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The Winged Victory of Samothrace. Carved in marble about two thousand two hundred years ago.",
+   "cap": "ABOUT\n190 BC",
+   "img": "B02",
+   "picture": "PHOTOGRAPHIC PRINT, dated 1889 on the item, from the Catsimpoolas / S. A. Scull collection (DPLA), captioned 'Samothrace. Nike (Victory) on prow of a vessel': the headless statue side-on against a blacked-out background, one wing raised, the top of the stone base below. A 19th-century photo of the statue, centuries after it was carved and long after its discovery; the black background is the period print's, not ours."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In eighteen sixty-three, a French diplomat found her on the Greek island of Samothrace, in about a hundred and ten pieces. No head. No arms. He went back to search for them, in vain.",
+   "cap": "110\nPIECES",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (colour), 6 May 2008, Félix Potuit, released to the public domain: the ruins of the Sanctuary of the Great Gods on Samothrace, where the statue was found: tumbled marble blocks, low walls, four standing columns of the temple and a mountain behind. A recent photo of the site, not the 1863 dig; it does not show the exact spot of the find."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In nineteen fifty, the palm of her right hand turned up. It sits in a glass case near her.",
+   "cap": "A PALM\n1950",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (colour), 14 June 2017, Tangopaso, released to the public domain: the marble right hand of the Winged Victory (Louvre, Ma 2369 bis), palm plus reattached finger and thumb, on a stand inside a glass case; faint unrecognisable reflections in the glass. The pieces were found at different times (fingers 1875, palm 1950): do not say the whole hand was found in 1950."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "She stands at the top of the Louvre's great staircase. Her head has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (colour), 29 January 2024, Wilfredo Rodríguez (Wilfredor), released CC0: the Winged Victory on her stone ship's-prow base at the top of the Daru staircase in the Louvre, empty steps and pale stone walls around her. A modern photo of the real statue in place; no people in frame."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Winged Victory (Nike) of Samothrace in the Louvre is one of the world's most famous statues and has no head; her head and arms have never been found (Louvre: 'there was no sign of her head or her arms'; Wikipedia: head and arms never found) ('One of the most famous statues in the world has no head', cap 'NO HEAD'; 'Her head has never been found', cap 'NEVER FOUND')",
+   "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+    "https://mymodernmet.com/winged-victory-of-samothrace/"
+   ]
+  },
+  {
+   "claim": "It is a marble statue (Parian marble) that probably dates to about 190 BC, i.e. about 2,200 years ago (Louvre: 'It probably dates to 190 BC'; NEH: 'Dating to ca. 190 BCE'; Wikipedia c. 200-190 BC) ('Carved in marble about two thousand two hundred years ago', cap 'ABOUT 190 BC')",
+   "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace",
+    "https://www.neh.gov/humanities/2017/summer/curio/searching-the-true-origins-the-louvres-winged-victory",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace"
+   ]
+  },
+  {
+   "claim": "It was found in 1863 on the Greek island of Samothrace (at the Sanctuary of the Great Gods) by Charles Champoiseau, a French diplomat (acting head of the French consulate at Adrianople; NEH: 'French diplomat and amateur archaeologist Charles Champoiseau') ('In eighteen sixty-three, a French diplomat found her on the Greek island of Samothrace')",
+   "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+    "https://www.neh.gov/humanities/2017/summer/curio/searching-the-true-origins-the-louvres-winged-victory"
+   ]
+  },
+  {
+   "claim": "Some 110 fragments were unearthed, with no sign of her head or her arms (Louvre, two pages: 'Some 110 fragments were unearthed, but there was no sign of her head or her arms') ('in about a hundred and ten pieces. No head. No arms.', cap '110 PIECES')",
+   "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace",
+    "https://musee.louvre.fr/en/explore/the-palace/a-stairway-to-victory"
+   ]
+  },
+  {
+   "claim": "Champoiseau went back to Samothrace to look for the missing head/arms without success (Louvre: 1879, 'in vain' - that dig found the ship's-prow base instead; Wikipedia: 1891, unsuccessful) ('He went back to search for them, in vain'; no year given because the sources differ)",
+   "sources": [
+    "https://musee.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace"
+   ]
+  },
+  {
+   "claim": "In 1950 the palm of her right hand was found (Louvre: 'the palm and the remainder of the ring finger by the archaeologist Jean Charbonneaux in 1950'; Wikipedia: July 1950, Charbonneaux with NYU excavators, palm of the right hand; fingers found by the Austrians in 1875 reattached; finder not named in vo because one account credits Karl Lehmann's team); it is displayed in a small showcase on the landing near the statue ('In nineteen fifty, the palm of her right hand turned up. It sits in a glass case near her.', cap 'ONE HAND 1950')",
+   "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+    "https://musee.louvre.fr/en/explore/the-palace/a-stairway-to-victory"
+   ]
+  },
+  {
+   "claim": "She stands at the top of the Daru staircase in the Louvre, on the upper landing (Louvre: placed 'on the upper landing in 1883'; Wikipedia: exhibited at the top of the main staircase since 1884) ('She stands at the top of the Louvre's great staircase'; no year because 1883/1884 differ)",
+   "sources": [
+    "https://musee.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace"
+   ]
+  },
+  {
+   "claim": "Status 2024-26: the head has still not been found; the Louvre did not recreate head or arms ('Still unsolved.'); no find reported in 2024-2026 news",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+    "https://mymodernmet.com/winged-victory-of-samothrace/",
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace"
+   ]
+  },
+  {
+   "claim": "Caption: she was probably made to celebrate a naval victory and stands on a stone base in the shape of a ship's prow (Louvre: 'commissioned to celebrate that victory'; the 1879 dig 'yielded the plinth and the prow of the ship that served as a base'; NEH: 'widely believed to have been sculpted to commemorate a naval victory')",
+   "sources": [
+    "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace",
+    "https://www.neh.gov/humanities/2017/summer/curio/searching-the-true-origins-the-louvres-winged-victory",
+    "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Nike of Samothrace from Paris.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace_from_Paris.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nike_of_Samothrace_from_Paris.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "date": "2024-01-29",
+   "depicts": "PHOTOGRAPH (colour), 29 January 2024, Wilfredo Rodríguez (Wilfredor), released CC0: the upper half of the marble Winged Victory of Samothrace in the Louvre, seen from below: the broken neck where the head should be, both wings spread, wind-pressed drapery over the torso. A modern photo of the real statue (not a copy, not a drawing).",
+   "orig_size": "5260x7328",
+   "crop": [
+    767,
+    521,
+    4329,
+    3260
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Samothrace - Nike (Victory) on prow of a vessel - DPLA - 684a4f49c0fbc86518d42ec865e8cb2c.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Samothrace_-_Nike_(Victory)_on_prow_of_a_vessel_-_DPLA_-_684a4f49c0fbc86518d42ec865e8cb2c.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Samothrace_-_Nike_%28Victory%29_on_prow_of_a_vessel_-_DPLA_-_684a4f49c0fbc86518d42ec865e8cb2c.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US",
+   "author": "Catsimpoolas, Nicholas; Scull, S. A. (Sarah Amelia) (as on Commons / DPLA)",
+   "date": "1889 (date from item)",
+   "depicts": "PHOTOGRAPHIC PRINT, dated 1889 on the item, from the Catsimpoolas / S. A. Scull collection (DPLA), captioned 'Samothrace. Nike (Victory) on prow of a vessel': the headless statue side-on against a blacked-out background, one wing raised, the top of the stone base below. A 19th-century photo of the statue, centuries after it was carved and long after its discovery; the black background is the period print's, not ours.",
+   "orig_size": "650x800",
+   "crop": [
+    12,
+    10,
+    628,
+    600
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Samothrace Sanctuaire1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Samothrace_Sanctuaire1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Samothrace_Sanctuaire1.jpg",
+   "licence": "Public domain (PD-self)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "author": "Félix Potuit",
+   "date": "2008-05-06",
+   "depicts": "PHOTOGRAPH (colour), 6 May 2008, Félix Potuit, released to the public domain: the ruins of the Sanctuary of the Great Gods on Samothrace, where the statue was found: tumbled marble blocks, low walls, four standing columns of the temple and a mountain behind. A recent photo of the site, not the 1863 dig; it does not show the exact spot of the find.",
+   "orig_size": "1200x1800",
+   "crop": [
+    0,
+    230,
+    1200,
+    1430
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Main droite de la Victoire de Samothrace (Louvre, Ma 2369bis) 2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Main_droite_de_la_Victoire_de_Samothrace_(Louvre,_Ma_2369bis)_2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Main_droite_de_la_Victoire_de_Samothrace_%28Louvre%2C_Ma_2369bis%29_2.jpg",
+   "licence": "Public domain (PD-self)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "author": "Tangopaso",
+   "date": "2017-06-14",
+   "depicts": "PHOTOGRAPH (colour), 14 June 2017, Tangopaso, released to the public domain: the marble right hand of the Winged Victory (Louvre, Ma 2369 bis), palm plus reattached finger and thumb, on a stand inside a glass case; faint unrecognisable reflections in the glass. The pieces were found at different times (fingers 1875, palm 1950): do not say the whole hand was found in 1950.",
+   "orig_size": "2816x2112",
+   "crop": [
+    321,
+    81,
+    2495,
+    1891
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Nike of Samothrace, Louvre.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace,_Louvre.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nike_of_Samothrace%2C_Louvre.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "date": "2024-01-29",
+   "depicts": "PHOTOGRAPH (colour), 29 January 2024, Wilfredo Rodríguez (Wilfredor), released CC0: the Winged Victory on her stone ship's-prow base at the top of the Daru staircase in the Louvre, empty steps and pale stone walls around her. A modern photo of the real statue in place; no people in frame.",
+   "orig_size": "8256x5504",
+   "crop": [
+    0,
+    0,
+    8256,
+    5504
+   ]
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-27: CC0 (B01, B05), PD-US (B02, 1889 print), PD-self (B03, B04). No 'PD-Art' photo of the 3-D statue used. Processing: crop + Lanczos resize to 1600 px wide only (no AI, no colourisation, no upscaler model). B01/B05/B04 cut from Commons 3840/1920-px thumbnails (crop boxes in original-file px); B02 is upscaled x2.6 from a 650-px original."
+}

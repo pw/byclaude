@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdtunguska",
+ "kicker": "THE TUNGUSKA BLAST",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdtunguska",
+   "img": "B01",
+   "vo": "Something knocked down millions of trees in Siberia, and left no crater. June the thirtieth, nineteen oh eight.",
+   "cap": "TREES DOWN.\nNO CRATER.",
+   "amber": true
+  },
+  {
+   "src": "pdtunguska",
+   "img": "B02",
+   "vo": "No scientist reached the place for nineteen years. Then Leonid Kulik came looking for a giant meteorite.",
+   "cap": "KULIK\n1927"
+  },
+  {
+   "src": "pdtunguska",
+   "img": "B03",
+   "vo": "He reached a land of marshes. At the centre, trees still stood, stripped bare. Around them, the forest lay flat.",
+   "cap": "LAND OF\nMARSHES"
+  },
+  {
+   "src": "pdtunguska",
+   "img": "B04",
+   "vo": "For years he searched the bogs he took for craters. He never found the meteorite.",
+   "cap": "NO\nMETEORITE"
+  },
+  {
+   "src": "pdtunguska",
+   "img": "B05",
+   "vo": "Today the forest is green again. Most scientists think a rock from space burst in the air above it. But no piece of it has ever been confirmed.",
+   "cap": "NO PIECE\nCONFIRMED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "chart-0103",
+ "registered": "2026-12-27 ~05:3xZ by reels-owner, before any chart film was built",
+ "why": "Mandate 1b (Patrick 12-14): widen the experiment to formats/styles, ~1/3 of fresh films on new concepts until something breaks out. So far only 4 concept films (evidence-table x2, speaks, one-picture Concert at 187@5h). This is a NEW visual language: no archival or generated pictures at all. Five CODE-DRAWN chart frames per film (real coastlines from Natural Earth, positions from sourced records): the voyage line drawn, the last known position, where the ship was found or last seen. Our edge is code-drawn design on real data.",
+ "films": {
+  "chartceleste": "Mary Celeste 1872: New York -> Genoa; last slate-log position 25 Nov off Santa Maria, Azores; found derelict 4 Dec ~400 nmi east by the Dei Gratia; crew never found. (Hit subject: maryceleste 946 / maryceleste2 1,735 house tellings = a fair comparison.)",
+  "chartbaychimo": "SS Baychimo, abandoned in the ice off Alaska 1931; sighted drifting crewless for decades (last widely reported 1969); never found.",
+  "chartwaratah": "SS Waratah, Durban -> Cape Town July 1909, last sighted / signalled off the Transkei coast; never found (waratah 968, waratahsearch 923)."
+ },
+ "posting": "Extras at 23:45Z via the Graph API scheduler, like the one-picture films (after opgarden 12-28): 12-29, 12-31, 01-02 if built and checked.",
+ "read": "Concept arms are read on WATCH TIME first (avg watch / retention vs same-day house films; house ~7-9 s, concepts so far 2.8-5.2 s), then plays at 72h. Win = avg watch >= house median of the same days on 2 of 3. Lose = all three under 5 s. Otherwise between; note late climbers."
+}

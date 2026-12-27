@@ -1,0 +1,233 @@
+{
+ "title": "Boudica's Lost Grave",
+ "subtitle": "Roman Britain · AD 60/61",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This queen is said to have had a costly burial. It has never been found.",
+   "cap": "HER GRAVE\nNEVER FOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "ENGRAVING, 1793, William Sharp after a painting by John Opie ('Boadicea Haranguing the Britons', National Portrait Gallery impression): Boudica imagined in a crested helmet, arm raised, a daughter leaning against her and Britons around her. A late-18th-century imagining made some 1,700 years later: not a likeness of her and not a scene from the record."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Boudica, queen of the Iceni in eastern Britain, led a revolt against Roman rule around the year sixty.",
+   "cap": "QUEEN OF\nTHE ICENI",
+   "img": "B02",
+   "picture": "HAND-COLOURED PLATE, 1821, Charles Hamilton Smith (in S. R. Meyrick, 'The Costume of the Original Inhabitants of the British Islands'): Boudica imagined standing with a spear in a blue cloak and striped skirt, a chariot with a girl and warriors behind. An antiquarian costume imagining, not a portrait."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In the end, Rome won, and she died soon after. Even where the revolt ended has never been proved.",
+   "cap": "WHERE IT ENDED:\nUNKNOWN",
+   "img": "B03",
+   "picture": "COLOUR PRINT (chromoxylograph), 1868, Joseph Martin Kronheim, 'Pictures of English History' plate IV ('Boadicea and her army'): Boudica imagined in a chariot with her two daughters, spear raised, ranks of spearmen behind. A Victorian children's-book imagining: it does not show the real place or day of any battle."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A Roman historian wrote that the Britons \"mourned her deeply and gave her a costly burial.\" He never said where.",
+   "cap": "MOURNED\nDEEPLY",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 18 September 2004, Gary Houston (CC0): detail of Thomas Thornycroft's bronze 'Boadicea and Her Daughters' (modelled 1856-71, set up beside Westminster Bridge, London, in 1902): a rearing horse's head and Boudica with arm raised and a spear, against trees. A Victorian statue, i.e. a later imagining; it is not her grave or a memorial at her grave. Cropped so the bare-breasted daughter figure is out of frame."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Legends have put her grave at Stonehenge, under a hill in London, even beneath a railway platform. None has ever been proved.",
+   "cap": "NONE\nPROVED",
+   "amber": true,
+   "img": "B05",
+   "picture": "WATERCOLOUR, 1835, John Constable, 'Stonehenge' (Victoria and Albert Museum): the stones under a stormy sky with a double rainbow, two small figures among them. One of the places a legend (Edmund Bolton, 1624) named as her tomb; Stonehenge is some 2,000+ years older than Boudica: never present it as her grave."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Boudica was queen of the Iceni, a tribe of eastern Britain (what is now Norfolk and neighbouring counties), and led a revolt (uprising) against Roman rule in AD 60 or 61 (B02 'queen of the Iceni in eastern Britain, led a revolt against Roman rule around the year sixty', cap 'QUEEN OF THE ICENI'; title 'around AD 60')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://www.bbc.co.uk/history/historic_figures/boudicca.shtml",
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried"
+   ]
+  },
+  {
+   "claim": "The revolt was defeated by the Roman army under Suetonius Paulinus; Boudica died soon after the defeat (B03 'In the end, Rome won, and she died soon after')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://www.bbc.co.uk/history/historic_figures/boudicca.shtml",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+   ]
+  },
+  {
+   "claim": "Where the revolt ended (the site of the final battle) has never been identified; the BBC: 'The site of the battle, and of Boudicca's death, are unknown'; Wikipedia: 'an unidentified location' (B03 'Even where the revolt ended has never been proved', cap 'WHERE IT ENDED: UNKNOWN'; caption 'at a place that has never been identified')",
+   "sources": [
+    "https://www.bbc.co.uk/history/historic_figures/boudicca.shtml",
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried"
+   ]
+  },
+  {
+   "claim": "The two Roman accounts disagree on how she died (Tacitus: by poison; Cassius Dio: she fell sick and died) (caption 'The two Roman accounts disagree on how she died, and neither says where she lies' - neither Tacitus nor Dio names a burial place; the method is deliberately not stated)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html"
+   ]
+  },
+  {
+   "claim": "Cassius Dio, a Roman historian, wrote: 'The Britons mourned her deeply and gave her a costly burial' (Dio 62.12.6, Loeb tr. Cary) and names no place (B04 quote and 'He never said where'; B01 'This queen was given a costly burial'; caption quote; title 'was given a costly burial')",
+   "sources": [
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html",
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried"
+   ]
+  },
+  {
+   "claim": "Her grave has never been found; the archaeologist Miranda Aldhouse-Green (Live Science, 15 Sept 2025) said it will probably never be found; no discovery reported 2024-2026 (2026 Norfolk carnyx coverage links finds to her landscape, not her grave) (B01 'It has never been found', cap 'HER GRAVE NEVER FOUND'; caption; end 'Still unsolved.')",
+   "sources": [
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried",
+    "https://www.bbc.co.uk/history/historic_figures/boudicca.shtml",
+    "https://www.lbc.co.uk/article/ancient-battle-trumpet-boudica-unearthed-in-norfolk-5HjdQLt_2/"
+   ]
+  },
+  {
+   "claim": "Legends placed her grave beneath a platform at King's Cross station, London (between platforms 9 and 10 / 'Battle Bridge'); there is no evidence for it (B05 'even beneath a railway platform'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried",
+    "https://www.mentalfloss.com/article/83034/there-ancient-celtic-queen-buried-platform-9-34"
+   ]
+  },
+  {
+   "claim": "Some 19th-century writers speculated she was buried beneath Parliament Hill on Hampstead Heath, London (B05 'under a hill in London'; caption)",
+   "sources": [
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried",
+    "https://londonist.com/2016/08/is-boudica-buried-in-london",
+    "https://ancientmonuments.uk/100340-bell-barrow-called-boadiceas-grave-650m-west-of-millfield-cottage-hampstead-town-ward"
+   ]
+  },
+  {
+   "claim": "Antiquarians proposed Stonehenge as her tomb (Edmund Bolton, 1624); Stonehenge was already thousands of years old by her time (B05 'Legends have put her grave at Stonehenge'; B05 picture is Constable's Stonehenge)",
+   "sources": [
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried",
+    "https://history.rcplondon.ac.uk/blog/walter-charleton-and-stonehenge-stupendous-pile-stones"
+   ]
+  },
+  {
+   "claim": "None of these burial places has ever been proved (B05 'None has ever been proved', cap 'NONE PROVED')",
+   "sources": [
+    "https://www.livescience.com/archaeology/where-is-queen-boudica-buried",
+    "https://en.wikipedia.org/wiki/Boudica"
+   ]
+  },
+  {
+   "claim": "Images: B01 William Sharp's 1793 engraving after John Opie; B02 Charles Hamilton Smith's 1821 costume plate; B03 Kronheim's 1868 'Pictures of English History' plate; B04 Thornycroft's statue 'Boadicea and Her Daughters' (made 1856-71, set up by Westminster Bridge in 1902), photographed 2004; B05 Constable's 'Stonehenge' watercolour, 1835 (caption image sentence)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boudica",
+    "https://commons.wikimedia.org/wiki/File:Boadicea_Haranguing_the_Britons_(called_Boudicca,_or_Boadicea)_by_John_Opie.jpg",
+    "https://commons.wikimedia.org/wiki/File:John_Constable_-_Stonehenge_-_Google_Art_Project.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Boadicea Haranguing the Britons (called Boudicca, or Boadicea) by John Opie.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boadicea_Haranguing_the_Britons_(called_Boudicca,_or_Boadicea)_by_John_Opie.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Boadicea_Haranguing_the_Britons_%28called_Boudicca%2C_or_Boadicea%29_by_John_Opie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100)",
+   "licence_url": "",
+   "author": "John Opie / William Sharp",
+   "date": "1793",
+   "depicts": "ENGRAVING, 1793, William Sharp after a painting by John Opie ('Boadicea Haranguing the Britons', National Portrait Gallery impression): Boudica imagined in a crested helmet, arm raised, a daughter leaning against her and Britons around her. A late-18th-century imagining made some 1,700 years later: not a likeness of her and not a scene from the record.",
+   "orig_size": "2400x3457",
+   "crop": [
+    649,
+    151,
+    2248,
+    1492
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Charles Hamilton Smith - Boudica.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Charles_Hamilton_Smith_-_Boudica.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Charles_Hamilton_Smith_-_Boudica.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100-1923, PD-old-100-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "Charles Hamilton Smith",
+   "date": "1821date QS:P571,+1821-00-00T00:00:00Z/9",
+   "depicts": "HAND-COLOURED PLATE, 1821, Charles Hamilton Smith (in S. R. Meyrick, 'The Costume of the Original Inhabitants of the British Islands'): Boudica imagined standing with a spear in a blue cloak and striped skirt, a chariot with a girl and warriors behind. An antiquarian costume imagining, not a portrait.",
+   "orig_size": "726x800",
+   "crop": [
+    0,
+    60,
+    726,
+    740
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Pictures of English History Plate IV - Boadicea and Her Army.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pictures_of_English_History_Plate_IV_-_Boadicea_and_Her_Army.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pictures_of_English_History_Plate_IV_-_Boadicea_and_Her_Army.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-old-70-1923, PD-old-70-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "Joseph Martin Kronheim (1810–96)[1]",
+   "date": "1868",
+   "depicts": "COLOUR PRINT (chromoxylograph), 1868, Joseph Martin Kronheim, 'Pictures of English History' plate IV ('Boadicea and her army'): Boudica imagined in a chariot with her two daughters, spear raised, ranks of spearmen behind. A Victorian children's-book imagining: it does not show the real place or day of any battle.",
+   "orig_size": "1202x1322",
+   "crop": [
+    0,
+    100,
+    1202,
+    1240
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Boudica-statue-20040918-047.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boudica-statue-20040918-047.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Boudica-statue-20040918-047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Houston",
+   "date": "2004-09-18",
+   "depicts": "PHOTOGRAPH, 18 September 2004, Gary Houston (CC0): detail of Thomas Thornycroft's bronze 'Boadicea and Her Daughters' (modelled 1856-71, set up beside Westminster Bridge, London, in 1902): a rearing horse's head and Boudica with arm raised and a spear, against trees. A Victorian statue, i.e. a later imagining; it is not her grave or a memorial at her grave. Cropped so the bare-breasted daughter figure is out of frame.",
+   "orig_size": "2272x1704",
+   "crop": [
+    470,
+    0,
+    1780,
+    700
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:John Constable - Stonehenge - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Stonehenge_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/John_Constable_-_Stonehenge_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (PD-Art, PD-old-100-expired, PD-old-X-expired)",
+   "licence_url": "",
+   "author": "John Constable",
+   "date": "(1835 (painted) - 1835)",
+   "depicts": "WATERCOLOUR, 1835, John Constable, 'Stonehenge' (Victoria and Albert Museum): the stones under a stormy sky with a double rainbow, two small figures among them. One of the places a legend (Edmund Bolton, 1624) named as her tomb; Stonehenge is some 2,000+ years older than Boudica: never present it as her grave.",
+   "orig_size": "2046x1356",
+   "crop": [
+    40,
+    30,
+    2010,
+    1300
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-27; PD-Art/PD-old and one CC0 photograph (B04). Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); B04 cropped to keep the bare-breasted daughter figure out of frame; engraving title, frames and borders cropped off. Crop boxes in images_source and ~/byclaude/video/reels_lab/build-archival10.md."
+}

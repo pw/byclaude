@@ -1,0 +1,48 @@
+{
+ "out": "short-su-pdmoliere",
+ "kicker": "MOLIÈRE'S TOMB",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "pdmoliere",
+   "img": "B01",
+   "vo": "Molière, France's most famous playwright, may not lie in his own tomb.",
+   "cap": "IS HE IN\nHIS TOMB?",
+   "amber": true
+  },
+  {
+   "src": "pdmoliere",
+   "img": "B02",
+   "vo": "He died in Paris in sixteen seventy-three, hours after playing in his last comedy, The Imaginary Invalid, shown here a year later.",
+   "cap": "HIS PLAY,\nIN 1674"
+  },
+  {
+   "src": "pdmoliere",
+   "img": "B03",
+   "vo": "Because he had not renounced acting, he was refused a church funeral. The archbishop allowed a grave only after dark.",
+   "cap": "BURIED\nAFTER DARK"
+  },
+  {
+   "src": "pdmoliere",
+   "img": "B04",
+   "vo": "In seventeen ninety-two, revolutionaries dug up bones they believed were his, though no one could be sure where he lay. A museum tomb declared: Molière is in this tomb.",
+   "cap": "\"MOLIERE IS\nIN THIS TOMB\""
+  },
+  {
+   "src": "pdmoliere",
+   "img": "B05",
+   "vo": "In eighteen seventeen it was moved to Père Lachaise. Whether the bones inside are really his has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}
