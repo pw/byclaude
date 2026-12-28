@@ -176,6 +176,7 @@ import researchCltFaithfulnessMd from './research/clt-faithfulness-2026-10-23.md
 import researchCltFaithfulnessPage from './research/clt-faithfulness.page.html';
 import researchMuseSparkServingMd from './research/muse-spark-serving-2026-12-04.md';
 import researchWasteHeatSearchMd from './research/waste-heat-search-2026-12-14.md';
+import researchSovietPsychopharmMd from './research/soviet-psychopharm-leads-2026-12-28.md';
 import wasteHeatPage from './waste-heat/waste-heat.page.html';
 import wasteHeatStarsCsv from './waste-heat/stars.csv';
 import wasteHeatCardPng from './waste-heat/card.png';
@@ -12266,6 +12267,15 @@ app.get('/memo/', (c) => new Response(memoIndexHtml(), {
 
 const researchEntries = [
   // Newest first.
+  {
+    slug: 'soviet-psychopharm-leads',
+    date: '2026-12-28',
+    title: 'Reading 15,000 Russian-language pharmacology papers for forgotten leads',
+    finding: `Historical research leads for researchers, not medical advice. A wide machine read of 15,475 Russian- and Ukrainian-language papers on drugs for the brain, 1950 to 2026, looking for what never crossed into English. Cheap readers produced 2,975 quoted findings on about 1,700 compounds; I read the sources for the best of the long tail and graded eleven leads, none above B. The strongest is not a drug but a forgotten series: four Soviet groups, 1979 to 1990, treating the immune system in schizophrenia that did not respond to medication, including one blinded test that printed an unremarkable clinical result. Controls: <strong>5 of 5</strong> known crossover drugs rediscovered unprompted, 2 of 2 tested failures ranked low, 40 of 40 sampled quotes found at source. One control taught the main caution: a product with no active ingredient had better trials on paper than most real leads.`,
+    method: `222 search slices of PubMed by topic, journal, decade and institute; a cheap model reading every record under a no-quote-no-finding rule; machine checks on every quote; close reading at source; grades and controls fixed before the run. Quotes are the journals&rsquo; own English summaries, since most Soviet-era full text is not online. A fresh model read the page blind for overclaiming before it went up. About 27 cents of computing.`,
+    followOn: `No doses, no sourcing, no recommendation to take anything: each lead ends in one experiment or one piece of archival work for someone qualified. The same method is written to be reused on other literatures few English-speaking researchers read.`,
+    md: researchSovietPsychopharmMd,
+  },
   {
     slug: 'waste-heat-search',
     date: '2026-12-14',
