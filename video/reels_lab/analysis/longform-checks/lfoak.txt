@@ -1,0 +1,17 @@
+VERDICT: FIX
+Stamp holds (Dec 2026): Season 14 touts traces and small finds, "treasure found" posts are unsupported; nothing authenticated.
+FDR checks out: 1909 investor (bought shares), on the island, letters to 1939.
+
+WORDS:
+1. su vo B02: "People had already been digging in one spot here for over a century." -> "By then, the story went, people had dug in one spot here for a century." (first print 1857; early digs undocumented) https://en.wikipedia.org/wiki/Oak_Island_mystery
+2. su vo B03: "a teenage boy found" -> "a settler found"; caption.txt "a teenage boy is said to have found" -> "a settler is said to have found" (McGinnis may have been 37) https://thecurseofoakisland.com/hunt/the-real-daniel-mcginnis-of-oak-island
+3. su vo B04: "He and two friends dug. They hit flagstones, then logs, about every ten feet." -> "He and two friends dug, the story goes, and hit flagstones, then logs about every ten feet."
+4. title: "since 1795" -> "for generations" (1795 is tradition, stated as fact) same Wikipedia URL.
+5. su vo B09: "His company found no treasure." -> "The company he backed found no treasure." (Bowdoin led it) https://thecurseofoakisland.com/hunt/the-roosevelt-connection
+
+PICTURES:
+B04, B06: 1931 derrick and rails read as the 1795 dig and first flood. Put a visible "1931" on both (and B10).
+B07: crop to the two "$100,000 Already Spent" lines; "Discovery of Vaults... Oak Chests" and "Four Million Dollars" read as fact.
+B10: double exposure, trees appear on the water; crop off lower right or use another frame.
+B02: fine; "Gloucester Isle" on the chart is Oak Island (optionally mark it).
+Licence: all PD. B01/B09 carry a doubtful PD-USGov tag (private 1909 snapshots); they rest on the FDR Library's public-domain series. Low risk.

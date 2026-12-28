@@ -689,3 +689,13 @@ over-performs is a cheap signal for which ones to make as films.
   2608872226285345 12-29, chartbaychimo 1728903668595120 12-31, chartwaratah 3804924062999428 01-02, all 23:45Z, AI label, registered in
   extras.json (concept chart, imagery chart). Read on avg watch vs the same-day house median (win 2 of 3 >= median; lose all three < 5 s).
 - Garden's copyright re-read 12-27: complete, no matches.
+
+## 2026-12-28: one-picture reading weak; LONG-FORM concept arm built + scheduled
+- One-picture @<12h: Concert 189 / 5.0 s, Arnolfini 222 / 5.3 s vs same-window house pdevery 211 / 11.6 s, pdmatthew 196 / 9.7 s.
+  Watch is about half of house. Garden runs tonight 23:45Z; formal read 12-29 (12h) / 12-31 (72h) per onepicture-1226.json.
+- New arm `concept=long-form` (pre-registered analysis/longform-0105.json, 26adb6c, BEFORE building): one full story in 10 real PD
+  pictures, ~65-70 s (house ~37 s). 3 Opus builders (briefs/LONGFORM_BRIEF.md), 3 Sonnet blind checkers (briefs/VERIFY_LONGFORM_BRIEF.md,
+  analysis/longform-checks/): all FIX, applied by an Opus fixer. Hydes (first choice) failed the PD picture gate -> Loewenstein.
+- Scheduled as EXTRA reels (post_reel.py, file_url, AI label), interleaved with the chart extras: lfoak 2250268372587976 12-30,
+  lfthomson 2424604278288047 01-01, lfloewenstein 3512563385594547 01-03, all 23:45Z. extras.json: length=xlong, concept long-form.
+  Primary = plays @72h vs same-day house median (watch seconds rise mechanically with length, so they are secondary).

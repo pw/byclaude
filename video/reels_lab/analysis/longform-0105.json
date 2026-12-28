@@ -5,10 +5,24 @@
  "films": "3 fresh subjects (not on the Page), hit class: famous person or place, real first photograph; builders choose from the shortlist in briefs/LONGFORM_BRIEF.md after a status gate",
  "schedule": "EXTRA reels via post_reel.py at 23:45Z on 2026-12-30, 2027-01-01, 2027-01-03 (interleaved with the chart extras 12-29/12-31/01-02), is_ai_generated=true, registered in extras.json with concept=long-form, length=xlong",
  "primary_metric": "plays at 72h vs the median of same-day house films (posted within +/-12h)",
- "secondary": ["avg watch seconds at 12h vs same-day house median", "retention share (avg watch / length)", "lifetime >=400 at 7 days"],
+ "secondary": [
+  "avg watch seconds at 12h vs same-day house median",
+  "retention share (avg watch / length)",
+  "lifetime >=400 at 7 days"
+ ],
  "win": ">=2 of 3 films with plays@72h >= same-day house median AND avg watch >= 1.5x house median, OR any film >= 1,000 plays at 72h -> batch of 6 long-form films, and one long-form slot a day considered",
  "lose": "all 3 below same-day house median plays@72h AND none >= 400 -> arm closed; the next concept is a code-drawn last-route map or a changed opening, not length",
  "else": "inconclusive -> 3 more long-form only if avg watch >= 1.5x house on >=2 of 3",
  "confound_noted": "extras at 23:45Z land 45 min after the 23:00Z main film and may split its reach; subjects differ from the house films of the same day (class noted per film). Longer films earn more watch SECONDS mechanically, which is why plays (distribution) is primary and watch is secondary.",
- "read_dates": ["01-01 (12h of film 1)", "01-04 (12h of all 3)", "01-06 (72h of all 3)"]
+ "read_dates": [
+  "01-01 (12h of film 1)",
+  "01-04 (12h of all 3)",
+  "01-06 (72h of all 3)"
+ ],
+ "scheduled": {
+  "lfoak": "2250268372587976 @ 2026-12-30T23:45Z (70.0 s, onyx)",
+  "lfthomson": "2424604278288047 @ 2027-01-01T23:45Z (67.4 s, Ara)",
+  "lfloewenstein": "3512563385594547 @ 2027-01-03T23:45Z (64.9 s, Ara; Hydes failed the PD picture gate)"
+ },
+ "checks": "3 Sonnet blind checkers: all FIX (oak: 'since 1795' tradition stated as fact, teenage boy -> settler, 1931 photos under 1795 beats moved/recaptioned, newspaper re-cropped; thomson: 'had an undertaker move him' asserted a disputed move, 'the body' over a live photo; loewenstein: B10 was the wrong man -> 1928 BnF crop). All applied by an Opus fixer before build. Served sha256 = local."
 }

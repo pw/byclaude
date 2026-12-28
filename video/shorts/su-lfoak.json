@@ -1,0 +1,79 @@
+{
+ "out": "short-su-lfoak",
+ "concept": "long-form",
+ "kicker": "THE OAK ISLAND MONEY PIT",
+ "frame": "band",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "lfoak",
+   "img": "B01",
+   "vo": "One of these men would become president. In nineteen-oh-nine, they came to this island to dig for treasure.",
+   "cap": "A FUTURE\nPRESIDENT",
+   "amber": true
+  },
+  {
+   "src": "lfoak",
+   "img": "B02",
+   "vo": "Oak Island, Nova Scotia. By then, the story went, people had dug in one spot for a century.",
+   "cap": "A CENTURY\nOF DIGGING"
+  },
+  {
+   "src": "lfoak",
+   "img": "B03",
+   "vo": "The story, as later printed: in seventeen ninety-five, a settler found a hollow in the ground.",
+   "cap": "A HOLLOW\nIN THE GROUND"
+  },
+  {
+   "src": "lfoak",
+   "img": "B04",
+   "vo": "He and two friends dug, the story goes, and hit flagstones, then logs about every ten feet.",
+   "cap": "LOGS EVERY\n10 FEET"
+  },
+  {
+   "src": "lfoak",
+   "img": "B05",
+   "vo": "Later diggers went down about ninety feet. Accounts tell of coconut fibre, far from any palm, and a stone carved with symbols.",
+   "cap": "COCONUT\nFIBRE"
+  },
+  {
+   "src": "lfoak",
+   "img": "B06",
+   "vo": "Then the shaft filled with water. Searchers came to believe tunnels let the sea in. Dig after dig flooded.",
+   "cap": "LATER DIGS,\n1931"
+  },
+  {
+   "src": "lfoak",
+   "img": "B07",
+   "vo": "By eighteen sixty-six, a New York paper said a hundred thousand dollars had already been spent.",
+   "cap": "$100,000\nSPENT"
+  },
+  {
+   "src": "lfoak",
+   "img": "B08",
+   "vo": "Rumour said Captain Kidd's gold. Sceptics say the pit is a natural sinkhole. Neither has been proved.",
+   "cap": "CAPTAIN\nKIDD?"
+  },
+  {
+   "src": "lfoak",
+   "img": "B09",
+   "vo": "The investor in nineteen-oh-nine was Franklin Roosevelt. The company he backed found no treasure. He kept up with the mystery for decades.",
+   "cap": "FRANKLIN\nROOSEVELT"
+  },
+  {
+   "src": "lfoak",
+   "img": "B10",
+   "vo": "No treasure has ever been proved to be here. Who dug the pit, if anyone did, is still not known.",
+   "cap": "WHO DUG IT,\nIF ANYONE?",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

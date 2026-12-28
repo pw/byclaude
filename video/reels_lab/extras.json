@@ -157,6 +157,63 @@
     "voice": "male",
     "class": "ship"
    }
+  },
+  "2250268372587976": {
+   "name": "lfoak",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "xlong",
+    "imagery": "archival",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "long-form",
+    "test": "longform-0105",
+    "kind": "anomaly",
+    "voice": "male",
+    "class": "place"
+   }
+  },
+  "2424604278288047": {
+   "name": "lfthomson",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "xlong",
+    "imagery": "archival",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "long-form",
+    "test": "longform-0105",
+    "kind": "person",
+    "voice": "female",
+    "class": "painter"
+   }
+  },
+  "3512563385594547": {
+   "name": "lfloewenstein",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "xlong",
+    "imagery": "archival",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "long-form",
+    "test": "longform-0105",
+    "kind": "person",
+    "voice": "female",
+    "class": "person"
+   }
   }
  },
  "graded": {

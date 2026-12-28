@@ -1,0 +1,469 @@
+{
+ "title": "The Oak Island Money Pit",
+ "subtitle": "Oak Island, Nova Scotia · dug for generations",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One of these men would become president. In nineteen-oh-nine, they came to this island to dig for treasure.",
+   "cap": "A FUTURE\nPRESIDENT",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, between 27 August and 1 October 1909, unknown photographer (FDR Library public-domain photographs, NARA 196803): men of the 1909 Old Gold Salvage expedition standing in front of a board shed on Oak Island, Nova Scotia. NARA's caption names Franklin D. Roosevelt among them (with Capt. H. L. Bowdoin in the bow tie, Duncan G. Harris, and Lathrop Brown beside FDR) but does not say plainly which man FDR is: do NOT circle, point to or name any one man."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Oak Island, Nova Scotia. By then, the story went, people had dug in one spot for a century.",
+   "cap": "A CENTURY\nOF DIGGING",
+   "img": "B02",
+   "picture": "ENGRAVED SEA CHART, plate dated 17 May 1776, J. F. W. Des Barres (The Atlantic Neptune; Library of Congress): 'Mecklenburgh Bay', the 18th-century name for Mahone Bay, with its islands and soundings. Oak Island is on it under Des Barres' name 'Gloucester Isle' (west of Chester); the chart does not say 'Oak Island'. Made before any digging."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The story, as later printed: in seventeen ninety-five, a settler found a hollow in the ground.",
+   "cap": "A HOLLOW\nIN THE GROUND",
+   "img": "B03",
+   "picture": "NEWSPAPER (detail), New York Herald, 2 September 1866, page 8: the stacked headline 'A REMARKABLE STORY. \"The Toilers of the Isle.\" A Century's Search for Captain Kidd's Buried Treasure. Operations at Oak Island, Nova Scotia.' A printed account from 71 years after 1795, not a record from 1795. Soft because the only Commons scan is 450 px wide (Lanczos-enlarged, no other processing)."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He and two friends dug, the story goes, and hit flagstones, then logs about every ten feet.",
+   "cap": "LOGS EVERY\n10 FEET",
+   "img": "B04",
+   "picture": "ENGRAVED SEA CHART (detail of the B02 sheet, native resolution, no enlargement), plate dated 17 May 1776, J. F. W. Des Barres (The Atlantic Neptune; Library of Congress): the island labelled 'Gloucester Isle', Des Barres' name for Oak Island, near the western shore of the bay, with soundings, beside 'Adolphus Isle'. A chart made before the 1795 dig: it shows the island, NOT the pit, the flagstones or the logs, and nothing found there."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Later diggers went down about ninety feet. Accounts tell of coconut fibre, far from any palm, and a stone carved with symbols.",
+   "cap": "COCONUT\nFIBRE",
+   "img": "B05",
+   "picture": "BOTANICAL CHROMOLITHOGRAPH (detail), c.1897, Franz Eugen Köhler, Köhler's Medizinal-Pflanzen: coconuts (Cocos nucifera), whole and cut open, showing the fibrous husk, with the lower trunk of a palm. A textbook plate of the plant, NOT anything found on Oak Island. The carved stone is not pictured anywhere in this film (no reliable image of it exists)."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Then the shaft filled with water. Searchers came to believe tunnels let the sea in. Dig after dig flooded.",
+   "cap": "LATER DIGS,\n1931",
+   "img": "B06",
+   "picture": "AERIAL PHOTOGRAPH (glass-plate negative), August 1931, Richard McCully (Nova Scotia Archives, McCully collection no. 37, 'Digs and Buildings, photo 2'): the treasure-digging site on Oak Island from the air, with a shaft head-frame, buildings, a rail track, spoil heaps and the sea beyond. 1931 work (William Chappell's dig), NOT the 1795 dig and NOT the early-1800s flood; shows no tunnel and no water in a shaft. Shown under the flooding beat with the cap 'LATER DIGS, 1931' so its date is on screen."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "By eighteen sixty-six, a New York paper said a hundred thousand dollars had already been spent.",
+   "cap": "$100,000\nSPENT",
+   "img": "B07",
+   "picture": "NEWSPAPER (detail of the same 1866 headline as B03), New York Herald, 2 September 1866: only the two lines 'One Hundred Thousand Dollars Already Spent in the Search.' between the headline's wavy rules. The paper's 1866 claim, attributed to the paper in the VO. Cropped to these lines on purpose: the neighbouring lines ('Discovery of Vaults of Masonry, Oak Chests...', 'Four Million Dollars Said to be the Prize') are left out because they would read as fact. Wider than the usual band (w/h 3.6) because two headline lines cannot be cropped taller without them."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Rumour said Captain Kidd's gold. Sceptics say the pit is a natural sinkhole. Neither has been proved.",
+   "cap": "CAPTAIN\nKIDD?",
+   "img": "B08",
+   "picture": "ILLUSTRATION (detail), Howard Pyle, before 1911 (reproduced in Howard Pyle's Book of Pirates, 1921): imagined pirates digging on a beach beside a chest marked 'W.K.' (Kidd). A storybook picture, NOT Oak Island and NOT evidence: present it only with the rumour."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "The investor in nineteen-oh-nine was Franklin Roosevelt. The company he backed found no treasure. He kept up with the mystery for decades.",
+   "cap": "FRANKLIN\nROOSEVELT",
+   "img": "B09",
+   "picture": "PHOTOGRAPH, 1909, unknown photographer (FDR Library public-domain photographs, NARA 196661): Franklin D. Roosevelt, aged about 27, with a pipe, on the shore at Campobello Island, New Brunswick, his family's summer place. NOT taken on Oak Island."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "No treasure has ever been proved to be here. Who dug the pit, if anyone did, is still not known.",
+   "cap": "WHO DUG IT,\nIF ANYONE?",
+   "amber": true,
+   "img": "B10",
+   "picture": "AERIAL PHOTOGRAPH (glass-plate negative), August 1931, Richard McCully (Nova Scotia Archives, McCully collection no. 36, 'Digs and Buildings, photo 1'): the Oak Island dig site seen almost straight down, the stony shore at lower left, the shaft head-frame, buildings, timber and spoil in the clearing, and the shadow of the photographer's aeroplane. 1931; shows the site, not any find. (Replaces the double-exposed 'Island and Wharf' frame.)"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The NARA/FDR Library photograph 196803, dated between 27 August and 1 October 1909, shows Franklin D. Roosevelt and others at Oak Island, Nova Scotia; Roosevelt later became President of the United States ('One of these men would become president. In nineteen-oh-nine, they came to this island', cap 'A FUTURE PRESIDENT')",
+   "sources": [
+    "https://catalog.archives.gov/id/196803",
+    "https://commons.wikimedia.org/wiki/File:Photograph_of_Franklin_D._Roosevelt_and_Others_at_Oak_Island_in_Nova_Scotia_-_NARA_-_196803.jpg",
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery"
+   ]
+  },
+  {
+   "claim": "The 1909 expedition (Capt. Henry L. Bowdoin's Old Gold Salvage and Wrecking Company) came to Oak Island to search for treasure; its members/backers included Roosevelt ('to dig for treasure')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://grunge.com/1023955/franklin-d-roosevelts-obsession-with-oak-island-explained",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.jasoncolavito.com/solving-oak-island.html"
+   ]
+  },
+  {
+   "claim": "Oak Island is in Mahone Bay, Nova Scotia (B02 picture caption/description; 'Oak Island, Nova Scotia')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island"
+   ]
+  },
+  {
+   "claim": "By 1909 the money-pit story went back over a century: the tradition dates the first dig to 1795 (114 years earlier), though the early digs are known only from accounts first printed in 1857-1863, so the VO hedges it ('By then, the story went, people had dug in one spot for a century', cap 'A CENTURY OF DIGGING')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island",
+    "https://www.history.com/articles/money-pit-oak-island"
+   ]
+  },
+  {
+   "claim": "The 1795 discovery story is known from accounts first published decades later (first published accounts 1857-1863, the first detailed one 1862); the Herald article shown is from 1866 ('The story, as later printed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://commons.wikimedia.org/wiki/File:Oak_Island_headline_1866_New_York_Herald.jpg"
+   ]
+  },
+  {
+   "claim": "In the story, in 1795 a settler, Daniel McGinnis, found a depression/hollow in the ground (Wikipedia: 'a settler named Daniel McGinnis'; his age is uncertain: sources range from a teenager to about 37, so the VO says 'a settler') ('a settler found a hollow in the ground', cap 'A HOLLOW IN THE GROUND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://thecurseofoakisland.com/hunt/the-real-daniel-mcginnis-of-oak-island",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island"
+   ]
+  },
+  {
+   "claim": "He and two friends (John Smith and Anthony Vaughan per Wikipedia) dug; the story tells of a layer of flagstones about two feet down and then platforms of oak logs at about ten-foot (3 m) intervals ('He and two friends dug, the story goes, and hit flagstones, then logs about every ten feet.', cap 'LOGS EVERY 10 FEET')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island",
+    "https://www.historicmysteries.com/myths-legends/the-oak-island-money-pit/821/",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html"
+   ]
+  },
+  {
+   "claim": "Later diggers (the Onslow Company, c.1802-1804) went down to about ninety feet (Wikipedia 'about 90 feet'; Canadian Encyclopedia 30 m; Slate 'below 90 feet') ('Later diggers went down about ninety feet')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.history.com/articles/money-pit-oak-island"
+   ]
+  },
+  {
+   "claim": "Accounts report coconut fibre found at the pit, far from where coconuts grow (History.com 'coconut fibers from non-indigenous coconuts'; historicmysteries 'the nearest coconut trees were far away') ('Accounts tell of coconut fibre, far from any palm', cap 'COCONUT FIBRE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.history.com/articles/money-pit-oak-island",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.historicmysteries.com/myths-legends/the-oak-island-money-pit/821/"
+   ]
+  },
+  {
+   "claim": "Accounts report a stone carved/inscribed with symbols found at about ninety feet ('a stone carved with symbols')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.history.com/articles/money-pit-oak-island",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.historicmysteries.com/myths-legends/the-oak-island-money-pit/821/"
+   ]
+  },
+  {
+   "claim": "The shaft then flooded (Canadian Encyclopedia: 'salt water flooded the shaft'; Wikipedia 'The pit floods'), and later attempts flooded too ('Then the shaft filled with water ... Dig after dig flooded')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html"
+   ]
+  },
+  {
+   "claim": "Searchers came to believe flood tunnels connected the pit to the sea (the flood-tunnel theory from 1851 on; Woods Hole's 1995 study instead attributed flooding to natural interaction of the freshwater lens and tides) ('Searchers came to believe tunnels let the sea in')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.history.com/articles/money-pit-oak-island",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island"
+   ]
+  },
+  {
+   "claim": "The New York Herald of 2 September 1866 printed the headline 'One Hundred Thousand Dollars Already Spent in the Search' about the Oak Island operations ('By eighteen sixty-six, a New York paper said a hundred thousand dollars had already been spent', cap '$100,000 SPENT' over the headline itself)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Oak_Island_headline_1866_New_York_Herald.jpg",
+    "https://www.newspapers.com/clip/114587151/a-remarkable-story/"
+   ]
+  },
+  {
+   "claim": "A long-standing rumour attributes the treasure to Captain Kidd (the 1866 Herald headline 'A Century's Search for Captain Kidd's Buried Treasure'; Canadian Encyclopedia lists Kidd among pirates the legend is attributed to) ('Rumour said Captain Kidd's gold', cap 'CAPTAIN KIDD?')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Oak_Island_headline_1866_New_York_Herald.jpg",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island",
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.history.com/articles/money-pit-oak-island"
+   ]
+  },
+  {
+   "claim": "Sceptics (e.g. Joe Nickell, cited by Wikipedia) say the pit is a natural phenomenon, probably a sinkhole; Atlas Obscura/Slate calls a naturally occurring sinkhole the likely explanation ('Sceptics say the pit is a natural sinkhole')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.historicmysteries.com/myths-legends/the-oak-island-money-pit/821/"
+   ]
+  },
+  {
+   "claim": "Neither the Kidd attribution nor the sinkhole explanation has been proved ('Neither has been proved'): Wikipedia lists both as theories; no treasure has been found",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island"
+   ]
+  },
+  {
+   "claim": "Roosevelt (27, then a young New York law clerk) invested in / bought shares in the 1909 Old Gold Salvage company ('The investor in nineteen-oh-nine was Franklin Roosevelt', cap 'FRANKLIN ROOSEVELT')",
+   "sources": [
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://grunge.com/1023955/franklin-d-roosevelts-obsession-with-oak-island-explained",
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery"
+   ]
+  },
+  {
+   "claim": "Roosevelt backed (bought shares in) the 1909 company, which Capt. Henry L. Bowdoin led; it found no treasure (Wikipedia: finds nothing; Grunge: 'no trace of treasure was ever found') ('The company he backed found no treasure')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://thecurseofoakisland.com/hunt/the-roosevelt-connection",
+    "https://grunge.com/1023955/franklin-d-roosevelts-obsession-with-oak-island-explained"
+   ]
+  },
+  {
+   "claim": "Roosevelt kept up with the mystery for decades (Wikipedia: followed it until his death in 1945; Grunge: as late as 1939 he considered visiting the island again) ('He kept up with the mystery for decades')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://grunge.com/1023955/franklin-d-roosevelts-obsession-with-oak-island-explained"
+   ]
+  },
+  {
+   "claim": "No treasure has ever been proved to be at Oak Island (Wikipedia: 'The alleged treasure has never been found'; Canadian Encyclopedia: 'no treasure has been found'; still unresolved in 2026 per Futura-Sciences July 2026 and AOL/TV Insider) ('No treasure has ever been proved to be here')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island",
+    "https://www.futura-sciences.com/sciences/actualites/series-ete-tresor-pirate-fabuleux-tunnels-noyes-morts-inexpliquees-mystere-oak-island-resiste-toujours-136334/",
+    "https://www.aol.com/articles/curse-oak-island-treasure-found-164433944.html",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html"
+   ]
+  },
+  {
+   "claim": "Who dug the pit, or whether it was dug by anyone at all (vs. a natural sinkhole), is not known ('Who dug the pit, if anyone did, is still not known', cap 'WHO DUG IT, IF ANYONE?')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html",
+    "https://www.historicmysteries.com/myths-legends/the-oak-island-money-pit/821/"
+   ]
+  },
+  {
+   "claim": "Digging went on long after 1909: William Chappell excavated the pit in 1931, and the B06/B10 aerial photographs of the dig site are dated August 1931 (cap 'LATER DIGS, 1931')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://commons.wikimedia.org/wiki/File:Digs_and_Buildings,_photo_2,_Oak_Island,_Nova_Scotia,_Canada,_August_1931.jpg"
+   ]
+  },
+  {
+   "claim": "Des Barres' chart names Oak Island 'Gloucester Isle' (picture B02/B04 description only; not said in VO or cap)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island",
+    "https://www.history.com/articles/history-of-oak-island"
+   ]
+  },
+  {
+   "claim": "Title/caption: people have dug for treasure on Oak Island for generations (from the 1795 tradition through the 1909 and 1931 digs to the present) ('for generations')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oak_Island_mystery",
+    "https://www.thecanadianencyclopedia.ca/en/article/oak-island"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Photograph of Franklin D. Roosevelt and Others at Oak Island in Nova Scotia - NARA - 196803.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Franklin_D._Roosevelt_and_Others_at_Oak_Island_in_Nova_Scotia_-_NARA_-_196803.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Photograph_of_Franklin_D._Roosevelt_and_Others_at_Oak_Island_in_Nova_Scotia_-_NARA_-_196803.jpg",
+   "licence": "Public domain (PD-USGov; NARA FDR Library Public Domain Photographs)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+   "author": "Unknown (FDR Library / NARA)",
+   "date": "between 27 Aug and 1 Oct 1909",
+   "depicts": "PHOTOGRAPH, between 27 August and 1 October 1909, unknown photographer (FDR Library public-domain photographs, NARA 196803): men of the 1909 Old Gold Salvage expedition standing in front of a board shed on Oak Island, Nova Scotia. NARA's caption names Franklin D. Roosevelt among them (with Capt. H. L. Bowdoin in the bow tie, Duncan G. Harris, and Lathrop Brown beside FDR) but does not say plainly which man FDR is: do NOT circle, point to or name any one man.",
+   "orig_size": "3000x1737",
+   "crop": [
+    580,
+    20,
+    2930,
+    1710
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:The Atlantic Neptune, published for the use of the Royal Navy of Great Britain, LOC 75332516-30.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Atlantic_Neptune,_published_for_the_use_of_the_Royal_Navy_of_Great_Britain,_LOC_75332516-30.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Atlantic_Neptune%2C_published_for_the_use_of_the_Royal_Navy_of_Great_Britain%2C_LOC_75332516-30.jpg/3840px-The_Atlantic_Neptune%2C_published_for_the_use_of_the_Royal_Navy_of_Great_Britain%2C_LOC_75332516-30.jpg",
+   "licence": "Public domain (PD-Art / PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "J. F. W. Des Barres",
+   "date": "published 17 May 1776 (Commons: 1779)",
+   "depicts": "ENGRAVED SEA CHART, plate dated 17 May 1776, J. F. W. Des Barres (The Atlantic Neptune; Library of Congress): 'Mecklenburgh Bay', the 18th-century name for Mahone Bay, with its islands and soundings. Oak Island is on it under Des Barres' name 'Gloucester Isle' (west of Chester); the chart does not say 'Oak Island'. Made before any digging.",
+   "orig_size": "12177x8587 (fetched 3840x2708 API thumb; crop in thumb px)",
+   "crop": [
+    120,
+    60,
+    3720,
+    2640
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Oak Island headline 1866 New York Herald.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Oak_Island_headline_1866_New_York_Herald.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oak_Island_headline_1866_New_York_Herald.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "New York Daily Herald",
+   "date": "2 September 1866",
+   "depicts": "NEWSPAPER (detail), New York Herald, 2 September 1866, page 8: the stacked headline 'A REMARKABLE STORY. \"The Toilers of the Isle.\" A Century's Search for Captain Kidd's Buried Treasure. Operations at Oak Island, Nova Scotia.' A printed account from 71 years after 1795, not a record from 1795. Soft because the only Commons scan is 450 px wide (Lanczos-enlarged, no other processing).",
+   "orig_size": "450x972",
+   "crop": [
+    0,
+    0,
+    450,
+    356
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:The Atlantic Neptune, published for the use of the Royal Navy of Great Britain, LOC 75332516-30.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Atlantic_Neptune,_published_for_the_use_of_the_Royal_Navy_of_Great_Britain,_LOC_75332516-30.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Atlantic_Neptune%2C_published_for_the_use_of_the_Royal_Navy_of_Great_Britain%2C_LOC_75332516-30.jpg",
+   "licence": "Public domain (PD-Art / PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "J. F. W. Des Barres",
+   "date": "published 17 May 1776 (Commons: 1779)",
+   "depicts": "ENGRAVED SEA CHART (detail of the B02 sheet, native resolution, no enlargement), plate dated 17 May 1776, J. F. W. Des Barres (The Atlantic Neptune; Library of Congress): the island labelled 'Gloucester Isle', Des Barres' name for Oak Island, near the western shore of the bay, with soundings, beside 'Adolphus Isle'. A chart made before the 1795 dig: it shows the island, NOT the pit, the flagstones or the logs, and nothing found there.",
+   "orig_size": "12177x8587 (full original; crop in original px)",
+   "crop": [
+    4160,
+    3180,
+    5760,
+    4180
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Cocos nucifera - Köhler–s Medizinal-Pflanzen-187.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "date": "c.1897",
+   "depicts": "BOTANICAL CHROMOLITHOGRAPH (detail), c.1897, Franz Eugen Köhler, Köhler's Medizinal-Pflanzen: coconuts (Cocos nucifera), whole and cut open, showing the fibrous husk, with the lower trunk of a palm. A textbook plate of the plant, NOT anything found on Oak Island. The carved stone is not pictured anywhere in this film (no reliable image of it exists).",
+   "orig_size": "1578x2362",
+   "crop": [
+    0,
+    1250,
+    1578,
+    2330
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Digs and Buildings, photo 2, Oak Island, Nova Scotia, Canada, August 1931.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Digs_and_Buildings,_photo_2,_Oak_Island,_Nova_Scotia,_Canada,_August_1931.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Digs_and_Buildings%2C_photo_2%2C_Oak_Island%2C_Nova_Scotia%2C_Canada%2C_August_1931.jpg",
+   "licence": "Public domain (PD-Canada)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Canada",
+   "author": "Richard McCully (Nova Scotia Archives)",
+   "date": "August 1931",
+   "depicts": "AERIAL PHOTOGRAPH (glass-plate negative), August 1931, Richard McCully (Nova Scotia Archives, McCully collection no. 37, 'Digs and Buildings, photo 2'): the treasure-digging site on Oak Island from the air, with a shaft head-frame, buildings, a rail track, spoil heaps and the sea beyond. 1931 work (William Chappell's dig), NOT the 1795 dig and NOT the early-1800s flood; shows no tunnel and no water in a shaft. Shown under the flooding beat with the cap 'LATER DIGS, 1931' so its date is on screen.",
+   "orig_size": "3591x2532",
+   "crop": [
+    40,
+    60,
+    3560,
+    2480
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Oak Island headline 1866 New York Herald.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Oak_Island_headline_1866_New_York_Herald.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oak_Island_headline_1866_New_York_Herald.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "New York Daily Herald",
+   "date": "2 September 1866",
+   "depicts": "NEWSPAPER (detail of the same 1866 headline as B03), New York Herald, 2 September 1866: only the two lines 'One Hundred Thousand Dollars Already Spent in the Search.' between the headline's wavy rules. The paper's 1866 claim, attributed to the paper in the VO. Cropped to these lines on purpose: the neighbouring lines ('Discovery of Vaults of Masonry, Oak Chests...', 'Four Million Dollars Said to be the Prize') are left out because they would read as fact. Wider than the usual band (w/h 3.6) because two headline lines cannot be cropped taller without them.",
+   "orig_size": "450x972",
+   "crop": [
+    0,
+    736,
+    450,
+    860
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Pyle pirates burying2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Pyle_pirates_burying2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Pyle_pirates_burying2.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US",
+   "author": "Howard Pyle",
+   "date": "before 1911 (book 1921)",
+   "depicts": "ILLUSTRATION (detail), Howard Pyle, before 1911 (reproduced in Howard Pyle's Book of Pirates, 1921): imagined pirates digging on a beach beside a chest marked 'W.K.' (Kidd). A storybook picture, NOT Oak Island and NOT evidence: present it only with the rumour.",
+   "orig_size": "1840x2888",
+   "crop": [
+    0,
+    1100,
+    1840,
+    2840
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Franklin D. Roosevelt in Campobello - NARA - 196661.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_in_Campobello_-_NARA_-_196661.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Franklin_D._Roosevelt_in_Campobello_-_NARA_-_196661.jpg/1920px-Franklin_D._Roosevelt_in_Campobello_-_NARA_-_196661.jpg",
+   "licence": "Public domain (PD-USGov; NARA FDR Library Public Domain Photographs)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+   "author": "Unknown (FDR Library / NARA)",
+   "date": "1909",
+   "depicts": "PHOTOGRAPH, 1909, unknown photographer (FDR Library public-domain photographs, NARA 196661): Franklin D. Roosevelt, aged about 27, with a pipe, on the shore at Campobello Island, New Brunswick, his family's summer place. NOT taken on Oak Island.",
+   "orig_size": "2158x3000 (fetched 1920x2669 API thumb; crop in thumb px)",
+   "crop": [
+    0,
+    420,
+    1920,
+    1900
+   ]
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Digs and Buildings, photo 1, Oak Island, Nova Scotia, Canada, August 1931.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Digs_and_Buildings,_photo_1,_Oak_Island,_Nova_Scotia,_Canada,_August_1931.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Digs_and_Buildings%2C_photo_1%2C_Oak_Island%2C_Nova_Scotia%2C_Canada%2C_August_1931.jpg",
+   "licence": "Public domain (PD-Canada)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Canada",
+   "author": "Richard McCully (Nova Scotia Archives)",
+   "date": "August 1931",
+   "depicts": "AERIAL PHOTOGRAPH (glass-plate negative), August 1931, Richard McCully (Nova Scotia Archives, McCully collection no. 36, 'Digs and Buildings, photo 1'): the Oak Island dig site seen almost straight down, the stony shore at lower left, the shaft head-frame, buildings, timber and spoil in the clearing, and the shadow of the photographer's aeroplane. 1931; shows the site, not any find. (Replaces the double-exposed 'Island and Wharf' frame.)",
+   "orig_size": "3754x2700",
+   "crop": [
+    420,
+    60,
+    3700,
+    2140
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-28; PD/CC0 only. Eight distinct source files; two detail crops (B04 = a native-resolution detail of the B02 chart, B07 = a second crop of the B03 newspaper). Processing: crop + Lanczos resize only (no AI, no colourisation, no retouching, no added text; the 1866 newspaper scan is only 450 px wide and is Lanczos-enlarged, so it is soft). Crop boxes in images_source.crop (source px). Fixed 2026-12-28 after the blind check: 1931 photos moved off the 1795 beats, B07 cut to the spending lines, double-exposed wharf frame dropped."
+}

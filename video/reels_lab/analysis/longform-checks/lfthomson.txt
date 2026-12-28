@@ -1,0 +1,18 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B07: "his family had an undertaker move him to Leith." -> "his family sent an undertaker to move him to Leith." (the film says the move is disputed; don't assert it happened) https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5247en.html
+2. su cap B07: "MOVED TO / LEITH" -> "BOUND FOR / LEITH" (same source)
+3. caption: "had a Huntsville undertaker move him to" -> "sent a Huntsville undertaker to move him to" (same)
+4. su vo B08: "did not believe the body ever left Canoe Lake." -> "did not believe the grave by the lake was ever emptied." ("the body" over a living man)
+5. su vo B09: "four men dug at the old grave" -> "four men dug in the old burial ground"; caption: "dug at the old grave" -> "dug in the old burial ground" (skeleton came from an unmarked spot; whose grave is the dispute) https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5106en.html
+6. su vo B10: "How it happened, and which grave is his, has never been settled." -> "How he died, and which grave is his, have never been settled." ("it" has no referent)
+7. caption: "two photographs of him on Algonquin lakes" -> "two photographs of him fishing in Algonquin" (B04 is below a dam)
+
+PICTURES:
+B09: optional: cap "1956" over a 1914 painting -> "THE DIG, / 1956".
+Others pass. B04 (Library and Archives Canada: Tea Lake Dam, 1916) supports "had fished that dam before"; photographer unknown, PD-Canada. B08 photographer disputed (Carmichael / Maud Varley), PD by age. https://commons.wikimedia.org/wiki/File:Tom_Thomson,_standing_on_a_rock_fishing_in_moving_water.jpg
+
+STAMP: holds. No 2025-26 DNA or exhumation found. Skeptical Inquirer (Apr 2025) argues Leith and drowning, with no new evidence: opinion, not settlement. https://skepticalinquirer.org/2025/04/mystery-of-an-artists-two-graves-was-tom-thomson-murdered/
+
+Paddle: "a paddle still tied in" holds (accounts differ on count). Licences acceptable; no walls breached.

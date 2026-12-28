@@ -1,0 +1,433 @@
+{
+ "title": "Tom Thomson's Two Graves",
+ "subtitle": "Canoe Lake, Algonquin Park · July 1917",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "long-form",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Two graves, far apart. No one has ever proved which one holds the painter Tom Thomson.",
+   "cap": "TWO\nGRAVES",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, studio portrait, before 1918 (the same portrait is dated c.1905-1910 on another Commons copy), photographer not recorded: Tom Thomson in profile, bowler hat, bow tie, dark jacket (print in the Archives of Ontario, M.O. Hammond fonds). A portrait from years before 1917: never present it as taken on the lake or in 1917."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "His paintings of the northern woods became Canadian icons, and an inspiration to the Group of Seven.",
+   "cap": "CANADIAN\nICONS",
+   "img": "B02",
+   "picture": "OIL PAINTING on canvas, 1916-17, Tom Thomson: The West Wind (Art Gallery of Ontario), a wind-bent pine on a rocky shore over a choppy lake. His own work; it shows no event of the story."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "On July the eighth, nineteen seventeen, he paddled out on Canoe Lake, in Algonquin Park, to fish. He was thirty-nine.",
+   "cap": "JULY 8,\n1917",
+   "img": "B03",
+   "picture": "OIL SKETCH on panel, spring 1917, Tom Thomson: Canoe Lake under a heavy violet sky, dark wooded shore and islands. Thomson's own painting of the lake a few months before; it is not a picture of 8 July and shows no canoe."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "A ranger noted he was heading for Tea Lake Dam, or West Lake. He had fished that dam before.",
+   "cap": "TEA LAKE\nDAM",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, an earlier year (LAC dates it 1916; Joan Murray notes it is often dated c.1913-14), photographer unknown (often ascribed to Lawren Harris): Tom Thomson in a knit cap standing on a rock, fishing below the log dam at Tea Lake Dam, Algonquin Park. Never present it as 8 July 1917."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Soon his canoe was found floating upside down, a paddle still tied in, as for carrying overland.",
+   "cap": "UPSIDE\nDOWN",
+   "img": "B05",
+   "picture": "OIL SKETCH on panel, spring 1916, Tom Thomson: Islands, Canoe Lake, shimmering open water, dark hills and small islands, rocks in the foreground. The lake itself, painted the year before; it shows no canoe and is not the day the canoe was found."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Eight days later, he was found in the lake. A coroner ruled it an accident. Doubts followed.",
+   "cap": "EIGHT DAYS\nLATER",
+   "img": "B06",
+   "picture": "OIL SKETCH on panel, spring 1916, Tom Thomson: Sunset, Canoe Lake, an orange sun path on dark water between bare dead trunks, a fallen tree in the water. Painted the year before his death: a landscape only, never the finding; nothing in it is a person."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "He was buried by the lake. Two days later, his family sent an undertaker to move him to Leith.",
+   "cap": "BOUND FOR\nLEITH",
+   "img": "B07",
+   "picture": "OIL SKETCH on panel, spring 1917, Tom Thomson: Path Behind Mowat Lodge (Art Gallery of Ontario), a snowy path with blue shadows through bare birches, his signature lower left. Painted near the lodge where he stayed, months before; it is not the cemetery and not Leith."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "But the ranger, Mark Robinson, did not believe the grave by the lake was ever emptied.",
+   "cap": "THE RANGER\nDOUBTED IT",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, between 1914 and 1916, attributed by Library and Archives Canada to Franklin Carmichael (some say Maud Varley): Tom Thomson, alive, standing in a boat on an Algonquin lake, looking down at fishing tackle in his hands. Light streaks are damage on the old negative. It does not show Mark Robinson and is not from 1917."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "In nineteen fifty-six, four men dug in the old burial ground to prove him wrong. They came away believing he was right. Officials disagreed.",
+   "cap": "THE DIG,\n1956",
+   "img": "B09",
+   "picture": "OIL SKETCH on panel, summer 1914, Tom Thomson: Canoe Lake and Mowat Lodge seen from a hillside, rust and green slopes, the lodge buildings on the right. A 1914 landscape of the lake: never present it as the grave site or the 1956 dig. Its cap reads 'THE DIG, 1956' (the event the VO tells), not a date for the painting."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "Some believe he never left Canoe Lake. How he died, and which grave is his, have never been settled.",
+   "cap": "WHICH\nGRAVE?",
+   "amber": true,
+   "img": "B10",
+   "picture": "OIL PAINTING on canvas, 1916-17, Tom Thomson: The Jack Pine (National Gallery of Canada), a lone pine silhouetted against a gold sky and a lake with blue hills. His own work; it shows no event of the story."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Tom Thomson (1877-1917), Canadian painter, was born 5 August 1877 and died in July 1917 at 39 ('He was thirty-nine'; born 5 Aug 1877, last seen 8 Jul 1917)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://paddlingmag.com/boats/canoes/tom-thomson-limited-editions-canoes/"
+   ]
+  },
+  {
+   "claim": "Two graves: he was first buried in Mowat Cemetery beside Canoe Lake, and officially reburied in the family plot at Leith, Ontario (near Owen Sound), in a different part of Ontario (Algonquin Park vs. near Owen Sound on Georgian Bay) ('Two graves, far apart', cap 'TWO GRAVES', title 'which of two graves')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5106en.html",
+    "https://www.findagrave.com/memorial/10480"
+   ]
+  },
+  {
+   "claim": "Whether his body lies at Leith or still at Canoe Lake has never been proved: the 1956 identification and later re-analyses disagree, and no DNA analysis has settled it; the Canadian Encyclopedia says the exact circumstances of his death 'may never be known'; no 2024-2026 report of a resolution was found (searched 2026-12-28) ('No one has ever proved which one holds the painter Tom Thomson'; 'How he died, and which grave is his, have never been settled'; cap 'WHICH GRAVE?')",
+   "sources": [
+    "https://magazine.utoronto.ca/?p=19648",
+    "https://www.uoguelph.ca/news/archive/2016/06/thomson/",
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://canadianmysteries.ca/sites/thomson/home/indexen.html"
+   ]
+  },
+  {
+   "claim": "His paintings (e.g. The West Wind, The Jack Pine) became icons of Canadian culture, and he was an early inspiration for what became the Group of Seven (formed after his death) ('became Canadian icons, and an inspiration to the Group of Seven', cap 'CANADIAN ICONS')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://en.wikipedia.org/wiki/Tom_Thomson"
+   ]
+  },
+  {
+   "claim": "On 8 July 1917 he set out on Canoe Lake, Algonquin Park, on a fishing trip, taking rod, reel, line and landing net ('On July the eighth, nineteen seventeen, he paddled out on Canoe Lake, in Algonquin Park, to fish', cap 'JULY 8, 1917')",
+   "sources": [
+    "https://canadianmysteries.ca/sites/thomson/home/indexen.html",
+    "https://canadianmysteries.ca/sites/thomson/tragedy/discovery/5416en.html",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson"
+   ]
+  },
+  {
+   "claim": "Park ranger Mark Robinson recorded that Thomson left Fraser's dock after 12:30 pm 'to go to Tea Lake Dam or West Lake' ('A ranger noted he was heading for Tea Lake Dam, or West Lake', cap 'TEA LAKE DAM')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://canadianmysteries.ca/sites/thomson/tragedy/discovery/5416en.html"
+   ]
+  },
+  {
+   "claim": "He had fished at Tea Lake Dam before: the photograph B04 shows him fishing there (LAC 4203786, dated 1916, often dated c.1913-14) ('He had fished that dam before'; only photographic evidence, flagged)",
+   "sources": [
+    "https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=4203786",
+    "https://commons.wikimedia.org/wiki/File:Tom_Thomson,_standing_on_a_rock_fishing_in_moving_water.jpg"
+   ]
+  },
+  {
+   "claim": "His canoe was found floating upside down soon after he left (later that afternoon / that day per most accounts; the next day per the Owen Sound Sun of 13 July 1917); Fraser's telegram of 10 July: 'CANOE FOUND UPSIDE DOWN NO TRACE OF TOM' ('Soon his canoe was found floating upside down', cap 'UPSIDE DOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://canadianmysteries.ca/sites/thomson/home/indexen.html",
+    "https://canadianmysteries.ca/sites/thomson/tragedy/search/4974en.html"
+   ]
+  },
+  {
+   "claim": "A paddle was found tied/strapped to the canoe as for a portage (Owen Sound Sun 1917: paddles strapped to the thwarts; Sharpe 1970: knots fastening the paddle to the canoe for portaging) ('a paddle still tied in, as for carrying overland')",
+   "sources": [
+    "https://canadianmysteries.ca/sites/thomson/tragedy/search/4974en.html",
+    "https://canadianmysteries.ca/sites/thomson/archives/journalarticle/5066en.html"
+   ]
+  },
+  {
+   "claim": "He was found in the lake eight days later, on 16 July 1917 ('Eight days later, he was found in the lake', cap 'EIGHT DAYS LATER')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://en.wikipedia.org/wiki/Tom_Thomson"
+   ]
+  },
+  {
+   "claim": "The coroner (Dr Arthur Ranney) ruled the death an accidental drowning; doubts and rival theories (accident, suicide, foul play) followed and persist ('A coroner ruled it an accident. Doubts followed.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://canadianmysteries.ca/sites/thomson/tragedy/indexen.html",
+    "https://canadianmysteries.ca/sites/thomson/home/indexen.html"
+   ]
+  },
+  {
+   "claim": "He was buried in Mowat Cemetery near Canoe Lake (17 July); two days later, at the family's direction (his brother George), an undertaker from Huntsville (Churchill) was sent to exhume the body and ship it to Owen Sound for reburial in the family plot at Leith (21 July). Whether the body was actually moved is disputed (Canadian Mysteries film notes), so the VO says only that the undertaker was sent ('Two days later, his family sent an undertaker to move him to Leith', cap 'BOUND FOR LEITH'; caption 'sent a Huntsville undertaker to move him to the family plot at Leith')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://www.thecanadianencyclopedia.ca/en/article/tom-thomson",
+    "https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5251en.html",
+    "https://canadianmysteries.ca/sites/thomson/investigations/1966-1978/5169en.html",
+    "https://canadianmysteries.ca/sites/thomson/archives/miscellaneous/5039en.html",
+    "https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5247en.html"
+   ]
+  },
+  {
+   "claim": "Park ranger Mark Robinson told William Little he did not believe the body was ever taken from Canoe Lake (Little 1970: 'I don't believe they ever took Tom's body from Canoe Lake'; Star 1956: Robinson told Little the body was never moved; Sharpe 1970: the local ranger thought there was too little earth disturbance) ('But the ranger, Mark Robinson, did not believe the grave by the lake was ever emptied', cap 'THE RANGER DOUBTED IT'; caption 'did not believe the grave by the lake was ever emptied')",
+   "sources": [
+    "https://canadianmysteries.ca/sites/thomson/archives/chapterinbook/5104en.html",
+    "https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5106en.html",
+    "https://canadianmysteries.ca/sites/thomson/archives/journalarticle/5066en.html",
+    "https://en.wikipedia.org/wiki/Tom_Thomson"
+   ]
+  },
+  {
+   "claim": "In autumn 1956 (30 Sept/early Oct) four men, William Little and three friends, dug in the old Mowat burial ground by Canoe Lake (the skeleton came from an unmarked spot; whether it was Thomson's original grave is the dispute), setting out to 'prove to our satisfaction that Robinson was wrong'; they came to believe what they found was Thomson; Ontario's Attorney-General Kelso Roberts and the medical investigators (Dr Noble Sharpe) said it was not Thomson ('In nineteen fifty-six, four men dug in the old burial ground to prove him wrong. They came away believing he was right. Officials disagreed.', cap 'THE DIG, 1956' over a 1914 painting of the lake, so the cap names the event, not the picture's date; nothing about what was found is described)",
+   "sources": [
+    "https://canadianmysteries.ca/sites/thomson/investigations/1950-1965/5106en.html",
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://canadianmysteries.ca/sites/thomson/archives/chapterinbook/5104en.html",
+    "https://canadianmysteries.ca/sites/thomson/archives/journalarticle/5066en.html"
+   ]
+  },
+  {
+   "claim": "Some still argue the body never left Canoe Lake (Roy MacGregor, 2009-2010: 'Thomson never left Canoe Lake'; U of T Magazine 2011: new evidence suggests the remains are still at Canoe Lake) ('Some believe he never left Canoe Lake')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_and_legacy_of_Tom_Thomson",
+    "https://magazine.utoronto.ca/?p=19648"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Tom Thomson (I0007855).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson_(I0007855).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tom_Thomson_%28I0007855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-US-expired (1=PD-Canada) — Archives of Ontario, M.O. Hammond fonds I0007855",
+   "author": "unknown (not recorded)",
+   "date": "[before 1918]",
+   "depicts": "PHOTOGRAPH, studio portrait, before 1918 (the same portrait is dated c.1905-1910 on another Commons copy), photographer not recorded: Tom Thomson in profile, bowler hat, bow tie, dark jacket (print in the Archives of Ontario, M.O. Hammond fonds). A portrait from years before 1917: never present it as taken on the lake or in 1917.",
+   "orig_size": "2840x3766",
+   "downloaded_size": "2840x3766",
+   "crop": [
+    215,
+    161,
+    2689,
+    2517
+   ],
+   "out_size": "2048x1950"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Tom Thomson - The West Wind - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson_-_The_West_Wind_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Tom_Thomson_-_The_West_Wind_-_Google_Art_Project.jpg/3840px-Tom_Thomson_-_The_West_Wind_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art-two-auto (1917)",
+   "author": "Tom Thomson",
+   "date": "1917 ",
+   "depicts": "OIL PAINTING on canvas, 1916-17, Tom Thomson: The West Wind (Art Gallery of Ontario), a wind-bent pine on a rocky shore over a choppy lake. His own work; it shows no event of the story.",
+   "orig_size": "5458x4745",
+   "downloaded_size": "3840x3338",
+   "crop": [
+    0,
+    0,
+    3840,
+    3338
+   ],
+   "out_size": "2048x1780"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Tom Thomson Canoe Lake spring 1917.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson_Canoe_Lake_spring_1917.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tom_Thomson_Canoe_Lake_spring_1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art-two|PD-Canada|PD-1996 (deathyear 1917)",
+   "author": "Tom Thomson",
+   "date": "Spring 1917",
+   "depicts": "OIL SKETCH on panel, spring 1917, Tom Thomson: Canoe Lake under a heavy violet sky, dark wooded shore and islands. Thomson's own painting of the lake a few months before; it is not a picture of 8 July and shows no canoe.",
+   "orig_size": "1202x994",
+   "downloaded_size": "1202x994",
+   "crop": [
+    0,
+    0,
+    1202,
+    994
+   ],
+   "out_size": "1600x1323"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Tom Thomson, standing on a rock fishing in moving water.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson,_standing_on_a_rock_fishing_in_moving_water.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Tom_Thomson%2C_standing_on_a_rock_fishing_in_moving_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Canada-photo + PD-old-auto-1996 (LAC 4203786)",
+   "author": "Unknown authorUnknown author",
+   "date": "1916",
+   "depicts": "PHOTOGRAPH, an earlier year (LAC dates it 1916; Joan Murray notes it is often dated c.1913-14), photographer unknown (often ascribed to Lawren Harris): Tom Thomson in a knit cap standing on a rock, fishing below the log dam at Tea Lake Dam, Algonquin Park. Never present it as 8 July 1917.",
+   "orig_size": "1000x1243",
+   "downloaded_size": "1000x1243",
+   "crop": [
+    20,
+    120,
+    980,
+    1080
+   ],
+   "out_size": "1600x1600"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Tom Thomson Islands Canoe Lake.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson_Islands_Canoe_Lake.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tom_Thomson_Islands_Canoe_Lake.jpg/1920px-Tom_Thomson_Islands_Canoe_Lake.jpg",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art-two|PD-Canada|PD-1996 (deathyear 1917)",
+   "author": "Tom Thomson",
+   "date": "Spring 1916",
+   "depicts": "OIL SKETCH on panel, spring 1916, Tom Thomson: Islands, Canoe Lake, shimmering open water, dark hills and small islands, rocks in the foreground. The lake itself, painted the year before; it shows no canoe and is not the day the canoe was found.",
+   "orig_size": "3000x2434",
+   "downloaded_size": "1920x1558",
+   "crop": [
+    50,
+    50,
+    1870,
+    1500
+   ],
+   "out_size": "1820x1450"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Thomson, Sunset, Canoe Lake 1916.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Thomson,_Sunset,_Canoe_Lake_1916.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomson%2C_Sunset%2C_Canoe_Lake_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art|PD-old-auto-1923 (deathyear 1917)",
+   "author": "Tom Thomson",
+   "date": "Spring 1916",
+   "depicts": "OIL SKETCH on panel, spring 1916, Tom Thomson: Sunset, Canoe Lake, an orange sun path on dark water between bare dead trunks, a fallen tree in the water. Painted the year before his death: a landscape only, never the finding; nothing in it is a person.",
+   "orig_size": "1614x1328",
+   "downloaded_size": "1614x1328",
+   "crop": [
+    29,
+    29,
+    1585,
+    1299
+   ],
+   "out_size": "1600x1306"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Thomson, Path Behind Mowat Lodge.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Thomson,_Path_Behind_Mowat_Lodge.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Thomson%2C_Path_Behind_Mowat_Lodge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art-two|PD-Canada|PD-1996 (deathyear 1917)",
+   "author": "Tom Thomson",
+   "date": "Spring 1917",
+   "depicts": "OIL SKETCH on panel, spring 1917, Tom Thomson: Path Behind Mowat Lodge (Art Gallery of Ontario), a snowy path with blue shadows through bare birches, his signature lower left. Painted near the lodge where he stayed, months before; it is not the cemetery and not Leith.",
+   "orig_size": "1585x2000",
+   "downloaded_size": "1585x2000",
+   "crop": [
+    0,
+    360,
+    1575,
+    1935
+   ],
+   "out_size": "1600x1600"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Tom Thomson.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tom_Thomson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Canada-photo + PD-old-auto-1996 (deathyear 1945; LAC 3721120)",
+   "author": "Franklin Carmichael",
+   "date": "between 1914 and 1916",
+   "depicts": "PHOTOGRAPH, between 1914 and 1916, attributed by Library and Archives Canada to Franklin Carmichael (some say Maud Varley): Tom Thomson, alive, standing in a boat on an Algonquin lake, looking down at fishing tackle in his hands. Light streaks are damage on the old negative. It does not show Mark Robinson and is not from 1917.",
+   "orig_size": "600x881",
+   "downloaded_size": "600x881",
+   "crop": [
+    0,
+    240,
+    600,
+    840
+   ],
+   "out_size": "1600x1600"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Tom Thomson Canoe Lake, Mowat Lodge.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson_Canoe_Lake,_Mowat_Lodge.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Tom_Thomson_Canoe_Lake%2C_Mowat_Lodge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art-two|PD-Canada|PD-1996 (deathyear 1917)",
+   "author": "Tom Thomson",
+   "date": "Summer 1914",
+   "depicts": "OIL SKETCH on panel, summer 1914, Tom Thomson: Canoe Lake and Mowat Lodge seen from a hillside, rust and green slopes, the lodge buildings on the right. A 1914 landscape of the lake: never present it as the grave site or the 1956 dig.",
+   "orig_size": "2319x1830",
+   "downloaded_size": "2319x1830",
+   "crop": [
+    0,
+    0,
+    2319,
+    1830
+   ],
+   "out_size": "2048x1616"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Tom Thomson - The Jack Pine 1916.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_Thomson_-_The_Jack_Pine_1916.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Tom_Thomson_-_The_Jack_Pine_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "licence_templates": "PD-Art|PD-old-auto-1923 (deathyear 1917)",
+   "author": "Tom Thomson",
+   "date": "between 1916 and 1917",
+   "depicts": "OIL PAINTING on canvas, 1916-17, Tom Thomson: The Jack Pine (National Gallery of Canada), a lone pine silhouetted against a gold sky and a lake with blue hills. His own work; it shows no event of the story.",
+   "orig_size": "2604x2380",
+   "downloaded_size": "2604x2380",
+   "crop": [
+    0,
+    0,
+    2604,
+    2380
+   ],
+   "out_size": "2048x1872"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons (3 period photographs of Thomson + 7 of his own oil paintings/sketches), licence read from the Commons API extmetadata (LicenseShortName) and page licence templates on 2026-12-28; public domain only (PD-Canada/PD-Canada-photo/PD-1996, PD-Art, PD-US-expired). Processing: crop (frame borders trimmed) + Lanczos resize only (no AI, no colourisation, no retouching). crop boxes are in downloaded-file pixels (West Wind = Commons 3840px thumbnail, Islands = 1920px thumbnail; all others the original)."
+}

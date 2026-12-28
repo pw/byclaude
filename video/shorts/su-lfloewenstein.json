@@ -1,0 +1,79 @@
+{
+ "out": "short-su-lfloewenstein",
+ "kicker": "LOEWENSTEIN'S LAST FLIGHT",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "concept": "long-form",
+ "beats": [
+  {
+   "src": "lfloewenstein",
+   "img": "B01",
+   "vo": "One of the richest men alive walked to the back of his own plane, over the sea. He never came back.",
+   "cap": "HE NEVER\nCAME BACK",
+   "amber": true
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B02",
+   "vo": "He was Alfred Loewenstein, a Belgian financier. In nineteen twenty-six, a Flemish weekly put him on its cover.",
+   "cap": "ALFRED\nLOEWENSTEIN"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B03",
+   "vo": "His fortune came from electric power and artificial silk. Some called him the third-richest man in the world.",
+   "cap": "SAID TO BE\nTHIRD-RICHEST"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B04",
+   "vo": "On July the fourth, nineteen twenty-eight, he flew out of Croydon in a Fokker like this one, with six others.",
+   "cap": "4 JULY 1928"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B05",
+   "vo": "About four thousand feet over the English Channel, he went to the back of the cabin.",
+   "cap": "4,000 FEET\nOVER THE SEA"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B06",
+   "vo": "Back there were two doors: one to the lavatory, one out of the plane.",
+   "cap": "TWO\nDOORS"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B07",
+   "vo": "When he did not return, his staff went to look. The lavatory was empty. The outer door was open.",
+   "cap": "THE DOOR\nWAS OPEN"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B08",
+   "vo": "The pilot landed on a beach near Dunkirk. In a test days later, the rushing air slammed that door shut.",
+   "cap": "SLAMMED\nSHUT"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B09",
+   "vo": "On July the nineteenth, he was found in the sea near Boulogne. His grave never bore his name.",
+   "cap": "NO NAME\nON HIS GRAVE"
+  },
+  {
+   "src": "lfloewenstein",
+   "img": "B10",
+   "vo": "Accident, his own choice, or the people around him: none has been proved. How he left that plane is still unknown.",
+   "cap": "HOW HE LEFT:\nUNKNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

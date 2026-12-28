@@ -1,0 +1,17 @@
+VERDICT: FIX (one wrong-man picture)
+
+WORDS: no changes required.
+- "Fokker like this one" (B04): honest, in fact cautious. H-NAEK is c/n 5063, his own airframe (F.VIIa/3m) before it became G-EBYI: https://www.fokker-history.com/en-gb/f-viia-3m ; https://asn.flightsafety.org/wikibase/59899 . Keep, since the link rests mainly on one history site.
+- "Third-richest" is properly hedged. Theory wording has no violence verbs.
+
+PICTURES:
+- B10: not credibly Alfred Loewenstein. It shows a round-faced man of about 30; he was 51 in 1928, and B01 and other photos show a lined face, heavy brows, different nose. The BnF name is a cataloguer's bracketed "[Alfred]". Replace with a crop of the RIGHT-hand man (bowler hat) from File:Stotesbury, Alfred Loewenstein (de g. à d.) (Pacific) - btv1b531987461.jpg (BnF/Rol, 1928, marked PD; crop out the other two), or reuse B01. https://commons.wikimedia.org/wiki/File:Stotesbury,_Alfred_Loewenstein_(de_g._%C3%A0_d.)_(Pacific)_-_btv1b531987461.jpg
+- B01: fine; age fits. The 1934 date is Rol's later copy of a Topical original.
+- B04, B08: correct aircraft. B07 (1934 Rol copy) is catalogued as his plane's door.
+- B06: the young man is unidentified; acceptable.
+- B09: the scan has a 1930 note, so it is a later printing; harmless.
+- Licences: all marked public domain. B04/B06 ("unknown author") and agency originals behind B01/B08 are the weaker bases, acceptable.
+
+STAMP: honest. I found no 2025-26 solution.
+
+CHECKED HARDEST: H-NAEK identity; door test (6 in., slipstream slammed it, officials doubted accident); body 19 July (one database says 20th); uncarved grave (rests on Norris 1987; no later change found). https://en.wikipedia.org/wiki/Alfred_Loewenstein

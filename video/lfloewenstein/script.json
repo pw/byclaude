@@ -1,0 +1,406 @@
+{
+ "title": "Loewenstein's Last Flight",
+ "subtitle": "Over the English Channel · 4 July 1928",
+ "concept": "long-form",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "One of the richest men alive walked to the back of his own plane, over the sea. He never came back.",
+   "cap": "HE NEVER\nCAME BACK",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (press portrait), Agence Rol / Topical press agency; BnF dates the Rol print to April 1934 (Rol 179811), the sitting itself is undated but he is visibly in his late forties or fifties, so close to 1928: Alfred Loewenstein seated, head and shoulders, dark suit, pocket handkerchief. Not taken on the flight; never present it as the moment."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He was Alfred Loewenstein, a Belgian financier. In nineteen twenty-six, a Flemish weekly put him on its cover.",
+   "cap": "ALFRED\nLOEWENSTEIN",
+   "img": "B02",
+   "picture": "DRAWING (printed magazine cover), Jos De Swerts, 19 September 1926: front page of the Flemish satirical weekly Pallieter, a green-ink drawing of Loewenstein in a top hat with his name printed beneath (masthead cropped off to fit the band). A caricature-style cover drawing, not a photograph."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His fortune came from electric power and artificial silk. Some called him the third-richest man in the world.",
+   "cap": "SAID TO BE\nTHIRD-RICHEST",
+   "img": "B03",
+   "picture": "PRINTED DOCUMENT, issued 6 July 1924: a preference share (action privilégiée, 250 francs) of the Société Internationale d'Énergie Hydro-Électrique (SIDRO), Brussels, his electric-power holding company. A share certificate of his company, not a picture of him or of his money."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "On July the fourth, nineteen twenty-eight, he flew out of Croydon in a Fokker like this one, with six others.",
+   "cap": "4 JULY 1928",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (press composite), 1928, unknown photographer (Spaarnestad archive SFA022812650): a three-engined Fokker monoplane on an airfield, registration H-NAEK, with an inset portrait of Loewenstein top right; the Dutch caption calls it the Fokker he travelled in. CAUTION: his plane is recorded as British-registered G-EBYI, so this may be a sister aircraft of the same type: the VO says 'a Fokker like this one', never 'this plane'. Not taken on 4 July 1928, not Croydon."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "About four thousand feet over the English Channel, he went to the back of the cabin.",
+   "cap": "4,000 FEET\nOVER THE SEA",
+   "img": "B05",
+   "picture": "SATELLITE PHOTOGRAPH, 14 March 2001, NASA Terra / ASTER: the Strait of Dover from space, the Kent coast top left, the French coast near Calais lower right, tidal streaks in the water. A modern image of the sea he crossed; not 1928 and not his route marked."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Back there were two doors: one to the lavatory, one out of the plane.",
+   "cap": "TWO\nDOORS",
+   "img": "B06",
+   "picture": "PHOTOGRAPH (press photo), 1928, unknown photographer (Spaarnestad archive SFA022812648): a man in a suit holding open the outer cabin door of a Fokker, the dark passage behind it; the Dutch caption says this is the door of the plane Loewenstein is supposed to have stepped out of instead of the lavatory door. The man is unidentified: never call him Loewenstein or a crew member. A posed demonstration on the ground, not the flight."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "When he did not return, his staff went to look. The lavatory was empty. The outer door was open.",
+   "cap": "THE DOOR\nWAS OPEN",
+   "img": "B07",
+   "picture": "PHOTOGRAPH (press photo), Agence Rol (BnF Rol 179810, print dated April 1934; scene undated), captioned 'Mécanisme de la porte de l'avion de Lowenstein': a mechanic in overalls standing beside the open outer cabin door of a Fokker, on the ground. A later demonstration photograph: never say it shows the open door in flight, the staff or the moment; do not name the mechanic."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "The pilot landed on a beach near Dunkirk. In a test days later, the rushing air slammed that door shut.",
+   "cap": "SLAMMED\nSHUT",
+   "img": "B08",
+   "picture": "PHOTOGRAPH (press photo), Agence Rol / Topical (BnF Rol 179813, print dated April 1934; scene undated), captioned 'Le fokker de Lowenstein': the same Fokker H-NAEK as B04 from a second press print, cropped to the rear fuselage, cabin windows and tail. Same caution as B04 (may be a sister aircraft of the same type); not the beach landing and not the 12 July test flight."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "On July the nineteenth, he was found in the sea near Boulogne. His grave never bore his name.",
+   "cap": "NO NAME\nON HIS GRAVE",
+   "img": "B09",
+   "picture": "PRINTED MAP, British Admiralty chart No. 1895 'Dover Strait', first published 1875, new edition 1928 (Hydrographic Office): detail of the French coast from Boulogne (bottom) to Calais (top right), soundings in the sea. A navigation chart, not a record of where he was found; nothing is marked on it for this story."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "Accident, his own choice, or the people around him: none has been proved. How he left that plane is still unknown.",
+   "cap": "HOW HE LEFT:\nUNKNOWN",
+   "amber": true,
+   "img": "B10",
+   "picture": "PHOTOGRAPH (press photo, detail), Pacific and Atlantic agency via Agence Rol, 1928 (BnF Rol 129151): Alfred Loewenstein, aged about fifty, laughing, in a bowler hat, striped collar and checked tie, outdoors. Cropped from a three-man photo BnF captions 'Stotesbury, Alfred Loewenstein (de g. a d.)': the banker Edward Stotesbury (left, older man) and an unnamed young man (middle) are cropped out; the right-hand man is Loewenstein (age, brows, nose and ears match B01; the print's own caption, 'Propeller clips Croesus' hat', places it at an airfield). A 1928 press photo from before the flight, NOT taken on 4 July 1928 and not the moment he left the plane. Replaces a wrongly identified portrait (Central News, a man of about thirty)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Alfred Loewenstein (1877-1928) was a Belgian financier ('He was Alfred Loewenstein, a Belgian financier'; cap 'ALFRED LOEWENSTEIN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://allthatsinteresting.com/alfred-loewenstein"
+   ]
+  },
+  {
+   "claim": "He was one of the richest men in the world; he was widely said / reported to be the third-richest man in the world (B01 'One of the richest men alive'; B03 'Some called him the third-richest man in the world', cap 'SAID TO BE THIRD-RICHEST'; kept as a reputation, not a measured fact: Grunge 'possibly', Discovery UK 'most likely, but not conclusively')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://allthatsinteresting.com/alfred-loewenstein"
+   ]
+  },
+  {
+   "claim": "His fortune came from electric power (SIDRO, Société Internationale d'Énergie Hydro-Électrique, supplying power facilities to developing countries) and artificial / synthetic silk (rayon) ('His fortune came from electric power and artificial silk'; B03 shows a 1924 SIDRO share)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/",
+    "https://commons.wikimedia.org/wiki/File:Soc._Internationale_d%27%C3%89nergie_Hydro-%C3%89lectrique_SA_1924.jpg"
+   ]
+  },
+  {
+   "claim": "In 1926 (19 September 1926) the Flemish satirical weekly Pallieter put a drawing of him on its front page ('In nineteen twenty-six, a Flemish weekly put him on its cover')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Weekblad_Pallieter_-_voorpagina_1926_38_loewenstein.jpg",
+    "https://nl.wikipedia.org/wiki/Pallieter_(tijdschrift)",
+    "https://nl.wikipedia.org/wiki/Jos_De_Swerts"
+   ]
+  },
+  {
+   "claim": "On (the evening of) 4 July 1928 he left Croydon Airport for Brussels in his private three-engined Fokker (F.VIIa/3m), with six other people aboard: pilot Donald Drew, mechanic Robert Little, valet Fred Baxter, secretary Arthur Hodgson, stenographers Eileen Clarke and Paula Bidalon ('On July the fourth, nineteen twenty-eight, he flew out of Croydon in a Fokker like this one, with six others'; cap '4 JULY 1928')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/"
+   ]
+  },
+  {
+   "claim": "Over the English Channel, at about 4,000 feet, he went to the rear of the cabin (to the lavatory) ('About four thousand feet over the English Channel, he went to the back of the cabin'; cap '4,000 FEET OVER THE SEA')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/",
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/",
+    "https://www.discoveryuk.com/?p=23552383"
+   ]
+  },
+  {
+   "claim": "At the rear, a short passage held two doors: the lavatory on one side (right) and the aircraft's outer / entrance door on the other (left) ('Back there were two doors: one to the lavatory, one out of the plane'; cap 'TWO DOORS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/"
+   ]
+  },
+  {
+   "claim": "He never came back to his seat; when he did not return, a member of his staff (accounts name the valet Fred Baxter or the secretary Arthur Hodgson, hence 'his staff') went to look, found the lavatory empty and the outer door open, flapping in the slipstream ('He never came back'; 'When he did not return, his staff went to look. The lavatory was empty. The outer door was open.'; caps 'HE NEVER CAME BACK', 'THE DOOR WAS OPEN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/",
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/"
+   ]
+  },
+  {
+   "claim": "The pilot, Donald Drew, landed on a beach near Dunkirk (at St Pol) rather than at an airfield ('The pilot landed on a beach near Dunkirk')",
+   "sources": [
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein"
+   ]
+  },
+  {
+   "claim": "On 12 July 1928 (eight days later) the Accidents Branch of the British Air Ministry tested the rear door in flight in Loewenstein's own Fokker: at about 1,000 feet the door opened a few inches and the slipstream slammed it shut; officials doubted / concluded a fall could not have been accidental ('In a test days later, the rushing air slammed that door shut'; cap 'SLAMMED SHUT'; the conclusion is kept out of VO because a Times expert disagreed, per Discovery UK)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/"
+   ]
+  },
+  {
+   "claim": "On 19 July 1928 he was found in the sea near Boulogne (and brought by fishing boat to Calais; identified by his wristwatch) ('On July the nineteenth, he was found in the sea near Boulogne'; death stated once, passive, no cause)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/",
+    "https://www.discoveryuk.com/?p=23552383"
+   ]
+  },
+  {
+   "claim": "He was buried in a tomb belonging to his wife's family (the Misonnes) at Evere near Brussels, and his name was never carved on it: an unmarked grave ('His grave never bore his name'; cap 'NO NAME ON HIS GRAVE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/"
+   ]
+  },
+  {
+   "claim": "Theories include accident (the wrong door), suicide ('his own choice') and foul play by people around him (staff, associates, family: 'the people around him'); none has been proved, no one was charged, and how he left the plane remains unknown ('Accident, his own choice, or the people around him: none has been proved. How he left that plane is still unknown.'; cap 'HOW HE LEFT: UNKNOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/",
+    "https://www.grunge.com/297597/the-mysterious-disappearance-of-alfred-loewenstein/",
+    "https://aspectsofhistory.com/the-very-strange-death-of-alfred-loewenstein/"
+   ]
+  },
+  {
+   "claim": "Status 2024-26: no new evidence, solution or official finding found; recent overviews still call it unsolved",
+   "sources": [
+    "https://allthatsinteresting.com/alfred-loewenstein",
+    "https://www.discoveryuk.com/?p=23552383",
+    "https://www.historicmysteries.com/unexplained-mysteries/alfred-loewenstein/23927/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:M.Lowenstein (Rol, Topical) (banquier belge, décédé le 4 juillet 1928) - btv1b532978487.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:M.Lowenstein_(Rol,_Topical)_(banquier_belge,_d%C3%A9c%C3%A9d%C3%A9_le_4_juillet_1928)_-_btv1b532978487.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/M.Lowenstein_%28Rol%2C_Topical%29_%28banquier_belge%2C_d%C3%A9c%C3%A9d%C3%A9_le_4_juillet_1928%29_-_btv1b532978487.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Agence Rol. Agence photographique (commanditaire) Agence de presse Topical. Agence photographique pour le document reproduit (commanditaire)",
+   "date": "1934date QS:P571,+1934-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH (press portrait), Agence Rol / Topical press agency; BnF dates the Rol print to April 1934 (Rol 179811), the sitting itself is undated but he is visibly in his late forties or fifties, so close to 1928: Alfred Loewenstein seated, head and shoulders, dark suit, pocket handkerchief. Not taken on the flight; never present it as the moment.",
+   "orig_size": "6311x8625",
+   "crop": [
+    1724,
+    345,
+    5690,
+    4138
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Weekblad Pallieter - voorpagina 1926 38 loewenstein.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Weekblad_Pallieter_-_voorpagina_1926_38_loewenstein.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Weekblad_Pallieter_-_voorpagina_1926_38_loewenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Jos De Swerts",
+   "date": "1926",
+   "depicts": "DRAWING (printed magazine cover), Jos De Swerts, 19 September 1926: front page of the Flemish satirical weekly Pallieter, a green-ink drawing of Loewenstein in a top hat with his name printed beneath (masthead cropped off to fit the band). A caricature-style cover drawing, not a photograph.",
+   "orig_size": "521x697",
+   "crop": [
+    0,
+    170,
+    521,
+    691
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Soc. Internationale d'Énergie Hydro-Électrique SA 1924.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Soc._Internationale_d%27%C3%89nergie_Hydro-%C3%89lectrique_SA_1924.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Soc._Internationale_d%27%C3%89nergie_Hydro-%C3%89lectrique_SA_1924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+   "date": "1924-07-06",
+   "depicts": "PRINTED DOCUMENT, issued 6 July 1924: a preference share (action privilégiée, 250 francs) of the Société Internationale d'Énergie Hydro-Électrique (SIDRO), Brussels, his electric-power holding company. A share certificate of his company, not a picture of him or of his money.",
+   "orig_size": "2866x2035",
+   "crop": [
+    40,
+    30,
+    2826,
+    2005
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Vliegtuigincidenten, SFA022812650.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vliegtuigincidenten,_SFA022812650.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Vliegtuigincidenten%2C_SFA022812650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928",
+   "depicts": "PHOTOGRAPH (press composite), 1928, unknown photographer (Spaarnestad archive SFA022812650): a three-engined Fokker monoplane on an airfield, registration H-NAEK, with an inset portrait of Loewenstein top right; the Dutch caption calls it the Fokker he travelled in. CAUTION: his plane is recorded as British-registered G-EBYI, so this may be a sister aircraft of the same type: the VO says 'a Fokker like this one', never 'this plane'. Not taken on 4 July 1928, not Croydon.",
+   "orig_size": "3917x2479",
+   "crop": [
+    0,
+    0,
+    3917,
+    2479
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Dover AST 2001073 lrg.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Dover_AST_2001073_lrg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Dover_AST_2001073_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "NASA (Terra / ASTER)",
+   "date": "2001-03-14",
+   "depicts": "SATELLITE PHOTOGRAPH, 14 March 2001, NASA Terra / ASTER: the Strait of Dover from space, the Kent coast top left, the French coast near Calais lower right, tidal streaks in the water. A modern image of the sea he crossed; not 1928 and not his route marked.",
+   "orig_size": "3960x4210",
+   "crop": [
+    0,
+    619,
+    3960,
+    3712
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Luchtvaartincidenten, SFA022812648.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Luchtvaartincidenten,_SFA022812648.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Luchtvaartincidenten%2C_SFA022812648.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1928",
+   "depicts": "PHOTOGRAPH (press photo), 1928, unknown photographer (Spaarnestad archive SFA022812648): a man in a suit holding open the outer cabin door of a Fokker, the dark passage behind it; the Dutch caption says this is the door of the plane Loewenstein is supposed to have stepped out of instead of the lavatory door. The man is unidentified: never call him Loewenstein or a crew member. A posed demonstration on the ground, not the flight.",
+   "orig_size": "2478x3849",
+   "crop": [
+    0,
+    300,
+    2478,
+    2778
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Mécanisme de la porte de l'avion de Lowenstein (banquier belge, décédé le 4 juillet 1928) - btv1b53297847s.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:M%C3%A9canisme_de_la_porte_de_l%27avion_de_Lowenstein_(banquier_belge,_d%C3%A9c%C3%A9d%C3%A9_le_4_juillet_1928)_-_btv1b53297847s.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/M%C3%A9canisme_de_la_porte_de_l%27avion_de_Lowenstein_%28banquier_belge%2C_d%C3%A9c%C3%A9d%C3%A9_le_4_juillet_1928%29_-_btv1b53297847s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Agence Rol. Agence photographique (commanditaire)",
+   "date": "1934date QS:P571,+1934-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH (press photo), Agence Rol (BnF Rol 179810, print dated April 1934; scene undated), captioned 'Mécanisme de la porte de l'avion de Lowenstein': a mechanic in overalls standing beside the open outer cabin door of a Fokker, on the ground. A later demonstration photograph: never say it shows the open door in flight, the staff or the moment; do not name the mechanic.",
+   "orig_size": "8635x6311",
+   "crop": [
+    346,
+    778,
+    8289,
+    6044
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Le fokker de Lowenstein (banquier belge, décédé le 4 juillet 1928) (Rol, Topical) - btv1b532978502.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Le_fokker_de_Lowenstein_(banquier_belge,_d%C3%A9c%C3%A9d%C3%A9_le_4_juillet_1928)_(Rol,_Topical)_-_btv1b532978502.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Le_fokker_de_Lowenstein_%28banquier_belge%2C_d%C3%A9c%C3%A9d%C3%A9_le_4_juillet_1928%29_%28Rol%2C_Topical%29_-_btv1b532978502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Agence Rol. Agence photographique (commanditaire) Agence de presse Topical. Agence photographique pour le document reproduit (commanditaire)",
+   "date": "1934date QS:P571,+1934-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH (press photo), Agence Rol / Topical (BnF Rol 179813, print dated April 1934; scene undated), captioned 'Le fokker de Lowenstein': the same Fokker H-NAEK as B04 from a second press print, cropped to the rear fuselage, cabin windows and tail. Same caution as B04 (may be a sister aircraft of the same type); not the beach landing and not the 12 July test flight.",
+   "orig_size": "8682x6306",
+   "crop": [
+    1216,
+    1736,
+    6251,
+    4515
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Admiralty Chart No 1895 Dover Strait, Published 1875 New Edition 1928.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_1895_Dover_Strait,_Published_1875_New_Edition_1928.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Admiralty_Chart_No_1895_Dover_Strait%2C_Published_1875_New_Edition_1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Hydrographic Office of the Admiralty",
+   "date": "1875-07-09",
+   "depicts": "PRINTED MAP, British Admiralty chart No. 1895 'Dover Strait', first published 1875, new edition 1928 (Hydrographic Office): detail of the French coast from Boulogne (bottom) to Calais (top right), soundings in the sea. A navigation chart, not a record of where he was found; nothing is marked on it for this story.",
+   "orig_size": "11091x16262",
+   "crop": [
+    4910,
+    9107,
+    10802,
+    14635
+   ]
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Stotesbury, Alfred Loewenstein (de g. à d.) (Pacific) - btv1b531987461.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Stotesbury,_Alfred_Loewenstein_(de_g._%C3%A0_d.)_(Pacific)_-_btv1b531987461.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Stotesbury%2C_Alfred_Loewenstein_%28de_g._%C3%A0_d.%29_%28Pacific%29_-_btv1b531987461.jpg",
+   "licence": "Public domain (PD-1996 / PD-France / PD-US-expired; Commons API LicenseShortName 'Public domain', Copyrighted False, read 2026-12-28)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-1996",
+   "author": "Pacific and Atlantic (Agence photographique) for the document reproduced; Agence Rol (commanditaire); Bibliothèque nationale de France",
+   "date": "1928",
+   "depicts": "PHOTOGRAPH (press photo, detail), Pacific and Atlantic agency via Agence Rol, 1928 (BnF Rol 129151): Alfred Loewenstein, aged about fifty, laughing, in a bowler hat, striped collar and checked tie, outdoors. Cropped from a three-man photo BnF captions 'Stotesbury, Alfred Loewenstein (de g. a d.)': the banker Edward Stotesbury (left, older man) and an unnamed young man (middle) are cropped out; the right-hand man is Loewenstein (age, brows, nose and ears match B01; the print's own caption, 'Propeller clips Croesus' hat', places it at an airfield). A 1928 press photo from before the flight, NOT taken on 4 July 1928 and not the moment he left the plane. Replaces a wrongly identified portrait (Central News, a man of about thirty).",
+   "orig_size": "6135x8505",
+   "crop": [
+    3758,
+    959,
+    6103,
+    3304
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-28; PD only (PD-1996/PD-France, PD-US/PD-anon-70-EU, PD-old/PD-US-expired, PD-UKGov, PD-USGov-NASA). Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching). Crops in source px above; work files in lfloewenstein/work/. Fixed 2026-12-28 after the blind check: B10 replaced (the CNews portrait was not credibly him) with a crop of the right-hand man from BnF Rol 129151 (1928, PD), compared with B01."
+}

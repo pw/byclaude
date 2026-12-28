@@ -1,0 +1,79 @@
+{
+ "out": "short-su-lfthomson",
+ "kicker": "TOM THOMSON'S TWO GRAVES",
+ "concept": "long-form",
+ "frame": "band",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "lfthomson",
+   "img": "B01",
+   "vo": "Two graves, far apart. No one has ever proved which one holds the painter Tom Thomson.",
+   "cap": "TWO\nGRAVES",
+   "amber": true
+  },
+  {
+   "src": "lfthomson",
+   "img": "B02",
+   "vo": "His paintings of the northern woods became Canadian icons, and an inspiration to the Group of Seven.",
+   "cap": "CANADIAN\nICONS"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B03",
+   "vo": "On July the eighth, nineteen seventeen, he paddled out on Canoe Lake, in Algonquin Park, to fish. He was thirty-nine.",
+   "cap": "JULY 8,\n1917"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B04",
+   "vo": "A ranger noted he was heading for Tea Lake Dam, or West Lake. He had fished that dam before.",
+   "cap": "TEA LAKE\nDAM"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B05",
+   "vo": "Soon his canoe was found floating upside down, a paddle still tied in, as for carrying overland.",
+   "cap": "UPSIDE\nDOWN"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B06",
+   "vo": "Eight days later, he was found in the lake. A coroner ruled it an accident. Doubts followed.",
+   "cap": "EIGHT DAYS\nLATER"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B07",
+   "vo": "He was buried by the lake. Two days later, his family sent an undertaker to move him to Leith.",
+   "cap": "BOUND FOR\nLEITH"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B08",
+   "vo": "But the ranger, Mark Robinson, did not believe the grave by the lake was ever emptied.",
+   "cap": "THE RANGER\nDOUBTED IT"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B09",
+   "vo": "In nineteen fifty-six, four men dug in the old burial ground to prove him wrong. They came away believing he was right. Officials disagreed.",
+   "cap": "THE DIG,\n1956"
+  },
+  {
+   "src": "lfthomson",
+   "img": "B10",
+   "vo": "Some believe he never left Canoe Lake. How he died, and which grave is his, have never been settled.",
+   "cap": "WHICH\nGRAVE?",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}
