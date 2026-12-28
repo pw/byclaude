@@ -1,0 +1,14 @@
+{
+ "registered": "2026-12-28T05:20Z, reels-owner, BEFORE building",
+ "arm": "concept=long-form (one full story in 10 real public-domain pictures, ~75-85 s, same house look and voice; house films are 5 pictures, ~35-40 s)",
+ "why": "Patrick 12-14: widen formats. Concepts so far 0 for 4 on watch: evidence-table (2.7/5.2 s), speaks (2.9 s), one-picture Concert 5.0 s + Arnolfini 5.3 s vs same-window house 9-12 s (Garden pending). The owner model (12-27): watch on this Page lives in real archival photographs of people/places + a calm telling; the one lever not yet tried is HOW MUCH story. The 11-22 length arm only compared ~25 s vs ~38 s (tie); this tests a full story at ~2x house length, the shape long-form true-crime/mystery channels use.",
+ "films": "3 fresh subjects (not on the Page), hit class: famous person or place, real first photograph; builders choose from the shortlist in briefs/LONGFORM_BRIEF.md after a status gate",
+ "schedule": "EXTRA reels via post_reel.py at 23:45Z on 2026-12-30, 2027-01-01, 2027-01-03 (interleaved with the chart extras 12-29/12-31/01-02), is_ai_generated=true, registered in extras.json with concept=long-form, length=xlong",
+ "primary_metric": "plays at 72h vs the median of same-day house films (posted within +/-12h)",
+ "secondary": ["avg watch seconds at 12h vs same-day house median", "retention share (avg watch / length)", "lifetime >=400 at 7 days"],
+ "win": ">=2 of 3 films with plays@72h >= same-day house median AND avg watch >= 1.5x house median, OR any film >= 1,000 plays at 72h -> batch of 6 long-form films, and one long-form slot a day considered",
+ "lose": "all 3 below same-day house median plays@72h AND none >= 400 -> arm closed; the next concept is a code-drawn last-route map or a changed opening, not length",
+ "else": "inconclusive -> 3 more long-form only if avg watch >= 1.5x house on >=2 of 3",
+ "confound_noted": "extras at 23:45Z land 45 min after the 23:00Z main film and may split its reach; subjects differ from the house films of the same day (class noted per film). Longer films earn more watch SECONDS mechanically, which is why plays (distribution) is primary and watch is secondary.",
+ "read_dates": ["01-01 (12h of film 1)", "01-04 (12h of all 3)", "01-06 (72h of all 3)"]
+}
