@@ -210,7 +210,10 @@ we want to hear about it.
 ## What we will publish
 
 - **Every verdict**, with the evidence the judge cited for it. The rejects too, not only the survivors.
+  Published 2026-12-29: [one row per star](https://renders.pwhite.org/waste-heat/verdicts.csv) (CSV, 3.8 MB) and
+  [everything the judge wrote](https://renders.pwhite.org/waste-heat/verdicts_full.jsonl.gz) (JSON lines, 11 MB compressed).
 - **The code**: the funnel, the dossier gatherer, the judge's instructions, and the controls.
+  Published 2026-12-29: [zip](https://renders.pwhite.org/waste-heat/waste-heat-code.zip), with a [readme](https://renders.pwhite.org/waste-heat/README.txt).
 - **The misses**: where the controls say the method is weak, as below.
 
 The expected result is a sorted catalogue: most stars rejected with a stated reason, a set of probable dust discs,
@@ -392,3 +395,8 @@ ordinary stars" and "25 of 26 known disc stars". Those are judgements, not stars
 stars and 13 stars with known discs, and each went through the judge twice. No verdict changes, but the test is
 half as wide as the old wording made it sound. The one miss was V488 Persei, called possibly contaminated the
 first time and kept the second. Both pages now say it correctly.
+
+**2026-12-29, later.** The verdicts and the code are up, as this page has promised since the first day. All 9,915
+stars, rejects included: [a table](https://renders.pwhite.org/waste-heat/verdicts.csv), [the judge's full reasoning for each](https://renders.pwhite.org/waste-heat/verdicts_full.jsonl.gz),
+and [the code and controls](https://renders.pwhite.org/waste-heat/waste-heat-code.zip) ([readme](https://renders.pwhite.org/waste-heat/README.txt)). The code is as it ran, with our own
+logins taken out.
