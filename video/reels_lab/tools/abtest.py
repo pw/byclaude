@@ -40,7 +40,7 @@ def upload_draft(variant, caption):
                                 headers={"Authorization": f"OAuth {pt}", "file_url": f"{MEDIA}/short-su-{variant}.mp4"})
     with urllib.request.urlopen(up, timeout=180) as r: u = json.load(r)
     if not u.get("success"): sys.exit(f"upload {variant}: {u}")
-    fin = call(f"{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "DRAFT", "description": caption}, "POST")
+    fin = call(f"{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "DRAFT", "description": caption, "is_ai_generated": "true"}, "POST")
     if not fin.get("success"): sys.exit(f"finish {variant}: {fin}")
     for _ in range(60):
         s = call(vid, {"fields": "status"}).get("status", {})

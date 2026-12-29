@@ -77,7 +77,7 @@ def snap():
                 r = get(f"{pid}/video_reels", p, pt)
                 for v in r["data"]:
                     try:
-                        d = get(f"{v['id']}/video_insights", {"metric": "blue_reels_play_count,post_video_avg_time_watched"}, pt)
+                        d = get(f"{v['id']}/video_insights", {"metric": "blue_reels_play_count,post_video_avg_time_watched,post_video_followers"}, pt)
                         x = {i["name"]: i["values"][0]["value"] for i in d["data"]}
                     except Exception as e:
                         print(f"  insight fail {v['id']}: {e}"); continue
@@ -86,6 +86,7 @@ def snap():
                     out.write(json.dumps(dict(t=now.isoformat(timespec="seconds"), page=page, vid=v["id"], name=nm.get(v["id"]), viewers=viewers,
                                               age_h=round(age, 1), plays=x.get("blue_reels_play_count"),
                                               watch_s=round((x.get("post_video_avg_time_watched") or 0) / 1000, 1),
+                                              follows=x.get("post_video_followers"),
                                               len_s=round(v.get("length") or 0, 1), desc=(v.get("description") or "").replace("\n", " ")[:60])) + "\n")
                     n += 1
                 after = r.get("paging", {}).get("cursors", {}).get("after")
@@ -129,6 +130,38 @@ def snap_photos(toks, now):
     return n
 
 
+def follower_views(page, days=28):
+    """Who watched: Page views by followers vs everyone else, last `days` against the `days` before (2026-12-29).
+    page_media_view is the only place Meta gives this split, and only per Page per day, not per film."""
+    try:
+        pid = PAGES[page]; pt = page_tokens()[pid]; end = dt.datetime.now(dt.timezone.utc).date(); out = []
+        for back in (0, days):
+            u = end - dt.timedelta(days=back)
+            d = get(f"{pid}/insights", {"metric": "page_media_view", "period": "day", "breakdown": "is_from_followers",
+                                        "since": str(u - dt.timedelta(days=days)), "until": str(u)}, pt)
+            vs = d["data"][0]["values"]
+            f, o = (sum(v["value"] for v in vs if v.get("is_from_followers") == k) for k in ("1", "0"))
+            out.append(f"{f:,} of {f + o:,} ({100 * f / max(f + o, 1):.1f}%)")
+        print(f"\n{page} views from followers: last {days}d {out[0]}; the {days}d before {out[1]}")
+    except Exception as e: print(f"\nCANNOT SEE {page} views from followers: {e}")
+
+
+def formats(rows):
+    """One line per format (`concept`): the typical film and the follows it earns. Follows are pooled lifetime counts,
+    with and without breakouts, because three films once brought nine tenths of them."""
+    by = {}
+    for o in rows: by.setdefault(o["arms"].get("concept", "-"), []).append(o)
+    def rate(os_):
+        os_ = [o for o in os_ if o["follows"] is not None]; pl = sum(o["now"] or 0 for o in os_)
+        return f"{sum(o['follows'] for o in os_)} follows, {1000 * sum(o['follows'] for o in os_) / pl:.1f} per 1,000 plays" if pl else "follows CANNOT SEE"
+    for k, v in sorted(by.items(), key=lambda kv: -statistics.median(o["plays"] for o in kv[1])):
+        print(f"format {k}: n={len(v)} median {statistics.median(o['plays'] for o in v)}  {rate(v)}"
+              f"  (films under {BREAKOUT:,} plays: {rate([o for o in v if (o['now'] or 0) < BREAKOUT])})")
+
+
+BREAKOUT = 4000
+
+
 def report(age=72, page=None):
     rows = [json.loads(l) for l in open(SNAPS)] if os.path.exists(SNAPS) else []
     if not rows: print("CANNOT SEE: no snapshots"); sys.exit(2)
@@ -151,13 +184,13 @@ def report(age=72, page=None):
         a = dict(x["arms"]) if x else dict(arms.get(pg, {}).get(last["name"] or "", {})) if not isphoto else {}
         a["format"] = "photo" if isphoto else "reel"
         if pg == "unsolved" and not isphoto: a.setdefault("concept", "house")
-        out.append(dict(page=pg, name=(x or {}).get("name") or last["name"] or last["desc"][:24], plays=r["plays"] or 0, young=at is None, age=r["age_h"],
+        out.append(dict(page=pg, name=(x or {}).get("name") or last["name"] or last["desc"][:24], plays=r["plays"] or 0, follows=last.get("follows"), young=at is None, age=r["age_h"],
                         watch=r["watch_s"], now=last["plays"], ret=round(r["watch_s"] / r["len_s"], 2) if r["len_s"] else 0, len=r["len_s"],
                         arms=a, photo=isphoto, eng=(r.get("reactions"), r.get("comments"), r.get("shares"))))
     out.sort(key=lambda o: -(o["plays"] or 0))
     print(f"plays at {age}h ('*' = younger than {age}h, latest shown) — retention = avg watch / length")
     for o in out:
-        tail = f"PHOTO  reactions/comments/shares {o['eng']}" if o["photo"] else f"{o['watch']:>5}s {o['ret']:>5} {o['len']:>5}s  {o['arms']}"
+        tail = f"PHOTO  reactions/comments/shares {o['eng']}" if o["photo"] else f"{o['watch']:>5}s {o['ret']:>5} {o['len']:>5}s  +{'?' if o['follows'] is None else o['follows']} follows  {o['arms']}"
         print(f"{o['page']:9} {o['name'][:24]:24} {o['plays']:>6}{'*' if o['young'] else ' '} now {o['now'] or 0:>7}{' <- LATE BREAKOUT' if (o['now'] or 0) >= 3*max(o['plays'] or 1, 1) and not o['young'] else ''} {tail}")
     allmature = [o for o in out if not o["young"]]
     # reposts get ~0 distribution (2026-10-18) — keep them out of every stat except the origin arm itself
@@ -169,6 +202,8 @@ def report(age=72, page=None):
     for pg in sorted({o["page"] for o in mature}):
         ps = [o["plays"] for o in mature if o["page"] == pg]
         print(f"\n{pg}: n={len(ps)} median {statistics.median(ps)}  p75 {sorted(ps)[int(len(ps)*.75)]}  max {max(ps)}")
+        formats([o for o in mature if o["page"] == pg])
+    for pg in ([page] if page else ["unsolved"]): follower_views(pg)
     keys = sorted({k for o in allmature for k in o["arms"]} - {"excluded"})
     ex = [o["name"] for o in out if o["arms"].get("excluded")]
     if ex: print(f"\nexcluded from every stat ({len(ex)}): {', '.join(ex)}")

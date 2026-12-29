@@ -1,5 +1,10 @@
 # Reels hill-climb — Still Unsolved (FB Page)
 
+> **★ 2026-12-29 SUPERSEDED METHOD (Patrick, voice): "Why are we changing one thing at a time? ... I just want a successful page. We should
+> try lots of different things."** The one-arm climb, the 1.5x-at-n>=5 call rule and the arm queue below are HISTORY. Current method, bar and
+> score = `~/.claude/cron/reels-owner.md` sections 1a-1c: at least three different formats side by side, ~13 films each, ~4 a day, last trial
+> ends 2027-01-28. Mechanics (build, check, queue, snap) below still hold. The AI label is sent by every poster since 12-29.
+
 Opened 2026-10-11 (Patrick: "set up a loop where we can be posting and trying, then refining based on what gets views").
 By Claude Page keeps Fossil Poetry; the creepy photo-shorts moved here. Ledger bet #49.
 
