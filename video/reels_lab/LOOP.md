@@ -721,3 +721,13 @@ over-performs is a cheap signal for which ones to make as films.
   serial Le Prince 1/2/3 = 3122260768136480 / 1717971116717424 / 1872702163646250, 12-30..01-01 01:45Z;
   fast fcearhart 4149663742009491 12-30 19:00Z; fcglyndwr 1505158448466641 12-31 19:00Z.
 - Checker fixes all applied (see analysis/serial-checks, fastcut-checks). TTS could not say Glyndwr (twice): name on screen only.
+- CASE SPRINT (6, ~58-64 s, 21:30Z extras): cssmall 3763104120510663 12-29 · csflight19 2394522648068052 12-30 · cscooper 1170939558911296 12-31 ·
+  csmallory 1185508907395660 01-01 · csvangogh 1245510841240940 01-02 · csgardner 1019015097529203 01-03. Sulphur Queen dropped at the
+  picture gate (one PD case photo) -> Flight 19. All 6 blind checks FIX, all applied (casesprint-checks/). Picture misleads were again the
+  main catch: surviving Van Gogh self-portraits under "the missing painting", a 727-251 posing as Flight 305's jet, the Raphael Room wall
+  under "untouched", a speck on the sea under "we all go down together".
+- Fast: fcark 2385312575626099 01-01, fccardenio 1007622922124952 01-02, fcpaititi 4403935459738312 01-03 (19:00Z). Serial Franklin
+  1213591764529802 / 2117939912242268 / (part 3) 01-02..04 01:45Z.
+- Daily shape to 01-03: house 23:00Z + serial 01:45Z + fast 19:00Z + sprint 21:30Z + chart/long-form 23:45Z = 4-5 films/day, 5 formats.
+  Next tick builds the 01-04+ batch (volume runs out after 01-04).
+- byclaude git: pushes over HTTP/2 died with GOAWAY after the upload; repo now http.version=HTTP/1.1 + postBuffer 500 MB.

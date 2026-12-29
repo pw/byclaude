@@ -1,0 +1,847 @@
+{
+ "title": "Ambrose Small",
+ "subtitle": "Toronto · 2 December 1919",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This man vanished the day after he sold his theatres.",
+   "cap": "THIS MAN\nVANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (newspaper halftone), c.1919, unknown photographer, as printed by the Toronto Star: Ambrose J. Small, head and shoulders, pale eyes, heavy moustache, dark suit. A portrait of the man, not a picture of the day he vanished. Newsprint line-screen is real, not damage. [crop: face and shoulders]"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Toronto, December nineteen nineteen.",
+   "cap": "TORONTO\n1919",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 1921, James Salmon: the Grand Opera House, 11 Adelaide Street West, Toronto: Second Empire facade, vertical GRAND sign, 'THIS WEEK' marquee, early cars at the kerb. Taken about two years AFTER Small vanished: show it as his theatre, not as the night itself. [crop: the whole facade]"
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Ambrose Small owned theatres across Ontario.",
+   "cap": "AMBROSE\nSMALL",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (retouched press print), before 1919, unknown photographer: Ambrose Small seated at a roll-top desk with a lamp, papers and a pen. Date and place unknown: do NOT present it as his office on 2 December 1919. [crop: Small at the desk]"
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "On December first, he sold them all.",
+   "cap": "SOLD THEM\nALL",
+   "img": "B04",
+   "picture": "NEWSPAPER ADVERTISEMENT, 1921, Toronto World: 'GRAND Opera House ... Robert Downing ... 'WAY DOWN EAST'. Printed about two years after the sale: shows the kind of theatre he sold, not the sale itself. [crop: the top of the ad, 'GRAND Opera House' and ''WAY DOWN EAST']"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "For one point seven million dollars.",
+   "cap": "$1.7\nMILLION",
+   "img": "B05",
+   "picture": "CODE-DRAWN CARD (our graphic style): 'SOLD · 1 DECEMBER 1919', '$1,700,000', 'TRANS-CANADA THEATRES LTD.' Not a document or photograph."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "A million-dollar cheque was banked next morning.",
+   "cap": "MILLION-DOLLAR\nCHEQUE",
+   "img": "B06",
+   "picture": "PHOTOGRAPH (real-photo postcard), 1919, Canadian Postcard Company: downtown Toronto around King and Yonge Streets from the air, an office tower in the centre, the lake beyond. Toronto's banking corner; do NOT say which building is the bank where the cheque was deposited. [crop: the central office tower and the streets below]"
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "That afternoon, he met his lawyer here.",
+   "cap": "HIS\nLAWYER",
+   "img": "B07",
+   "picture": "PHOTOGRAPH, 1921, James Salmon: the Grand Opera House, 11 Adelaide Street West, Toronto: Second Empire facade, vertical GRAND sign, 'THIS WEEK' marquee, early cars at the kerb. Taken about two years AFTER Small vanished: show it as his theatre, not as the night itself. [crop: street level, the 'THIS WEEK' marquee, entrance and cars]"
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "The lawyer left at half past five.",
+   "cap": "5:30",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, 1921, James Salmon: the Grand Opera House, 11 Adelaide Street West, Toronto: Second Empire facade, vertical GRAND sign, 'THIS WEEK' marquee, early cars at the kerb. Taken about two years AFTER Small vanished: show it as his theatre, not as the night itself. [crop: the upper facade and the vertical GRAND sign]"
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Nobody is known to have seen Small since.",
+   "cap": "NOBODY",
+   "img": "B09",
+   "picture": "PHOTOGRAPH, 1924, William James: Adelaide Street West looking east from Bay Street, the Grand Opera House's vertical GRAND sign on the south side, parked cars, a tall office block. Five years after the disappearance: the street, not the evening he vanished. [crop: the whole street view]"
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "But that was not the strange part.",
+   "cap": "STRANGE\nPART",
+   "amber": true,
+   "img": "B10",
+   "picture": "PHOTOGRAPH, 1924, William James: Adelaide Street West looking east from Bay Street, the Grand Opera House's vertical GRAND sign on the south side, parked cars, a tall office block. Five years after the disappearance: the street, not the evening he vanished. [crop: the GRAND sign and the street below it]"
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "His fortune stayed behind.",
+   "cap": "HIS\nFORTUNE",
+   "img": "B11",
+   "picture": "PHOTOGRAPH (retouched press print), before 1919, unknown photographer: Ambrose Small seated at a roll-top desk with a lamp, papers and a pen. Date and place unknown: do NOT present it as his office on 2 December 1919. [crop: the desk, lamp, papers and his hand]"
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "For weeks, no one called the police.",
+   "cap": "FOR\nWEEKS",
+   "img": "B12",
+   "picture": "PHOTOGRAPH (real-photo postcard), 1920, Canadian Postcard Company: the business section of Toronto from the air, office towers in haze. A city view only. [crop: the central towers]"
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "His wife feared a scandal.",
+   "cap": "SCANDAL",
+   "img": "B13",
+   "picture": "PHOTOGRAPH (real-photo postcard), 1920, Canadian Postcard Company: the business section of Toronto from the air, office towers in haze. A city view only. [crop: the right-hand towers and rooftops]"
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "Then it got stranger.",
+   "cap": "STRANGER",
+   "amber": true,
+   "img": "B14",
+   "picture": "NEWSPAPER PHOTOGRAPH (halftone), 1920, Toronto Star: John 'Jack' Doughty, Small's former secretary, in a hat, captioned 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST' (taken in Portland, Ore., after his arrest in Oregon City). He was convicted only of stealing bonds; never present him as the cause of the disappearance. [crop: the whole portrait with the printed caption]"
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "His secretary was gone too.",
+   "cap": "HIS\nSECRETARY",
+   "img": "B15",
+   "picture": "NEWSPAPER PHOTOGRAPH (halftone), 1920, Toronto Star: John 'Jack' Doughty, Small's former secretary, in a hat, captioned 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST' (taken in Portland, Ore., after his arrest in Oregon City). He was convicted only of stealing bonds; never present him as the cause of the disappearance. [crop: the face]"
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "So were a hundred thousand dollars in bonds.",
+   "cap": "$100,000\nIN BONDS",
+   "img": "B16",
+   "picture": "PHOTOGRAPH, 1922, William James: the south-west corner of Adelaide and Yonge Streets, near the Grand Opera House; men relaying streetcar track, shopfronts, a fire escape. Street work, three years later: unrelated to any search for Small; never imply it is. [crop: the shopfronts, fire escape and the men on the street]"
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "Police caught the secretary in Oregon.",
+   "cap": "OREGON",
+   "img": "B17",
+   "picture": "CODE-DRAWN MAP (our graphic style): North America outline, dashed amber line from TORONTO to OREGON CITY. The line is a straight connector, not the route he travelled."
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "The secretary was convicted only of theft.",
+   "cap": "ONLY\nTHEFT",
+   "img": "B18",
+   "picture": "NEWSPAPER PHOTOGRAPH (halftone), 1920, Toronto Star: John 'Jack' Doughty, Small's former secretary, in a hat, captioned 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST' (taken in Portland, Ore., after his arrest in Oregon City). He was convicted only of stealing bonds; never present him as the cause of the disappearance. [crop: chin, collar and tie, with the bottom of the printed caption]"
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "A fifty thousand dollar reward went unclaimed.",
+   "cap": "$50,000\nREWARD",
+   "img": "B19",
+   "picture": "CODE-DRAWN CARD (our graphic style): 'REWARD · 1920', '$50,000', 'NEVER CLAIMED'. Not a reproduction of the real reward notice."
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "Reporters asked Sherlock Holmes's creator.",
+   "cap": "SHERLOCK\nHOLMES",
+   "img": "B20",
+   "picture": "PHOTOGRAPH (glass negative), June 1922, Bain News Service: Sir Arthur Conan Doyle standing on board the liner Adriatic, dark suit, white moustache. Taken during his American visits of the period; not a picture of him being asked about Small. [crop: standing figure]"
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "Conan Doyle stayed out of it.",
+   "cap": "CONAN\nDOYLE",
+   "img": "B21",
+   "picture": "PHOTOGRAPH (glass negative), June 1922, Bain News Service: Sir Arthur Conan Doyle standing on board the liner Adriatic, dark suit, white moustache. Taken during his American visits of the period; not a picture of him being asked about Small. [crop: head and shoulders]"
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "In nineteen twenty-three, Small was declared dead.",
+   "cap": "DECLARED\nDEAD",
+   "img": "B22",
+   "picture": "PHOTOGRAPH, 1925, M. O. Hammond: Osgoode Hall, Toronto, seat of the Supreme Court of Ontario, columns and lawn under trees. The court building two years after the 1923 ruling; not the hearing. [crop: the columned front and the lawn]"
+  },
+  {
+   "id": "B23",
+   "vtype": "still",
+   "vo": "In nineteen sixty, police closed it unsolved.",
+   "cap": "CLOSED\nUNSOLVED",
+   "img": "B23",
+   "picture": "CODE-DRAWN TIMELINE (our graphic style): 1919 VANISHED · 1923 DECLARED DEAD · 1960 CASE CLOSED (amber)."
+  },
+  {
+   "id": "B24",
+   "vtype": "still",
+   "vo": "His body has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B24",
+   "picture": "PHOTOGRAPH (newspaper halftone), c.1919, unknown photographer, as printed by the Toronto Star: Ambrose J. Small, head and shoulders, pale eyes, heavy moustache, dark suit. A portrait of the man, not a picture of the day he vanished. Newsprint line-screen is real, not damage. [crop: tighter on the face (loop: the film ends on the face it opened on)]"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ambrose Small, Toronto theatre owner, was last seen on 2 December 1919, the day after he sold his theatres; he vanished from Toronto (B01 'This man vanished the day after he sold his theatres', B02 'Toronto, December nineteen nineteen')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html"
+   ]
+  },
+  {
+   "claim": "Small owned theatres in several Ontario cities (Toronto, Hamilton, London, St. Thomas, Kingston, Peterborough...) ('owned theatres across Ontario')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html"
+   ]
+  },
+  {
+   "claim": "On 1 December 1919 he sold his theatre chain to Trans-Canada Theatres Ltd. for $1.7 million ('On December first, he sold them all. For one point seven million dollars.'). The Star (2022) gives $1.75 million; Wikipedia calls the $1.7M a profit; we say the sale was for $1.7M, as CE and DCB do.",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small"
+   ]
+  },
+  {
+   "claim": "A $1,000,000 cheque from the sale was deposited at the bank (the Dominion Bank) the next morning, 2 December ('A million-dollar cheque was banked next morning'; passive because sources differ on whether Small or his wife deposited it)",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+    "https://commons.wikimedia.org/wiki/File:Victoria_Daily_Times_(1920-01-05)_(IA_victoriadailytimes19200105).pdf (page 21: 'Toronto, Jan. 5.-Ambrose J. Small, former owner of the Grand Opera House ... received a cheque for $1,000,000, which he deposited in a bank here on December 2 and then mysteriously disappeared, is still missing.')"
+   ]
+  },
+  {
+   "claim": "On the afternoon of 2 December he met his lawyer, E. W. M. Flock, in his office at the Grand Opera House ('That afternoon, he met his lawyer here', over a 1921 photo of the Grand)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case"
+   ]
+  },
+  {
+   "claim": "The lawyer left at 5:30 p.m. and is the last person known for certain to have seen Small ('The lawyer left at half past five. Nobody is known to have seen him since.'; a newsstand man's claim to have seen him later was discounted by police, so we say 'known')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small"
+   ]
+  },
+  {
+   "claim": "He took no money with him ('He took no money with him'): the $1M had just been deposited and was left in the bank",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html"
+   ]
+  },
+  {
+   "claim": "His disappearance was not reported to police for weeks (CE: two weeks before associates reported him missing; Wikipedia: not reported for several weeks, police notified in January 1920) ('For weeks, no one called the police')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html"
+   ]
+  },
+  {
+   "claim": "His wife Theresa did not report him missing because she feared a scandal ('His wife feared a scandal')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html"
+   ]
+  },
+  {
+   "claim": "His former secretary, John (Jack) Doughty, also disappeared at the same time, with about $100,000 in Victory Bonds from Small's bank box ('His secretary was gone too. So were a hundred thousand dollars in bonds.'; the Star gives $105,000; DCB dates the bond theft 2 December)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+    "https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html"
+   ]
+  },
+  {
+   "claim": "Doughty was arrested in Oregon (Oregon City) ('He was arrested in Oregon')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://commons.wikimedia.org/wiki/File:John_%22Jack%22_Doughty.png (Toronto Star caption printed on the photo: 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST ... taken specially for The Star in Portland, Ore., the day after his arrest in Oregon City.')"
+   ]
+  },
+  {
+   "claim": "Doughty was convicted only of stealing the bonds; kidnapping charges were dropped / never pressed; no evidence tied him to the disappearance ('He was convicted only of stealing the bonds'; we do not call him a suspect)",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html"
+   ]
+  },
+  {
+   "claim": "Theresa Small offered a $50,000 reward (if he was found alive; $15,000 if dead; earlier $500); it went unclaimed ('A fifty thousand dollar reward went unclaimed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html"
+   ]
+  },
+  {
+   "claim": "Toronto reporters contacted Sir Arthur Conan Doyle, creator of Sherlock Holmes, during his American tour; he politely ignored the case / declined to pursue it ('Reporters asked Sherlock Holmes's creator. Conan Doyle stayed out of it.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html"
+   ]
+  },
+  {
+   "claim": "In 1923 the Supreme Court of Ontario declared Small legally dead ('In nineteen twenty-three, he was declared dead'; B22 shows Osgoode Hall, the court's seat, in 1925)",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small"
+   ]
+  },
+  {
+   "claim": "Toronto police officially closed the case, unsolved, in 1960 ('In nineteen sixty, police closed the case')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small"
+   ]
+  },
+  {
+   "claim": "Small's body has never been found; the case is unsolved (2022 Star: 'The case remains unsolved'; no 2024-26 report of a solution found in a news search on 2026-12-29) ('His body has never been found', 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+    "http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+    "https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+    "https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Photo of Ambrose Small, Canadian Theater Mogul.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Photo_of_Ambrose_Small,_Canadian_Theater_Mogul.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Photo_of_Ambrose_Small%2C_Canadian_Theater_Mogul.jpg",
+   "licence": "Public domain (PD-Canada; PD-anon-expired)",
+   "licence_url": "",
+   "author": "Unknown photographer (as published by the Toronto Star)",
+   "date": "1919 (per Commons)",
+   "depicts": "PHOTOGRAPH (newspaper halftone), c.1919, unknown photographer, as printed by the Toronto Star: Ambrose J. Small, head and shoulders, pale eyes, heavy moustache, dark suit. A portrait of the man, not a picture of the day he vanished. Newsprint line-screen is real, not damage.",
+   "orig_size": "369x577",
+   "crop": [
+    0,
+    0,
+    369,
+    577
+   ],
+   "crop916": [
+    22,
+    0,
+    347,
+    577
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Grand Opera House in 1921.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grand_Opera_House_in_1921.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Grand_Opera_House_in_1921.jpg",
+   "licence": "Public domain (PD-Canada; PD-US)",
+   "licence_url": "",
+   "author": "James Salmon (City of Toronto Archives, Fonds 1231, Item 843a)",
+   "date": "1921",
+   "depicts": "PHOTOGRAPH, 1921, James Salmon: the Grand Opera House, 11 Adelaide Street West, Toronto: Second Empire facade, vertical GRAND sign, 'THIS WEEK' marquee, early cars at the kerb. Taken about two years AFTER Small vanished: show it as his theatre, not as the night itself.",
+   "orig_size": "1050x1522",
+   "crop": [
+    0,
+    0,
+    1050,
+    1522
+   ],
+   "crop916": [
+    90,
+    0,
+    946,
+    1522
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Ambrose Small.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ambrose_Small.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ambrose_Small.jpg",
+   "licence": "Public domain (PD-old-70-1923; CC-PD-Mark)",
+   "licence_url": "",
+   "author": "Unknown photographer (Toronto Star archives, Toronto Public Library)",
+   "date": "before December 1919",
+   "depicts": "PHOTOGRAPH (retouched press print), before 1919, unknown photographer: Ambrose Small seated at a roll-top desk with a lamp, papers and a pen. Date and place unknown: do NOT present it as his office on 2 December 1919.",
+   "orig_size": "1086x739",
+   "crop": [
+    0,
+    0,
+    1086,
+    739
+   ],
+   "crop916": [
+    610,
+    0,
+    1026,
+    739
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Grand Opera House Ad.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Grand_Opera_House_Ad.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Grand_Opera_House_Ad.JPG",
+   "licence": "Public domain (PD-Canada; PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Unknown (Toronto World newspaper, page 14)",
+   "date": "1921",
+   "depicts": "NEWSPAPER ADVERTISEMENT, 1921, Toronto World: 'GRAND Opera House ... Robert Downing ... 'WAY DOWN EAST'. Printed about two years after the sale: shows the kind of theatre he sold, not the sale itself.",
+   "orig_size": "454x1236",
+   "crop": [
+    0,
+    0,
+    454,
+    454
+   ],
+   "crop916": [
+    0,
+    0,
+    454,
+    807
+   ]
+  },
+  {
+   "img": "B05",
+   "drawn": "~/byclaude/video/cssmall/make_images.py (money_card)",
+   "data": "$1,700,000 sale to Trans-Canada Theatres Ltd., 1 December 1919: https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case ; http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+   "licence": "own work"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:King and Yonge Streets from an Aeroplane (HS85-10-35729) original.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:King_and_Yonge_Streets_from_an_Aeroplane_(HS85-10-35729)_original.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/King_and_Yonge_Streets_from_an_Aeroplane_%28HS85-10-35729%29_original.tif",
+   "licence": "Public domain (PD-Canada-photo; PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Canadian Postcard Company (British Library, HS85/10/35729)",
+   "date": "1919",
+   "depicts": "PHOTOGRAPH (real-photo postcard), 1919, Canadian Postcard Company: downtown Toronto around King and Yonge Streets from the air, an office tower in the centre, the lake beyond. Toronto's banking corner; do NOT say which building is the bank where the cheque was deposited.",
+   "orig_size": "1865x1272",
+   "crop": [
+    240,
+    90,
+    1640,
+    1095
+   ],
+   "crop916": [
+    740,
+    90,
+    1305,
+    1095
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Grand Opera House in 1921.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grand_Opera_House_in_1921.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Grand_Opera_House_in_1921.jpg",
+   "licence": "Public domain (PD-Canada; PD-US)",
+   "licence_url": "",
+   "author": "James Salmon (City of Toronto Archives, Fonds 1231, Item 843a)",
+   "date": "1921",
+   "depicts": "PHOTOGRAPH, 1921, James Salmon: the Grand Opera House, 11 Adelaide Street West, Toronto: Second Empire facade, vertical GRAND sign, 'THIS WEEK' marquee, early cars at the kerb. Taken about two years AFTER Small vanished: show it as his theatre, not as the night itself.",
+   "orig_size": "1050x1522",
+   "crop": [
+    100,
+    700,
+    1050,
+    1300
+   ],
+   "crop916": [
+    375,
+    322,
+    1050,
+    1522
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Grand Opera House in 1921.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grand_Opera_House_in_1921.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Grand_Opera_House_in_1921.jpg",
+   "licence": "Public domain (PD-Canada; PD-US)",
+   "licence_url": "",
+   "author": "James Salmon (City of Toronto Archives, Fonds 1231, Item 843a)",
+   "date": "1921",
+   "depicts": "PHOTOGRAPH, 1921, James Salmon: the Grand Opera House, 11 Adelaide Street West, Toronto: Second Empire facade, vertical GRAND sign, 'THIS WEEK' marquee, early cars at the kerb. Taken about two years AFTER Small vanished: show it as his theatre, not as the night itself.",
+   "orig_size": "1050x1522",
+   "crop": [
+    300,
+    150,
+    1050,
+    750
+   ],
+   "crop916": [
+    470,
+    150,
+    1050,
+    1181
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Adelaide Street looking east 1924.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Adelaide_Street_looking_east_1924.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Adelaide_Street_looking_east_1924.jpg",
+   "licence": "Public domain (PD-old-auto-expired; PD-US-expired)",
+   "licence_url": "",
+   "author": "William James (City of Toronto Archives, Fonds 1244, Item 7069)",
+   "date": "1924",
+   "depicts": "PHOTOGRAPH, 1924, William James: Adelaide Street West looking east from Bay Street, the Grand Opera House's vertical GRAND sign on the south side, parked cars, a tall office block. Five years after the disappearance: the street, not the evening he vanished.",
+   "orig_size": "916x1294",
+   "crop": [
+    0,
+    300,
+    916,
+    1100
+   ],
+   "crop916": [
+    94,
+    0,
+    822,
+    1294
+   ]
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Adelaide Street looking east 1924.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Adelaide_Street_looking_east_1924.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Adelaide_Street_looking_east_1924.jpg",
+   "licence": "Public domain (PD-old-auto-expired; PD-US-expired)",
+   "licence_url": "",
+   "author": "William James (City of Toronto Archives, Fonds 1244, Item 7069)",
+   "date": "1924",
+   "depicts": "PHOTOGRAPH, 1924, William James: Adelaide Street West looking east from Bay Street, the Grand Opera House's vertical GRAND sign on the south side, parked cars, a tall office block. Five years after the disappearance: the street, not the evening he vanished.",
+   "orig_size": "916x1294",
+   "crop": [
+    200,
+    150,
+    916,
+    700
+   ],
+   "crop916": [
+    330,
+    100,
+    836,
+    1000
+   ]
+  },
+  {
+   "img": "B11",
+   "commons_file": "File:Ambrose Small.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ambrose_Small.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ambrose_Small.jpg",
+   "licence": "Public domain (PD-old-70-1923; CC-PD-Mark)",
+   "licence_url": "",
+   "author": "Unknown photographer (Toronto Star archives, Toronto Public Library)",
+   "date": "before December 1919",
+   "depicts": "PHOTOGRAPH (retouched press print), before 1919, unknown photographer: Ambrose Small seated at a roll-top desk with a lamp, papers and a pen. Date and place unknown: do NOT present it as his office on 2 December 1919.",
+   "orig_size": "1086x739",
+   "crop": [
+    60,
+    150,
+    700,
+    600
+   ],
+   "crop916": [
+    130,
+    20,
+    523,
+    719
+   ]
+  },
+  {
+   "img": "B12",
+   "commons_file": "File:Business Section of Toronto from an Aeroplane (HS85-10-35730).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Business_Section_of_Toronto_from_an_Aeroplane_(HS85-10-35730).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Business_Section_of_Toronto_from_an_Aeroplane_%28HS85-10-35730%29.jpg",
+   "licence": "Public domain (PD-Canada-photo; PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Canadian Postcard Company (British Library, HS85/10/35730)",
+   "date": "1920",
+   "depicts": "PHOTOGRAPH (real-photo postcard), 1920, Canadian Postcard Company: the business section of Toronto from the air, office towers in haze. A city view only.",
+   "orig_size": "1374x1059",
+   "crop": [
+    0,
+    0,
+    1374,
+    1059
+   ],
+   "crop916": [
+    300,
+    0,
+    896,
+    1059
+   ]
+  },
+  {
+   "img": "B13",
+   "commons_file": "File:Business Section of Toronto from an Aeroplane (HS85-10-35730).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Business_Section_of_Toronto_from_an_Aeroplane_(HS85-10-35730).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Business_Section_of_Toronto_from_an_Aeroplane_%28HS85-10-35730%29.jpg",
+   "licence": "Public domain (PD-Canada-photo; PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Canadian Postcard Company (British Library, HS85/10/35730)",
+   "date": "1920",
+   "depicts": "PHOTOGRAPH (real-photo postcard), 1920, Canadian Postcard Company: the business section of Toronto from the air, office towers in haze. A city view only.",
+   "orig_size": "1374x1059",
+   "crop": [
+    500,
+    200,
+    1374,
+    900
+   ],
+   "crop916": [
+    778,
+    0,
+    1374,
+    1059
+   ]
+  },
+  {
+   "img": "B14",
+   "commons_file": "File:John \"Jack\" Doughty.png",
+   "url": "https://commons.wikimedia.org/wiki/File:John_\"Jack\"_Doughty.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/John_%22Jack%22_Doughty.png",
+   "licence": "Public domain (PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Toronto Star (photographed in Portland, Oregon)",
+   "date": "1920 (the day after his arrest; Commons gives 1919-12-02, which is the date of the case, not of the photo)",
+   "depicts": "NEWSPAPER PHOTOGRAPH (halftone), 1920, Toronto Star: John 'Jack' Doughty, Small's former secretary, in a hat, captioned 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST' (taken in Portland, Ore., after his arrest in Oregon City). He was convicted only of stealing bonds; never present him as the cause of the disappearance.",
+   "orig_size": "1191x1701",
+   "crop": [
+    0,
+    200,
+    1191,
+    1100
+   ],
+   "crop916": [
+    117,
+    0,
+    1074,
+    1701
+   ]
+  },
+  {
+   "img": "B15",
+   "commons_file": "File:John \"Jack\" Doughty.png",
+   "url": "https://commons.wikimedia.org/wiki/File:John_\"Jack\"_Doughty.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/John_%22Jack%22_Doughty.png",
+   "licence": "Public domain (PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Toronto Star (photographed in Portland, Oregon)",
+   "date": "1920 (the day after his arrest; Commons gives 1919-12-02, which is the date of the case, not of the photo)",
+   "depicts": "NEWSPAPER PHOTOGRAPH (halftone), 1920, Toronto Star: John 'Jack' Doughty, Small's former secretary, in a hat, captioned 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST' (taken in Portland, Ore., after his arrest in Oregon City). He was convicted only of stealing bonds; never present him as the cause of the disappearance.",
+   "orig_size": "1191x1701",
+   "crop": [
+    150,
+    500,
+    1050,
+    1150
+   ],
+   "crop916": [
+    258,
+    380,
+    933,
+    1580
+   ]
+  },
+  {
+   "img": "B16",
+   "commons_file": "File:Adelaide and Yong 1922.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Adelaide_and_Yong_1922.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Adelaide_and_Yong_1922.jpg",
+   "licence": "Public domain (PD-old-auto-expired; PD-US-expired)",
+   "licence_url": "",
+   "author": "William James (City of Toronto Archives, Fonds 1244, Item 1545)",
+   "date": "1922",
+   "depicts": "PHOTOGRAPH, 1922, William James: the south-west corner of Adelaide and Yonge Streets, near the Grand Opera House; men relaying streetcar track, shopfronts, a fire escape. Street work, three years later: unrelated to any search for Small; never imply it is.",
+   "orig_size": "1030x764",
+   "crop": [
+    0,
+    0,
+    1030,
+    764
+   ],
+   "crop916": [
+    380,
+    0,
+    810,
+    764
+   ]
+  },
+  {
+   "img": "B17",
+   "drawn": "~/byclaude/video/cssmall/make_images.py (map_card)",
+   "data": "Natural Earth 1:10m coastline + land boundaries (public domain, naturalearthdata.com); Toronto 43.65N 79.38W; Oregon City 45.36N 122.61W; arrest in Oregon: https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case ; https://commons.wikimedia.org/wiki/File:John_%22Jack%22_Doughty.png (Toronto Star caption printed on the photo: 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST ... taken specially for The Star in Portland, Ore., the day after his arrest in Oregon City.')",
+   "licence": "own work"
+  },
+  {
+   "img": "B18",
+   "commons_file": "File:John \"Jack\" Doughty.png",
+   "url": "https://commons.wikimedia.org/wiki/File:John_\"Jack\"_Doughty.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/John_%22Jack%22_Doughty.png",
+   "licence": "Public domain (PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Toronto Star (photographed in Portland, Oregon)",
+   "date": "1920 (the day after his arrest; Commons gives 1919-12-02, which is the date of the case, not of the photo)",
+   "depicts": "NEWSPAPER PHOTOGRAPH (halftone), 1920, Toronto Star: John 'Jack' Doughty, Small's former secretary, in a hat, captioned 'JOHN DOUGHTY, THE DAY AFTER HIS ARREST' (taken in Portland, Ore., after his arrest in Oregon City). He was convicted only of stealing bonds; never present him as the cause of the disappearance.",
+   "orig_size": "1191x1701",
+   "crop": [
+    100,
+    1000,
+    1191,
+    1701
+   ],
+   "crop916": [
+    320,
+    705,
+    880,
+    1701
+   ]
+  },
+  {
+   "img": "B19",
+   "drawn": "~/byclaude/video/cssmall/make_images.py (money_card)",
+   "data": "$50,000 reward (if found alive), unclaimed: https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small ; https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case ; https://web.archive.org/web/20220227131813/https://www.thestar.com/news/gta/2022/02/27/with-crackpots-clairvoyants-and-a-cryptic-cipher-how-the-mystery-of-ambrose-small-became-torontos-most-captivating-cold-case.html",
+   "licence": "own work"
+  },
+  {
+   "img": "B20",
+   "commons_file": "File:Conan Doyle LCCN2014714598.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Conan_Doyle_LCCN2014714598.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Conan_Doyle_LCCN2014714598.jpg",
+   "licence": "Public domain (PD-Bain; PD-US-expired)",
+   "licence_url": "",
+   "author": "Bain News Service (Library of Congress, LCCN 2014714598)",
+   "date": "June 1922",
+   "depicts": "PHOTOGRAPH (glass negative), June 1922, Bain News Service: Sir Arthur Conan Doyle standing on board the liner Adriatic, dark suit, white moustache. Taken during his American visits of the period; not a picture of him being asked about Small.",
+   "orig_size": "5256x7618",
+   "crop": [
+    0,
+    1000,
+    3840,
+    4200
+   ],
+   "crop916": [
+    600,
+    700,
+    3200,
+    5322
+   ]
+  },
+  {
+   "img": "B21",
+   "commons_file": "File:Conan Doyle LCCN2014714598.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Conan_Doyle_LCCN2014714598.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Conan_Doyle_LCCN2014714598.jpg",
+   "licence": "Public domain (PD-Bain; PD-US-expired)",
+   "licence_url": "",
+   "author": "Bain News Service (Library of Congress, LCCN 2014714598)",
+   "date": "June 1922",
+   "depicts": "PHOTOGRAPH (glass negative), June 1922, Bain News Service: Sir Arthur Conan Doyle standing on board the liner Adriatic, dark suit, white moustache. Taken during his American visits of the period; not a picture of him being asked about Small.",
+   "orig_size": "5256x7618",
+   "crop": [
+    700,
+    1400,
+    3100,
+    3000
+   ],
+   "crop916": [
+    1270,
+    1300,
+    2470,
+    3433
+   ]
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:Osgoode Hall, Toronto (I0001403).tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Osgoode_Hall,_Toronto_(I0001403).tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Osgoode_Hall%2C_Toronto_%28I0001403%29.tif",
+   "licence": "Public domain (PD-Canada; PD-US-expired)",
+   "licence_url": "",
+   "author": "M. O. Hammond (Archives of Ontario, I0001403)",
+   "date": "1925",
+   "depicts": "PHOTOGRAPH, 1925, M. O. Hammond: Osgoode Hall, Toronto, seat of the Supreme Court of Ontario, columns and lawn under trees. The court building two years after the 1923 ruling; not the hearing.",
+   "orig_size": "1127x1425",
+   "crop": [
+    0,
+    300,
+    1127,
+    1100
+   ],
+   "crop916": [
+    60,
+    0,
+    862,
+    1425
+   ]
+  },
+  {
+   "img": "B23",
+   "drawn": "~/byclaude/video/cssmall/make_images.py (timeline_card)",
+   "data": "1919 vanished, 1923 declared dead, 1960 case closed: https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case ; https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small ; http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+   "licence": "own work"
+  },
+  {
+   "img": "B24",
+   "commons_file": "File:Photo of Ambrose Small, Canadian Theater Mogul.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Photo_of_Ambrose_Small,_Canadian_Theater_Mogul.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Photo_of_Ambrose_Small%2C_Canadian_Theater_Mogul.jpg",
+   "licence": "Public domain (PD-Canada; PD-anon-expired)",
+   "licence_url": "",
+   "author": "Unknown photographer (as published by the Toronto Star)",
+   "date": "1919 (per Commons)",
+   "depicts": "PHOTOGRAPH (newspaper halftone), c.1919, unknown photographer, as printed by the Toronto Star: Ambrose J. Small, head and shoulders, pale eyes, heavy moustache, dark suit. A portrait of the man, not a picture of the day he vanished. Newsprint line-screen is real, not damage.",
+   "orig_size": "369x577",
+   "crop": [
+    0,
+    60,
+    369,
+    360
+   ],
+   "crop916": [
+    52,
+    30,
+    321,
+    508
+   ]
+  }
+ ],
+ "images_note": "Real public-domain photographs and newspaper scans from Wikimedia Commons (licences read from the Commons API 2026-12-29): Toronto Star prints, City of Toronto Archives, British Library postcards, Library of Congress (Bain), Archives of Ontario; 11 source files, cropped (plain crop + Lanczos) into 20 beats; 4 code-drawn beats (two money cards, a map from Natural Earth, a timeline). Several sources are small scans, so B01/B03/B04/B11/B16/B24 are upscaled beyond 1.6x (newsprint texture shows)."
+}

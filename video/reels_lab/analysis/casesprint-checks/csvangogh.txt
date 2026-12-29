@@ -1,0 +1,20 @@
+VERDICT: FIX (csvangogh; checked 2026-12-29)
+
+The stamp is true: F448, missing from the Neu-Stassfurt mine since April 1945, presumed burned, never proved; still on the MMWF most-wanted list; I found no 2025-26 recovery. 1912 purchase, 460 m, 12 April fire (4 days), 30 April fire (2 weeks) and Ross's "entirely reduced to ashes" all check.
+https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon
+https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war
+
+PICTURES
+1. B19, B20, B22 (must fix): these show surviving self-portraits (Met straw hat; Orsay 1889 twice) under "the Van Gogh burned", "It is still on a most-wanted list" and "The painting itself has never been found". Viewers will think those famous paintings are the missing one. Replace all three with new, distinct crops of File:Vincent Van Gogh 0013.jpg (the printed copy of the lost work); B22 = the figure/hat. This breaks the 4-beats-per-source style rule; truth comes first. Then drop "surviving Van Gogh works" in caption.txt to "a surviving Van Gogh painting and drawing" (Yellow House, Road to Tarascon drawing).
+2. B16: "But not everything was lost." over Cranach's Luther portrait reads as "this painting survived". Use a third, different crop of the Magdeburg museum postcard (B07/B08 source). B17-B18 may keep Luther.
+
+WORDS (su-csvangogh.json)
+- B05 vo "Laden with boxes, sticks, a canvas, he wrote." (by ear, "he wrote" tangles) -> "He wrote of hauling boxes, sticks, a canvas." Source: letter of 13 Aug 1888, https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon
+- B07 vo "In nineteen twelve, Magdeburg's museum bought it." (after B06, "it" = the road or drawing) -> "In nineteen twelve, Magdeburg's museum bought the painting."
+- B10 vo "Over four hundred went into a salt mine." (after "Museums hid art", it reads as 400 museums) -> "Over four hundred paintings went into a salt mine."
+- title.txt "...and was never seen again" (unproved absolute) -> "Case 03: The Van Gogh that went down a salt mine in 1945 and has never been found"
+
+NOTES, no change required
+- B17-B18 Luther manuscript: supported (MMWF; Art Newspaper). It was found on a factory floor by a GI and returned from the US in 1996, so "after the war" is true. https://www.deseret.com/1996/6/8/19247455/luther-manuscript-returns-to-germany/
+- B09 Manet at a different mine: generic line, disclosed in caption; acceptable. B12 old miners photo: acceptable.
+- Licences: all 10 Commons files read Public domain via the API; bases plausible. No living-person, violence or nudity issue.

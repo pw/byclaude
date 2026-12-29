@@ -1,0 +1,21 @@
+VERDICT: FIX
+
+WORDS (su json)
+1. B21 vo "Its film could show whether they summited." -> "Their camera might prove they reached the top." After B19-B20, "Its" reads as the boot or sock. Cap "THE TOP" then matches the spoken words (it does not now).
+   https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)
+2. B15 vo "Later, Odell grew unsure of what he saw." -> "Later, Odell grew unsure where he'd seen them." His documented doubt was about which step, not what he saw. B16 then reads true.
+   https://en.wikipedia.org/wiki/Noel_Odell
+3. B01 vo "This man was last seen eight hundred feet below Everest's summit." -> "This man was last seen near Everest's summit." The 800 ft is Odell's estimate; B11 already gives it with "About".
+   https://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition
+
+PICTURES
+4. B19 is nearly the same crop as B17 (same file, almost same frame). Replace with a detail of the ISS file already used in B12, crop916 [100,1300,850,2633] (glacier and rock from above; 1.44x).
+Optional: B04 is upscaled 1.8x (house limit 1.6x); scale 1.6 complies.
+
+CHECKED AND HOLDING
+- "Still unsolved" is honest: no camera found, summit unproven, no 2025-26 report settling it. Every line is consistent with the 2024 boot/sock find.
+- 6 June departure from North Col, 12:50, "going strongly for the top", ages 37 and 22, third expedition, 1999, 2024.
+- Faces: B01/B02/B22 Mallory (Smithsonian caption: third from left, Shekar); B03 Mallory and B15 Odell (BnF left-to-right title); B08/B16 Odell (plate caption). B11 chart numbers hold. B20 memorial is Irvine's; "perished" is acceptable.
+- B02 photo is not from 8 June; caption.txt says none are.
+
+LICENCES: Commons marks all files PD/CC0. Weak but low-risk bases: SFA Mallory photo is tagged "unknown author" (Smithsonian appears to credit a named photographer, so the EU anonymous tag is doubtful; 1924 US PD plausible); Irvine portrait (unknown, publication date unproven); 2005 Rongbuk photo ("own work assumed").

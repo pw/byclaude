@@ -1,0 +1,161 @@
+{
+ "out": "short-su-csgardner",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 04 · GARDNER THEFT",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · cards drawn",
+ "beats": [
+  {
+   "src": "csgardner",
+   "img": "B01",
+   "vo": "This frame has been empty since the largest art heist in history.",
+   "cap": "EMPTY",
+   "amber": true
+  },
+  {
+   "src": "csgardner",
+   "img": "B02",
+   "vo": "Boston, March nineteen ninety.",
+   "cap": "BOSTON\n1990"
+  },
+  {
+   "src": "csgardner",
+   "img": "B03",
+   "vo": "Two men dressed as police were buzzed in.",
+   "cap": "DRESSED\nAS POLICE"
+  },
+  {
+   "src": "csgardner",
+   "img": "B04",
+   "vo": "They handcuffed both guards in the basement.",
+   "cap": "HANDCUFFED"
+  },
+  {
+   "src": "csgardner",
+   "img": "B05",
+   "vo": "Upstairs, they entered the Dutch Room.",
+   "cap": "THE DUTCH ROOM"
+  },
+  {
+   "src": "csgardner",
+   "img": "B06",
+   "vo": "They cut Rembrandt's only seascape from its frame.",
+   "cap": "ONLY\nSEASCAPE"
+  },
+  {
+   "src": "csgardner",
+   "img": "B07",
+   "vo": "They took The Concert, a very rare Vermeer.",
+   "cap": "THE CONCERT"
+  },
+  {
+   "src": "csgardner",
+   "img": "B08",
+   "vo": "Perhaps the most valuable stolen painting anywhere.",
+   "cap": "MOST VALUABLE"
+  },
+  {
+   "src": "csgardner",
+   "img": "B09",
+   "vo": "Another Rembrandt, a couple dressed in black.",
+   "cap": "ANOTHER\nREMBRANDT"
+  },
+  {
+   "src": "csgardner",
+   "img": "B10",
+   "vo": "A Rembrandt the size of a stamp.",
+   "cap": "A STAMP"
+  },
+  {
+   "src": "csgardner",
+   "img": "B11",
+   "vo": "But they left Raphael and Botticelli untouched.",
+   "cap": "UNTOUCHED",
+   "amber": true
+  },
+  {
+   "src": "csgardner",
+   "img": "B12",
+   "vo": "Then it got stranger.",
+   "cap": "STRANGER",
+   "amber": true
+  },
+  {
+   "src": "csgardner",
+   "img": "B13",
+   "vo": "They took five small Degas sketches,",
+   "cap": "FIVE DEGAS"
+  },
+  {
+   "src": "csgardner",
+   "img": "B14",
+   "vo": "a bronze eagle from atop a flagpole,",
+   "cap": "BRONZE EAGLE"
+  },
+  {
+   "src": "csgardner",
+   "img": "B15",
+   "vo": "and an ancient Chinese beaker.",
+   "cap": "CHINESE BEAKER"
+  },
+  {
+   "src": "csgardner",
+   "img": "B16",
+   "vo": "Downstairs, a small Manet.",
+   "cap": "MANET"
+  },
+  {
+   "src": "csgardner",
+   "img": "B17",
+   "vo": "They even took the security tapes.",
+   "cap": "THE TAPES"
+  },
+  {
+   "src": "csgardner",
+   "img": "B18",
+   "vo": "Thirteen works in eighty-one minutes.",
+   "cap": "81 MINUTES"
+  },
+  {
+   "src": "csgardner",
+   "img": "B19",
+   "vo": "The FBI later said it knew the thieves.",
+   "cap": "IT KNEW"
+  },
+  {
+   "src": "csgardner",
+   "img": "B20",
+   "vo": "But it has never named them.",
+   "cap": "NEVER NAMED",
+   "amber": true
+  },
+  {
+   "src": "csgardner",
+   "img": "B21",
+   "vo": "The reward is ten million dollars.",
+   "cap": "$10 MILLION"
+  },
+  {
+   "src": "csgardner",
+   "img": "B22",
+   "vo": "The museum still hangs the empty frames.",
+   "cap": "EMPTY FRAMES"
+  },
+  {
+   "src": "csgardner",
+   "img": "B23",
+   "vo": "Not one of the thirteen has been found.",
+   "cap": "NOT ONE",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ]
+}

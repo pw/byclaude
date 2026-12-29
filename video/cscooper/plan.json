@@ -1,0 +1,230 @@
+{
+ "beats": [
+  {
+   "img": "B01",
+   "src": "src/CompositeB_FBI_1973_jpg.jpg",
+   "title": "File:CompositeB-FBI-1973.jpg",
+   "mode": "framed",
+   "depicts": "FBI composite sketch B of the hijacker (artist's conception, 1973 version)"
+  },
+  {
+   "img": "B02",
+   "src": "src/July_2016_D_B_Cooper_Plane_Ticket_28379315406_jpg.jpg",
+   "title": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+   "mode": "bleed",
+   "depicts": "the hijacker's Flight 305 ticket, right part: PORTLAND, USED NOV 24 '71, 305",
+   "box": [
+    1415,
+    0,
+    2185,
+    1369
+   ]
+  },
+  {
+   "img": "B03",
+   "src": "src/July_2016_D_B_Cooper_Plane_Ticket_28379315406_jpg.jpg",
+   "title": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+   "mode": "bleed",
+   "depicts": "the same ticket, left part: Northwest Orient, handwritten passenger name",
+   "box": [
+    150,
+    0,
+    920,
+    1369
+   ]
+  },
+  {
+   "img": "B04",
+   "src": "drawn/leg1.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn map: Flight 305's first leg, Portland to Seattle (approximate)",
+   "drawn": "cscooper/drawn/draw.py",
+   "data": "Natural Earth 1:10m admin-1 state outlines (public domain, naturalearthdata.com); route and jump area per FBI/HistoryLink accounts, approximate"
+  },
+  {
+   "img": "B05",
+   "src": "src/D_B_Cooper_FBI_Composite_A_jpg.jpg",
+   "title": "File:D.B. Cooper FBI Composite A.jpg",
+   "mode": "framed",
+   "depicts": "FBI composite sketch A of the hijacker"
+  },
+  {
+   "img": "B06",
+   "src": "drawn/note.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn card: the note's words as later reported",
+   "drawn": "cscooper/drawn/draw.py",
+   "data": "note wording as reported by the FBI and HistoryLink (historylink.org/file/1997)"
+  },
+  {
+   "img": "B07",
+   "src": "drawn/demands.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn card: the demands",
+   "drawn": "cscooper/drawn/draw.py",
+   "data": "$200,000 in $20 bills and four parachutes (FBI; HistoryLink 1997; Wikipedia)"
+  },
+  {
+   "img": "B08",
+   "src": "src/DB_Cooper_Wanted_Poster_jpg.jpg",
+   "title": "File:DB Cooper Wanted Poster.jpg",
+   "mode": "framed",
+   "depicts": "FBI bulletin / wanted poster with both sketches"
+  },
+  {
+   "img": "B09",
+   "src": "drawn/route.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn map: Flight 305's second leg, Seattle toward Reno (approximate)",
+   "drawn": "cscooper/drawn/draw.py",
+   "data": "Natural Earth 1:10m admin-1 state outlines (public domain, naturalearthdata.com); route and jump area per FBI/HistoryLink accounts, approximate"
+  },
+  {
+   "img": "B10",
+   "src": "src/F106_five_ship_318th.jpg",
+   "title": "File:318th Fighter-Interceptor Squadron F-106 Delta Dart Five Ship Formation.jpg",
+   "mode": "framed",
+   "depicts": "F-106 Delta Darts of the 318th Fighter-Interceptor Squadron (McChord AFB) in formation; not a picture from that night",
+   "box": [
+    380,
+    40,
+    1100,
+    500
+   ]
+  },
+  {
+   "img": "B11",
+   "src": "drawn/zoom.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn map: southwest Washington, estimated jump area",
+   "drawn": "cscooper/drawn/draw.py",
+   "data": "Natural Earth 1:10m admin-1 state outlines (public domain, naturalearthdata.com); route and jump area per FBI/HistoryLink accounts, approximate"
+  },
+  {
+   "img": "B12",
+   "src": "src/DBCooper_jpg.jpg",
+   "title": "File:DBCooper.jpg",
+   "mode": "framed",
+   "depicts": "colour FBI sketch of the hijacker"
+  },
+  {
+   "img": "B13",
+   "src": "drawn/reno.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn map: the second leg ending at Reno (approximate)",
+   "drawn": "cscooper/drawn/draw.py",
+   "data": "Natural Earth 1:10m admin-1 state outlines (public domain, naturalearthdata.com); route and jump area per FBI/HistoryLink accounts, approximate"
+  },
+  {
+   "img": "B14",
+   "src": "src/CompositeB_FBI_1973_jpg.jpg",
+   "title": "File:CompositeB-FBI-1973.jpg",
+   "mode": "framed",
+   "depicts": "composite sketch B, close on the face",
+   "box": [
+    60,
+    120,
+    460,
+    560
+   ]
+  },
+  {
+   "img": "B15",
+   "src": "src/Lockheed_SR_71_Blackbird_jpg_ed746a.jpg",
+   "title": "File:Lockheed SR-71 Blackbird.jpg",
+   "mode": "bleed",
+   "depicts": "an SR-71 in flight (NASA photo, 1990s); NOT the 1971 search flights",
+   "box": [
+    1150,
+    0,
+    2843,
+    3009
+   ]
+  },
+  {
+   "img": "B16",
+   "src": "src/Revised_Composite_Sketch_B_jpg.jpg",
+   "title": "File:Revised Composite Sketch B.jpg",
+   "mode": "framed",
+   "depicts": "the FBI's revised composite sketch B, two versions (with and without dark glasses)"
+  },
+  {
+   "img": "B17",
+   "src": "src/Money_stolen_by_D_B_Cooper_jpg.jpg",
+   "title": "File:Money stolen by D. B. Cooper.jpg",
+   "mode": "framed",
+   "depicts": "the decayed ransom bills found in 1980 (FBI photo)"
+  },
+  {
+   "img": "B18",
+   "src": "src/Money_stolen_by_D_B_Cooper_jpg.jpg",
+   "title": "File:Money stolen by D. B. Cooper.jpg",
+   "mode": "framed",
+   "depicts": "the 1980 bills, left group",
+   "box": [
+    100,
+    30,
+    700,
+    900
+   ]
+  },
+  {
+   "img": "B19",
+   "src": "src/Money_stolen_by_D_B_Cooper_jpg.jpg",
+   "title": "File:Money stolen by D. B. Cooper.jpg",
+   "mode": "framed",
+   "depicts": "the 1980 bills, right group",
+   "box": [
+    700,
+    30,
+    1300,
+    900
+   ]
+  },
+  {
+   "img": "B20",
+   "src": "src/DB_Cooper_Wanted_Poster_jpg.jpg",
+   "title": "File:DB Cooper Wanted Poster.jpg",
+   "mode": "framed",
+   "depicts": "the FBI bulletin, top: the two sketches",
+   "box": [
+    0,
+    0,
+    321,
+    300
+   ]
+  },
+  {
+   "img": "B21",
+   "src": "src/D_B_Cooper_FBI_Composite_A_jpg.jpg",
+   "title": "File:D.B. Cooper FBI Composite A.jpg",
+   "mode": "framed",
+   "depicts": "composite sketch A, close on the face",
+   "box": [
+    10,
+    10,
+    369,
+    470
+   ]
+  },
+  {
+   "img": "B22",
+   "src": "src/CompositeB_FBI_1973_jpg.jpg",
+   "title": "File:CompositeB-FBI-1973.jpg",
+   "mode": "framed",
+   "depicts": "composite sketch B, lower face, collar and tie",
+   "box": [
+    0,
+    200,
+    506,
+    700
+   ]
+  }
+ ]
+}

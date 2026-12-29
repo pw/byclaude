@@ -1,0 +1,166 @@
+{
+ "out": "short-su-cssmall",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 05 · AMBROSE SMALL",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "beats": [
+  {
+   "src": "cssmall",
+   "img": "B01",
+   "vo": "This man vanished the day after he sold his theatres.",
+   "cap": "THIS MAN\nVANISHED",
+   "amber": true
+  },
+  {
+   "src": "cssmall",
+   "img": "B02",
+   "vo": "Toronto, December nineteen nineteen.",
+   "cap": "TORONTO\n1919"
+  },
+  {
+   "src": "cssmall",
+   "img": "B03",
+   "vo": "Ambrose Small owned theatres across Ontario.",
+   "cap": "AMBROSE\nSMALL"
+  },
+  {
+   "src": "cssmall",
+   "img": "B04",
+   "vo": "On December first, he sold them all.",
+   "cap": "SOLD THEM\nALL"
+  },
+  {
+   "src": "cssmall",
+   "img": "B05",
+   "vo": "For one point seven million dollars.",
+   "cap": "$1.7\nMILLION"
+  },
+  {
+   "src": "cssmall",
+   "img": "B06",
+   "vo": "A million-dollar cheque was banked next morning.",
+   "cap": "MILLION-DOLLAR\nCHEQUE"
+  },
+  {
+   "src": "cssmall",
+   "img": "B07",
+   "vo": "That afternoon, he met his lawyer here.",
+   "cap": "HIS\nLAWYER"
+  },
+  {
+   "src": "cssmall",
+   "img": "B08",
+   "vo": "The lawyer left at half past five.",
+   "cap": "5:30"
+  },
+  {
+   "src": "cssmall",
+   "img": "B09",
+   "vo": "Nobody is known to have seen Small since.",
+   "cap": "NOBODY"
+  },
+  {
+   "src": "cssmall",
+   "img": "B10",
+   "vo": "But that was not the strange part.",
+   "cap": "STRANGE\nPART",
+   "amber": true
+  },
+  {
+   "src": "cssmall",
+   "img": "B11",
+   "vo": "His fortune stayed behind.",
+   "cap": "HIS\nFORTUNE"
+  },
+  {
+   "src": "cssmall",
+   "img": "B12",
+   "vo": "For weeks, no one called the police.",
+   "cap": "FOR\nWEEKS"
+  },
+  {
+   "src": "cssmall",
+   "img": "B13",
+   "vo": "His wife feared a scandal.",
+   "cap": "SCANDAL"
+  },
+  {
+   "src": "cssmall",
+   "img": "B14",
+   "vo": "Then it got stranger.",
+   "cap": "STRANGER",
+   "amber": true
+  },
+  {
+   "src": "cssmall",
+   "img": "B15",
+   "vo": "His secretary was gone too.",
+   "cap": "HIS\nSECRETARY"
+  },
+  {
+   "src": "cssmall",
+   "img": "B16",
+   "vo": "So were a hundred thousand dollars in bonds.",
+   "cap": "$100,000\nIN BONDS"
+  },
+  {
+   "src": "cssmall",
+   "img": "B17",
+   "vo": "Police caught the secretary in Oregon.",
+   "cap": "OREGON"
+  },
+  {
+   "src": "cssmall",
+   "img": "B18",
+   "vo": "The secretary was convicted only of theft.",
+   "cap": "ONLY\nTHEFT"
+  },
+  {
+   "src": "cssmall",
+   "img": "B19",
+   "vo": "A fifty thousand dollar reward went unclaimed.",
+   "cap": "$50,000\nREWARD"
+  },
+  {
+   "src": "cssmall",
+   "img": "B20",
+   "vo": "Reporters asked Sherlock Holmes's creator.",
+   "cap": "SHERLOCK\nHOLMES"
+  },
+  {
+   "src": "cssmall",
+   "img": "B21",
+   "vo": "Conan Doyle stayed out of it.",
+   "cap": "CONAN\nDOYLE"
+  },
+  {
+   "src": "cssmall",
+   "img": "B22",
+   "vo": "In nineteen twenty-three, Small was declared dead.",
+   "cap": "DECLARED\nDEAD"
+  },
+  {
+   "src": "cssmall",
+   "img": "B23",
+   "vo": "In nineteen sixty, police closed it unsolved.",
+   "cap": "CLOSED\nUNSOLVED"
+  },
+  {
+   "src": "cssmall",
+   "img": "B24",
+   "vo": "His body has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn"
+}

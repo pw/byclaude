@@ -1,0 +1,155 @@
+{
+ "out": "short-su-csvangogh",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 03 · VAN GOGH",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn",
+ "beats": [
+  {
+   "src": "csvangogh",
+   "img": "B01",
+   "vo": "This Van Gogh went missing in a salt mine in nineteen forty-five.",
+   "cap": "MISSING\n1945",
+   "amber": true
+  },
+  {
+   "src": "csvangogh",
+   "img": "B02",
+   "vo": "Arles, France, summer eighteen eighty-eight.",
+   "cap": "ARLES\n1888"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B03",
+   "vo": "He worked in this yellow house.",
+   "cap": "YELLOW HOUSE"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B04",
+   "vo": "This printed copy shows him walking to work.",
+   "cap": "PRINTED COPY"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B05",
+   "vo": "He wrote of hauling boxes, sticks, a canvas.",
+   "cap": "BOXES\nSTICKS"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B06",
+   "vo": "He drew the Tarascon road too.",
+   "cap": "TARASCON"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B07",
+   "vo": "In nineteen twelve, Magdeburg's museum bought the painting.",
+   "cap": "1912"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B08",
+   "vo": "Among the first Van Goghs in any museum.",
+   "cap": "AMONG\nTHE FIRST"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B09",
+   "vo": "Then war came. Museums hid art underground.",
+   "cap": "UNDERGROUND"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B10",
+   "vo": "Over four hundred paintings went into a salt mine.",
+   "cap": "400\nPAINTINGS"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B11",
+   "vo": "Stassfurt. Fifteen hundred feet down.",
+   "cap": "1,500 FEET"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B12",
+   "vo": "April nineteen forty-five. Fire broke out below.",
+   "cap": "FIRE"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B13",
+   "vo": "It burned for four days.",
+   "cap": "4 DAYS"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B14",
+   "vo": "Then a second fire. Two weeks.",
+   "cap": "SECOND\nFIRE",
+   "amber": true
+  },
+  {
+   "src": "csvangogh",
+   "img": "B15",
+   "vo": "A Monuments Man found the contents in ashes.",
+   "cap": "ASHES"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B16",
+   "vo": "But not everything was lost.",
+   "cap": "NOT\nEVERYTHING",
+   "amber": true
+  },
+  {
+   "src": "csvangogh",
+   "img": "B17",
+   "vo": "A Martin Luther manuscript from the mine",
+   "cap": "MARTIN\nLUTHER"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B18",
+   "vo": "turned up after the war.",
+   "cap": "AFTER\nTHE WAR"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B19",
+   "vo": "No one ever proved the Van Gogh burned.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "src": "csvangogh",
+   "img": "B20",
+   "vo": "It is still on a most-wanted list.",
+   "cap": "MOST\nWANTED"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B21",
+   "vo": "All we have are photographs and printed copies.",
+   "cap": "PHOTOGRAPHS"
+  },
+  {
+   "src": "csvangogh",
+   "img": "B22",
+   "vo": "The painting itself has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ]
+}

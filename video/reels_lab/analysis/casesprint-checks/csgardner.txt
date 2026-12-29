@@ -1,0 +1,20 @@
+VERDICT: FIX (csgardner, checked 2026-12-29). Still unsolved is TRUE: none of the 13 recovered, no one charged.
+https://www.cnn.com/2026/11/27/us/gardner-museum-art-heist-boston
+
+WORDS
+1. su B07 vo "They took The Concert, one of thirty-four Vermeers." -> "They took The Concert, a very rare Vermeer." (cap unchanged). The total is disputed: 34 firm plus 3 questioned; other counts say 35-37. https://en.wikipedia.org/wiki/List_of_paintings_by_Johannes_Vermeer
+2. caption.txt "The images are public-domain reproductions of the stolen works, 1903 photographs of the museum, and FBI photographs and posters; the title cards are drawn by us." -> "The images are public-domain reproductions of the stolen works and a Botticelli that stayed, early-1900s museum photographs, FBI photographs and posters, and a 2018 photo of the frames; the title cards are drawn by us." (Dutch Room photo is 1904; B22 is a visitor's 2018 photo. Use the Botticelli wording only with picture fix 1.)
+
+PICTURES
+1. B11 (must fix): Raphael Room west wall, but none of the pictures shown is identifiably a Raphael or Botticelli; with "they left Raphael and Botticelli untouched / UNTOUCHED" they read as those. Replace with Botticelli's Gardner painting, 9:16 crop on the faces (2000x2618):
+File:Sandro Botticelli - Virgin and Child with an Angel - P27w73 - Isabella Stewart Gardner Museum.jpg (Commons, public domain).
+https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Virgin_and_Child_with_an_Angel_-_P27w73_-_Isabella_Stewart_Gardner_Museum.jpg
+
+NOTES (no change needed)
+- B04: the courtyard under "handcuffed in the basement" reads as the building, not the basement. The line is true.
+- 1903/1904 rooms: sepia reads as archive; the Storm itself hangs in the B05 crop.
+- "Largest art heist in history": CNN's own headline, Nov 2026. OK.
+- Empty frames: museum's stated choice, per the same CNN piece. OK.
+- "FBI... knew the thieves / never named them": true of the FBI (2013, 2015). Retired agent Geoffrey Kelly's 2026 book gives a theory of who; the line says "it", so it holds. https://www.bostonglobe.com/2026/03/17/metro/new-book-sheds-light-on-gardner-museum-heist/
+- 81 minutes, basement, tapes, $10M, eagle, seascape check out. https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft
+- Licences OK. Weakest: B22 is the photographer's Public Domain Mark on Flickr, not CC0. No suspects, living person, nudity or gore shown.

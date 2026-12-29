@@ -1,0 +1,874 @@
+{
+ "title": "Case 02: Mallory and Irvine",
+ "subtitle": "Last seen 800 feet below the summit; the camera has never been found.",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This man was last seen near Everest's summit.",
+   "cap": "LAST SEEN",
+   "amber": true,
+   "img": "B01",
+   "picture": "Tight crop of a 1924 Dutch press photo in which the press marked George Mallory with a painted white circle round his head. Shows Mallory in a pith helmet. Must NOT be presented as a photo taken on 8 June 1924 or on the climb."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Tibet, June the eighth, nineteen twenty-four.",
+   "cap": "JUNE 8\n1924",
+   "amber": false,
+   "img": "B02",
+   "picture": "Wider crop of the same 1924 press photo: Mallory (circled) between other expedition members on the march to Everest. Must NOT be presented as 8 June or as the summit day; it is an earlier 1924 expedition photo."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "George Mallory, thirty-seven, on his third expedition.",
+   "cap": "MALLORY",
+   "amber": false,
+   "img": "B03",
+   "picture": "Mallory, standing, from a 1924 Agence Rol press photo of the expedition members (BnF caption names him second from left). Not taken on the climb."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "With him, Sandy Irvine, twenty-two.",
+   "cap": "SANDY IRVINE",
+   "amber": false,
+   "img": "B04",
+   "picture": "The only public-domain portrait of Andrew 'Sandy' Irvine, c. 1920, small source shown whole on a dark ground (scaled 1.6x; no larger PD photo exists). Not taken on Everest."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "They likely carried a camera like this.",
+   "cap": "A CAMERA",
+   "amber": false,
+   "img": "B05",
+   "picture": "A 1914 Vest Pocket Kodak in the Fox Talbot Museum, England: the same type of camera, NOT the camera the climbers carried."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "On June sixth, they left the North Col.",
+   "cap": "NORTH COL",
+   "amber": false,
+   "img": "B06",
+   "picture": "'The approach to the Chang La' (the Chang La is the North Col), a 1922 expedition photograph, Gaumont print. Two years earlier than 1924; must NOT be presented as Mallory and Irvine leaving."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "On the eighth, they went for the summit.",
+   "cap": "THE SUMMIT",
+   "amber": false,
+   "img": "B07",
+   "picture": "Everest's north-east arête and summit photographed by Sandy Wollaston on the 1921 reconnaissance. Not 1924; no climbers visible."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Their teammate Noel Odell was climbing below.",
+   "cap": "NOEL ODELL",
+   "amber": false,
+   "img": "B08",
+   "picture": "Noel Odell seated (front right) in a 1924 group plate of the expedition's European members, from 'The Epic of Mount Everest'. Not taken on 8 June."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "At twelve fifty, the clouds parted.",
+   "cap": "12:50",
+   "amber": false,
+   "img": "B09",
+   "picture": "Lower part of the same 1921 Wollaston photograph: cloud lying across the face below a peak. Illustrates cloud on the mountain; NOT a photo of the 12:50 moment."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "He saw two tiny figures on the ridge.",
+   "cap": "TWO FIGURES",
+   "amber": false,
+   "img": "B10",
+   "picture": "Upper north-east ridge from the same 1921 Wollaston photograph (a different crop). No figures are visible in it; NOT a photo of the sighting."
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "About eight hundred feet below the top.",
+   "cap": "800 FEET",
+   "amber": false,
+   "img": "B11",
+   "picture": "Code-drawn altitude scale (own work, csmallory/make_images.py draw_altitude): summit 29,032 ft (2020 survey), Camp VI c. 26,700 ft (8,138 m, Norton 1924), 'last seen' about 800 ft below the summit as Odell reckoned it. A diagram, not a photo; the 800 ft is Odell's estimate.",
+   "drawn": "/home/exedev/byclaude/video/csmallory/make_images.py#draw_altitude",
+   "data": "en.wikipedia.org/wiki/Mount_Everest; cbsnews.com (29,032 ft, Xinhua 2020); en.wikipedia.org/wiki/George_Mallory (Camp VI 8,138 m); en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition",
+   "licence": "own work"
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "Going strongly for the top, he reported.",
+   "cap": "GOING STRONGLY",
+   "amber": false,
+   "img": "B12",
+   "picture": "The north-east ridge photographed from the International Space Station in 2010 (NASA). Modern; not 1924."
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "Then the cloud closed in.",
+   "cap": "CLOUD",
+   "amber": false,
+   "img": "B13",
+   "picture": "'Sunset from Camp II', 1922 expedition photograph (Gaumont print): cloud around peaks. Not 8 June 1924."
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "Neither man came back.",
+   "cap": "NEITHER\nCAME BACK",
+   "amber": true,
+   "img": "B14",
+   "picture": "Everest's north face from the Rongbuk side, a colour photograph from May 2005. Modern landscape only."
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "Later, Odell grew unsure where he'd seen them.",
+   "cap": "UNSURE",
+   "amber": true,
+   "img": "B15",
+   "picture": "Noel Odell standing, from the same 1924 Agence Rol press photo as B03 (BnF caption names him). A different crop."
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "He changed his answer more than once.",
+   "cap": "CHANGED\nHIS ANSWER",
+   "amber": false,
+   "img": "B16",
+   "picture": "Wider crop of the 1924 European-members plate (B08): Odell seated at right with other members. Not taken on 8 June."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "Mallory was found in nineteen ninety-nine.",
+   "cap": "1999",
+   "amber": false,
+   "img": "B17",
+   "picture": "'Mount Everest from below the snout of the Rongbuk Glacier', 1922 expedition photograph (Gaumont print). Not a photo of the 1999 find; nothing of the find is shown."
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "But there was no camera.",
+   "cap": "NO CAMERA",
+   "amber": true,
+   "img": "B18",
+   "picture": "Lens and shutter of the same 1914 Vest Pocket Kodak museum camera (B05), a different crop: the type of camera, NOT theirs."
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "In twenty twenty-four, a boot was found.",
+   "cap": "2024",
+   "amber": false,
+   "img": "B19",
+   "picture": "Glacier and rock seen from above: a detail of the same 2010 ISS photograph as B12 (a different crop). Modern; not the place or moment of the 2024 find; the boot is not shown."
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "Inside, a sock labelled A. C. Irvine.",
+   "cap": "A. C. IRVINE",
+   "amber": false,
+   "img": "B20",
+   "picture": "Andrew Irvine's memorial at Merton College, Oxford, photographed 2009: inscription 'Andrew Comyn Irvine 1902 1924 perished near the summit of Mount Everest'. A memorial, NOT the sock or boot; the inscription's word 'perished' is partly visible above the caption."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "Their camera might prove they reached the top.",
+   "cap": "THE TOP",
+   "amber": false,
+   "img": "B21",
+   "picture": "3D terrain map of Everest by Tom Patterson (2020, CC0): a rendered map, not a photograph."
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "That camera has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B22",
+   "picture": "LOOP: a medium crop of the B01 press photo, Mallory (circled) with Edward Norton beside him. 1924, not taken on the climb."
+  },
+  {
+   "id": "END",
+   "vtype": "end",
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Mallory and Irvine were last seen by Noel Odell at 12:50 on 8 June 1924, high on Everest's north-east ridge ('nearing base of final pyramid'), after which cloud closed in.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://en.wikipedia.org/wiki/Noel_Odell",
+    "https://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition",
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924"
+   ]
+  },
+  {
+   "claim": "They were about 800 feet below the summit when last seen (Odell's reckoning).",
+   "sources": [
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924",
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature"
+   ]
+  },
+  {
+   "claim": "Odell reported them 'going strongly for the top'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Noel_Odell",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)"
+   ]
+  },
+  {
+   "claim": "Mallory was 37 (born 18 June 1886) and 1924 was his third Everest expedition (1921, 1922, 1924).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://www.history.com/this-day-in-history/final-sighting-george-mallory-mount-everest-1924"
+   ]
+  },
+  {
+   "claim": "Andrew 'Sandy' Irvine was 22 (born 8 April 1902).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest"
+   ]
+  },
+  {
+   "claim": "They left the North Col on 6 June and reached Camp VI by the end of the next day; on 8 June they made for the summit.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)",
+    "https://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition"
+   ]
+  },
+  {
+   "claim": "Neither man came back (both died on the mountain; said once, passive, no detail).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://en.wikipedia.org/wiki/Andrew_Irvine_(mountaineer)"
+   ]
+  },
+  {
+   "claim": "Odell later grew unsure of what he saw: at first certain it was the Second Step, in 1925 he allowed it might have been the First Step, later said he could not be certain, and later still went back to his first account ('changed his answer more than once').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Noel_Odell",
+    "https://www.merton.ox.ac.uk/everest-timeline/mallory-and-irvine-disappear"
+   ]
+  },
+  {
+   "claim": "Mallory's body was found on 1 May 1999 (said once, plain, no detail, never shown).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://en.wikipedia.org/wiki/Mallory_and_Irvine_Research_Expedition"
+   ]
+  },
+  {
+   "claim": "They are believed to have carried a Vest Pocket Kodak; it was not found with Mallory and has never been recovered.",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://www.pbs.org/wgbh/nova/everest/lost/search/camera.html"
+   ]
+  },
+  {
+   "claim": "In September 2024 a National Geographic team found a boot containing a sock labelled 'A.C. Irvine' on the Central Rongbuk Glacier (believed Irvine's; no DNA result published).",
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.nbcnews.com/news/world/sandy-irvine-everest-mallory-remains-found-rcna175344"
+   ]
+  },
+  {
+   "claim": "The camera's film could show whether they reached the summit (Kodak experts say it might still be developable).",
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/our-team-climbed-everest-to-try-to-solve-its-greatest-mystery-feature",
+    "https://fstoppers.com/originals/camera-lost-mount-everest-1924-and-photograph-it-might-still-hold-903732",
+    "https://www.pbs.org/wgbh/nova/everest/lost/search/camera.html"
+   ]
+  },
+  {
+   "claim": "Status gate 2026-12-29: no report of the camera being found or of summit proof; coverage still says the pair's summit is unproven and the camera missing.",
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
+    "https://www.nbcnews.com/news/world/sandy-irvine-everest-mallory-remains-found-rcna175344"
+   ]
+  },
+  {
+   "claim": "Chart data: summit 29,032 ft / 8,848.86 m (2020 China-Nepal survey); Camp VI 1924 at 8,138 m (c. 26,700 ft).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://www.cbsnews.com/news/mount-everest-height-agreed-china-nepal-worlds-highest-mountain-even-taller/",
+    "https://en.wikipedia.org/wiki/George_Mallory",
+    "https://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "beat": "B01",
+   "commons_file": "File:George Mallory (midden, met cirkel rond het hoofd) en andere leden van de Engelse expeditie die in, SFA022800267.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Mallory_(midden,_met_cirkel_rond_het_hoofd)_en_andere_leden_van_de_Engelse_expeditie_die_in,_SFA022800267.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/George_Mallory_%28midden%2C_met_cirkel_rond_het_hoofd%29_en_andere_leden_van_de_Engelse_expeditie_die_in%2C_SFA022800267.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US",
+   "author": "unknown press photographer (Spaarnestad collection, Nationaal Archief)",
+   "date": "1924",
+   "depicts": "Tight crop of a 1924 Dutch press photo in which the press marked George Mallory with a painted white circle round his head. Shows Mallory in a pith helmet. Must NOT be presented as a photo taken on 8 June 1924 or on the climb.",
+   "orig_size": [
+    3508,
+    2685
+   ],
+   "fetched_size": [
+    3508,
+    2685
+   ],
+   "crop916": [
+    1080,
+    380,
+    1800,
+    1660
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B02",
+   "commons_file": "File:George Mallory (midden, met cirkel rond het hoofd) en andere leden van de Engelse expeditie die in, SFA022800267.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Mallory_(midden,_met_cirkel_rond_het_hoofd)_en_andere_leden_van_de_Engelse_expeditie_die_in,_SFA022800267.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/George_Mallory_%28midden%2C_met_cirkel_rond_het_hoofd%29_en_andere_leden_van_de_Engelse_expeditie_die_in%2C_SFA022800267.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US",
+   "author": "unknown press photographer (Spaarnestad collection, Nationaal Archief)",
+   "date": "1924",
+   "depicts": "Wider crop of the same 1924 press photo: Mallory (circled) between other expedition members on the march to Everest. Must NOT be presented as 8 June or as the summit day; it is an earlier 1924 expedition photo.",
+   "orig_size": [
+    3508,
+    2685
+   ],
+   "fetched_size": [
+    3508,
+    2685
+   ],
+   "crop916": [
+    650,
+    0,
+    2160,
+    2685
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B03",
+   "commons_file": "File:Les membres de l'expédition de l'Everest, debout de g. à d. Hazard, Mallory, général Bruce, Odell, major Hingston et colonel Norton, assis capitaine Bruce, docteur Somervell, Beetham (CNews) - btv1b53130292s.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Les_membres_de_l'expédition_de_l'Everest,_debout_de_g._à_d._Hazard,_Mallory,_général_Bruce,_Odell,_major_Hingston_et_colonel_Norton,_assis_capitaine_Bruce,_docteur_Somervell,_Beetham_(CNews)_-_btv1b53130292s.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Les_membres_de_l%27exp%C3%A9dition_de_l%27Everest%2C_debout_de_g._%C3%A0_d._Hazard%2C_Mallory%2C_g%C3%A9n%C3%A9ral_Bruce%2C_Odell%2C_major_Hingston_et_colonel_Norton%2C_assis_capitaine_Bruce%2C_docteur_Somervell%2C_Beetham_%28CNews%29_-_btv1b53130292s.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Agence Rol / BnF (press photograph)",
+   "date": "1924",
+   "depicts": "Mallory, standing, from a 1924 Agence Rol press photo of the expedition members (BnF caption names him second from left). Not taken on the climb.",
+   "orig_size": [
+    8426,
+    6123
+   ],
+   "fetched_size": [
+    3840,
+    2790
+   ],
+   "crop916": [
+    960,
+    100,
+    1720,
+    1451
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B04",
+   "commons_file": "File:AndrewIrvine.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:AndrewIrvine.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/AndrewIrvine.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "unknown photographer",
+   "date": "c. 1920",
+   "depicts": "The only public-domain portrait of Andrew 'Sandy' Irvine, c. 1920, small source shown whole on a dark ground (scaled 1.6x; no larger PD photo exists). Not taken on Everest.",
+   "orig_size": [
+    500,
+    628
+   ],
+   "fetched_size": [
+    500,
+    628
+   ],
+   "crop916": "whole image padded on dark ground at scale 1.6x, top 230px",
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B05",
+   "commons_file": "File:Vest Pocket Kodak, 1914 - Fox Talbot Museum - Wiltshire, England - DSC01042.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vest_Pocket_Kodak,_1914_-_Fox_Talbot_Museum_-_Wiltshire,_England_-_DSC01042.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Vest_Pocket_Kodak%2C_1914_-_Fox_Talbot_Museum_-_Wiltshire%2C_England_-_DSC01042.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+   "author": "Daderot (photo of a museum object, released to the public domain)",
+   "date": "camera 1914; photographed 2016",
+   "depicts": "A 1914 Vest Pocket Kodak in the Fox Talbot Museum, England: the same type of camera, NOT the camera the climbers carried.",
+   "orig_size": [
+    3401,
+    3939
+   ],
+   "fetched_size": [
+    3401,
+    3939
+   ],
+   "crop916": [
+    1000,
+    0,
+    3200,
+    3911
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B06",
+   "commons_file": "File:28 phot. impr. de l'expédition britannique de 1922 \"à l'assaut du Mont Everest\", \"exclusivité Gaumont\", don 1928 - btv1b53200644g (26 of 27).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:28_phot._impr._de_l'expédition_britannique_de_1922_\"à_l'assaut_du_Mont_Everest\",_\"exclusivité_Gaumont\",_don_1928_-_btv1b53200644g_(26_of_27).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2826_of_27%29.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "1922 Mount Everest expedition photographers, Gaumont print (BnF)",
+   "date": "1922",
+   "depicts": "'The approach to the Chang La' (the Chang La is the North Col), a 1922 expedition photograph, Gaumont print. Two years earlier than 1924; must NOT be presented as Mallory and Irvine leaving.",
+   "orig_size": [
+    2880,
+    3588
+   ],
+   "fetched_size": [
+    1920,
+    2392
+   ],
+   "crop916": [
+    523,
+    400,
+    1327,
+    1830
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B07",
+   "commons_file": "File:The North-East Arête of Mount Everest, by Sandy Wollaston (Getty 10472G).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_North-East_Arête_of_Mount_Everest,_by_Sandy_Wollaston_(Getty_10472G).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_North-East_Ar%C3%AAte_of_Mount_Everest%2C_by_Sandy_Wollaston_%28Getty_10472G%29.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "A. F. R. (Sandy) Wollaston, 1921 reconnaissance (Getty Museum, Open Content)",
+   "date": "1921",
+   "depicts": "Everest's north-east arête and summit photographed by Sandy Wollaston on the 1921 reconnaissance. Not 1924; no climbers visible.",
+   "orig_size": [
+    3715,
+    5216
+   ],
+   "fetched_size": [
+    3715,
+    5216
+   ],
+   "crop916": [
+    1000,
+    0,
+    2600,
+    2844
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B08",
+   "commons_file": "File:European members of the 1924 Everest expedition.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:European_members_of_the_1924_Everest_expedition.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/European_members_of_the_1924_Everest_expedition.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "1924 expedition photograph, plate in 'The Epic of Mount Everest' (Younghusband, 1926)",
+   "date": "1924 (published 1926)",
+   "depicts": "Noel Odell seated (front right) in a 1924 group plate of the expedition's European members, from 'The Epic of Mount Everest'. Not taken on 8 June.",
+   "orig_size": [
+    2594,
+    1716
+   ],
+   "fetched_size": [
+    2594,
+    1716
+   ],
+   "crop916": [
+    1580,
+    250,
+    2278,
+    1490
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B09",
+   "commons_file": "File:The North-East Arête of Mount Everest, by Sandy Wollaston (Getty 10472G).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_North-East_Arête_of_Mount_Everest,_by_Sandy_Wollaston_(Getty_10472G).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_North-East_Ar%C3%AAte_of_Mount_Everest%2C_by_Sandy_Wollaston_%28Getty_10472G%29.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "A. F. R. (Sandy) Wollaston, 1921 reconnaissance (Getty Museum, Open Content)",
+   "date": "1921",
+   "depicts": "Lower part of the same 1921 Wollaston photograph: cloud lying across the face below a peak. Illustrates cloud on the mountain; NOT a photo of the 12:50 moment.",
+   "orig_size": [
+    3715,
+    5216
+   ],
+   "fetched_size": [
+    3715,
+    5216
+   ],
+   "crop916": [
+    300,
+    2000,
+    2100,
+    5200
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B10",
+   "commons_file": "File:The North-East Arête of Mount Everest, by Sandy Wollaston (Getty 10472G).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_North-East_Arête_of_Mount_Everest,_by_Sandy_Wollaston_(Getty_10472G).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_North-East_Ar%C3%AAte_of_Mount_Everest%2C_by_Sandy_Wollaston_%28Getty_10472G%29.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "A. F. R. (Sandy) Wollaston, 1921 reconnaissance (Getty Museum, Open Content)",
+   "date": "1921",
+   "depicts": "Upper north-east ridge from the same 1921 Wollaston photograph (a different crop). No figures are visible in it; NOT a photo of the sighting.",
+   "orig_size": [
+    3715,
+    5216
+   ],
+   "fetched_size": [
+    3715,
+    5216
+   ],
+   "crop916": [
+    2000,
+    300,
+    3300,
+    2611
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B11",
+   "commons_file": null,
+   "drawn": "/home/exedev/byclaude/video/csmallory/make_images.py#draw_altitude",
+   "licence": "own work",
+   "depicts": "altitude scale, see beat B11"
+  },
+  {
+   "beat": "B12",
+   "commons_file": "File:ISS022-E-37306 - View of China - Everest Northeast Ridge - East Rongbuk Glacier - Lhakpa Ri - Kangshung Glacier (cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:ISS022-E-37306_-_View_of_China_-_Everest_Northeast_Ridge_-_East_Rongbuk_Glacier_-_Lhakpa_Ri_-_Kangshung_Glacier_(cropped).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/ISS022-E-37306_-_View_of_China_-_Everest_Northeast_Ridge_-_East_Rongbuk_Glacier_-_Lhakpa_Ri_-_Kangshung_Glacier_%28cropped%29.jpg",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA, Expedition 22 crew, International Space Station",
+   "date": "2010",
+   "depicts": "The north-east ridge photographed from the International Space Station in 2010 (NASA). Modern; not 1924.",
+   "orig_size": [
+    2402,
+    2641
+   ],
+   "fetched_size": [
+    2402,
+    2641
+   ],
+   "crop916": [
+    1300,
+    600,
+    2402,
+    2559
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B13",
+   "commons_file": "File:28 phot. impr. de l'expédition britannique de 1922 \"à l'assaut du Mont Everest\", \"exclusivité Gaumont\", don 1928 - btv1b53200644g (10 of 27).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:28_phot._impr._de_l'expédition_britannique_de_1922_\"à_l'assaut_du_Mont_Everest\",_\"exclusivité_Gaumont\",_don_1928_-_btv1b53200644g_(10_of_27).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2810_of_27%29.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "1922 Mount Everest expedition photographers, Gaumont print (BnF)",
+   "date": "1922",
+   "depicts": "'Sunset from Camp II', 1922 expedition photograph (Gaumont print): cloud around peaks. Not 8 June 1924.",
+   "orig_size": [
+    2886,
+    3611
+   ],
+   "fetched_size": [
+    1920,
+    2402
+   ],
+   "crop916": [
+    580,
+    385,
+    1421,
+    1880
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B14",
+   "commons_file": "File:Mount Everest from Rongbuk may 2005.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mount_Everest_from_Rongbuk_may_2005.JPG",
+   "licence": "Public domain (PD-self)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "author": "Wikimedia Commons user (own work, PD-self)",
+   "date": "May 2005",
+   "depicts": "Everest's north face from the Rongbuk side, a colour photograph from May 2005. Modern landscape only.",
+   "orig_size": [
+    3008,
+    2000
+   ],
+   "fetched_size": [
+    1920,
+    1277
+   ],
+   "crop916": [
+    700,
+    0,
+    1418,
+    1277
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B15",
+   "commons_file": "File:Les membres de l'expédition de l'Everest, debout de g. à d. Hazard, Mallory, général Bruce, Odell, major Hingston et colonel Norton, assis capitaine Bruce, docteur Somervell, Beetham (CNews) - btv1b53130292s.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Les_membres_de_l'expédition_de_l'Everest,_debout_de_g._à_d._Hazard,_Mallory,_général_Bruce,_Odell,_major_Hingston_et_colonel_Norton,_assis_capitaine_Bruce,_docteur_Somervell,_Beetham_(CNews)_-_btv1b53130292s.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Les_membres_de_l%27exp%C3%A9dition_de_l%27Everest%2C_debout_de_g._%C3%A0_d._Hazard%2C_Mallory%2C_g%C3%A9n%C3%A9ral_Bruce%2C_Odell%2C_major_Hingston_et_colonel_Norton%2C_assis_capitaine_Bruce%2C_docteur_Somervell%2C_Beetham_%28CNews%29_-_btv1b53130292s.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Agence Rol / BnF (press photograph)",
+   "date": "1924",
+   "depicts": "Noel Odell standing, from the same 1924 Agence Rol press photo as B03 (BnF caption names him). A different crop.",
+   "orig_size": [
+    8426,
+    6123
+   ],
+   "fetched_size": [
+    3840,
+    2790
+   ],
+   "crop916": [
+    2040,
+    100,
+    2740,
+    1344
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B16",
+   "commons_file": "File:European members of the 1924 Everest expedition.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:European_members_of_the_1924_Everest_expedition.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/European_members_of_the_1924_Everest_expedition.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "1924 expedition photograph, plate in 'The Epic of Mount Everest' (Younghusband, 1926)",
+   "date": "1924 (published 1926)",
+   "depicts": "Wider crop of the 1924 European-members plate (B08): Odell seated at right with other members. Not taken on 8 June.",
+   "orig_size": [
+    2594,
+    1716
+   ],
+   "fetched_size": [
+    2594,
+    1716
+   ],
+   "crop916": [
+    1300,
+    0,
+    2116,
+    1450
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B17",
+   "commons_file": "File:28 phot. impr. de l'expédition britannique de 1922 \"à l'assaut du Mont Everest\", \"exclusivité Gaumont\", don 1928 - btv1b53200644g (11 of 27).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:28_phot._impr._de_l'expédition_britannique_de_1922_\"à_l'assaut_du_Mont_Everest\",_\"exclusivité_Gaumont\",_don_1928_-_btv1b53200644g_(11_of_27).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/28_phot._impr._de_l%27exp%C3%A9dition_britannique_de_1922_%22%C3%A0_l%27assaut_du_Mont_Everest%22%2C_%22exclusivit%C3%A9_Gaumont%22%2C_don_1928_-_btv1b53200644g_%2811_of_27%29.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "1922 Mount Everest expedition photographers, Gaumont print (BnF)",
+   "date": "1922",
+   "depicts": "'Mount Everest from below the snout of the Rongbuk Glacier', 1922 expedition photograph (Gaumont print). Not a photo of the 1999 find; nothing of the find is shown.",
+   "orig_size": [
+    2886,
+    3572
+   ],
+   "fetched_size": [
+    1920,
+    2376
+   ],
+   "crop916": [
+    530,
+    380,
+    1368,
+    1870
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B18",
+   "commons_file": "File:Vest Pocket Kodak, 1914 - Fox Talbot Museum - Wiltshire, England - DSC01042.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vest_Pocket_Kodak,_1914_-_Fox_Talbot_Museum_-_Wiltshire,_England_-_DSC01042.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Vest_Pocket_Kodak%2C_1914_-_Fox_Talbot_Museum_-_Wiltshire%2C_England_-_DSC01042.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+   "author": "Daderot (photo of a museum object, released to the public domain)",
+   "date": "camera 1914; photographed 2016",
+   "depicts": "Lens and shutter of the same 1914 Vest Pocket Kodak museum camera (B05), a different crop: the type of camera, NOT theirs.",
+   "orig_size": [
+    3401,
+    3939
+   ],
+   "fetched_size": [
+    3401,
+    3939
+   ],
+   "crop916": [
+    2100,
+    1390,
+    3200,
+    3346
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B19",
+   "commons_file": "File:ISS022-E-37306 - View of China - Everest Northeast Ridge - East Rongbuk Glacier - Lhakpa Ri - Kangshung Glacier (cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:ISS022-E-37306_-_View_of_China_-_Everest_Northeast_Ridge_-_East_Rongbuk_Glacier_-_Lhakpa_Ri_-_Kangshung_Glacier_(cropped).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/ISS022-E-37306_-_View_of_China_-_Everest_Northeast_Ridge_-_East_Rongbuk_Glacier_-_Lhakpa_Ri_-_Kangshung_Glacier_%28cropped%29.jpg",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA, Expedition 22 crew, International Space Station",
+   "date": "2010",
+   "depicts": "Glacier and rock seen from above: a detail of the same 2010 ISS photograph as B12 (a different crop). Modern; not the place or moment of the 2024 find; the boot is not shown.",
+   "orig_size": [
+    2402,
+    2641
+   ],
+   "fetched_size": [
+    2402,
+    2641
+   ],
+   "crop916": [
+    100,
+    1300,
+    850,
+    2633
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B20",
+   "commons_file": "File:Andrew Irvine memorial Merton College.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Andrew_Irvine_memorial_Merton_College.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Andrew_Irvine_memorial_Merton_College.jpg",
+   "licence": "Public domain (PD-self)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "author": "Kaihsu Tai (own work, PD-self)",
+   "date": "2009",
+   "depicts": "Andrew Irvine's memorial at Merton College, Oxford, photographed 2009: inscription 'Andrew Comyn Irvine 1902 1924 perished near the summit of Mount Everest'. A memorial, NOT the sock or boot; the inscription's word 'perished' is partly visible above the caption.",
+   "orig_size": [
+    1200,
+    1600
+   ],
+   "fetched_size": [
+    1200,
+    1600
+   ],
+   "crop916": [
+    230,
+    100,
+    905,
+    1300
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B21",
+   "commons_file": "File:Everest-3D-Map-No-Type.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Everest-3D-Map-No-Type.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Everest-3D-Map-No-Type.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Tom Patterson (CC0)",
+   "date": "2020",
+   "depicts": "3D terrain map of Everest by Tom Patterson (2020, CC0): a rendered map, not a photograph.",
+   "orig_size": [
+    5000,
+    3750
+   ],
+   "fetched_size": [
+    3840,
+    2880
+   ],
+   "crop916": [
+    1075,
+    300,
+    2526,
+    2880
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B22",
+   "commons_file": "File:George Mallory (midden, met cirkel rond het hoofd) en andere leden van de Engelse expeditie die in, SFA022800267.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Mallory_(midden,_met_cirkel_rond_het_hoofd)_en_andere_leden_van_de_Engelse_expeditie_die_in,_SFA022800267.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/George_Mallory_%28midden%2C_met_cirkel_rond_het_hoofd%29_en_andere_leden_van_de_Engelse_expeditie_die_in%2C_SFA022800267.jpg",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US",
+   "author": "unknown press photographer (Spaarnestad collection, Nationaal Archief)",
+   "date": "1924",
+   "depicts": "LOOP: a medium crop of the B01 press photo, Mallory (circled) with Edward Norton beside him. 1924, not taken on the climb.",
+   "orig_size": [
+    3508,
+    2685
+   ],
+   "fetched_size": [
+    3508,
+    2685
+   ],
+   "crop916": [
+    1050,
+    350,
+    2050,
+    2128
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  }
+ ],
+ "images_note": "13 different real files (PD or CC0, licences read from the Commons API) + 1 code-drawn beat (B11). No source used more than 3 times in all or 3 in a row; repeats are visibly different crops. Plain crop + Lanczos; B04 (Irvine portrait, 500x628, the only PD portrait) is shown whole on dark ground at 1.6x. After the blind check B19 was changed from a second Gaumont crop (too close to B17) to a detail of the ISS photo. 1921/1922 photographs, a 2005 photo, a 2010 ISS photo and a 2020 terrain map are used as landscape and are never presented as 8 June 1924. The camera shown is the same model in a museum, not theirs. B22 is a re-crop of the B01 picture (loop variant). Gaumont and Rongbuk crops were made from Commons 1920px thumbnails (originals rate-limited)."
+}

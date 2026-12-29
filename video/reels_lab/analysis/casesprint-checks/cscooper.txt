@@ -1,0 +1,18 @@
+VERDICT: FIX (two pictures, one caption; story and stamp are sound)
+
+PICTURES
+- B04 and B13: N274US 727 photo. (a) Licence too weak: unknown photographer, scanned from a postcard sales listing (tias.com), dated 1970 but tagged PD-US-1978-89 (publication 1978-89), so the basis is unproven. (b) It is a 727-251, the longer variant, not the hijacked 727-51, yet sits under "FLIGHT 305" and "WITHOUT HIM" as if it were the jet. (c) caption.txt says the aircraft photos are Air Force and NASA; this one is neither.
+  Do: drop it from both. B04 -> drawn map/card "PORTLAND -> SEATTLE / FLIGHT 305". B13 -> drawn map cropped on Reno (as B09). caption.txt then stands unchanged.
+  Do not swap in the Wikipedia photo of the real jet (N467US): GFDL 1.2, not PD/CC0. If a photo is wanted: "File:727 AIRPLANE TAKE OFF - NARA - 17446753.jpg" (PD-USGov-NASA; shows an Eastern jet, B&W, so weaker under these lines).
+  https://commons.wikimedia.org/wiki/File:Northwest_Orient_Airlines_Boeing_727-251_N274US_at_Fort_Lauderdale_Int%27l_Airport,_31_January_1970.jpg
+  https://en.wikipedia.org/wiki/D._B._Cooper
+- B21 (optional): crop cuts off the chin; re-crop to show the whole face.
+
+WORDS
+- su cap, beat B19 (vo "About six thousand dollars of the ransom."): "$6,000" -> "ABOUT\n$6,000" (recovered sum was $5,800; the caption alone drops "About"). https://en.wikipedia.org/wiki/D._B._Cooper
+- Optional, su vo beat B08: "In Seattle, he swapped the passengers for it." -> "In Seattle, he swapped the passengers for them." (money AND parachutes). Cap unchanged.
+
+CHECKED, OK
+- Unsolved as of 2026-12-29: no identification found. FBI suspended active work July 2016; 2026 file releases, tie-particle study and the McCoy parachute produced no FBI identification. https://www.oregonlive.com/history/2026/01/new-db-cooper-fbi-files-released-offering-up-intriguing-suspects-never-seen-before.html ; https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/
+- SR-71 (the builder's weak source): confirmed; five SR-71 photo flights retracing the path, per FBI file quoted in Wikipedia (they got no usable photos). F-106s from McChord, note wording, $20 bills, airstair about 8:00 pm, Reno landing, Ingram raking in 1980: all match. https://en.wikipedia.org/wiki/D._B._Cooper
+- Other pictures: FBI and USAF/NASA works, PD on Commons. SR-71 (1994 trainer) and F-106 (1969) are stand-ins, covered by "same aircraft types". No named living person, no gore.

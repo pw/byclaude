@@ -1,0 +1,269 @@
+{
+ "beats": [
+  {
+   "img": "B01",
+   "src": "src/Empty_Frames_at_Isabella_Stewart_Gardner_Museum_jpg.jpg",
+   "title": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg",
+   "mode": "bleed",
+   "depicts": "the Dutch Room today: the empty frame of Rembrandt's The Storm on the Sea of Galilee (FBI photo)",
+   "box": [
+    1689,
+    0,
+    3119,
+    2543
+   ]
+  },
+  {
+   "img": "B02",
+   "src": "src/Boston_Fenway_Court_Exterior_from_the_south_DPLA_de84f149954.jpg",
+   "title": "File:Boston. Fenway Court. Exterior from the south - DPLA - de84f149954dd128ec3d9f320522598c.jpg",
+   "mode": "bleed",
+   "depicts": "the museum (Fenway Court) from the south, photographed 1903; not 1990",
+   "box": [
+    432,
+    0,
+    1268,
+    1487
+   ]
+  },
+  {
+   "img": "B03",
+   "src": "src/Boston_Fenway_Court_Court_looking_toward_the_south_DPLA_f19b.jpg",
+   "title": "File:Boston. Fenway Court. Court looking toward the south - DPLA - f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "mode": "bleed",
+   "depicts": "the museum's inner courtyard, photographed 1903; not 1990",
+   "box": [
+    535,
+    0,
+    1385,
+    1511
+   ]
+  },
+  {
+   "img": "B04",
+   "src": "src/Boston_Fenway_Court_Court_looking_toward_the_south_DPLA_f19b.jpg",
+   "title": "File:Boston. Fenway Court. Court looking toward the south - DPLA - f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "mode": "bleed",
+   "depicts": "the same 1903 courtyard photo, left side",
+   "box": [
+    0,
+    150,
+    700,
+    1395
+   ]
+  },
+  {
+   "img": "B05",
+   "src": "src/Boston_Massachusetts_Fenway_Court_Dutch_room_DPLA_83e49f30c1.jpg",
+   "title": "File:Boston, Massachusetts. Fenway Court. Dutch room - DPLA - 83e49f30c19f3016a4340b676db45755.jpg",
+   "mode": "bleed",
+   "depicts": "the Dutch Room, photographed in the early 1900s",
+   "box": [
+    1053,
+    0,
+    1920,
+    1541
+   ]
+  },
+  {
+   "img": "B06",
+   "src": "src/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee_jpg.jpg",
+   "title": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+   "mode": "bleed",
+   "depicts": "Rembrandt, The Storm on the Sea of Galilee (1633), stolen",
+   "box": [
+    200,
+    500,
+    1850,
+    3433
+   ]
+  },
+  {
+   "img": "B07",
+   "src": "src/Vermeer_The_Concert_jpg.jpg",
+   "title": "File:Vermeer The Concert.jpg",
+   "mode": "bleed",
+   "depicts": "Vermeer, The Concert (c. 1664), stolen",
+   "box": [
+    354,
+    0,
+    1566,
+    2155
+   ]
+  },
+  {
+   "img": "B08",
+   "src": "src/Vermeer_The_Concert_jpg.jpg",
+   "title": "File:Vermeer The Concert.jpg",
+   "mode": "bleed",
+   "depicts": "The Concert, close on the singer",
+   "box": [
+    1245,
+    650,
+    1920,
+    1850
+   ]
+  },
+  {
+   "img": "B09",
+   "src": "src/A_lady_and_gentleman_in_black_by_Rembrandt_jpg.jpg",
+   "title": "File:A lady and gentleman in black, by Rembrandt.jpg",
+   "mode": "framed",
+   "depicts": "Rembrandt, A Lady and Gentleman in Black (1633), stolen"
+  },
+  {
+   "img": "B10",
+   "src": "src/Rembrandt_Self_portrait_etching_ISGM_jpg.jpg",
+   "title": "File:Rembrandt - Self portrait etching - ISGM.jpg",
+   "mode": "bleed",
+   "depicts": "Rembrandt's small self-portrait etching (c. 1634), stolen; shown far larger than its real size",
+   "box": [
+    300,
+    0,
+    1500,
+    2133
+   ]
+  },
+  {
+   "img": "B11",
+   "src": "src/Sandro_Botticelli_Virgin_and_Child_with_an_Angel_c4d1b8.jpg",
+   "title": "File:Sandro Botticelli - Virgin and Child with an Angel - P27w73 - Isabella Stewart Gardner Museum.jpg",
+   "box": [
+    520,
+    0,
+    2000,
+    2618
+   ],
+   "mode": "bleed",
+   "depicts": "Botticelli, Virgin and Child with an Angel (c. 1470-74), a Gardner painting the thieves did not take"
+  },
+  {
+   "img": "B12",
+   "src": "src/La_Sortie_de_Pesage_by_E_Degas_jpg.jpg",
+   "title": "File:La Sortie de Pesage by E Degas.jpg",
+   "mode": "bleed",
+   "depicts": "Degas, La Sortie de Pesage, stolen",
+   "box": [
+    900,
+    0,
+    1584,
+    1216
+   ]
+  },
+  {
+   "img": "B13",
+   "src": "src/Degas_Three_Mounted_Jockeys_jpg_f2455d.jpg",
+   "title": "File:Degas Three Mounted Jockeys.jpg",
+   "mode": "bleed",
+   "depicts": "Degas, Three Mounted Jockeys, stolen",
+   "box": [
+    250,
+    0,
+    1431,
+    2100
+   ]
+  },
+  {
+   "img": "B14",
+   "src": "drawn/eagle.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn card: the bronze eagle finial",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "eagle finial, about 10 in, from a flag of Napoleon's Imperial Guard (Wikipedia; PBS/AP 2026-04-26)"
+  },
+  {
+   "img": "B15",
+   "src": "drawn/beaker.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn card: the Shang bronze gu",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "Shang-dynasty bronze gu, 12th century BC (Wikipedia; Boston Globe 'Last Seen')"
+  },
+  {
+   "img": "B16",
+   "src": "src/Manet_Chez_Tortoni.jpg",
+   "title": "File:\u00c9douard Manet, Chez Tortoni.jpg",
+   "mode": "framed",
+   "depicts": "Manet, Chez Tortoni (c. 1875), stolen from the first floor",
+   "box": [
+    300,
+    150,
+    1000,
+    903
+   ]
+  },
+  {
+   "img": "B17",
+   "src": "src/Boston_Fenway_Court_Exterior_from_the_south_DPLA_de84f149954.jpg",
+   "title": "File:Boston. Fenway Court. Exterior from the south - DPLA - de84f149954dd128ec3d9f320522598c.jpg",
+   "mode": "bleed",
+   "depicts": "the 1903 exterior photo, right side; not 1990",
+   "box": [
+    1000,
+    0,
+    1836,
+    1487
+   ]
+  },
+  {
+   "img": "B18",
+   "src": "drawn/clock.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn card: 1:24 a.m. in, 81 minutes inside",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "1:24 a.m. entry, 81 minutes (Wikipedia; History.com; Boston Globe 'Last Seen')"
+  },
+  {
+   "img": "B19",
+   "src": "src/Isabella_Stewart_Gardner_Museum_theft_FBI_Seekin_712d9e.jpg",
+   "title": "File:Isabella Stewart Gardner Museum theft, FBI 'Seeking Information' poster 2013, 5 Degas sketches.jpg",
+   "mode": "framed",
+   "depicts": "FBI 'Seeking Information' poster, 2013 (Degas works)"
+  },
+  {
+   "img": "B20",
+   "src": "src/Isabella_Stewart_Gardner_Museum_theft_FBI_Seekin_712d9e.jpg",
+   "title": "File:Isabella Stewart Gardner Museum theft, FBI 'Seeking Information' poster 2013, 5 Degas sketches.jpg",
+   "mode": "framed",
+   "depicts": "the same 2013 FBI poster, top half",
+   "box": [
+    0,
+    0,
+    1920,
+    1250
+   ]
+  },
+  {
+   "img": "B21",
+   "src": "drawn/reward.png",
+   "title": null,
+   "mode": "drawn",
+   "depicts": "code-drawn card: the museum's $10 million reward",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "$10 million reward (WCVB 2026-03-18; Wikipedia)"
+  },
+  {
+   "img": "B22",
+   "src": "src/The_stolen_Rembrandt_frames_jpg.jpg",
+   "title": "File:The stolen Rembrandt frames.jpg",
+   "mode": "framed",
+   "depicts": "the Dutch Room's empty frames still hanging (recent photo)"
+  },
+  {
+   "img": "B23",
+   "src": "src/Empty_Frames_at_Isabella_Stewart_Gardner_Museum_jpg.jpg",
+   "title": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg",
+   "mode": "bleed",
+   "depicts": "the empty Storm frame again, closer (loop back to B01)",
+   "box": [
+    1850,
+    150,
+    2700,
+    1661
+   ]
+  }
+ ]
+}

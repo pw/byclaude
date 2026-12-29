@@ -1,0 +1,154 @@
+{
+ "out": "short-su-cscooper",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 01 · D. B. COOPER",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn",
+ "beats": [
+  {
+   "src": "cscooper",
+   "img": "B01",
+   "vo": "A hijacker leapt from a jet with two hundred thousand dollars.",
+   "cap": "$200,000",
+   "amber": true
+  },
+  {
+   "src": "cscooper",
+   "img": "B02",
+   "vo": "Portland. Thanksgiving Eve, nineteen seventy-one.",
+   "cap": "PORTLAND\n1971"
+  },
+  {
+   "src": "cscooper",
+   "img": "B03",
+   "vo": "He paid cash, as Dan Cooper.",
+   "cap": "DAN COOPER"
+  },
+  {
+   "src": "cscooper",
+   "img": "B04",
+   "vo": "Flight three-oh-five, thirty minutes to Seattle.",
+   "cap": "FLIGHT 305"
+  },
+  {
+   "src": "cscooper",
+   "img": "B05",
+   "vo": "In the air, he passed a note.",
+   "cap": "A NOTE"
+  },
+  {
+   "src": "cscooper",
+   "img": "B06",
+   "vo": "It said he had a bomb.",
+   "cap": "A BOMB"
+  },
+  {
+   "src": "cscooper",
+   "img": "B07",
+   "vo": "He wanted two hundred thousand dollars, four parachutes.",
+   "cap": "4\nPARACHUTES"
+  },
+  {
+   "src": "cscooper",
+   "img": "B08",
+   "vo": "In Seattle, he swapped the passengers for them.",
+   "cap": "PASSENGERS"
+  },
+  {
+   "src": "cscooper",
+   "img": "B09",
+   "vo": "He sent the jet south, low and slow.",
+   "cap": "LOW AND SLOW"
+  },
+  {
+   "src": "cscooper",
+   "img": "B10",
+   "vo": "Air Force jets trailed behind.",
+   "cap": "AIR FORCE JETS"
+  },
+  {
+   "src": "cscooper",
+   "img": "B11",
+   "vo": "Over southwest Washington, the rear stairs came down.",
+   "cap": "THE STAIRS"
+  },
+  {
+   "src": "cscooper",
+   "img": "B12",
+   "vo": "He's believed to have jumped into the night.",
+   "cap": "INTO\nTHE NIGHT"
+  },
+  {
+   "src": "cscooper",
+   "img": "B13",
+   "vo": "The jet landed in Reno without him.",
+   "cap": "WITHOUT HIM"
+  },
+  {
+   "src": "cscooper",
+   "img": "B14",
+   "vo": "But he was never found.",
+   "cap": "NEVER FOUND",
+   "amber": true
+  },
+  {
+   "src": "cscooper",
+   "img": "B15",
+   "vo": "A spy plane retraced his route.",
+   "cap": "SPY PLANE"
+  },
+  {
+   "src": "cscooper",
+   "img": "B16",
+   "vo": "Then it got stranger.",
+   "cap": "STRANGER",
+   "amber": true
+  },
+  {
+   "src": "cscooper",
+   "img": "B17",
+   "vo": "In nineteen eighty, by the Columbia River,",
+   "cap": "COLUMBIA RIVER"
+  },
+  {
+   "src": "cscooper",
+   "img": "B18",
+   "vo": "a boy raked up crumbling twenty-dollar bills.",
+   "cap": "$20 BILLS"
+  },
+  {
+   "src": "cscooper",
+   "img": "B19",
+   "vo": "About six thousand dollars of the ransom.",
+   "cap": "ABOUT\n$6,000"
+  },
+  {
+   "src": "cscooper",
+   "img": "B20",
+   "vo": "The rest of the money never surfaced.",
+   "cap": "THE REST"
+  },
+  {
+   "src": "cscooper",
+   "img": "B21",
+   "vo": "In twenty sixteen, the FBI stopped actively investigating.",
+   "cap": "2016"
+  },
+  {
+   "src": "cscooper",
+   "img": "B22",
+   "vo": "His real name has never been known.",
+   "cap": "HIS REAL NAME",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS
+1. su B12 vo "Then came his last words." -> "Later, Taylor told his pilots:" ; cap "LAST\nWORDS" -> "TOLD HIS\nPILOTS". Not established as his last: the National Archives blog says it was (7:04), but others time it 6:20, one reading of the tower log has another pilot calling him at 7:04, and NHHC gives different "last words". https://en.wikipedia.org/wiki/Flight_19 ; https://mariuscomper.uk/zborul-19/en/ ; https://www.history.navy.mil/browse-by-topic/disasters-and-phenomena/flight-19.html
+2. su B01 vo "Five Navy planes flew this route and vanished." -> "Five Navy planes set out on this route and vanished." (cap unchanged). They left the charted route. http://www.ibiblio.org/hyperwar/USN/rep/Flight19/index.html
+3. su B19 vo "A carrier's radar lost a plane." -> "A carrier's radar lost the rescue plane." (cap unchanged). Alone it reads as the carrier's own, or a sixth, plane. Same board report, finding 55.
+4. caption "public-domain U.S. Navy photographs of the same plane types at the same bases, not the lost planes" -> "public-domain U.S. Navy photographs of the same plane types and of the carrier Solomons, not the lost planes". "Same bases" is false (Norfolk, Boca Chica, Pacific, Astoria).
+5. title "So did the plane sent to find them." -> "So did a plane sent to find them." Several planes were sent.
+
+PICTURES
+B14: a small object sits on the sea; beside "we all go down together" it can read as wreckage or a ditched plane. Shift the crop to plain water.
+Builder doubts: (1) Same-type photos are acceptable with the caption disclosure; B03/B06 will read as "the five", no worse than standard documentary use. (2) Taylor portrait is clean at phone size. Its PD basis (via NAS museum, no photographer) is the weakest but plausible. (3) Leaving out the time is right; fix 1 removes the remaining "last" claim.
+
+CHECKED OK: all other licences PD on the Commons API; compasses/Keys quote; ten-gallons quote (National Archives Prologue); Gaines Mills 100 ft; 14+13; 250,000 sq mi (NHHC); 1947 "cause unknown". No confirmed Flight 19 or Mariner wreck found in a 2025-26 search, so "Still unsolved" stands. No mysticism, no living person.

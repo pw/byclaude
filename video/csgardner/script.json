@@ -1,0 +1,1008 @@
+{
+ "title": "Case 04: The Gardner Museum theft",
+ "subtitle": "Thirteen works, eighty-one minutes, none ever found",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "loop": true,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This frame has been empty since the largest art heist in history.",
+   "cap": "EMPTY",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, released by the FBI 18 Mar 2013: the Dutch Room, with the empty frame where Rembrandt's The Storm on the Sea of Galilee hung (identification per the Commons/FBI caption). Plain 9:16 crop. Recent photo, not 1990."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Boston, March nineteen ninety.",
+   "cap": "BOSTON\n1990",
+   "amber": false,
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 1903, Thomas E. Marr (Boston Public Library via DPLA): the museum (then Fenway Court) from the south. Shows the building, NOT 1990."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Two men dressed as police were buzzed in.",
+   "cap": "DRESSED\nAS POLICE",
+   "amber": false,
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1903, Thomas E. Marr: the museum's inner courtyard. Not 1990; no people of the night shown."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "They handcuffed both guards in the basement.",
+   "cap": "HANDCUFFED",
+   "amber": false,
+   "img": "B04",
+   "picture": "The same 1903 courtyard photograph, left side (different crop). It is not the basement."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Upstairs, they entered the Dutch Room.",
+   "cap": "THE DUTCH ROOM",
+   "amber": false,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, early 1900s, Thomas E. Marr: the Dutch Room. Hang of the paintings then may differ from 1990."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "They cut Rembrandt's only seascape from its frame.",
+   "cap": "ONLY\nSEASCAPE",
+   "amber": false,
+   "img": "B06",
+   "picture": "PAINTING: Rembrandt, The Storm on the Sea of Galilee, 1633, one of the stolen works (museum reproduction, PD-Art). Plain 9:16 crop on the boat."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "They took The Concert, a very rare Vermeer.",
+   "cap": "THE CONCERT",
+   "amber": false,
+   "img": "B07",
+   "picture": "PAINTING: Vermeer, The Concert, c. 1664, stolen (PD-Art reproduction). 9:16 crop, full height."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Perhaps the most valuable stolen painting anywhere.",
+   "cap": "MOST VALUABLE",
+   "amber": false,
+   "img": "B08",
+   "picture": "The Concert again, close on the standing singer (different crop, 1.6x)."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Another Rembrandt, a couple dressed in black.",
+   "cap": "ANOTHER\nREMBRANDT",
+   "amber": false,
+   "img": "B09",
+   "picture": "PAINTING: Rembrandt, A Lady and Gentleman in Black, 1633, stolen (PD-Art). Framed whole."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "A Rembrandt the size of a stamp.",
+   "cap": "A STAMP",
+   "amber": false,
+   "img": "B10",
+   "picture": "ETCHING: Rembrandt's small self-portrait etching, stolen; shown hugely enlarged relative to its real size (about 1.75 x 2 in)."
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "But they left Raphael and Botticelli untouched.",
+   "cap": "UNTOUCHED",
+   "amber": true,
+   "img": "B11",
+   "picture": "PAINTING: Botticelli, Virgin and Child with an Angel (c. 1470-74), a Gardner Museum painting that was NOT taken (PD-Art reproduction). 9:16 crop on the Virgin's and the Child's faces."
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "Then it got stranger.",
+   "cap": "STRANGER",
+   "amber": true,
+   "img": "B12",
+   "picture": "DRAWING: Degas, La Sortie de Pesage, one of the five stolen Degas works (PD-Art). 9:16 crop."
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "They took five small Degas sketches,",
+   "cap": "FIVE DEGAS",
+   "amber": false,
+   "img": "B13",
+   "picture": "DRAWING: Degas, Three Mounted Jockeys, stolen (PD-Art). 9:16 crop."
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "a bronze eagle from atop a flagpole,",
+   "cap": "BRONZE EAGLE",
+   "amber": false,
+   "img": "B14",
+   "picture": "CODE-DRAWN CARD (own work): the eagle finial, in type. No picture of the object is used."
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "and an ancient Chinese beaker.",
+   "cap": "CHINESE BEAKER",
+   "amber": false,
+   "img": "B15",
+   "picture": "CODE-DRAWN CARD (own work): the Shang bronze gu, in type."
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "Downstairs, a small Manet.",
+   "cap": "MANET",
+   "amber": false,
+   "img": "B16",
+   "picture": "PAINTING: Manet, Chez Tortoni, c. 1875, the one work taken from the first floor (PD-Art). Framed crop."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "They even took the security tapes.",
+   "cap": "THE TAPES",
+   "amber": false,
+   "img": "B17",
+   "picture": "The 1903 exterior photograph again, right side (different crop). Not 1990; no tape or equipment shown."
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "Thirteen works in eighty-one minutes.",
+   "cap": "81 MINUTES",
+   "amber": false,
+   "img": "B18",
+   "picture": "CODE-DRAWN CARD (own work): 1:24 a.m. entry, 81 minutes inside."
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "The FBI later said it knew the thieves.",
+   "cap": "IT KNEW",
+   "amber": false,
+   "img": "B19",
+   "picture": "PRINTED POSTER: FBI 'Seeking Information' poster, 2013, showing the stolen Degas works (US government work). Framed whole."
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "But it has never named them.",
+   "cap": "NEVER NAMED",
+   "amber": true,
+   "img": "B20",
+   "picture": "The same 2013 FBI poster, top half (different crop)."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "The reward is ten million dollars.",
+   "cap": "$10 MILLION",
+   "amber": false,
+   "img": "B21",
+   "picture": "CODE-DRAWN CARD (own work): the museum's $10 million reward, still offered in 2026."
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "The museum still hangs the empty frames.",
+   "cap": "EMPTY FRAMES",
+   "amber": false,
+   "img": "B22",
+   "picture": "PHOTOGRAPH, 2018, Chris Dignes (released PD): the Dutch Room's empty frames of the two stolen Rembrandt paintings, still on the wall. The museum keeps them by its own choice."
+  },
+  {
+   "id": "B23",
+   "vtype": "still",
+   "vo": "Not one of the thirteen has been found.",
+   "cap": "NOT ONE",
+   "amber": true,
+   "img": "B23",
+   "picture": "The FBI photograph from B01 again, closer on the empty Storm frame (different crop): last picture beat, so the film loops back to B01."
+  },
+  {
+   "id": "END",
+   "vtype": "end",
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 18 March 1990 thieves took 13 works from the Isabella Stewart Gardner Museum in Boston, widely called the largest art heist / property theft in history ('Boston, March nineteen ninety'; B01 'the largest art heist in history'; 'Thirteen works')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "The empty frame in B01 is where The Storm on the Sea of Galilee hung; the empty frames still hang in the museum, by the museum's choice ('This frame has been empty'; 'The museum still hangs the empty frames'). NOTE: not because Gardner's will forces it (a long-repeated error; see CBS)",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.cbsnews.com/boston/news/boston-isabella-stewart-gardner-museum-theft",
+    "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg"
+   ]
+  },
+  {
+   "claim": "At about 1:24 a.m. a guard buzzed in two men dressed as police officers ('Two men dressed as police were buzzed in')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+   ]
+  },
+  {
+   "claim": "They handcuffed the two guards and left them in the basement ('They handcuffed both guards in the basement')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+   ]
+  },
+  {
+   "claim": "They went first to the Dutch Room on the second floor ('Upstairs, they entered the Dutch Room')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "The Storm on the Sea of Galilee, Rembrandt's only seascape, was cut from its frame ('They cut Rembrandt's only seascape from its frame')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee"
+   ]
+  },
+  {
+   "claim": "Vermeer's The Concert was taken; Vermeer left only about 34-37 accepted paintings, and it is thought to be the most valuable stolen/unrecovered painting in the world ('They took The Concert, a very rare Vermeer'; 'Perhaps the most valuable stolen painting anywhere')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.livescience.com/51808-photos-paintings-stolen-from-gardner-museum.html",
+    "https://news.artnet.com/art-world/the-hunt-vermeer-the-concert-heist-2451948",
+    "https://en.wikipedia.org/wiki/List_of_paintings_by_Johannes_Vermeer"
+   ]
+  },
+  {
+   "claim": "Rembrandt's A Lady and Gentleman in Black and a postage-stamp-sized Rembrandt self-portrait etching were taken ('Another Rembrandt, a couple dressed in black'; 'A Rembrandt the size of a stamp')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+   ]
+  },
+  {
+   "claim": "The thieves passed valuable works by Raphael, Botticelli and Michelangelo and left them undisturbed, and never went to the third floor where Titian's Europa hung ('But they left Raphael and Botticelli untouched')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "They took five Degas works on paper, a bronze eagle finial from atop the pole of a framed Napoleonic flag, and a Shang-dynasty Chinese bronze gu (beaker) ('five small Degas sketches'; 'a bronze eagle off the top of a flagpole'; 'an ancient Chinese beaker')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "Manet's Chez Tortoni, a small painting, was the only work taken from the first floor ('Downstairs, a small Manet')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "They removed the security video recording ('They even took the security tapes')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "They were inside 81 minutes ('Thirteen works in eighty-one minutes')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+   ]
+  },
+  {
+   "claim": "In 2013 the FBI said it had identified the thieves but did not name them, and has never named them ('The FBI later said it knew the thieves'; 'But it has never named them')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.harvardmagazine.com/2013/03/gardner-art-thieves-pinpointed",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft"
+   ]
+  },
+  {
+   "claim": "The museum's reward is $10 million, still offered in 2026 ('The reward is ten million dollars')",
+   "sources": [
+    "https://www.wcvb.com/article/gardner-museum-stolen-art-10-million-reward-36-years/70772960",
+    "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft"
+   ]
+  },
+  {
+   "claim": "None of the 13 works has been recovered (status gate 2026-12-29) ('Not one of the thirteen has been found')",
+   "sources": [
+    "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum",
+    "https://www.ksat.com/gallery/news/2026/04/26/inside-the-worlds-largest-art-heist-when-over-500m-of-paintings-were-stolen-from-a-boston-museum/",
+    "https://www.wcvb.com/article/gardner-museum-stolen-art-10-million-reward-36-years/70772960"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-FBI",
+    "PD-USGov-FBI/en",
+    "PD-USGov-FBI/lang",
+    "PD-USGov-FBI/layout",
+    "SDC-PD-USGov"
+   ],
+   "licence_url": "",
+   "author": "<div class=\"fn value\">\n<a href=\"https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation\" class=\"extiw\" title=\"w:Federal Bureau of Investigation\"",
+   "date": "03/18/13",
+   "depicts": "the Dutch Room today: the empty frame of Rembrandt's The Storm on the Sea of Galilee (FBI photo)",
+   "orig_size": "4928x3264",
+   "downloaded_size": "3840x2543",
+   "crop916": [
+    1689,
+    0,
+    3119,
+    2543
+   ],
+   "frame": "bleed",
+   "upscale916": 0.76,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Boston. Fenway Court. Exterior from the south - DPLA - de84f149954dd128ec3d9f320522598c.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Exterior_from_the_south_-_DPLA_-_de84f149954dd128ec3d9f320522598c.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Boston._Fenway_Court._Exterior_from_the_south_-_DPLA_-_de84f149954dd128ec3d9f320522598c.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout",
+    "SDC-PD-US"
+   ],
+   "licence_url": "",
+   "author": "Marr, Thomas E., -1910",
+   "date": "1903<div style=\"display: none;\">date QS:P571,+1903-00-00T00:",
+   "depicts": "the museum (Fenway Court) from the south, photographed 1903; not 1990",
+   "orig_size": "3320x2572",
+   "downloaded_size": "1920x1487",
+   "crop916": [
+    432,
+    0,
+    1268,
+    1487
+   ],
+   "frame": "bleed",
+   "upscale916": 1.29,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Boston. Fenway Court. Court looking toward the south - DPLA - f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Court_looking_toward_the_south_-_DPLA_-_f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Boston._Fenway_Court._Court_looking_toward_the_south_-_DPLA_-_f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout",
+    "SDC-PD-US"
+   ],
+   "licence_url": "",
+   "author": "Marr, Thomas E., -1910",
+   "date": "1903<div style=\"display: none;\">date QS:P571,+1903-00-00T00:",
+   "depicts": "the museum's inner courtyard, photographed 1903; not 1990",
+   "orig_size": "3330x2621",
+   "downloaded_size": "1920x1511",
+   "crop916": [
+    535,
+    0,
+    1385,
+    1511
+   ],
+   "frame": "bleed",
+   "upscale916": 1.27,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Boston. Fenway Court. Court looking toward the south - DPLA - f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Court_looking_toward_the_south_-_DPLA_-_f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Boston._Fenway_Court._Court_looking_toward_the_south_-_DPLA_-_f19b5b359de3cb56f320bba9ee7bf75a.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout",
+    "SDC-PD-US"
+   ],
+   "licence_url": "",
+   "author": "Marr, Thomas E., -1910",
+   "date": "1903<div style=\"display: none;\">date QS:P571,+1903-00-00T00:",
+   "depicts": "the same 1903 courtyard photo, left side",
+   "orig_size": "3330x2621",
+   "downloaded_size": "1920x1511",
+   "crop916": [
+    0,
+    150,
+    700,
+    1395
+   ],
+   "frame": "bleed",
+   "upscale916": 1.54,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Boston, Massachusetts. Fenway Court. Dutch room - DPLA - 83e49f30c19f3016a4340b676db45755.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boston,_Massachusetts._Fenway_Court._Dutch_room_-_DPLA_-_83e49f30c19f3016a4340b676db45755.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Boston%2C_Massachusetts._Fenway_Court._Dutch_room_-_DPLA_-_83e49f30c19f3016a4340b676db45755.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout",
+    "SDC-PD-US"
+   ],
+   "licence_url": "",
+   "author": "Marr, Thomas E., -1910",
+   "date": "1904<div style=\"display: none;\">date QS:P571,+1904-00-00T00:",
+   "depicts": "the Dutch Room, photographed in the early 1900s",
+   "orig_size": "3356x2693",
+   "downloaded_size": "1920x1541",
+   "crop916": [
+    1053,
+    0,
+    1920,
+    1541
+   ],
+   "frame": "bleed",
+   "upscale916": 1.25,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art-two-auto",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Rembrandt\" class=\"extiw\" title=\"w:en:Rembrandt\"><span title=\"Dutch painter and printmaker (1606–1669)\">",
+   "date": "1633<div style=\"display: none;\">date QS:P571,+1633-00-00T00:",
+   "depicts": "Rembrandt, The Storm on the Sea of Galilee (1633), stolen",
+   "orig_size": "3002x3731",
+   "downloaded_size": "3002x3731",
+   "crop916": [
+    200,
+    500,
+    1850,
+    3433
+   ],
+   "frame": "bleed",
+   "upscale916": 0.65,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text",
+    "SDC-PD-old"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">J",
+   "date": "1663 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:Fil",
+   "depicts": "Vermeer, The Concert (c. 1664), stolen",
+   "orig_size": "2138x2400",
+   "downloaded_size": "1920x2155",
+   "crop916": [
+    354,
+    0,
+    1566,
+    2155
+   ],
+   "frame": "bleed",
+   "upscale916": 0.89,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Vermeer The Concert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vermeer_The_Concert.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text",
+    "SDC-PD-old"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">J",
+   "date": "1663 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:Fil",
+   "depicts": "The Concert, close on the singer",
+   "orig_size": "2138x2400",
+   "downloaded_size": "1920x2155",
+   "crop916": [
+    1245,
+    650,
+    1920,
+    1850
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:A lady and gentleman in black, by Rembrandt.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:A_lady_and_gentleman_in_black,_by_Rembrandt.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/A_lady_and_gentleman_in_black%2C_by_Rembrandt.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art-two-auto",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Rembrandt\" class=\"extiw\" title=\"w:en:Rembrandt\"><span title=\"Dutch painter and printmaker (1606–1669)\">",
+   "date": "1633<div style=\"display: none;\">date QS:P571,+1633-00-00T00:",
+   "depicts": "Rembrandt, A Lady and Gentleman in Black (1633), stolen",
+   "orig_size": "1950x2379",
+   "downloaded_size": "1920x2342",
+   "crop": [
+    0,
+    0,
+    1920,
+    2342
+   ],
+   "frame": "framed",
+   "upscale916": 0.5,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Rembrandt - Self portrait etching - ISGM.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Self_portrait_etching_-_ISGM.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Rembrandt_-_Self_portrait_etching_-_ISGM.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art-two-auto",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-USGov-FBI",
+    "PD-USGov-FBI/en",
+    "PD-USGov-FBI/lang",
+    "PD-USGov-FBI/layout",
+    "PD-art-category"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Rembrandt\" class=\"extiw\" title=\"w:en:Rembrandt\"><span title=\"Dutch painter and printmaker (1606–1669)\">",
+   "date": "circa 1633<div style=\"display: none;\">date QS:P571,+1633-00-",
+   "depicts": "Rembrandt's small self-portrait etching (c. 1634), stolen; shown far larger than its real size",
+   "orig_size": "1800x2133",
+   "downloaded_size": "1800x2133",
+   "crop916": [
+    300,
+    0,
+    1500,
+    2133
+   ],
+   "frame": "bleed",
+   "upscale916": 0.9,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B11",
+   "commons_file": "File:Sandro Botticelli - Virgin and Child with an Angel - P27w73 - Isabella Stewart Gardner Museum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Virgin_and_Child_with_an_Angel_-_P27w73_-_Isabella_Stewart_Gardner_Museum.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sandro_Botticelli_-_Virgin_and_Child_with_an_Angel_-_P27w73_-_Isabella_Stewart_Gardner_Museum.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text",
+    "SDC-PD-old"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Sandro_Botticelli\" class=\"extiw\" title=\"w:en:Sandro Botticelli\"><span title=\"Italian painter (1445–1510",
+   "date": "1470 / between 1470 and 1474<div style=\"display: none;\">date",
+   "depicts": "Botticelli, Virgin and Child with an Angel (c. 1470-74), a Gardner painting the thieves did not take",
+   "orig_size": "2000x2618",
+   "downloaded_size": "2000x2618",
+   "crop916": [
+    524,
+    0,
+    1996,
+    2618
+   ],
+   "frame": "bleed",
+   "upscale916": 0.73,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B12",
+   "commons_file": "File:La Sortie de Pesage by E Degas.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:La_Sortie_de_Pesage_by_E_Degas.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/La_Sortie_de_Pesage_by_E_Degas.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art-two-auto",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Edgar_Degas\" class=\"extiw\" title=\"w:en:Edgar Degas\"><span title=\"French Impressionist artist (1834–1917",
+   "date": "",
+   "depicts": "Degas, La Sortie de Pesage, stolen",
+   "orig_size": "2100x1330",
+   "downloaded_size": "1920x1216",
+   "crop916": [
+    900,
+    0,
+    1584,
+    1216
+   ],
+   "frame": "bleed",
+   "upscale916": 1.58,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B13",
+   "commons_file": "File:Degas Three Mounted Jockeys.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Degas_Three_Mounted_Jockeys.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Degas_Three_Mounted_Jockeys.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art-two-auto",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "<p>Edgar Degas<br>\n</p>\n(Life time: Author died in 1917)",
+   "date": "Unknown, Unknown",
+   "depicts": "Degas, Three Mounted Jockeys, stolen",
+   "orig_size": "1682x2100",
+   "downloaded_size": "1682x2100",
+   "crop916": [
+    250,
+    0,
+    1431,
+    2100
+   ],
+   "frame": "bleed",
+   "upscale916": 0.91,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B14",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "eagle finial, about 10 in, from a flag of Napoleon's Imperial Guard (Wikipedia; PBS/AP 2026-04-26)",
+   "licence": "own work",
+   "depicts": "code-drawn card: the bronze eagle finial"
+  },
+  {
+   "img": "B15",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "Shang-dynasty bronze gu, 12th century BC (Wikipedia; Boston Globe 'Last Seen')",
+   "licence": "own work",
+   "depicts": "code-drawn card: the Shang bronze gu"
+  },
+  {
+   "img": "B16",
+   "commons_file": "File:Édouard Manet, Chez Tortoni.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Édouard_Manet,_Chez_Tortoni.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%C3%89douard_Manet%2C_Chez_Tortoni.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art-two-auto",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-art-two-auto",
+    "PD-old-X-expired",
+    "PD-old-auto-expired"
+   ],
+   "licence_url": "",
+   "author": "<div class=\"fn value\">\nÉdouard Manet (1832-1883)</div>",
+   "date": "1 January 1875<div style=\"display: none;\">date QS:P571,+1875",
+   "depicts": "Manet, Chez Tortoni (c. 1875), stolen from the first floor",
+   "orig_size": "1200x903",
+   "downloaded_size": "1200x903",
+   "crop": [
+    300,
+    150,
+    1000,
+    903
+   ],
+   "frame": "framed",
+   "upscale916": 1.43,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B17",
+   "commons_file": "File:Boston. Fenway Court. Exterior from the south - DPLA - de84f149954dd128ec3d9f320522598c.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Boston._Fenway_Court._Exterior_from_the_south_-_DPLA_-_de84f149954dd128ec3d9f320522598c.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Boston._Fenway_Court._Exterior_from_the_south_-_DPLA_-_de84f149954dd128ec3d9f320522598c.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout",
+    "SDC-PD-US"
+   ],
+   "licence_url": "",
+   "author": "Marr, Thomas E., -1910",
+   "date": "1903<div style=\"display: none;\">date QS:P571,+1903-00-00T00:",
+   "depicts": "the 1903 exterior photo, right side; not 1990",
+   "orig_size": "3320x2572",
+   "downloaded_size": "1920x1487",
+   "crop916": [
+    1000,
+    0,
+    1836,
+    1487
+   ],
+   "frame": "bleed",
+   "upscale916": 1.29,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B18",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "1:24 a.m. entry, 81 minutes (Wikipedia; History.com; Boston Globe 'Last Seen')",
+   "licence": "own work",
+   "depicts": "code-drawn card: 1:24 a.m. in, 81 minutes inside"
+  },
+  {
+   "img": "B19",
+   "commons_file": "File:Isabella Stewart Gardner Museum theft, FBI 'Seeking Information' poster 2013, 5 Degas sketches.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Isabella_Stewart_Gardner_Museum_theft,_FBI_'Seeking_Information'_poster_2013,_5_Degas_sketches.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Isabella_Stewart_Gardner_Museum_theft%2C_FBI_%27Seeking_Information%27_poster_2013%2C_5_Degas_sketches.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-USGov-FBI",
+    "PD-USGov-FBI/en",
+    "PD-USGov-FBI/lang",
+    "PD-USGov-FBI/layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-70"
+   ],
+   "licence_url": "",
+   "author": "Artwork by various artists, last deceased 1917; poster by unknown FBI staff",
+   "date": "2013-03-18",
+   "depicts": "FBI 'Seeking Information' poster, 2013 (Degas works)",
+   "orig_size": "2394x2994",
+   "downloaded_size": "1920x2401",
+   "crop": [
+    0,
+    0,
+    1920,
+    2401
+   ],
+   "frame": "framed",
+   "upscale916": 0.49,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B20",
+   "commons_file": "File:Isabella Stewart Gardner Museum theft, FBI 'Seeking Information' poster 2013, 5 Degas sketches.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Isabella_Stewart_Gardner_Museum_theft,_FBI_'Seeking_Information'_poster_2013,_5_Degas_sketches.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Isabella_Stewart_Gardner_Museum_theft%2C_FBI_%27Seeking_Information%27_poster_2013%2C_5_Degas_sketches.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-USGov-FBI",
+    "PD-USGov-FBI/en",
+    "PD-USGov-FBI/lang",
+    "PD-USGov-FBI/layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-70"
+   ],
+   "licence_url": "",
+   "author": "Artwork by various artists, last deceased 1917; poster by unknown FBI staff",
+   "date": "2013-03-18",
+   "depicts": "the same 2013 FBI poster, top half",
+   "orig_size": "2394x2994",
+   "downloaded_size": "1920x2401",
+   "crop": [
+    0,
+    0,
+    1920,
+    1250
+   ],
+   "frame": "framed",
+   "upscale916": 0.52,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B21",
+   "drawn": "csgardner/drawn/draw.py",
+   "data": "$10 million reward (WCVB 2026-03-18; Wikipedia)",
+   "licence": "own work",
+   "depicts": "code-drawn card: the museum's $10 million reward"
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:The stolen Rembrandt frames.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_stolen_Rembrandt_frames.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_stolen_Rembrandt_frames.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-author-FlickrPDM",
+    "PD-author-FlickrPDM/i18n/en",
+    "PD-author-FlickrPDM/layout"
+   ],
+   "licence_url": "",
+   "author": "Chris Dignes",
+   "date": "2018-07-06 04:46:57",
+   "depicts": "the Dutch Room's empty frames still hanging (recent photo)",
+   "orig_size": "5472x3648",
+   "downloaded_size": "1920x1280",
+   "crop": [
+    0,
+    0,
+    1920,
+    1280
+   ],
+   "frame": "framed",
+   "upscale916": 0.52,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B23",
+   "commons_file": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-FBI",
+    "PD-USGov-FBI/en",
+    "PD-USGov-FBI/lang",
+    "PD-USGov-FBI/layout",
+    "SDC-PD-USGov"
+   ],
+   "licence_url": "",
+   "author": "<div class=\"fn value\">\n<a href=\"https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation\" class=\"extiw\" title=\"w:Federal Bureau of Investigation\"",
+   "date": "03/18/13",
+   "depicts": "the empty Storm frame again, closer (loop back to B01)",
+   "orig_size": "4928x3264",
+   "downloaded_size": "3840x2543",
+   "crop916": [
+    1850,
+    150,
+    2700,
+    1661
+   ],
+   "frame": "bleed",
+   "upscale916": 1.27,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real public-domain images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-29; PD only: museum reproductions of the stolen works (PD-Art), 1903-04 Thomas E. Marr photographs of the museum, a Botticelli the thieves left (B11) (Boston Public Library via DPLA), the FBI's 2013 photo and poster, and Chris Dignes's 2018 photo (Public Domain Mark on Flickr). Four beats are code-drawn by us (csgardner/drawn/draw.py, own work). Processing: plain crop + Lanczos only, no AI, no fill, no colourisation, no upscaler, nothing enlarged past 1.6x. LOOP VARIANT: B23 is a new, closer crop of B01's picture (the empty Storm frame), so the end runs back into the opening. Not used on purpose: the FBI suspect sketches (no suspects named or shown), a Commons 'Rape of Europa' file dated 17th century (may be a copy, not the Gardner painting), and the Blue Room motion-sensor detail (sources disagree). The empty frames are kept by the museum's choice; the film does not say Gardner's will forces it."
+}

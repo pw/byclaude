@@ -1,0 +1,880 @@
+{
+ "title": "Flight 19",
+ "subtitle": "Fort Lauderdale · 5 December 1945",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Five Navy planes set out on this route and vanished.",
+   "cap": "NAVY PLANES\nVANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "NAVY CHART (document), 1945: 'Enclosure #1, small area chart showing over water day navigation problem': a chart of the sea between Fort Lauderdale and the Bahamas (Grand Bahama, Little Bahama Bank, Great Abaco), with the practice routes ruled in pencil and ink and one route in red from Fort Lauderdale out and back. The planned exercise, not a track of where the planes actually went. [crop: Fort Lauderdale and the routes fanning east, the red route among them]"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Fort Lauderdale, December fifth, nineteen forty-five.",
+   "cap": "DECEMBER 5\n1945",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19. [crop: all four planes over the sea]"
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Five Avengers took off.",
+   "cap": "FIVE\nAVENGERS",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19. [crop: the three planes behind the leader]"
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Fourteen men, led by Charles Taylor.",
+   "cap": "CHARLES\nTAYLOR",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 1940s, U.S. Navy: Lt. Charles C. Taylor, USNR, the flight leader of Flight 19, in white service uniform and officer's cap, head and shoulders. A portrait, not taken on 5 December 1945. [crop: head and shoulders]"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A practice loop over the Bahamas.",
+   "cap": "BAHAMAS",
+   "img": "B05",
+   "picture": "NAVY CHART (document), 1945: 'Enclosure #1, small area chart showing over water day navigation problem': a chart of the sea between Fort Lauderdale and the Bahamas (Grand Bahama, Little Bahama Bank, Great Abaco), with the practice routes ruled in pencil and ink and one route in red from Fort Lauderdale out and back. The planned exercise, not a track of where the planes actually went. [crop: the Bahamas side, Grand Bahama Island and Great Abaco, the red route's far corner]"
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Ninety minutes in, a radio call.",
+   "cap": "NINETY\nMINUTES",
+   "img": "B06",
+   "picture": "PHOTOGRAPH, 1 September 1942, Horace Bristol (U.S. Navy): five TBF-1 Avengers of squadron VGS-29 stepped down in formation above cumulus cloud over Norfolk, Virginia. Five Avengers of another unit, three years earlier: NOT Flight 19. [crop: the top four planes against cloud]"
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Taylor said: both of my compasses are out.",
+   "cap": "COMPASSES\nARE OUT",
+   "amber": true,
+   "img": "B07",
+   "picture": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19. [crop: the lead plane's cockpit and canopy, the pilot inside]"
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "He was sure he was in the Keys.",
+   "cap": "THE\nKEYS",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, U.S. Navy: a single TBM-3S Avenger, tail code XA, in flight near Boca Chica in the Florida Keys, pilot visible in the cockpit. An Avenger over the Keys, not one of Flight 19's planes. [crop: nose, cockpit and pilot]"
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "He was probably over the Bahamas.",
+   "cap": "PROBABLY\nTHE BAHAMAS",
+   "img": "B09",
+   "picture": "CODE-DRAWN MAP (our graphic style): south Florida and the Bahamas from Natural Earth coastlines; FORT LAUDERDALE dot; dashed grey ring over the Florida Keys labelled 'HE THOUGHT: THE KEYS'; amber ring over Grand Bahama / Abaco labelled 'PROBABLY: THE BAHAMAS'. Rings mark areas, not exact positions."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "He led them northeast, out to sea.",
+   "cap": "NORTHEAST",
+   "img": "B10",
+   "picture": "PHOTOGRAPH, 1 September 1942, Horace Bristol (U.S. Navy): five TBF-1 Avengers of squadron VGS-29 stepped down in formation above cumulus cloud over Norfolk, Virginia. Five Avengers of another unit, three years earlier: NOT Flight 19. [crop: the lowest, nearest plane]"
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "One voice said west meant home.",
+   "cap": "WEST",
+   "img": "B11",
+   "picture": "PHOTOGRAPH, U.S. Navy: a single TBM-3S Avenger, tail code XA, in flight near Boca Chica in the Florida Keys, pilot visible in the cockpit. An Avenger over the Keys, not one of Flight 19's planes. [crop: the tail with code XA and the rear canopy]"
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "Later, Taylor told his pilots:",
+   "cap": "TOLD HIS\nPILOTS",
+   "img": "B12",
+   "picture": "PHOTOGRAPH, 1944, U.S. Navy: a General Motors TBM Avenger of VC-68, dark against hazy sky over the Pacific, canopy frame in silhouette. A lone Avenger elsewhere, not Taylor's plane. [crop: the canopy frame in silhouette against haze]"
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "When the first plane drops below ten gallons,",
+   "cap": "TEN\nGALLONS",
+   "img": "B13",
+   "picture": "PHOTOGRAPH, 1 September 1942, Horace Bristol (U.S. Navy): five TBF-1 Avengers of squadron VGS-29 stepped down in formation above cumulus cloud over Norfolk, Virginia. Five Avengers of another unit, three years earlier: NOT Flight 19. [crop: the top plane of the stack]"
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "we all go down together.",
+   "cap": "GO DOWN\nTOGETHER",
+   "img": "B14",
+   "picture": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19. [crop: only the sea below the formation, no planes]"
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "Then a rescue plane went looking.",
+   "cap": "RESCUE\nPLANE",
+   "amber": true,
+   "img": "B15",
+   "picture": "PHOTOGRAPH, 13 January 1943, U.S. Navy: a row of Martin PBM-3C Mariner flying boats of VP-201 on the ramp at Naval Air Station Banana River, Florida, the base the rescue plane flew from. Mariners at that base in 1943, not the lost PBM-5 (BuNo 59225). [crop: the nearest hull, its star and nose]"
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "A flying boat, thirteen men aboard.",
+   "cap": "THIRTEEN\nMEN",
+   "img": "B16",
+   "picture": "PHOTOGRAPH, c. March 1943, U.S. Navy: the nose of a Martin PBM Mariner flying boat (number 3) at NAS Banana River, its glazed bow turret, a beaching crew in the water holding the bow line. Not the lost plane or its crew. [crop: the bow turret and the number 3]"
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "It radioed once, three minutes out.",
+   "cap": "RADIOED\nONCE",
+   "img": "B17",
+   "picture": "PHOTOGRAPH, c. March 1943, U.S. Navy: a PBM Mariner flying boat (number 32) seen head-on on the ramp at NAS Banana River, propellers and gull wings, two men hosing it down. A Mariner at the rescue plane's base, not the lost plane. [crop: the plane head-on]"
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "Then it was never heard again.",
+   "cap": "NEVER\nHEARD",
+   "img": "B18",
+   "picture": "PHOTOGRAPH, March 1943, Edward Steichen: a PBM Mariner (number 31) inside a hangar at NAS Banana River, its wing float on struts. The crop leaves out the sailors standing below. Not the lost plane. [crop: hull, star and wing float, no people]"
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "A carrier's radar lost the rescue plane.",
+   "cap": "RADAR",
+   "img": "B19",
+   "picture": "PHOTOGRAPH, 30 November 1943, U.S. Navy: the escort carrier USS Solomons (CVE-67) at Astoria, Oregon, newly built. The ship that reported losing radar contact on 5 December 1945, two years earlier and far from Florida. [crop: bow and island]"
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "A tanker saw hundred-foot flames.",
+   "cap": "FLAMES",
+   "img": "B20",
+   "picture": "CODE-DRAWN CARD (our graphic style): 'SS GAINES MILLS · TANKER', '5 DECEMBER 1945, EVENING', '100 FT', 'FLAMES ON THE SEA / BURNING FOR TEN MINUTES'. Not a document."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "All twenty-seven men were lost.",
+   "cap": "27\nMEN",
+   "img": "B21",
+   "picture": "CODE-DRAWN CARD (our graphic style): 'FLIGHT 19: 14 MEN / TRAINING 49: 13 MEN', '27', 'MEN LOST / NONE FOUND'."
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "They searched a quarter million square miles.",
+   "cap": "QUARTER\nMILLION",
+   "img": "B22",
+   "picture": "PHOTOGRAPH, c. March 1943, U.S. Navy: a PBM Mariner flying boat (number 32) seen head-on on the ramp at NAS Banana River, propellers and gull wings, two men hosing it down. A Mariner at the rescue plane's base, not the lost plane. [crop: the left wing and propeller]"
+  },
+  {
+   "id": "B23",
+   "vtype": "still",
+   "vo": "The Navy first blamed Taylor.",
+   "cap": "BLAMED\nTAYLOR",
+   "img": "B23",
+   "picture": "PHOTOGRAPH, 1940s, U.S. Navy: Lt. Charles C. Taylor, USNR, the flight leader of Flight 19, in white service uniform and officer's cap, head and shoulders. A portrait, not taken on 5 December 1945. [crop: tighter on the face]"
+  },
+  {
+   "id": "B24",
+   "vtype": "still",
+   "vo": "His mother fought it. Cause: unknown.",
+   "cap": "CAUSE\nUNKNOWN",
+   "img": "B24",
+   "picture": "CODE-DRAWN CARD (our graphic style): 'NAVY BOARD FINDING / AMENDED 1947', 'CAUSE UNKNOWN', 'AFTER AN APPEAL / BY TAYLOR'S MOTHER'. Not the document itself."
+  },
+  {
+   "id": "B25",
+   "vtype": "still",
+   "vo": "The planes have never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B25",
+   "picture": "NAVY CHART (document), 1945: 'Enclosure #1, small area chart showing over water day navigation problem': a chart of the sea between Fort Lauderdale and the Bahamas (Grand Bahama, Little Bahama Bank, Great Abaco), with the practice routes ruled in pencil and ink and one route in red from Fort Lauderdale out and back. The planned exercise, not a track of where the planes actually went. [crop: tighter on Fort Lauderdale and the routes leaving it (loop: ends on the chart it opened on)]"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Flight 19 was five U.S. Navy TBM Avenger torpedo bombers on an overwater navigation training flight from NAS Fort Lauderdale on 5 December 1945; none came back and none has been found ('Five Navy planes flew this route and vanished', 'Fort Lauderdale, December fifth, nineteen forty-five', 'Five Avengers took off')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle",
+    "https://www.historyhit.com/the-mysterious-disappearance-of-flight-19/",
+    "https://aerocorner.com/blog/flight-19-disappearance/"
+   ]
+  },
+  {
+   "claim": "The route shown in B01/B05/B25 is the Navy's own chart of the over-water day navigation problem, from the records (an enclosure to the investigation): east from Fort Lauderdale, north over Grand Bahama, back to Florida ('flew this route', 'A practice loop over the Bahamas')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_(page_2).jpg (Navy 'Enclosure #1, small area chart showing over water day navigation problem', NARA via DPLA)",
+    "https://en.wikipedia.org/wiki/Flight_19"
+   ]
+  },
+  {
+   "claim": "14 men were on the five planes, led by flight instructor Lt. Charles C. Taylor ('Fourteen men, led by Charles Taylor')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle",
+    "https://www.historyhit.com/the-mysterious-disappearance-of-flight-19/",
+    "https://www.nasflmuseum.com/flight-19.html"
+   ]
+  },
+  {
+   "claim": "Takeoff was at 14:10; at about 15:40 another instructor, Lt. Robert Cox, picked up transmissions from the flight ('Ninety minutes in, a radio call')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle"
+   ]
+  },
+  {
+   "claim": "Taylor radioed 'Both of my compasses are out' (other sources: 'Both my compasses are out') and 'I am sure I'm in the Keys' ('Taylor said: both of my compasses are out', 'He was sure he was in the Keys')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle"
+   ]
+  },
+  {
+   "claim": "The islands he saw were probably the Bahamas, not the Keys; believing he was in the Keys, he led the flight northeast, out over the Atlantic ('He was probably over the Bahamas', 'He led them northeast, out to sea')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.historyhit.com/the-mysterious-disappearance-of-flight-19/",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19"
+   ]
+  },
+  {
+   "claim": "Another voice in the flight was heard saying that if they flew west they would get home ('One voice said west meant home')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19"
+   ]
+  },
+  {
+   "claim": "Among Taylor's last heard words: 'when the first plane drops below ten gallons, we all go down together' (time given as about 18:20 by Wikipedia/AeroCorner, 19:04 by the NAS Fort Lauderdale Museum, so the VO gives no time) ('Then came his last words. When the first plane drops below ten gallons, we all go down together.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19"
+   ]
+  },
+  {
+   "claim": "A PBM-5 Mariner flying boat (BuNo 59225, 'Training 49') with 13 men took off from NAS Banana River to search, at 19:27; it sent one routine radio message at 19:30 and was never heard from again ('Then a rescue plane went looking. A flying boat, thirteen men aboard. It radioed once, three minutes out. Then it was never heard again.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.nasflmuseum.com/flight-19.html",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle"
+   ]
+  },
+  {
+   "claim": "The escort carrier USS Solomons reported losing radar contact with an aircraft at the same time and place ('A carrier's radar lost a plane')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/"
+   ]
+  },
+  {
+   "claim": "The tanker SS Gaines Mills reported flames about 100 feet high, burning about ten minutes ('A tanker saw hundred-foot flames')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/"
+   ]
+  },
+  {
+   "claim": "All 27 men (14 on Flight 19, 13 on the PBM) were lost ('All twenty-seven men were lost')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+    "https://www.nasflmuseum.com/flight-19.html"
+   ]
+  },
+  {
+   "claim": "The search covered more than a quarter million square miles over five days (AeroCorner: more than 250,000; History.com, Spokesman-Review, History Hit: 300,000) ('They searched a quarter million square miles')",
+   "sources": [
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+    "https://www.spokesman.com/further-review/flight-19-bermuda-triangle",
+    "https://www.historyhit.com/the-mysterious-disappearance-of-flight-19/"
+   ]
+  },
+  {
+   "claim": "The Navy's board first blamed Taylor ('The Navy first blamed Taylor')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.historyhit.com/the-mysterious-disappearance-of-flight-19/",
+    "https://www.nasflmuseum.com/flight-19.html"
+   ]
+  },
+  {
+   "claim": "After his mother, Katherine Taylor, challenged it, the finding was amended (1947, Board for Correction of Naval Records) to cause unknown ('His mother fought it. Cause: unknown.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.nasflmuseum.com/flight-19.html"
+   ]
+  },
+  {
+   "claim": "None of the five Avengers (nor the PBM) has ever been identified or found; Avenger wrecks found off Florida in 1986 and 1991 were other planes; no 2024-26 identification found in a news search on 2026-12-29 ('The planes have never been found', 'Still unsolved.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flight_19",
+    "https://aerocorner.com/blog/flight-19-disappearance/",
+    "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+    "https://www.historyhit.com/the-mysterious-disappearance-of-flight-19/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Flight 19 Navigation Problem-1 - DPLA - 17871b539c1345e92cdc55010cdb2701 (page 2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_(page_2).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_%28page_2%29.jpg",
+   "licence": "Public domain (PD-US; U.S. Navy record, NARA)",
+   "licence_url": "",
+   "author": "U.S. Navy, Naval Air Advanced Training Command (National Archives, via DPLA)",
+   "date": "1945 (board of investigation enclosure)",
+   "depicts": "NAVY CHART (document), 1945: 'Enclosure #1, small area chart showing over water day navigation problem': a chart of the sea between Fort Lauderdale and the Bahamas (Grand Bahama, Little Bahama Bank, Great Abaco), with the practice routes ruled in pencil and ink and one route in red from Fort Lauderdale out and back. The planned exercise, not a track of where the planes actually went.",
+   "orig_size": "2978x2437",
+   "crop": [
+    300,
+    0,
+    2400,
+    1500
+   ],
+   "crop916": [
+    400,
+    0,
+    1771,
+    2437
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:TBF's flying in formation. Fort Lauderdale, Fla - NARA - 520767.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:TBF's_flying_in_formation._Fort_Lauderdale,_Fla_-_NARA_-_520767.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/TBF%27s_flying_in_formation._Fort_Lauderdale%2C_Fla_-_NARA_-_520767.jpg",
+   "licence": "Public domain (PD-USGov; National Archives 520767)",
+   "licence_url": "",
+   "author": "Horace Bristol, U.S. Navy",
+   "date": "January 1943",
+   "depicts": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19.",
+   "orig_size": "3000x2445",
+   "crop": [
+    400,
+    100,
+    2990,
+    1700
+   ],
+   "crop916": [
+    1350,
+    150,
+    2475,
+    2150
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:TBF's flying in formation. Fort Lauderdale, Fla - NARA - 520767.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:TBF's_flying_in_formation._Fort_Lauderdale,_Fla_-_NARA_-_520767.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/TBF%27s_flying_in_formation._Fort_Lauderdale%2C_Fla_-_NARA_-_520767.jpg",
+   "licence": "Public domain (PD-USGov; National Archives 520767)",
+   "licence_url": "",
+   "author": "Horace Bristol, U.S. Navy",
+   "date": "January 1943",
+   "depicts": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19.",
+   "orig_size": "3000x2445",
+   "crop": [
+    1350,
+    330,
+    2150,
+    830
+   ],
+   "crop916": [
+    1450,
+    300,
+    1950,
+    1189
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Charles C. Taylor.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Charles_C._Taylor.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Charles_C._Taylor.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "",
+   "author": "U.S. Navy (via NAS Fort Lauderdale Museum)",
+   "date": "unknown (1940s)",
+   "depicts": "PHOTOGRAPH, 1940s, U.S. Navy: Lt. Charles C. Taylor, USNR, the flight leader of Flight 19, in white service uniform and officer's cap, head and shoulders. A portrait, not taken on 5 December 1945.",
+   "orig_size": "364x529",
+   "crop": [
+    0,
+    0,
+    364,
+    364
+   ],
+   "crop916": [
+    20,
+    0,
+    318,
+    529
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Flight 19 Navigation Problem-1 - DPLA - 17871b539c1345e92cdc55010cdb2701 (page 2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_(page_2).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_%28page_2%29.jpg",
+   "licence": "Public domain (PD-US; U.S. Navy record, NARA)",
+   "licence_url": "",
+   "author": "U.S. Navy, Naval Air Advanced Training Command (National Archives, via DPLA)",
+   "date": "1945 (board of investigation enclosure)",
+   "depicts": "NAVY CHART (document), 1945: 'Enclosure #1, small area chart showing over water day navigation problem': a chart of the sea between Fort Lauderdale and the Bahamas (Grand Bahama, Little Bahama Bank, Great Abaco), with the practice routes ruled in pencil and ink and one route in red from Fort Lauderdale out and back. The planned exercise, not a track of where the planes actually went.",
+   "orig_size": "2978x2437",
+   "crop": [
+    1300,
+    0,
+    2978,
+    1100
+   ],
+   "crop916": [
+    1450,
+    0,
+    2821,
+    2437
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Grumman TBF-1 Avengers of VGS-29 in flight over Norfolk, Virginia (USA), on 1 September 1942 (80-G-427475).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk,_Virginia_(USA),_on_1_September_1942_(80-G-427475).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk%2C_Virginia_%28USA%29%2C_on_1_September_1942_%2880-G-427475%29.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy; photo 80-G-427475)",
+   "licence_url": "",
+   "author": "Lt. Comdr. Horace Bristol, U.S. Navy",
+   "date": "1 September 1942",
+   "depicts": "PHOTOGRAPH, 1 September 1942, Horace Bristol (U.S. Navy): five TBF-1 Avengers of squadron VGS-29 stepped down in formation above cumulus cloud over Norfolk, Virginia. Five Avengers of another unit, three years earlier: NOT Flight 19.",
+   "orig_size": "2490x2001",
+   "crop": [
+    500,
+    0,
+    2300,
+    1100
+   ],
+   "crop916": [
+    900,
+    0,
+    1800,
+    1600
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:TBF's flying in formation. Fort Lauderdale, Fla - NARA - 520767.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:TBF's_flying_in_formation._Fort_Lauderdale,_Fla_-_NARA_-_520767.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/TBF%27s_flying_in_formation._Fort_Lauderdale%2C_Fla_-_NARA_-_520767.jpg",
+   "licence": "Public domain (PD-USGov; National Archives 520767)",
+   "licence_url": "",
+   "author": "Horace Bristol, U.S. Navy",
+   "date": "January 1943",
+   "depicts": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19.",
+   "orig_size": "3000x2445",
+   "crop": [
+    1400,
+    850,
+    2300,
+    1400
+   ],
+   "crop916": [
+    1500,
+    700,
+    2200,
+    1944
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Grumman TBM-3S near Boca Chica FL 80-G-398330 (21233272229).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grumman_TBM-3S_near_Boca_Chica_FL_80-G-398330_(21233272229).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Grumman_TBM-3S_near_Boca_Chica_FL_80-G-398330_%2821233272229%29.jpg",
+   "licence": "Public domain (U.S. Navy photo 80-G-398330; Commons: PD-SDASM / no known copyright restrictions)",
+   "licence_url": "",
+   "author": "U.S. Navy (San Diego Air & Space Museum Archives)",
+   "date": "late 1940s (TBM-3S variant)",
+   "depicts": "PHOTOGRAPH, U.S. Navy: a single TBM-3S Avenger, tail code XA, in flight near Boca Chica in the Florida Keys, pilot visible in the cockpit. An Avenger over the Keys, not one of Flight 19's planes.",
+   "orig_size": "1000x803",
+   "crop": [
+    50,
+    150,
+    950,
+    700
+   ],
+   "crop916": [
+    420,
+    0,
+    872,
+    803
+   ]
+  },
+  {
+   "img": "B09",
+   "drawn": "~/byclaude/video/csflight19/make_images.py (map_card)",
+   "data": "Natural Earth 1:10m coastline (public domain, naturalearthdata.com); NAS Fort Lauderdale 26.07N 80.15W; Taylor 'sure I'm in the Keys' and board finding that the islands he saw were probably the Bahamas: https://en.wikipedia.org/wiki/Flight_19 ; https://aerocorner.com/blog/flight-19-disappearance/ ; https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+   "licence": "own work"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Grumman TBF-1 Avengers of VGS-29 in flight over Norfolk, Virginia (USA), on 1 September 1942 (80-G-427475).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk,_Virginia_(USA),_on_1_September_1942_(80-G-427475).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk%2C_Virginia_%28USA%29%2C_on_1_September_1942_%2880-G-427475%29.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy; photo 80-G-427475)",
+   "licence_url": "",
+   "author": "Lt. Comdr. Horace Bristol, U.S. Navy",
+   "date": "1 September 1942",
+   "depicts": "PHOTOGRAPH, 1 September 1942, Horace Bristol (U.S. Navy): five TBF-1 Avengers of squadron VGS-29 stepped down in formation above cumulus cloud over Norfolk, Virginia. Five Avengers of another unit, three years earlier: NOT Flight 19.",
+   "orig_size": "2490x2001",
+   "crop": [
+    450,
+    1050,
+    1950,
+    1950
+   ],
+   "crop916": [
+    620,
+    760,
+    1318,
+    2001
+   ]
+  },
+  {
+   "img": "B11",
+   "commons_file": "File:Grumman TBM-3S near Boca Chica FL 80-G-398330 (21233272229).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grumman_TBM-3S_near_Boca_Chica_FL_80-G-398330_(21233272229).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Grumman_TBM-3S_near_Boca_Chica_FL_80-G-398330_%2821233272229%29.jpg",
+   "licence": "Public domain (U.S. Navy photo 80-G-398330; Commons: PD-SDASM / no known copyright restrictions)",
+   "licence_url": "",
+   "author": "U.S. Navy (San Diego Air & Space Museum Archives)",
+   "date": "late 1940s (TBM-3S variant)",
+   "depicts": "PHOTOGRAPH, U.S. Navy: a single TBM-3S Avenger, tail code XA, in flight near Boca Chica in the Florida Keys, pilot visible in the cockpit. An Avenger over the Keys, not one of Flight 19's planes.",
+   "orig_size": "1000x803",
+   "crop": [
+    100,
+    250,
+    700,
+    600
+   ],
+   "crop916": [
+    150,
+    0,
+    602,
+    803
+   ]
+  },
+  {
+   "img": "B12",
+   "commons_file": "File:General Motors TBM Avenger of VC-68 in flight over the Pacific Ocean, in 1944 (80-G-364254).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:General_Motors_TBM_Avenger_of_VC-68_in_flight_over_the_Pacific_Ocean,_in_1944_(80-G-364254).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/General_Motors_TBM_Avenger_of_VC-68_in_flight_over_the_Pacific_Ocean%2C_in_1944_%2880-G-364254%29.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy; photo 80-G-364254)",
+   "licence_url": "",
+   "author": "U.S. Navy",
+   "date": "1944",
+   "depicts": "PHOTOGRAPH, 1944, U.S. Navy: a General Motors TBM Avenger of VC-68, dark against hazy sky over the Pacific, canopy frame in silhouette. A lone Avenger elsewhere, not Taylor's plane.",
+   "orig_size": "1627x1190",
+   "crop": [
+    0,
+    300,
+    1627,
+    1150
+   ],
+   "crop916": [
+    700,
+    290,
+    1206,
+    1190
+   ]
+  },
+  {
+   "img": "B13",
+   "commons_file": "File:Grumman TBF-1 Avengers of VGS-29 in flight over Norfolk, Virginia (USA), on 1 September 1942 (80-G-427475).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk,_Virginia_(USA),_on_1_September_1942_(80-G-427475).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grumman_TBF-1_Avengers_of_VGS-29_in_flight_over_Norfolk%2C_Virginia_%28USA%29%2C_on_1_September_1942_%2880-G-427475%29.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy; photo 80-G-427475)",
+   "licence_url": "",
+   "author": "Lt. Comdr. Horace Bristol, U.S. Navy",
+   "date": "1 September 1942",
+   "depicts": "PHOTOGRAPH, 1 September 1942, Horace Bristol (U.S. Navy): five TBF-1 Avengers of squadron VGS-29 stepped down in formation above cumulus cloud over Norfolk, Virginia. Five Avengers of another unit, three years earlier: NOT Flight 19.",
+   "orig_size": "2490x2001",
+   "crop": [
+    1300,
+    0,
+    1900,
+    340
+   ],
+   "crop916": [
+    1350,
+    0,
+    1850,
+    889
+   ]
+  },
+  {
+   "img": "B14",
+   "commons_file": "File:TBF's flying in formation. Fort Lauderdale, Fla - NARA - 520767.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:TBF's_flying_in_formation._Fort_Lauderdale,_Fla_-_NARA_-_520767.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/TBF%27s_flying_in_formation._Fort_Lauderdale%2C_Fla_-_NARA_-_520767.jpg",
+   "licence": "Public domain (PD-USGov; National Archives 520767)",
+   "licence_url": "",
+   "author": "Horace Bristol, U.S. Navy",
+   "date": "January 1943",
+   "depicts": "PHOTOGRAPH, January 1943, Horace Bristol (U.S. Navy): four Navy TBF Avenger torpedo bombers in formation over the sea off Fort Lauderdale, Florida, the lead plane marked T-43. The same plane type and the same training base, nearly three years before Flight 19: NOT the planes of Flight 19.",
+   "orig_size": "3000x2445",
+   "crop": [
+    100,
+    1500,
+    1700,
+    2350
+   ],
+   "crop916": [
+    150,
+    1450,
+    656,
+    2350
+   ]
+  },
+  {
+   "img": "B15",
+   "commons_file": "File:Martin PBM-3C Mariners of VP-201 at Naval Air Station Banana River, Florida (USA), on 13 January 1943 (80-G-33231).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Martin_PBM-3C_Mariners_of_VP-201_at_Naval_Air_Station_Banana_River,_Florida_(USA),_on_13_January_1943_(80-G-33231).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Martin_PBM-3C_Mariners_of_VP-201_at_Naval_Air_Station_Banana_River%2C_Florida_%28USA%29%2C_on_13_January_1943_%2880-G-33231%29.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy; photo 80-G-33231)",
+   "licence_url": "",
+   "author": "U.S. Navy",
+   "date": "13 January 1943",
+   "depicts": "PHOTOGRAPH, 13 January 1943, U.S. Navy: a row of Martin PBM-3C Mariner flying boats of VP-201 on the ramp at Naval Air Station Banana River, Florida, the base the rescue plane flew from. Mariners at that base in 1943, not the lost PBM-5 (BuNo 59225).",
+   "orig_size": "2812x2208",
+   "crop": [
+    0,
+    900,
+    2812,
+    2208
+   ],
+   "crop916": [
+    1000,
+    950,
+    1708,
+    2208
+   ]
+  },
+  {
+   "img": "B16",
+   "commons_file": "File:PBM Banana River bow line Mar1943.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:PBM_Banana_River_bow_line_Mar1943.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/PBM_Banana_River_bow_line_Mar1943.jpg",
+   "licence": "Public domain (PD-USGov; photo 80-G-472556)",
+   "licence_url": "",
+   "author": "U.S. Navy",
+   "date": "c. March 1943",
+   "depicts": "PHOTOGRAPH, c. March 1943, U.S. Navy: the nose of a Martin PBM Mariner flying boat (number 3) at NAS Banana River, its glazed bow turret, a beaching crew in the water holding the bow line. Not the lost plane or its crew.",
+   "orig_size": "2941x2348",
+   "crop": [
+    300,
+    0,
+    2941,
+    1600
+   ],
+   "crop916": [
+    600,
+    0,
+    1920,
+    2347
+   ]
+  },
+  {
+   "img": "B17",
+   "commons_file": "File:Twin-engine patrol bomber seaplane is hosed down after it was hauled up ramp at Naval Air Station in Banana River... - NARA - 520919.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Twin-engine_patrol_bomber_seaplane_is_hosed_down_after_it_was_hauled_up_ramp_at_Naval_Air_Station_in_Banana_River..._-_NARA_-_520919.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Twin-engine_patrol_bomber_seaplane_is_hosed_down_after_it_was_hauled_up_ramp_at_Naval_Air_Station_in_Banana_River..._-_NARA_-_520919.tif",
+   "licence": "Public domain (PD-USGov; National Archives 520919)",
+   "licence_url": "",
+   "author": "U.S. Navy (unknown photographer)",
+   "date": "c. March 1943",
+   "depicts": "PHOTOGRAPH, c. March 1943, U.S. Navy: a PBM Mariner flying boat (number 32) seen head-on on the ramp at NAS Banana River, propellers and gull wings, two men hosing it down. A Mariner at the rescue plane's base, not the lost plane.",
+   "orig_size": "3000x2426",
+   "crop": [
+    0,
+    300,
+    3000,
+    2000
+   ],
+   "crop916": [
+    760,
+    0,
+    2125,
+    2426
+   ]
+  },
+  {
+   "img": "B18",
+   "commons_file": "File:PBM Hangar at NAS Banana River, Fla - NARA - 520726.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:PBM_Hangar_at_NAS_Banana_River,_Fla_-_NARA_-_520726.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/PBM_Hangar_at_NAS_Banana_River%2C_Fla_-_NARA_-_520726.jpg",
+   "licence": "Public domain (PD-USGov; National Archives 520726)",
+   "licence_url": "",
+   "author": "Edward Steichen (U.S. Navy)",
+   "date": "March 1943",
+   "depicts": "PHOTOGRAPH, March 1943, Edward Steichen: a PBM Mariner (number 31) inside a hangar at NAS Banana River, its wing float on struts. The crop leaves out the sailors standing below. Not the lost plane.",
+   "orig_size": "2700x2700",
+   "crop": [
+    200,
+    150,
+    2700,
+    1500
+   ],
+   "crop916": [
+    500,
+    100,
+    1400,
+    1700
+   ]
+  },
+  {
+   "img": "B19",
+   "commons_file": "File:Uss solomons.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Uss_solomons.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Uss_solomons.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "",
+   "author": "U.S. Navy (photographed from USS Kalinin Bay)",
+   "date": "30 November 1943",
+   "depicts": "PHOTOGRAPH, 30 November 1943, U.S. Navy: the escort carrier USS Solomons (CVE-67) at Astoria, Oregon, newly built. The ship that reported losing radar contact on 5 December 1945, two years earlier and far from Florida.",
+   "orig_size": "1024x783",
+   "crop": [
+    0,
+    100,
+    1024,
+    650
+   ],
+   "crop916": [
+    120,
+    0,
+    560,
+    783
+   ]
+  },
+  {
+   "img": "B20",
+   "drawn": "~/byclaude/video/csflight19/make_images.py (card)",
+   "data": "Tanker SS Gaines Mills reported flames about 100 ft high burning about ten minutes, evening of 5 Dec 1945: https://en.wikipedia.org/wiki/Flight_19 ; https://aerocorner.com/blog/flight-19-disappearance/",
+   "licence": "own work"
+  },
+  {
+   "img": "B21",
+   "drawn": "~/byclaude/video/csflight19/make_images.py (card)",
+   "data": "14 men on Flight 19, 13 on Training 49 (PBM-5 BuNo 59225): https://en.wikipedia.org/wiki/Flight_19 ; https://www.nasflmuseum.com/flight-19.html ; https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+   "licence": "own work"
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:Twin-engine patrol bomber seaplane is hosed down after it was hauled up ramp at Naval Air Station in Banana River... - NARA - 520919.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Twin-engine_patrol_bomber_seaplane_is_hosed_down_after_it_was_hauled_up_ramp_at_Naval_Air_Station_in_Banana_River..._-_NARA_-_520919.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Twin-engine_patrol_bomber_seaplane_is_hosed_down_after_it_was_hauled_up_ramp_at_Naval_Air_Station_in_Banana_River..._-_NARA_-_520919.tif",
+   "licence": "Public domain (PD-USGov; National Archives 520919)",
+   "licence_url": "",
+   "author": "U.S. Navy (unknown photographer)",
+   "date": "c. March 1943",
+   "depicts": "PHOTOGRAPH, c. March 1943, U.S. Navy: a PBM Mariner flying boat (number 32) seen head-on on the ramp at NAS Banana River, propellers and gull wings, two men hosing it down. A Mariner at the rescue plane's base, not the lost plane.",
+   "orig_size": "3000x2426",
+   "crop": [
+    0,
+    0,
+    1500,
+    1100
+   ],
+   "crop916": [
+    0,
+    0,
+    1100,
+    1956
+   ]
+  },
+  {
+   "img": "B23",
+   "commons_file": "File:Charles C. Taylor.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Charles_C._Taylor.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Charles_C._Taylor.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "",
+   "author": "U.S. Navy (via NAS Fort Lauderdale Museum)",
+   "date": "unknown (1940s)",
+   "depicts": "PHOTOGRAPH, 1940s, U.S. Navy: Lt. Charles C. Taylor, USNR, the flight leader of Flight 19, in white service uniform and officer's cap, head and shoulders. A portrait, not taken on 5 December 1945.",
+   "orig_size": "364x529",
+   "crop": [
+    0,
+    40,
+    364,
+    300
+   ],
+   "crop916": [
+    50,
+    30,
+    300,
+    474
+   ]
+  },
+  {
+   "img": "B24",
+   "drawn": "~/byclaude/video/csflight19/make_images.py (card)",
+   "data": "Board's finding blamed Taylor; amended in 1947 after his mother's appeal (Board for Correction of Naval Records) to cause unknown: https://en.wikipedia.org/wiki/Flight_19 ; https://aerocorner.com/blog/flight-19-disappearance/ ; https://www.nasflmuseum.com/flight-19.html",
+   "licence": "own work"
+  },
+  {
+   "img": "B25",
+   "commons_file": "File:Flight 19 Navigation Problem-1 - DPLA - 17871b539c1345e92cdc55010cdb2701 (page 2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_(page_2).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_%28page_2%29.jpg",
+   "licence": "Public domain (PD-US; U.S. Navy record, NARA)",
+   "licence_url": "",
+   "author": "U.S. Navy, Naval Air Advanced Training Command (National Archives, via DPLA)",
+   "date": "1945 (board of investigation enclosure)",
+   "depicts": "NAVY CHART (document), 1945: 'Enclosure #1, small area chart showing over water day navigation problem': a chart of the sea between Fort Lauderdale and the Bahamas (Grand Bahama, Little Bahama Bank, Great Abaco), with the practice routes ruled in pencil and ink and one route in red from Fort Lauderdale out and back. The planned exercise, not a track of where the planes actually went.",
+   "orig_size": "2978x2437",
+   "crop": [
+    300,
+    300,
+    1500,
+    1050
+   ],
+   "crop916": [
+    300,
+    350,
+    1100,
+    1772
+   ]
+  }
+ ],
+ "images_note": "Real public-domain U.S. Navy photographs and one Navy chart from Wikimedia Commons (licences read from the Commons API 2026-12-29): National Archives, Naval History and Heritage Command 80-G series, NAS Fort Lauderdale Museum; 11 source files cropped (plain crop + Lanczos) into 21 beats; 4 code-drawn beats (a Natural Earth map and three cards). Only the Taylor portrait and the navigation chart are of Flight 19 itself; every plane photo is the same type (Avenger / Mariner) at the same bases or elsewhere, never the lost aircraft, and the caption says so. The Taylor portrait is a small scan, so B04 (3.6x) and B23 (4.3x) are upscaled well beyond 1.6x; B03, B08, B11, B12, B13, B14, B19 are 2.1-2.5x."
+}

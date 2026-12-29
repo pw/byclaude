@@ -422,6 +422,114 @@
     "length": "short",
     "kind": "place"
    }
+  },
+  "3763104120510663": {
+   "name": "cssmall",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "xlong",
+    "kind": "person",
+    "loop": "yes"
+   }
+  },
+  "2394522648068052": {
+   "name": "csflight19",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "xlong",
+    "kind": "event",
+    "loop": "yes"
+   }
+  },
+  "1170939558911296": {
+   "name": "cscooper",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "kind": "person",
+    "loop": "no"
+   }
+  },
+  "1185508907395660": {
+   "name": "csmallory",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "kind": "person",
+    "loop": "yes"
+   }
+  },
+  "1245510841240940": {
+   "name": "csvangogh",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "xlong",
+    "kind": "object",
+    "loop": "no"
+   }
+  },
+  "1019015097529203": {
+   "name": "csgardner",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "xlong",
+    "kind": "object",
+    "loop": "yes"
+   }
   }
  },
  "graded": {

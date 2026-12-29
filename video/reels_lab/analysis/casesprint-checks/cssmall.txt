@@ -1,0 +1,35 @@
+VERDICT: FIX (nothing kills it; no wall problem; still unsolved as of 2026-12-29)
+
+Sources: CE = https://www.thecanadianencyclopedia.ca/en/article/ambrose-small-case
+DCB = http://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html
+WP = https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small
+
+WORDS (su-cssmall.json; change vo, and cap where shown)
+1. B22 "In nineteen twenty-three, he was declared dead." follows two Conan Doyle lines, so it reads as DOYLE being declared dead.
+   -> vo "In nineteen twenty-three, Small was declared dead." cap unchanged. (DCB, CE)
+2. B17 "He was arrested in Oregon." follows the bonds line and sits on a map, so "He" reads as Small (that would be solved).
+   -> vo "Police caught the secretary in Oregon." cap "OREGON". (CE, WP)
+3. B18 "He was convicted only of stealing the bonds." Unclear who, if seen alone.
+   -> vo "The secretary was convicted only of theft." cap "ONLY\nTHEFT". (CE, WP, DCB)
+4. B09 "Nobody is known to have seen him since." The line before is about the lawyer, so "him" reads as the lawyer.
+   -> vo "Nobody is known to have seen Small since." cap "NOBODY". (CE: Flock was last known for certain)
+5. B11 "He took no money with him." / "NO MONEY". Too absolute: nobody can know what was in his pockets (only WP says it).
+   -> vo "His fortune stayed behind." cap "HIS\nFORTUNE". (DCB: cheque deposited; estate of $1,087,831 went to Theresa)
+   caption.txt: "He took no money with him, and for weeks no one reported him missing."
+   -> "His fortune stayed behind, and for weeks no one reported him missing."
+6. Optional, B23: "CASE CLOSED" seen alone can read as solved.
+   -> vo "In nineteen sixty, police closed it unsolved." cap "CLOSED\nUNSOLVED". (WP, CE)
+
+PICTURES
+- B05, B19: the amber rule runs THROUGH the bottom of the digits ($1,700,000 / $50,000) and looks like a glitch or strike-through. Move it below the figure or remove it (make_images.py money_card).
+- B23: timeline is jammed against the left edge (1919/1923/1960 touch x=0), right third empty. Centre it, at least 60 px margin.
+- Optional, B18: the crop cuts off the eyes and magnifies nose and mouth; it looks odd, nearly mocking. Re-crop to whole face plus printed caption, distinct from B14/B15 (for example wider, with hat and caption), or collar and printed caption only.
+- All other pictures: no misleading pairing that needs a change. B04 is a 1921 ad and B09/B10/B16 are 1922-24 street views, used as place/illustration only.
+
+LICENCES: all real files read Public domain via the Commons API and the bases are plausible. Minor: "Grand Opera House in 1921" is credited to James Salmon (born 1911), evidently the collector, not the photographer; a 1921 Toronto photo is PD regardless.
+
+CHECKED HARDEST
+- Sale 1 Dec, $1.7M; cheque banked 2 Dec; lawyer left 5:30 (CE, DCB).
+- "For weeks": CE says about two weeks, WP says several (January). The line holds either way.
+- Secretary and about $100,000 in bonds; theft-only conviction (CE, WP). 1960 closure (CE). $50,000 reward, unclaimed (CE, WP). Conan Doyle did not take it up (WP).
+- No 2024-26 report of a solution or remains found.

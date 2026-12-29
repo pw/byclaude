@@ -1,0 +1,172 @@
+{
+ "out": "short-su-csflight19",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 06 · FLIGHT 19",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "beats": [
+  {
+   "src": "csflight19",
+   "img": "B01",
+   "vo": "Five Navy planes set out on this route and vanished.",
+   "cap": "NAVY PLANES\nVANISHED",
+   "amber": true
+  },
+  {
+   "src": "csflight19",
+   "img": "B02",
+   "vo": "Fort Lauderdale, December fifth, nineteen forty-five.",
+   "cap": "DECEMBER 5\n1945"
+  },
+  {
+   "src": "csflight19",
+   "img": "B03",
+   "vo": "Five Avengers took off.",
+   "cap": "FIVE\nAVENGERS"
+  },
+  {
+   "src": "csflight19",
+   "img": "B04",
+   "vo": "Fourteen men, led by Charles Taylor.",
+   "cap": "CHARLES\nTAYLOR"
+  },
+  {
+   "src": "csflight19",
+   "img": "B05",
+   "vo": "A practice loop over the Bahamas.",
+   "cap": "BAHAMAS"
+  },
+  {
+   "src": "csflight19",
+   "img": "B06",
+   "vo": "Ninety minutes in, a radio call.",
+   "cap": "NINETY\nMINUTES"
+  },
+  {
+   "src": "csflight19",
+   "img": "B07",
+   "vo": "Taylor said: both of my compasses are out.",
+   "cap": "COMPASSES\nARE OUT",
+   "amber": true
+  },
+  {
+   "src": "csflight19",
+   "img": "B08",
+   "vo": "He was sure he was in the Keys.",
+   "cap": "THE\nKEYS"
+  },
+  {
+   "src": "csflight19",
+   "img": "B09",
+   "vo": "He was probably over the Bahamas.",
+   "cap": "PROBABLY\nTHE BAHAMAS"
+  },
+  {
+   "src": "csflight19",
+   "img": "B10",
+   "vo": "He led them northeast, out to sea.",
+   "cap": "NORTHEAST"
+  },
+  {
+   "src": "csflight19",
+   "img": "B11",
+   "vo": "One voice said west meant home.",
+   "cap": "WEST"
+  },
+  {
+   "src": "csflight19",
+   "img": "B12",
+   "vo": "Later, Taylor told his pilots:",
+   "cap": "TOLD HIS\nPILOTS"
+  },
+  {
+   "src": "csflight19",
+   "img": "B13",
+   "vo": "When the first plane drops below ten gallons,",
+   "cap": "TEN\nGALLONS"
+  },
+  {
+   "src": "csflight19",
+   "img": "B14",
+   "vo": "we all go down together.",
+   "cap": "GO DOWN\nTOGETHER"
+  },
+  {
+   "src": "csflight19",
+   "img": "B15",
+   "vo": "Then a rescue plane went looking.",
+   "cap": "RESCUE\nPLANE",
+   "amber": true
+  },
+  {
+   "src": "csflight19",
+   "img": "B16",
+   "vo": "A flying boat, thirteen men aboard.",
+   "cap": "THIRTEEN\nMEN"
+  },
+  {
+   "src": "csflight19",
+   "img": "B17",
+   "vo": "It radioed once, three minutes out.",
+   "cap": "RADIOED\nONCE"
+  },
+  {
+   "src": "csflight19",
+   "img": "B18",
+   "vo": "Then it was never heard again.",
+   "cap": "NEVER\nHEARD"
+  },
+  {
+   "src": "csflight19",
+   "img": "B19",
+   "vo": "A carrier's radar lost the rescue plane.",
+   "cap": "RADAR"
+  },
+  {
+   "src": "csflight19",
+   "img": "B20",
+   "vo": "A tanker saw hundred-foot flames.",
+   "cap": "FLAMES"
+  },
+  {
+   "src": "csflight19",
+   "img": "B21",
+   "vo": "All twenty-seven men were lost.",
+   "cap": "27\nMEN"
+  },
+  {
+   "src": "csflight19",
+   "img": "B22",
+   "vo": "They searched a quarter million square miles.",
+   "cap": "QUARTER\nMILLION"
+  },
+  {
+   "src": "csflight19",
+   "img": "B23",
+   "vo": "The Navy first blamed Taylor.",
+   "cap": "BLAMED\nTAYLOR"
+  },
+  {
+   "src": "csflight19",
+   "img": "B24",
+   "vo": "His mother fought it. Cause: unknown.",
+   "cap": "CAUSE\nUNKNOWN"
+  },
+  {
+   "src": "csflight19",
+   "img": "B25",
+   "vo": "The planes have never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn"
+}

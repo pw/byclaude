@@ -1,0 +1,826 @@
+{
+ "title": "Case 03: Van Gogh's lost self-portrait",
+ "subtitle": "The Painter on the Road to Tarascon went into a salt mine in 1945 and has never been found.",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Van Gogh went missing in a salt mine in nineteen forty-five.",
+   "cap": "MISSING\n1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "A printed colour reproduction (1977 book) of 'The Painter on the Road to Tarascon', the lost 1888 painting itself. It is a COPY of the painting, never the painting; the copy is named a copy at B04."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Arles, France, summer eighteen eighty-eight.",
+   "cap": "ARLES\n1888",
+   "amber": false,
+   "img": "B02",
+   "picture": "The Roman arena at Arles, a photochrom print made between 1890 and 1900. Not 1888; illustrates the town only."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He worked in this yellow house.",
+   "cap": "YELLOW HOUSE",
+   "amber": false,
+   "img": "B03",
+   "picture": "Van Gogh's own painting 'The Yellow House (The Street)', September 1888 (Van Gogh Museum): the house he rented in Arles."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "This printed copy shows him walking to work.",
+   "cap": "PRINTED COPY",
+   "amber": false,
+   "img": "B04",
+   "picture": "Closer crop of the same printed reproduction as B01: the painter walking with his gear. Named in the VO as a printed copy."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He wrote of hauling boxes, sticks, a canvas.",
+   "cap": "BOXES\nSTICKS",
+   "amber": false,
+   "img": "B05",
+   "picture": "Detail of the same reproduction: the load on his back (canvas, boxes, stick). A copy, not the painting."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "He drew the Tarascon road too.",
+   "cap": "TARASCON",
+   "amber": false,
+   "img": "B06",
+   "picture": "Van Gogh's reed-pen drawing 'The Road to Tarascon', summer 1888 (Guggenheim): the same road, a different work, not the lost painting."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "In nineteen twelve, Magdeburg's museum bought the painting.",
+   "cap": "1912",
+   "amber": false,
+   "img": "B07",
+   "picture": "Postcard of the Kaiser Friedrich Museum, Magdeburg, c. 1907, five years before the 1912 purchase; the museum building only."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Among the first Van Goghs in any museum.",
+   "cap": "AMONG\nTHE FIRST",
+   "amber": false,
+   "img": "B08",
+   "picture": "The right wing of the same c. 1907 postcard (a different crop)."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Then war came. Museums hid art underground.",
+   "cap": "UNDERGROUND",
+   "amber": false,
+   "img": "B09",
+   "picture": "US soldiers with Manet's 'In the Conservatory' found in the Merkers mine, 25 April 1945 (US Army photo). ANOTHER mine and another painting: it illustrates art hidden underground in wartime Germany; it is NOT Stassfurt and NOT the Van Gogh."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "Over four hundred paintings went into a salt mine.",
+   "cap": "400\nPAINTINGS",
+   "amber": false,
+   "img": "B10",
+   "picture": "Stassfurt postcard from before 1925: miners working the kainite (potash salt) in a Stassfurt mine. Decades before 1945; not the store, not the paintings. Scaled 1.91x (a bend; no larger PD photo of the Stassfurt mines found)."
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "Stassfurt. Fifteen hundred feet down.",
+   "cap": "1,500 FEET",
+   "amber": false,
+   "img": "B11",
+   "picture": "Code-drawn depth diagram: Stassfurt ground level, a shaft, the store about 1,500 ft (460 m) down in shaft six of the Neu-Stassfurt salt mine. A diagram, not to scale across; not a photo.",
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_depth",
+   "data": "mmwf.org (1500 ft / 460 m, shaft six, 30 km); theartnewspaper.com 2020-11-27 (460 m, Neu-Stassfurt)",
+   "licence": "own work"
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "April nineteen forty-five. Fire broke out below.",
+   "cap": "FIRE",
+   "amber": false,
+   "img": "B12",
+   "picture": "The right half of the same pre-1925 Stassfurt mine postcard (a different crop). Not the 1945 fire; nothing is burning in it. Scaled 1.91x (bend)."
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "It burned for four days.",
+   "cap": "4 DAYS",
+   "amber": false,
+   "img": "B13",
+   "picture": "Code-drawn April/May 1945 calendar marking the first fire, 12-15 April (four days from 12 April). A diagram.",
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_calendar(first)",
+   "data": "mmwf.org (US forces at midday 12 April; fire a couple of hours later, four days)",
+   "licence": "own work"
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "Then a second fire. Two weeks.",
+   "cap": "SECOND\nFIRE",
+   "amber": true,
+   "img": "B14",
+   "picture": "Same calendar with the second fire marked from 30 April for about two weeks (to about 13 May; end date approximate). A diagram.",
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_calendar(second)",
+   "data": "mmwf.org (second fire 30 April, two weeks); theartnewspaper.com 2020-11-27",
+   "licence": "own work"
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "A Monuments Man found the contents in ashes.",
+   "cap": "ASHES",
+   "amber": false,
+   "img": "B15",
+   "picture": "Code-drawn quote card: 'Entirely reduced to ashes', Monuments Man Maj. Michael C. Ross on the Neu-Stassfurt store, May 1945, as quoted by the Monuments Men and Women Foundation. Says nothing about the Van Gogh specifically.",
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_quote",
+   "data": "mmwf.org",
+   "licence": "own work"
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "But not everything was lost.",
+   "cap": "NOT\nEVERYTHING",
+   "amber": true,
+   "img": "B16",
+   "picture": "Left side of the same c. 1907 Kaiser Friedrich Museum postcard (third, different crop: printed title, left wing, square). The museum, c. 1907; not anything recovered from the mine."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "A Martin Luther manuscript from the mine",
+   "cap": "MARTIN\nLUTHER",
+   "amber": false,
+   "img": "B17",
+   "picture": "Lucas Cranach the Elder, portrait of Martin Luther, 1528. A portrait of Luther, NOT the manuscript recovered from the mine."
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "turned up after the war.",
+   "cap": "AFTER\nTHE WAR",
+   "amber": false,
+   "img": "B18",
+   "picture": "Face detail of the same Luther portrait (a different crop). Not the manuscript."
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "No one ever proved the Van Gogh burned.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B19",
+   "picture": "Left tree and field from the same 1977 printed reproduction of the lost painting (a different crop). A copy, not the painting."
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "It is still on a most-wanted list.",
+   "cap": "MOST\nWANTED",
+   "amber": false,
+   "img": "B20",
+   "picture": "Right tree and sky from the same 1977 printed reproduction (a different crop). A copy, not the painting."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "All we have are photographs and printed copies.",
+   "cap": "PHOTOGRAPHS",
+   "amber": false,
+   "img": "B21",
+   "picture": "Lower part of the same 1977 printed reproduction: the painter's shadow on the road. A copy."
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "The painting itself has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B22",
+   "picture": "The figure's head and straw hat from the same 1977 printed reproduction of the lost painting (a different crop). A copy, not the painting."
+  },
+  {
+   "id": "END",
+   "vtype": "end",
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Van Gogh painted 'The Painter on the Road to Tarascon' in Arles in summer 1888; it shows him on his way to work.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war"
+   ]
+  },
+  {
+   "claim": "He described it to Theo as 'a quick sketch I made of myself laden with boxes, sticks, a canvas, on the sunny Tarascon road' (Letter 660, c. 13 August 1888).",
+   "sources": [
+    "https://vangoghletters.org/vg/letters/let660/letter.html",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "He rented the Yellow House in Arles as his studio in 1888 ('He worked in this yellow house').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Yellow_House",
+    "https://www.vangoghmuseum.nl/en/collection/s0032V1962"
+   ]
+  },
+  {
+   "claim": "He also drew 'The Road to Tarascon' (reed pen, summer 1888, Guggenheim).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:GUGG_The_Road_to_Tarascon.jpg",
+    "https://en.wikipedia.org/wiki/List_of_drawings_by_Vincent_van_Gogh"
+   ]
+  },
+  {
+   "claim": "The Kaiser Friedrich Museum in Magdeburg bought it in 1912; it was one of the first Van Gogh paintings to enter a public collection.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war"
+   ]
+  },
+  {
+   "claim": "Fearing bombing, over 400 of Magdeburg's paintings were moved to the Neu-Stassfurt salt mine, about 30 km away, stored about 460 m (1,500 ft) down.",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war"
+   ]
+  },
+  {
+   "claim": "US forces reached the mine at midday on 12 April 1945; a fire broke out a couple of hours later and lasted four days; a second fire broke out on 30 April and lasted two weeks.",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war"
+   ]
+  },
+  {
+   "claim": "Monuments Man Maj. Michael C. Ross visited in May 1945 and noted the contents had been 'entirely reduced to ashes'.",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "Not everything was lost: a Martin Luther manuscript recorded as stored in the mine later turned up after the war (returned to Magdeburg in 1996).",
+   "sources": [
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon"
+   ]
+  },
+  {
+   "claim": "No one has proved the painting burned: the devastation gave no clues as to what had burned or been removed; it is believed destroyed, but some think it may have been looted and survive.",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2020/11/27/hunt-still-on-for-a-van-gogh-self-portrait-lost-deep-in-a-salt-mine-during-the-second-world-war",
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon"
+   ]
+  },
+  {
+   "claim": "It is on the Monuments Men and Women Foundation's WWII Most Wanted list (reward up to $25,000).",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2022/05/13/have-you-seen-these-lost-van-goghs-which-disappeared-during-the-nazi-period"
+   ]
+  },
+  {
+   "claim": "It is known from photographs (photographed in colour in the 1930s) and printed reproductions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Painter_on_the_Road_to_Tarascon",
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg"
+   ]
+  },
+  {
+   "claim": "Status gate 2026-12-29: no recovery reported; still on the MMWF Most Wanted list. (2026 'Tarascon Stagecoach' coverage is a different painting.)",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/van-gogh/the-painter-on-the-way-to-tarascon",
+    "https://www.theartnewspaper.com/2026/08/07/van-goghs-exuberant-tarascon-stagecoach-is-donated-to-los-angeles"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "beat": "B01",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "A printed colour reproduction (1977 book) of 'The Painter on the Road to Tarascon', the lost 1888 painting itself. It is a COPY of the painting, never the painting; the copy is named a copy at B04.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    550,
+    0,
+    2278,
+    3072
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B02",
+   "commons_file": "File:The Arena, Arles, Provence, France-LCCN2001698592.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Arena,_Arles,_Provence,_France-LCCN2001698592.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Arena%2C_Arles%2C_Provence%2C_France-LCCN2001698592.jpg",
+   "licence": "Public domain (PD-US-expired / PD-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:The_Arena,_Arles,_Provence,_France-LCCN2001698592.jpg#Licensing",
+   "author": "Photochrom Print Collection, Detroit Publishing Co. (Library of Congress)",
+   "date": "1890-1900",
+   "depicts": "The Roman arena at Arles, a photochrom print made between 1890 and 1900. Not 1888; illustrates the town only.",
+   "orig_size": [
+    3488,
+    2624
+   ],
+   "fetched_size": [
+    1920,
+    1444
+   ],
+   "crop916": [
+    556,
+    40,
+    1323,
+    1404
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B03",
+   "commons_file": "File:Vincent van Gogh - The yellow house ('The street').jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_yellow_house_('The_street').jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg",
+   "licence": "Public domain (PD-Art)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_yellow_house_('The_street').jpg#Licensing",
+   "author": "Vincent van Gogh (Van Gogh Museum, Amsterdam)",
+   "date": "September 1888",
+   "depicts": "Van Gogh's own painting 'The Yellow House (The Street)', September 1888 (Van Gogh Museum): the house he rented in Arles.",
+   "orig_size": [
+    6917,
+    5366
+   ],
+   "fetched_size": [
+    3840,
+    2979
+   ],
+   "crop916": [
+    1274,
+    0,
+    2950,
+    2979
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B04",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "Closer crop of the same printed reproduction as B01: the painter walking with his gear. Named in the VO as a printed copy.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    900,
+    450,
+    1900,
+    2228
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B05",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "Detail of the same reproduction: the load on his back (canvas, boxes, stick). A copy, not the painting.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    1500,
+    1000,
+    2175,
+    2200
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B06",
+   "commons_file": "File:GUGG The Road to Tarascon.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:GUGG_The_Road_to_Tarascon.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/GUGG_The_Road_to_Tarascon.jpg",
+   "licence": "Public domain (PD-old-auto)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:GUGG_The_Road_to_Tarascon.jpg#Licensing",
+   "author": "Vincent van Gogh (Solomon R. Guggenheim Museum, Thannhauser Collection)",
+   "date": "summer 1888",
+   "depicts": "Van Gogh's reed-pen drawing 'The Road to Tarascon', summer 1888 (Guggenheim): the same road, a different work, not the lost painting.",
+   "orig_size": [
+    3000,
+    2288
+   ],
+   "fetched_size": [
+    3000,
+    2288
+   ],
+   "crop916": [
+    700,
+    0,
+    1987,
+    2288
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B07",
+   "commons_file": "File:Magdeburg, Sachsen-Anhalt - Kaiser-Friedrich-Museum (Zeno Ansichtskarten).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_(Zeno_Ansichtskarten).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Magdeburg%2C_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_%28Zeno_Ansichtskarten%29.jpg",
+   "licence": "Public domain (PD-Art-Zeno)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_(Zeno_Ansichtskarten).jpg#Licensing",
+   "author": "Metz & Lautz GmbH, postcard (Zeno.org)",
+   "date": "c. 1907",
+   "depicts": "Postcard of the Kaiser Friedrich Museum, Magdeburg, c. 1907, five years before the 1912 purchase; the museum building only.",
+   "orig_size": [
+    2143,
+    1410
+   ],
+   "fetched_size": [
+    2143,
+    1410
+   ],
+   "crop916": [
+    830,
+    0,
+    1623,
+    1410
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B08",
+   "commons_file": "File:Magdeburg, Sachsen-Anhalt - Kaiser-Friedrich-Museum (Zeno Ansichtskarten).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_(Zeno_Ansichtskarten).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Magdeburg%2C_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_%28Zeno_Ansichtskarten%29.jpg",
+   "licence": "Public domain (PD-Art-Zeno)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_(Zeno_Ansichtskarten).jpg#Licensing",
+   "author": "Metz & Lautz GmbH, postcard (Zeno.org)",
+   "date": "c. 1907",
+   "depicts": "The right wing of the same c. 1907 postcard (a different crop).",
+   "orig_size": [
+    2143,
+    1410
+   ],
+   "fetched_size": [
+    2143,
+    1410
+   ],
+   "crop916": [
+    1350,
+    166,
+    2050,
+    1410
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B09",
+   "commons_file": "File:Manet's Wintergarden 19450425 NARA 5757184.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Manet's_Wintergarden_19450425_NARA_5757184.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Manet%27s_Wintergarden_19450425_NARA_5757184.jpg",
+   "licence": "Public domain (PD-USGov)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Manet's_Wintergarden_19450425_NARA_5757184.jpg#Licensing",
+   "author": "US Army Signal Corps (NARA 5757184)",
+   "date": "25 April 1945",
+   "depicts": "US soldiers with Manet's 'In the Conservatory' found in the Merkers mine, 25 April 1945 (US Army photo). ANOTHER mine and another painting: it illustrates art hidden underground in wartime Germany; it is NOT Stassfurt and NOT the Van Gogh.",
+   "orig_size": [
+    2991,
+    2400
+   ],
+   "fetched_size": [
+    1920,
+    1541
+   ],
+   "crop916": [
+    830,
+    0,
+    1697,
+    1541
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B10",
+   "commons_file": "File:Stassfurt Abbau im Kainit.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Stassfurt_Abbau_im_Kainit.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stassfurt_Abbau_im_Kainit.jpg",
+   "licence": "Public domain (PD-because (anonymous, 70 years after publication; published before 1925))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Stassfurt_Abbau_im_Kainit.jpg#Licensing",
+   "author": "unknown; postcard, Verlag Gebrüder Schenker, Stassfurt",
+   "date": "before 1925",
+   "depicts": "Stassfurt postcard from before 1925: miners working the kainite (potash salt) in a Stassfurt mine. Decades before 1945; not the store, not the paintings. Scaled 1.91x (a bend; no larger PD photo of the Stassfurt mines found).",
+   "orig_size": [
+    1610,
+    1002
+   ],
+   "fetched_size": [
+    1610,
+    1002
+   ],
+   "crop916": [
+    480,
+    0,
+    1044,
+    1002
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B11",
+   "commons_file": null,
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_depth",
+   "licence": "own work",
+   "depicts": "Code-drawn depth diagram: Stassfurt ground level, a shaft, the store about 1,500 ft (460 m) down in shaft six of the Neu-Stassfurt salt mine. A diagram, not to scale across; not a photo.",
+   "data": "mmwf.org (1500 ft / 460 m, shaft six, 30 km); theartnewspaper.com 2020-11-27 (460 m, Neu-Stassfurt)"
+  },
+  {
+   "beat": "B12",
+   "commons_file": "File:Stassfurt Abbau im Kainit.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Stassfurt_Abbau_im_Kainit.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stassfurt_Abbau_im_Kainit.jpg",
+   "licence": "Public domain (PD-because (anonymous, 70 years after publication; published before 1925))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Stassfurt_Abbau_im_Kainit.jpg#Licensing",
+   "author": "unknown; postcard, Verlag Gebrüder Schenker, Stassfurt",
+   "date": "before 1925",
+   "depicts": "The right half of the same pre-1925 Stassfurt mine postcard (a different crop). Not the 1945 fire; nothing is burning in it. Scaled 1.91x (bend).",
+   "orig_size": [
+    1610,
+    1002
+   ],
+   "fetched_size": [
+    1610,
+    1002
+   ],
+   "crop916": [
+    1000,
+    0,
+    1564,
+    1002
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B13",
+   "commons_file": null,
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_calendar(first)",
+   "licence": "own work",
+   "depicts": "Code-drawn April/May 1945 calendar marking the first fire, 12-15 April (four days from 12 April). A diagram.",
+   "data": "mmwf.org (US forces at midday 12 April; fire a couple of hours later, four days)"
+  },
+  {
+   "beat": "B14",
+   "commons_file": null,
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_calendar(second)",
+   "licence": "own work",
+   "depicts": "Same calendar with the second fire marked from 30 April for about two weeks (to about 13 May; end date approximate). A diagram.",
+   "data": "mmwf.org (second fire 30 April, two weeks); theartnewspaper.com 2020-11-27"
+  },
+  {
+   "beat": "B15",
+   "commons_file": null,
+   "drawn": "/home/exedev/byclaude/video/csvangogh/make_images.py#draw_quote",
+   "licence": "own work",
+   "depicts": "Code-drawn quote card: 'Entirely reduced to ashes', Monuments Man Maj. Michael C. Ross on the Neu-Stassfurt store, May 1945, as quoted by the Monuments Men and Women Foundation. Says nothing about the Van Gogh specifically.",
+   "data": "mmwf.org"
+  },
+  {
+   "beat": "B16",
+   "commons_file": "File:Magdeburg, Sachsen-Anhalt - Kaiser-Friedrich-Museum (Zeno Ansichtskarten).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_(Zeno_Ansichtskarten).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Magdeburg%2C_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_%28Zeno_Ansichtskarten%29.jpg",
+   "licence": "Public domain (PD-Art-Zeno)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Sachsen-Anhalt_-_Kaiser-Friedrich-Museum_(Zeno_Ansichtskarten).jpg#Licensing",
+   "author": "Metz & Lautz GmbH, postcard (Zeno.org)",
+   "date": "c. 1907",
+   "depicts": "Left side of the same c. 1907 Kaiser Friedrich Museum postcard (third, different crop: printed title, left wing, square). The museum, c. 1907; not anything recovered from the mine.",
+   "orig_size": [
+    2143,
+    1410
+   ],
+   "fetched_size": [
+    2143,
+    1410
+   ],
+   "crop916": [
+    0,
+    0,
+    793,
+    1410
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B17",
+   "commons_file": "File:Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg",
+   "licence": "Public domain (PD-Art)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg#Licensing",
+   "author": "Lucas Cranach the Elder (Veste Coburg)",
+   "date": "1528",
+   "depicts": "Lucas Cranach the Elder, portrait of Martin Luther, 1528. A portrait of Luther, NOT the manuscript recovered from the mine.",
+   "orig_size": [
+    2148,
+    3400
+   ],
+   "fetched_size": [
+    2148,
+    3400
+   ],
+   "crop916": [
+    470,
+    300,
+    1770,
+    2611
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B18",
+   "commons_file": "File:Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg",
+   "licence": "Public domain (PD-Art)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg#Licensing",
+   "author": "Lucas Cranach the Elder (Veste Coburg)",
+   "date": "1528",
+   "depicts": "Face detail of the same Luther portrait (a different crop). Not the manuscript.",
+   "orig_size": [
+    2148,
+    3400
+   ],
+   "fetched_size": [
+    2148,
+    3400
+   ],
+   "crop916": [
+    720,
+    600,
+    1520,
+    2022
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B19",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "Left tree and field from the same 1977 printed reproduction of the lost painting (a different crop). A copy, not the painting.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    0,
+    0,
+    1000,
+    1778
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B20",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "Right tree and sky from the same 1977 printed reproduction (a different crop). A copy, not the painting.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    1900,
+    0,
+    2760,
+    1529
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B21",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "Lower part of the same 1977 printed reproduction: the painter's shadow on the road. A copy.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    1300,
+    1116,
+    2400,
+    3072
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  },
+  {
+   "beat": "B22",
+   "commons_file": "File:Vincent Van Gogh 0013.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vincent_Van_Gogh_0013.jpg",
+   "licence": "Public domain (PD-Art (PD-old-100-1923))",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0013.jpg#Licensing",
+   "author": "Vincent van Gogh; colour reproduction scanned from 'In der Provence', R. Piper & Co, Munich, 1977",
+   "date": "painting July-Aug 1888; reproduction printed 1977",
+   "depicts": "The figure's head and straw hat from the same 1977 printed reproduction of the lost painting (a different crop). A copy, not the painting.",
+   "orig_size": [
+    2760,
+    3072
+   ],
+   "fetched_size": [
+    2760,
+    3072
+   ],
+   "crop916": [
+    1050,
+    700,
+    1725,
+    1900
+   ],
+   "note": "crop916 box is in the pixels of the fetched file (fetched_size); Lanczos to 1080x1920"
+  }
+ ],
+ "images_note": "8 different real public-domain files (licences read from the Commons API) + 4 code-drawn beats (B11 depth, B13/B14 fire calendar, B15 quote card). Below the brief's 10-file floor on purpose: after the blind check, surviving self-portraits were removed from lines about the missing painting (truth over the source rules). The lost painting appears ONLY as a 1977 printed colour reproduction, in 7 visibly different crops (B01 whole, B04 figure, B05 load, B19 left tree, B20 right tree, B21 shadow, B22 head and hat), named a printed copy in the VO; this breaks the 4-beats-per-source rule, accepted by reels-owner. Other pictures: Van Gogh's own Yellow House painting and Road to Tarascon drawing (both surviving works, shown only under lines about them), an 1890s photochrom of Arles, a c. 1907 museum postcard (3 crops), a pre-1925 Stassfurt mine postcard, a 1945 US Army photo from ANOTHER mine (Merkers), and Cranach's Luther portrait; none is presented as the painting, the store or the fires. B10/B12 kainit postcard scaled 1.91x (bend, above 1.6x). Not a loop variant."
+}

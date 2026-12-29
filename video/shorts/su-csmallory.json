@@ -1,0 +1,155 @@
+{
+ "out": "short-su-csmallory",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 02 · MALLORY",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn",
+ "beats": [
+  {
+   "src": "csmallory",
+   "img": "B01",
+   "vo": "This man was last seen near Everest's summit.",
+   "cap": "LAST SEEN",
+   "amber": true
+  },
+  {
+   "src": "csmallory",
+   "img": "B02",
+   "vo": "Tibet, June the eighth, nineteen twenty-four.",
+   "cap": "JUNE 8\n1924"
+  },
+  {
+   "src": "csmallory",
+   "img": "B03",
+   "vo": "George Mallory, thirty-seven, on his third expedition.",
+   "cap": "MALLORY"
+  },
+  {
+   "src": "csmallory",
+   "img": "B04",
+   "vo": "With him, Sandy Irvine, twenty-two.",
+   "cap": "SANDY IRVINE"
+  },
+  {
+   "src": "csmallory",
+   "img": "B05",
+   "vo": "They likely carried a camera like this.",
+   "cap": "A CAMERA"
+  },
+  {
+   "src": "csmallory",
+   "img": "B06",
+   "vo": "On June sixth, they left the North Col.",
+   "cap": "NORTH COL"
+  },
+  {
+   "src": "csmallory",
+   "img": "B07",
+   "vo": "On the eighth, they went for the summit.",
+   "cap": "THE SUMMIT"
+  },
+  {
+   "src": "csmallory",
+   "img": "B08",
+   "vo": "Their teammate Noel Odell was climbing below.",
+   "cap": "NOEL ODELL"
+  },
+  {
+   "src": "csmallory",
+   "img": "B09",
+   "vo": "At twelve fifty, the clouds parted.",
+   "cap": "12:50"
+  },
+  {
+   "src": "csmallory",
+   "img": "B10",
+   "vo": "He saw two tiny figures on the ridge.",
+   "cap": "TWO FIGURES"
+  },
+  {
+   "src": "csmallory",
+   "img": "B11",
+   "vo": "About eight hundred feet below the top.",
+   "cap": "800 FEET"
+  },
+  {
+   "src": "csmallory",
+   "img": "B12",
+   "vo": "Going strongly for the top, he reported.",
+   "cap": "GOING STRONGLY"
+  },
+  {
+   "src": "csmallory",
+   "img": "B13",
+   "vo": "Then the cloud closed in.",
+   "cap": "CLOUD"
+  },
+  {
+   "src": "csmallory",
+   "img": "B14",
+   "vo": "Neither man came back.",
+   "cap": "NEITHER\nCAME BACK",
+   "amber": true
+  },
+  {
+   "src": "csmallory",
+   "img": "B15",
+   "vo": "Later, Odell grew unsure where he'd seen them.",
+   "cap": "UNSURE",
+   "amber": true
+  },
+  {
+   "src": "csmallory",
+   "img": "B16",
+   "vo": "He changed his answer more than once.",
+   "cap": "CHANGED\nHIS ANSWER"
+  },
+  {
+   "src": "csmallory",
+   "img": "B17",
+   "vo": "Mallory was found in nineteen ninety-nine.",
+   "cap": "1999"
+  },
+  {
+   "src": "csmallory",
+   "img": "B18",
+   "vo": "But there was no camera.",
+   "cap": "NO CAMERA",
+   "amber": true
+  },
+  {
+   "src": "csmallory",
+   "img": "B19",
+   "vo": "In twenty twenty-four, a boot was found.",
+   "cap": "2024"
+  },
+  {
+   "src": "csmallory",
+   "img": "B20",
+   "vo": "Inside, a sock labelled A. C. Irvine.",
+   "cap": "A. C. IRVINE"
+  },
+  {
+   "src": "csmallory",
+   "img": "B21",
+   "vo": "Their camera might prove they reached the top.",
+   "cap": "THE TOP"
+  },
+  {
+   "src": "csmallory",
+   "img": "B22",
+   "vo": "That camera has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ]
+}
