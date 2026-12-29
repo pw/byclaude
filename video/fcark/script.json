@@ -1,0 +1,504 @@
+{
+ "title": "Where Did the Ark Go?",
+ "subtitle": "The Ark of the Covenant · Jerusalem · 587 BC",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The Ark of the Covenant vanished.",
+   "cap": "VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING (gouache), c. 1896-1902, James Tissot, Jewish Museum New York: 'The Ark Passes Over the Jordan': priests in white carry the gold Ark with its two winged cherubim on poles across a riverbed while the water stands up behind them like a wave. An artist's imagining of a Bible story; no picture of the real Ark exists."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "In scripture, a gold-covered chest.",
+   "cap": "COVERED\nIN GOLD",
+   "img": "B02",
+   "picture": "PAINTING (oil, detail), 1630-31, Nicolas Poussin, 'The Plague at Ashdod', Louvre: the gilded Ark with a kneeling gold cherub on its lid, beside a fluted column, in the Philistine temple of the story; a man's head at the lower edge. An imagining, 17th century; the crop excludes the painting's dead and dying figures."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Said to hold the Ten Commandments.",
+   "cap": "TEN\nCOMMANDMENTS",
+   "img": "B03",
+   "picture": "WALL PAINTING, c. AD 244-256, Dura-Europos synagogue (Syria), west wall: the Ark, a chest under a red and blue canopy, carried on an ox-cart, broken idols on the ground; figures in red robes beside it. Among the oldest surviving pictures of the Ark, painted some 800 years after it disappeared; an imagining, not a record."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The Bible says David brought it.",
+   "cap": "JERUSALEM",
+   "img": "B04",
+   "picture": "PAINTING (oil), c. 1685-86, Luca Giordano, 'The Transfer of the Ark by David', Kunsthistorisches Museum Vienna: a crowd and musicians below, men carrying the small gold Ark on poles under a canopy, a heavenly figure in clouds above. A Baroque imagining."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Then Babylon took the city.",
+   "cap": "BABYLON",
+   "img": "B05",
+   "picture": "PAINTING (gouache), c. 1896-1902, James Tissot, Jewish Museum New York: 'The Flight of the Prisoners': a long column of captives with bundles walks away from a walled city under smoke. An artist's imagining of the Babylonian exile; no Ark is shown."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "The Bible's loot list omits it.",
+   "cap": "NOT ON\nTHE LIST",
+   "img": "B06",
+   "picture": "PAINTING (oil), 1630, Rembrandt, 'Jeremiah Lamenting the Destruction of Jerusalem', Rijksmuseum: the old prophet sits in shadow, head on his hand, gold vessels beside him, a burning city faint in the dark at left. A 17th-century imagining."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "An old text says Jeremiah hid it.",
+   "cap": "HIDDEN?",
+   "img": "B07",
+   "picture": "PAINTING (detail crop of B06), 1630, Rembrandt: Jeremiah's lit face and white beard, head resting on his hand, a gold vessel in the foreground. The same painting as B06."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Ethiopia's church says it has it.",
+   "cap": "ETHIOPIA?",
+   "img": "B08",
+   "picture": "PAINTING (gouache), c. 1896-1902, James Tissot, 'Moses and Joshua in the Tabernacle', cropped to the Ark and cherubim only (same file as B09), centred on a blurred dark fill; replaced West's Jordan crossing (its bearers could read as Ethiopian priests). Owner 2026-12-29."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Neither story has ever been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B09",
+   "picture": "PAINTING (gouache), c. 1896-1902, James Tissot: 'Moses and Joshua in the Tabernacle': two robed figures kneel, arms raised, before the gold Ark with its two cherubim, against striped hangings. An imagining; no picture of the real Ark exists."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Ark of the Covenant disappears from the record: the Bible never explains its loss, and its final fate is disputed / unknown ('The Ark of the Covenant vanished'; cap 'VANISHED') Caption says the HEBREW Bible never says what became of it, because 2 Maccabees (Catholic/Orthodox canon) does give a story.",
+   "sources": [
+    "https://www.thecollector.com/where-is-the-ark-of-the-covenant/",
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+    "https://www.historyhit.com/the-ark-of-the-covenant-an-enduring-biblical-mystery/"
+   ]
+  },
+  {
+   "claim": "It was a wooden chest covered (overlaid) with gold, with two winged cherubim on the lid ('A wooden chest, covered in gold')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+    "https://www.nationalgeographic.com/history/article/ark-covenant",
+    "https://www.historyhit.com/the-ark-of-the-covenant-an-enduring-biblical-mystery/"
+   ]
+  },
+  {
+   "claim": "It was said to contain the stone tablets of the Ten Commandments ('Said to hold the Ten Commandments')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+    "https://www.nationalgeographic.com/history/article/ark-covenant",
+    "https://www.historyhit.com/the-ark-of-the-covenant-an-enduring-biblical-mystery/"
+   ]
+  },
+  {
+   "claim": "In the biblical account King David brought the Ark to Jerusalem; Solomon later placed it in the Temple ('King David brought it to Jerusalem'; caption)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/ark-covenant",
+    "https://www.history.com/articles/fate-of-the-lost-ark-revealed",
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant"
+   ]
+  },
+  {
+   "claim": "The Babylonians under Nebuchadnezzar II took Jerusalem and destroyed the Temple in 587 BC (Wikipedia) / 586 BC (National Geographic, History.com); caption says 587 or 586 BC ('Then Babylon took the city')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+    "https://www.nationalgeographic.com/history/article/ark-covenant",
+    "https://www.history.com/articles/fate-of-the-lost-ark-revealed"
+   ]
+  },
+  {
+   "claim": "The Bible lists the Temple furnishings the Babylonians carried off (2 Kings 25:13-17; Jeremiah 52:17-23) but the Ark is not named ('The Bible's loot list omits it'; cap 'NOT ON THE LIST')",
+   "sources": [
+    "https://www.thecollector.com/where-is-the-ark-of-the-covenant/",
+    "https://allthatsinteresting.com/where-is-the-ark-of-the-covenant",
+    "https://www.biblegateway.com/passage/?search=2%20Kings%2025%3A13-17&version=NRSVUE",
+    "https://www.biblegateway.com/passage/?search=Jeremiah%2052%3A17-23&version=NRSVUE"
+   ]
+  },
+  {
+   "claim": "2 Maccabees 2:4-8 (written c. 100 BC, outside the Jewish and Protestant canon) says the prophet Jeremiah hid the Ark in a cave, on Mount Nebo ('An old text says Jeremiah hid it'; cap 'HIDDEN?')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+    "https://www.historyhit.com/the-ark-of-the-covenant-an-enduring-biblical-mystery/",
+    "https://www.nationalgeographic.com/history/article/ark-covenant"
+   ]
+  },
+  {
+   "claim": "The Ethiopian Orthodox Tewahedo Church claims to possess the Ark, kept under guard in a treasury/chapel near the Church of Our Lady Mary of Zion in Aksum; the tradition comes from the Kebra Nagast (earliest attestation 13th-14th c.); the claim is unverified (Edward Ullendorff said the object he was shown in 1941 was an empty medieval box) ('Ethiopia's church says it has it'; cap 'ETHIOPIA?'; caption 'kept in a chapel in Aksum')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant",
+    "https://www.historyhit.com/the-ark-of-the-covenant-an-enduring-biblical-mystery/",
+    "https://www.nationalgeographic.com/history/article/ark-covenant",
+    "https://www.history.com/articles/fate-of-the-lost-ark-revealed"
+   ]
+  },
+  {
+   "claim": "None of the accounts of its fate (taken to Babylon, hidden by Jeremiah, in Ethiopia, elsewhere) has been proved; scholars generally treat them as traditions ('None of it has ever been proved'; cap 'NEVER PROVED'). Status Dec 2026: no credible find reported 2024-26",
+   "sources": [
+    "https://www.thecollector.com/where-is-the-ark-of-the-covenant/",
+    "https://www.historyhit.com/the-ark-of-the-covenant-an-enduring-biblical-mystery/",
+    "https://en.wikipedia.org/wiki/Ark_of_the_Covenant"
+   ]
+  },
+  {
+   "claim": "All images are public domain per Commons (PD-Art / PD-old-100 paintings; the Dura-Europos and Poussin-detail photographs released PD by their photographers) (caption image sentence). A Belvedere copy of a Remp painting was rejected because its page also carries CC BY-SA 4.0",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:James_Jacques_Joseph_Tissot_-_The_Ark_Passes_Over_the_Jordan_-_Google_Art_Project.jpg",
+    "https://commons.wikimedia.org/wiki/File:DuraSyn-WB4-Ark_and_Temple_of_Dagon.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:James Jacques Joseph Tissot - The Ark Passes Over the Jordan - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AJames_Jacques_Joseph_Tissot_-_The_Ark_Passes_Over_the_Jordan_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/James_Jacques_Joseph_Tissot_-_The_Ark_Passes_Over_the_Jordan_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-1923",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "James Tissot",
+   "date": "c. 1896-1902",
+   "depicts": "PAINTING (gouache), c. 1896-1902, James Tissot, Jewish Museum New York: 'The Ark Passes Over the Jordan': priests in white carry the gold Ark with its two winged cherubim on poles across a riverbed while the water stands up behind them like a wave. An artist's imagining of a Bible story; no picture of the real Ark exists.",
+   "orig_size": "3768x2918",
+   "downloaded_size": "3768x2918",
+   "crop": [
+    0,
+    0,
+    3768,
+    2918
+   ],
+   "crop916": [
+    1553,
+    0,
+    3194,
+    2918
+   ],
+   "upscale916": 0.66,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:La Peste à Ashdod (détail de l'Arche d'Alliance).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALa_Peste_%C3%A0_Ashdod_%28d%C3%A9tail_de_l%27Arche_d%27Alliance%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/La_Peste_%C3%A0_Ashdod_%28d%C3%A9tail_de_l%27Arche_d%27Alliance%29.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-self"
+   ],
+   "licence_url": "",
+   "author": "Tangopaso",
+   "date": "2026-04-09",
+   "depicts": "PAINTING (oil, detail), 1630-31, Nicolas Poussin, 'The Plague at Ashdod', Louvre: the gilded Ark with a kneeling gold cherub on its lid, beside a fluted column, in the Philistine temple of the story; a man's head at the lower edge. An imagining, 17th century; the crop excludes the painting's dead and dying figures.",
+   "orig_size": "2816x2112",
+   "downloaded_size": "2816x2112",
+   "crop": [
+    4,
+    106,
+    2812,
+    1584
+   ],
+   "crop916": [
+    1182,
+    0,
+    2310,
+    2006
+   ],
+   "upscale916": 0.96,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:DuraSyn-WB4-Ark and Temple of Dagon.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADuraSyn-WB4-Ark_and_Temple_of_Dagon.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/DuraSyn-WB4-Ark_and_Temple_of_Dagon.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-self"
+   ],
+   "licence_url": "",
+   "author": "Adapted by Marsyas",
+   "date": "Unknown date",
+   "depicts": "WALL PAINTING, c. AD 244-256, Dura-Europos synagogue (Syria), west wall: the Ark, a chest under a red and blue canopy, carried on an ox-cart, broken idols on the ground; figures in red robes beside it. Among the oldest surviving pictures of the Ark, painted some 800 years after it disappeared; an imagining, not a record.",
+   "orig_size": "1758x1087",
+   "downloaded_size": "1758x1087",
+   "crop": [
+    0,
+    0,
+    1758,
+    1087
+   ],
+   "crop916": [
+    398,
+    0,
+    1009,
+    1087
+   ],
+   "upscale916": 1.77,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Luca Giordano - Überführung der Bundeslade durch David - GG 6208 - Kunsthistorisches Museum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALuca_Giordano_-_%C3%9Cberf%C3%BChrung_der_Bundeslade_durch_David_-_GG_6208_-_Kunsthistorisches_Museum.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Luca_Giordano_-_%C3%9Cberf%C3%BChrung_der_Bundeslade_durch_David_-_GG_6208_-_Kunsthistorisches_Museum.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "Luca Giordano",
+   "date": "between circa 1685 and circa 1686date QS:P,+1685-00-00T00:00:00Z/8,P1319,+1685-00-00T00:00:00Z/9,P1326,+1686-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PAINTING (oil), c. 1685-86, Luca Giordano, 'The Transfer of the Ark by David', Kunsthistorisches Museum Vienna: a crowd and musicians below, men carrying the small gold Ark on poles under a canopy, a heavenly figure in clouds above. A Baroque imagining.",
+   "orig_size": "1142x1374",
+   "downloaded_size": "1142x1374",
+   "crop": [
+    0,
+    137,
+    1142,
+    1030
+   ],
+   "crop916": [
+    25,
+    0,
+    798,
+    1374
+   ],
+   "upscale916": 1.4,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Tissot The Flight of the Prisoners.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATissot_The_Flight_of_the_Prisoners.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tissot_The_Flight_of_the_Prisoners.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "James Tissot",
+   "date": "between circa 1896 and circa 1902date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1896-00-00T00:00:00Z/9,P1326,+1902-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PAINTING (gouache), c. 1896-1902, James Tissot, Jewish Museum New York: 'The Flight of the Prisoners': a long column of captives with bundles walks away from a walled city under smoke. An artist's imagining of the Babylonian exile; no Ark is shown.",
+   "orig_size": "3000x2048",
+   "downloaded_size": "3000x2048",
+   "crop": [
+    0,
+    0,
+    3000,
+    2048
+   ],
+   "crop916": [
+    1224,
+    0,
+    2376,
+    2048
+   ],
+   "upscale916": 0.94,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Rembrandt Harmensz. van Rijn - Jeremia treurend over de verwoesting van Jeruzalem - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg/3840px-Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1630date QS:P571,+1630-00-00T00:00:00Z/9",
+   "depicts": "PAINTING (oil), 1630, Rembrandt, 'Jeremiah Lamenting the Destruction of Jerusalem', Rijksmuseum: the old prophet sits in shadow, head on his hand, gold vessels beside him, a burning city faint in the dark at left. A 17th-century imagining.",
+   "orig_size": "3857x4902",
+   "downloaded_size": "3840x4880",
+   "crop": [
+    0,
+    520,
+    3840,
+    4360
+   ],
+   "crop916": [
+    164,
+    0,
+    2909,
+    4880
+   ],
+   "upscale916": 0.39,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Rembrandt Harmensz. van Rijn - Jeremia treurend over de verwoesting van Jeruzalem - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg/3840px-Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1630date QS:P571,+1630-00-00T00:00:00Z/9",
+   "depicts": "PAINTING (detail crop of B06), 1630, Rembrandt: Jeremiah's lit face and white beard, head resting on his hand, a gold vessel in the foreground. The same painting as B06.",
+   "orig_size": "3857x4902",
+   "downloaded_size": "3840x4880",
+   "crop": [
+    960,
+    1220,
+    3264,
+    3416
+   ],
+   "crop916": [
+    1672,
+    1474,
+    2660,
+    3231
+   ],
+   "upscale916": 1.09,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Benjamin West - Joshua passing the River Jordan with the Ark of the Covenant - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABenjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Benjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg/3840px-Benjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-1923",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "Benjamin West",
+   "date": "1800date QS:P571,+1800-00-00T00:00:00Z/9",
+   "depicts": "PAINTING (oil), 1800, Benjamin West, 'Joshua passing the River Jordan with the Ark of the Covenant': priests in white carry the gold Ark through the river under a blaze of light from the clouds. NOT Aksum or Ethiopia: an imagining of a different Bible scene, used only as a picture of the Ark.",
+   "orig_size": "5001x3409",
+   "downloaded_size": "3840x2618",
+   "crop": [
+    0,
+    0,
+    3840,
+    2618
+   ],
+   "crop916": [
+    1760,
+    0,
+    3233,
+    2618
+   ],
+   "upscale916": 0.73,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Tissot Moses and Joshua in the Tabernacle.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATissot_Moses_and_Joshua_in_the_Tabernacle.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tissot_Moses_and_Joshua_in_the_Tabernacle.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-old-100",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "James Tissot",
+   "date": "between circa 1896 and circa 1902date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1896-00-00T00:00:00Z/9,P1326,+1902-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PAINTING (gouache), c. 1896-1902, James Tissot: 'Moses and Joshua in the Tabernacle': two robed figures kneel, arms raised, before the gold Ark with its two cherubim, against striped hangings. An imagining; no picture of the real Ark exists.",
+   "orig_size": "3000x2554",
+   "downloaded_size": "3000x2554",
+   "crop": [
+    0,
+    0,
+    3000,
+    2554
+   ],
+   "crop916": [
+    782,
+    0,
+    2219,
+    2554
+   ],
+   "upscale916": 0.75,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Paintings and one ancient wall painting from Wikimedia Commons (no photograph of the Ark exists), licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-29; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model); images916 = hand-chosen 9:16 crops (crop916 in source px). B06 and B07 are two crops of one Rembrandt. B03 is upscaled 1.77x (source is only 1087 px tall)."
+}

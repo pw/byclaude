@@ -1,0 +1,80 @@
+{
+ "out": "short-su-fccardenio",
+ "concept": "fast",
+ "tail": 0.12,
+ "frame": "bleed",
+ "kicker": "CARDENIO",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fccardenio",
+   "img": "B01",
+   "vo": "Shakespeare's lost play. No copy is known.",
+   "cap": "LOST\nPLAY",
+   "amber": true
+  },
+  {
+   "src": "fccardenio",
+   "img": "B02",
+   "vo": "Cardenio. From Don Quixote.",
+   "cap": "CARDENIO"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B03",
+   "vo": "Played at court, sixteen thirteen.",
+   "cap": "AT COURT\n1613"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B04",
+   "vo": "Not in the First Folio.",
+   "cap": "NOT IN\nTHE FOLIO"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B06",
+   "vo": "Forty years later, registered:",
+   "cap": "1653"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B06",
+   "vo": "by Fletcher and Shakespeare.",
+   "cap": "FLETCHER &\nSHAKESPEARE"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B07",
+   "vo": "Seventeen twenty-eight: the same story, as Shakespeare's.",
+   "cap": "1728"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B08",
+   "vo": "From three old manuscripts, Theobald said.",
+   "cap": "THREE\nMANUSCRIPTS"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B09",
+   "vo": "Perhaps they burned.",
+   "cap": "NEVER\nFOUND"
+  },
+  {
+   "src": "fccardenio",
+   "img": "B10",
+   "vo": "Any of it Shakespeare? Still argued.",
+   "cap": "DISPUTED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

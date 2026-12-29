@@ -1,0 +1,18 @@
+VERDICT: FIX
+
+WORDS
+1. su vo B04: "King David brought it to Jerusalem." -> "The Bible says David brought it." (tradition currently stated as fact) https://bible-api.com/2+samuel+6:12-17
+2. su vo B02: "A wooden chest, covered in gold." -> "In scripture, a gold-covered chest." (same wall) https://bible-api.com/exodus+25:10-11
+3. su vo B09: "None of it has ever been proved." -> "Neither story has ever been proved." ("None of it" can sweep in Babylon taking the city, which is established.) https://www.smithsonianmag.com/travel/keepers-of-the-lost-ark-179998820/
+
+PICTURES
+1. B08: West's Jordan crossing under "Ethiopia's church says it has it / ETHIOPIA?". White-robed, turbaned bearers can easily read as Ethiopian priests in Ethiopia. Replace with a tight crop of the Ark alone from B09's Tissot (no figures), or a verified PD/CC0 Aksum image. I found none; Commons rate-limited the search.
+Others read as paintings, not photos of the event; none needs a change. B07 (Rembrandt's Jeremiah) does not show him hiding the Ark, but is a fair illustration.
+
+CHECKED AND HOLDING
+- Loot lists: 2 Kings 25:13-17 and Jeremiah 52:17-23 do not name the Ark (2 Chr 36:18 says only "all the vessels"). https://bible-api.com/jeremiah+52:17-23
+- Jeremiah hid it in a cave: 2 Maccabees 2:4-8. https://bible.usccb.org/bible/2maccabees/2
+- Aksum claim is attributed and unverifiable. Smithsonian link above.
+- Stamp: searched 2026; no credible find (Shiloh team says they have not found the Ark).
+- Licences: all eight files tagged Public domain on Commons; bases plausible (2D paintings; B02 is the photographer's own release).
+- Caption, title: no change needed. No living persons, violence or mockery.

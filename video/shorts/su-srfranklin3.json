@@ -1,0 +1,52 @@
+{
+ "out": "short-su-srfranklin3",
+ "concept": "serial",
+ "series": "srfranklin",
+ "part": 3,
+ "badge": "PART 3/3",
+ "kicker": "FRANKLIN'S LOST SHIPS",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srfranklin3",
+   "img": "B01",
+   "vo": "Both ships Sir John Franklin took to the Arctic in eighteen forty-five have been found. The man himself never has.",
+   "cap": "BOTH SHIPS\nFOUND",
+   "amber": true
+  },
+  {
+   "src": "srfranklin3",
+   "img": "B02",
+   "vo": "Erebus, shown here in Antarctica, was found in the Arctic in twenty fourteen, near where Inuit testimony from eighteen sixty-nine said a ship sank.",
+   "cap": "EREBUS\n2014"
+  },
+  {
+   "src": "srfranklin3",
+   "img": "B03",
+   "vo": "Terror, shown here in eighteen thirty-seven, was found upright in twenty sixteen, after an Inuk hunter remembered a mast in the ice.",
+   "cap": "TERROR\n2016"
+  },
+  {
+   "src": "srfranklin3",
+   "img": "B04",
+   "vo": "Divers have brought up hundreds of objects from Erebus. No logbook from the expedition has ever been found.",
+   "cap": "NO\nLOGBOOKS"
+  },
+  {
+   "src": "srfranklin3",
+   "img": "B05",
+   "vo": "And where Sir John Franklin lies, a hundred and seventy-nine years on, no one knows.",
+   "cap": "GRAVE\nNEVER FOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

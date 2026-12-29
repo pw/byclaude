@@ -704,3 +704,20 @@ over-performs is a cheap signal for which ones to make as films.
 - Scheduled as EXTRA reels (post_reel.py, file_url, AI label), interleaved with the chart extras: lfoak 2250268372587976 12-30,
   lfthomson 2424604278288047 01-01, lfloewenstein 3512563385594547 01-03, all 23:45Z. extras.json: length=xlong, concept long-form.
   Primary = plays @72h vs same-day house median (watch seconds rise mechanically with length, so they are secondary).
+
+## 2026-12-29: METHOD CHANGE (Patrick, voice 03:5xZ): many formats at once, scored on follows; last 30-day trial to 2027-01-28
+- Prompt rewritten: >=3 genuinely different formats side by side, ~4 films/day, house capped 1/day, no black/fade-in at the start,
+  strange fact in the first 8 words, serials promise only built parts, score on follows + follower views as well as plays.
+  Bar on 01-28: a format median >=516 plays @72h OR >=~6 follows/1k plays on films <4k plays. The 1.5x-at-five rule is dead.
+  Trial registered in analysis/formats-0128.json. slot1845-1229 closed before its first early day (no read).
+- House: 45 1 * * * batch cron + both slot3 slot_gate crons RETIRED (house 1/day at 23:00Z); slot3 films appended to ig.py order.
+- FOUND: every queued film opened on PURE BLACK (0.4 s fade-in, first-frame luma 0). build_short.py: fade_in now opt-in, --refinal
+  re-finishes without TTS/compose. All 15 house films refinalled + re-uploaded (R2 bytes = local). The 6 scheduled chart/long-form
+  extras refinalled and SWAPPED on FB (tools/swap_scheduled.py; new ids in extras.json, arms.fadein=no, replaced=<old id>).
+- New formats (briefs/): SERIAL (3 parts, PART N/3 badge, end "Part two, tomorrow. Follow so you see it."), FAST (~20-28 s,
+  9-10 pictures), CASE SPRINT (COPYWIN_FORMAT.md, from a research seat reading what big true-mystery pages do: 52-66 s,
+  4-8-word beats, captions = spoken words). Chart + long-form already scheduled. Blind Sonnet check per film (VERIFY_NEWFORMAT_BRIEF.md).
+- Scheduled today (all AI label, file_url, extras.json):
+  serial Le Prince 1/2/3 = 3122260768136480 / 1717971116717424 / 1872702163646250, 12-30..01-01 01:45Z;
+  fast fcearhart 4149663742009491 12-30 19:00Z; fcglyndwr 1505158448466641 12-31 19:00Z.
+- Checker fixes all applied (see analysis/serial-checks, fastcut-checks). TTS could not say Glyndwr (twice): name on screen only.

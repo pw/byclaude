@@ -1,0 +1,58 @@
+{
+ "out": "short-su-srfranklin2",
+ "concept": "serial",
+ "series": "srfranklin",
+ "part": 2,
+ "badge": "PART 2/3",
+ "kicker": "FRANKLIN'S LOST SHIPS",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srfranklin2",
+   "img": "B01",
+   "vo": "One sheet of paper, two messages, eleven months apart, from Franklin's lost Arctic expedition. Found in a stone cairn, eighteen fifty-nine.",
+   "cap": "TWO\nMESSAGES",
+   "amber": true
+  },
+  {
+   "src": "srfranklin2",
+   "img": "B02",
+   "vo": "His wife, Jane, had sent the ship that found it, on King William Island.",
+   "cap": "KING WILLIAM\nISLAND"
+  },
+  {
+   "src": "srfranklin2",
+   "img": "B03",
+   "vo": "The first, May eighteen forty-seven, signed by Lieutenant Graham Gore: after Beechey, they wintered in the ice. All well.",
+   "cap": "\"ALL\nWELL\""
+  },
+  {
+   "src": "srfranklin2",
+   "img": "B04",
+   "vo": "The second, crammed round the margins: the ships were deserted. Franklin had died on the eleventh of June, eighteen forty-seven.",
+   "cap": "SHIPS\nDESERTED"
+  },
+  {
+   "src": "srfranklin2",
+   "img": "B05",
+   "vo": "A hundred and five men, under Captain Francis Crozier, would walk south the next day.",
+   "cap": "105 MEN\nWALK SOUTH"
+  },
+  {
+   "src": "srfranklin2",
+   "img": "B06",
+   "vo": "The note never says what became of the ships, or where Franklin lies. One of those has an answer now.",
+   "cap": "WHERE ARE\nTHE SHIPS?",
+   "amber": true
+  },
+  {
+   "vo": "Part three, tomorrow. Follow so you see it.",
+   "cap": "PART 3\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

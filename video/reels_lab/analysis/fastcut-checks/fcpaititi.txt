@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+WORDS:
+- title.txt: "Searched for since the 1600s, never found." -> "Searched for since the 1500s, never found." Maldonado's 1567-69 venture already named Paititi. https://repositorio.pucp.edu.pe/bitstreams/fd025b04-06ae-47d9-9bb2-8a65b4741dc7/download
+- caption.txt (optional): "for a century" -> "for centuries".
+- vo / cap: no changes. Legend is framed as legend. The c.1600 report does say gold and silver; caption rightly calls it third-hand. https://en.wikipedia.org/wiki/Paititi ; https://www.jasoncolavito.com/the-lost-city-of-paititi.html
+
+PICTURES:
+- B01 (first frame): male genitals STILL VISIBLE, dim, under the scrim (checked with the scrim formula; zoom/motion not rendered). Re-crop the current 1080x1920 to about x200-880, y330-1540 (ends above them).
+- B06: bare female chest fully lit, groin faint. Replace with File:Camelid figurine MET DP-13440-031.jpg (CC0, Inca silver llama, gold-coloured head). Frame it so the llama sits above the caption. Update caption.txt "gold and silver figures" stays true.
+- B08: NASA image is the Tapajos/Amazon junction area in Brazil (my visual identification), with red fire markers; beside "Some never came back" it reads as where they vanished. Replace with File:Madidi National Park 2006-25-7.jpg (PD per Commons, Bolivian jungle).
+- B05 (optional): 1683 map shows no Paititi; reads as the region, acceptable.
+- Others fine. Licences: all listed PD/CC0 on Commons; B07 PD-USGov (US Forest Service) plausible.
+
+Stamp: no accepted discovery found through Dec 2026 searches (claims are promotional; 2026 coverage thin). "Some never came back" holds (1970/71 Nichols party; Hafskjold 1997). Walls clear.

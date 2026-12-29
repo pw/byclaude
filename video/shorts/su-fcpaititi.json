@@ -1,0 +1,74 @@
+{
+ "out": "short-su-fcpaititi",
+ "concept": "fast",
+ "tail": 0.12,
+ "frame": "bleed",
+ "kicker": "PAITITI",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fcpaititi",
+   "img": "B01",
+   "vo": "Legend says: a lost city of Inca gold.",
+   "cap": "CITY OF\nGOLD",
+   "amber": true
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B02",
+   "vo": "Fifteen thirty-three. Spaniards took a room of gold.",
+   "cap": "A ROOM\nOF GOLD"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B03",
+   "vo": "The rest, rumor says, went into the jungle.",
+   "cap": "INTO THE\nJUNGLE"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B04",
+   "vo": "To a city called Pie-tee-tee.",
+   "cap": "PAITITI"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B05",
+   "vo": "Around sixteen hundred, a report described it:",
+   "cap": "AROUND\n1600"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B06",
+   "vo": "full of gold and silver.",
+   "cap": "GOLD AND\nSILVER"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B07",
+   "vo": "Expeditions searched Peru and Bolivia.",
+   "cap": "PERU,\nBOLIVIA"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B08",
+   "vo": "Some never came back.",
+   "cap": "NEVER\nCAME BACK"
+  },
+  {
+   "src": "fcpaititi",
+   "img": "B09",
+   "vo": "Paititi has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

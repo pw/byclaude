@@ -1,0 +1,75 @@
+{
+ "out": "short-su-fcglyndwr",
+ "concept": "fast",
+ "tail": 0.12,
+ "kicker": "GLYNDŴR'S GRAVE",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fcglyndwr",
+   "img": "B01",
+   "vo": "The last Welshman called Prince of Wales vanished.",
+   "cap": "VANISHED",
+   "amber": true
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B02",
+   "vo": "Proclaimed prince in fourteen hundred.",
+   "cap": "OWAIN\nGLYNDŴR"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B03",
+   "vo": "He rose against England's king.",
+   "cap": "AGAINST\nTHE KING"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B04",
+   "vo": "Much of Wales followed him.",
+   "cap": "MUCH OF\nWALES"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B05",
+   "vo": "He called his own parliament.",
+   "cap": "HIS OWN\nPARLIAMENT"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B06",
+   "vo": "Harlech fell. His family was captured.",
+   "cap": "FAMILY\nCAPTURED"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B07",
+   "vo": "Never caught. The next king's pardon: silence.",
+   "cap": "HENRY V'S\nPARDON"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B08",
+   "vo": "Tradition says he died at a daughter's home.",
+   "cap": "A DAUGHTER'S\nHOME?"
+  },
+  {
+   "src": "fcglyndwr",
+   "img": "B09",
+   "vo": "Buried twice, a chronicler wrote. Never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain",
+ "tts_note": "2026-12-29 owner: B02 vo respelled for TTS (grok read 'Owain Glyndwr' as 'A Wayne Glendour'); caption keeps the real spelling"
+}

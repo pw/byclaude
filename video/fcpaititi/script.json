@@ -1,0 +1,385 @@
+{
+ "title": "Paititi: The Lost Inca City",
+ "subtitle": "The last Inca gold, and the city nobody has found",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Legend says: a lost city of Inca gold.",
+   "cap": "CITY OF\nGOLD",
+   "amber": true,
+   "img": "B01",
+   "picture": "GOLD FIGURE, Inca, 15th–early 16th century, Metropolitan Museum of Art 1974.271.7, about 6 cm tall: a small standing male figure in hammered gold, large ear spools, hands on chest. A real Inca gold object. It is NOT from Paititi and NOT part of any lost treasure.",
+   "note_owner": "2026-12-29: recropped (x200-880,y330-1540 of the 916 frame) so the figure's genitals are out of frame"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Fifteen thirty-three. Spaniards took a room of gold.",
+   "cap": "A ROOM\nOF GOLD",
+   "amber": false,
+   "img": "B02",
+   "picture": "ENGRAVING, late 16th century, Theodor de Bry workshop (Frankfurt; de Bry never went to Peru): Inca people carrying gold and silver vessels to the Spaniards for the ransom of Atahualpa at Cajamarca. A European imagining. It is NOT Paititi and NOT an eyewitness picture."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "The rest, rumor says, went into the jungle.",
+   "cap": "INTO THE\nJUNGLE",
+   "amber": false,
+   "img": "B03",
+   "picture": "LITHOGRAPH, published 1850 (Sahuaraura, Recuerdos de la Monarquía Peruana): an imagined portrait of Manco Inca, who led the Inca resistance from Vilcabamba after 1536. Drawn three centuries later, not a likeness from life."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "To a city called Paititi.",
+   "cap": "PAITITI",
+   "amber": false,
+   "img": "B04",
+   "picture": "PHOTOGRAPH, c.2004, Roosevelt Garcia: a brown river through unbroken rainforest at Los Amigos, Madre de Dios, south-eastern Peru, the lowland region where Paititi is often sought. Just forest; nothing in it is Paititi or a ruin."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Around sixteen hundred, a report described it:",
+   "cap": "AROUND\n1600",
+   "amber": false,
+   "img": "B05",
+   "picture": "MAP, 1683, Allain Manesson Mallet, 'Perou' (Description de l'Univers), hand-coloured: the Andes with Cusco, Vilcabamba, Lake Titicaca and the Pacific coast. A European map of Peru from about eighty years after the report; it does NOT mark Paititi and is NOT the report itself."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "full of gold and silver.",
+   "cap": "GOLD AND\nSILVER",
+   "amber": false,
+   "img": "B06",
+   "picture": "PHOTO, CC0: File:Camelid figurine MET DP-13440-031.jpg (Inca silver llama, The Met). Replaced a figure with a lit bare chest. Owner 2026-12-29."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Expeditions searched Peru and Bolivia.",
+   "cap": "PERU,\nBOLIVIA",
+   "amber": false,
+   "img": "B07",
+   "picture": "PHOTOGRAPH, 26 Oct 2012, USDA Forest Service: the Madre de Dios River, Peru, seen from Monkey Island near sunset, a wide river under forest. A modern photo of the search region, NOT of any expedition."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Some never came back.",
+   "cap": "NEVER\nCAME BACK",
+   "amber": false,
+   "img": "B08",
+   "picture": "PHOTO, public domain: File:Madidi National Park 2006-25-7.jpg (Bolivian jungle). Replaced a river-junction photo that read as Brazil with fire markers. Owner 2026-12-29."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Paititi has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B09",
+   "picture": "DETAIL of the same de Bry engraving as B02 (left half): the figures carrying gold and silver. ENGRAVING, late 16th century, Theodor de Bry workshop (Frankfurt; de Bry never went to Peru): Inca people carrying gold and silver vessels to the Spaniards for the ransom of Atahualpa at Cajamarca. A European imagining. It is NOT Paititi and NOT an eyewitness picture."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Paititi is a legendary lost Inca city / rich land said to lie east of the Andes, in the rainforest of south-eastern Peru, northern Bolivia or north-western Brazil; legend links it to hidden Inca treasure ('Legend says: a lost city of Inca gold'; 'The rest, rumor says, went into the jungle'; 'To a city called Paititi'). Daily Beast: 'The Incas were rumored to have hidden their treasure in a secret, remote city deep in the Peruvian jungle'. Conservation International: 'fabled city of gold hidden deep in the Amazon'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paititi",
+    "https://www.thedailybeast.com/articles/2016/08/07/the-search-for-paititi-lost-city-of-the-incas.html",
+    "https://www.conservation.org/news/bolivia-brings-an-incan-legend-to-life-with-new-protected-park"
+   ]
+  },
+  {
+   "claim": "Atahualpa, captured by Pizarro's Spaniards at Cajamarca in November 1532, offered to fill a room with gold (and twice with silver) as ransom; the ransom was gathered and delivered in 1532–33 and he was executed in 1533 ('Fifteen thirty-three. Spaniards took a room of gold'). The room ('Ransom Room') still stands in Cajamarca.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atahualpa",
+    "https://en.wikipedia.org/wiki/Ransom_Room",
+    "https://www.worldhistory.org/article/704/pizarro-and-atahualpa-the-curse-of-the-lost-inca-g/",
+    "https://www.nationalgeographic.com/history/history-magazine/article/inca-empire-gold-spain-pizarro-atahualpa-treasure"
+   ]
+  },
+  {
+   "claim": "A report attributed to the Jesuit missionary Andrés (Andrea) López, written around 1600 by an unknown hand and found in 2001 by Mario Polia in the Jesuit archives in Rome, describes a great kingdom/city rich in gold, silver and jewels/pearls east of the Andes, which it calls Paititi ('Around sixteen hundred, a report described it: full of gold and silver'). The report is third-hand and not reliable as evidence.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paititi",
+    "https://www.jasoncolavito.com/the-lost-city-of-paititi.html"
+   ]
+  },
+  {
+   "claim": "Expeditions have searched for Paititi in Peru and Bolivia from the 1920s to the 2020s ('Expeditions searched Peru and Bolivia').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paititi",
+    "https://www.thedailybeast.com/articles/2016/08/07/the-search-for-paititi-lost-city-of-the-incas.html"
+   ]
+  },
+  {
+   "claim": "Some searchers did not return: a 1971 expedition (Bob Nichols with two French companions) was never heard from again, and Norwegian explorer Lars Hafskjold disappeared in Bolivia in 1997 ('Some never came back'). Both long dead / missing, historical; not named in the VO.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paititi",
+    "https://www.redalyc.org/pdf/126/12646877002.pdf"
+   ]
+  },
+  {
+   "claim": "Paititi has never been found; candidate sites (Pantiacolla 'pyramids', the 2008 Kimbiri find) proved natural formations; no credible discovery 2024–26 (the 2025 Gran Paitití park in Bolivia is a conservation area, not a find) ('Paititi has never been found').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paititi",
+    "https://www.thedailybeast.com/articles/2016/08/07/the-search-for-paititi-lost-city-of-the-incas.html",
+    "https://www.conservation.org/news/bolivia-brings-an-incan-legend-to-life-with-new-protected-park"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Male figure MET AOA118.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Male_figure_MET_AOA118.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Male_figure_MET_AOA118.jpg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Inca artist (unrecorded); photo The Metropolitan Museum of Art (Open Access)",
+   "date": "15th–early 16th century",
+   "depicts": "GOLD FIGURE, Inca, 15th–early 16th century, Metropolitan Museum of Art 1974.271.7, about 6 cm tall: a small standing male figure in hammered gold, large ear spools, hands on chest. A real Inca gold object. It is NOT from Paititi and NOT part of any lost treasure.",
+   "orig_size": [
+    1472,
+    1896
+   ],
+   "crop": [
+    0,
+    123,
+    1472,
+    1255
+   ],
+   "crop916": [
+    376,
+    50,
+    1096,
+    1330
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Oro y plata del Inca.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Oro_y_plata_del_Inca.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Oro_y_plata_del_Inca.jpg",
+   "licence": "PD-old",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old",
+   "author": "Theodor de Bry (workshop), engraver",
+   "date": "16th century (published c.1596-1602)",
+   "depicts": "ENGRAVING, late 16th century, Theodor de Bry workshop (Frankfurt; de Bry never went to Peru): Inca people carrying gold and silver vessels to the Spaniards for the ransom of Atahualpa at Cajamarca. A European imagining. It is NOT Paititi and NOT an eyewitness picture.",
+   "orig_size": [
+    1349,
+    1233
+   ],
+   "crop": [
+    0,
+    97,
+    1349,
+    1134
+   ],
+   "crop916": [
+    420,
+    0,
+    1114,
+    1233
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:SAHUARAURA p108 MANCO INCA.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:SAHUARAURA_p108_MANCO_INCA.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/SAHUARAURA_p108_MANCO_INCA.jpg",
+   "licence": "PD-old-70-expired",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+   "author": "after Justo Apu Sahuaraura Inca, Recuerdos de la Monarquía Peruana",
+   "date": "published 1850 (lithograph)",
+   "depicts": "LITHOGRAPH, published 1850 (Sahuaraura, Recuerdos de la Monarquía Peruana): an imagined portrait of Manco Inca, who led the Inca resistance from Vilcabamba after 1536. Drawn three centuries later, not a likeness from life.",
+   "orig_size": [
+    1325,
+    1607
+   ],
+   "crop": [
+    0,
+    251,
+    1325,
+    1270
+   ],
+   "crop916": [
+    200,
+    50,
+    1000,
+    1472
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Los Amigos, Madre de Dios, Peru.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Los_Amigos%2C_Madre_de_Dios%2C_Peru.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Los_Amigos%2C_Madre_de_Dios%2C_Peru.JPG",
+   "licence": "PD-user",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-user",
+   "author": "Roosevelt Garcia (English Wikipedia)",
+   "date": "2004 (uploaded 2007)",
+   "depicts": "PHOTOGRAPH, c.2004, Roosevelt Garcia: a brown river through unbroken rainforest at Los Amigos, Madre de Dios, south-eastern Peru, the lowland region where Paititi is often sought. Just forest; nothing in it is Paititi or a ruin.",
+   "orig_size": [
+    2048,
+    1536
+   ],
+   "crop": [
+    51,
+    0,
+    2047,
+    1536
+   ],
+   "crop916": [
+    1100,
+    0,
+    1964,
+    1536
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:MapaPeruMannessonMallet1683fr.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:MapaPeruMannessonMallet1683fr.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/MapaPeruMannessonMallet1683fr.JPG",
+   "licence": "PD-Art/PD-old-100",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Allain Manesson Mallet",
+   "date": "1683",
+   "depicts": "MAP, 1683, Allain Manesson Mallet, 'Perou' (Description de l'Univers), hand-coloured: the Andes with Cusco, Vilcabamba, Lake Titicaca and the Pacific coast. A European map of Peru from about eighty years after the report; it does NOT mark Paititi and is NOT the report itself.",
+   "orig_size": [
+    1496,
+    2146
+   ],
+   "crop": [
+    0,
+    926,
+    1496,
+    2076
+   ],
+   "crop916": [
+    460,
+    880,
+    1160,
+    2124
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Standing Silver Female Figure MET 1979.206.336 a.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Standing_Silver_Female_Figure_MET_1979.206.336_a.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Standing_Silver_Female_Figure_MET_1979.206.336_a.jpeg",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Inca artist (unrecorded); photo The Metropolitan Museum of Art (Open Access)",
+   "date": "15th–16th century",
+   "depicts": "SILVER FIGURE, Inca, 15th–16th century, Metropolitan Museum of Art 1979.206.336, 14.6 cm: a standing female figure in hammered silver, hands at the chest. A real Inca silver object; NOT from Paititi.",
+   "orig_size": [
+    2304,
+    3456
+   ],
+   "crop": [
+    0,
+    519,
+    2304,
+    2291
+   ],
+   "crop916": [
+    500,
+    250,
+    1800,
+    2561
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Madre de Dios River (8183081213).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Madre_de_Dios_River_%288183081213%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Madre_de_Dios_River_%288183081213%29.jpg",
+   "licence": "PD-USGov-USDA-FS",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-FS",
+   "author": "Steve Kessler, USDA Forest Service Alaska Region",
+   "date": "2012-10-26",
+   "depicts": "PHOTOGRAPH, 26 Oct 2012, USDA Forest Service: the Madre de Dios River, Peru, seen from Monkey Island near sunset, a wide river under forest. A modern photo of the search region, NOT of any expedition.",
+   "orig_size": [
+    3456,
+    2304
+   ],
+   "crop": [
+    460,
+    0,
+    3455,
+    2304
+   ],
+   "crop916": [
+    2160,
+    0,
+    3456,
+    2304
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Afternoon Clouds over the Amazon Rainforest.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Afternoon_Clouds_over_the_Amazon_Rainforest.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Afternoon_Clouds_over_the_Amazon_Rainforest.jpg",
+   "licence": "PD-USGov-NASA",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA / Jeff Schmaltz, MODIS Rapid Response, GSFC",
+   "date": "2009-08-26",
+   "depicts": "SATELLITE IMAGE, 26 Aug 2009, NASA MODIS: afternoon 'popcorn' clouds over the Amazon rainforest (Brazil). Shows how big and closed the forest is; it does NOT show where anyone vanished.",
+   "orig_size": [
+    5600,
+    7200
+   ],
+   "crop": [
+    0,
+    2646,
+    5600,
+    6953
+   ],
+   "crop916": [
+    1600,
+    3600,
+    2950,
+    6000
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Oro y plata del Inca.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Oro_y_plata_del_Inca.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Oro_y_plata_del_Inca.jpg",
+   "licence": "PD-old",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old",
+   "author": "Theodor de Bry (workshop), engraver",
+   "date": "16th century (published c.1596-1602)",
+   "depicts": "DETAIL of the same de Bry engraving as B02 (left half): the figures carrying gold and silver. ENGRAVING, late 16th century, Theodor de Bry workshop (Frankfurt; de Bry never went to Peru): Inca people carrying gold and silver vessels to the Spaniards for the ransom of Atahualpa at Cajamarca. A European imagining. It is NOT Paititi and NOT an eyewitness picture.",
+   "orig_size": [
+    1349,
+    1233
+   ],
+   "crop": [
+    0,
+    97,
+    1349,
+    1134
+   ],
+   "crop916": [
+    0,
+    0,
+    694,
+    1233
+   ]
+  }
+ ],
+ "images_note": "images916/ holds the 9:16 frames the bleed build uses (plain crop of the original, crop916 in source px, Lanczos, upscale at most 1.56x, no AI fill); images/ holds 1.3-ratio band crops for the archival layout (crop). B09 is a detail crop of the B02 file (one reuse). B01 and B06 are small nude Inca figurines (museum objects); the crops put the lower body under the bottom scrim and caption. Status gate 2026-12-29: no credible 2024–26 discovery claim found."
+}

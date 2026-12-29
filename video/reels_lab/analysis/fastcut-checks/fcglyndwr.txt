@@ -1,0 +1,19 @@
+VERDICT: FIX
+
+WORDS
+- su B09 vo "Buried by night, a chronicler wrote. Never found." -> "Buried twice, a chronicler wrote. Never found." Usk says enemies DID find the first grave. https://archive.org/details/chroniconadaedeu00adamuoft
+- su B07 vo "Never caught. Pardons went unanswered." -> "Never caught. The next king's pardon: silence." (cap below). https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r
+- su B07 cap "NEVER\nCAUGHT" -> "HENRY V\nOFFERS PARDON"
+- su B01 vo "The last Welsh Prince of Wales vanished." -> "The last native Prince of Wales vanished." Better still, "The last Welshman called Prince of Wales vanished." ("The Last" usually means Llywelyn, d.1282). https://biography.wales/article/s-LLYW-APG-1200
+- title "the last Welsh Prince of Wales" -> "the last Welshman to hold the title Prince of Wales"
+- caption "a 1918 painting" -> "a 1915 painting" https://acmichael.org/literature/entry/26
+- caption "he never answered the pardons offered in 1415 and 1416" -> "he never took the pardons offered in 1415 and 1416" (he may have died in 1415). https://owain-glyndwr.wales/word_web_pages/FateOfOwainGlyndwr.htm
+
+PICTURES
+- B07: young Henry V under "NEVER CAUGHT" reads as Owain. Fix with the words above.
+- B01 licence: PD in the US (published 1915), NOT in the UK: A.C. Michael died 1965, protected to end-2035. PD-US-expired alone is not a full Commons basis (Commons also needs source-country PD). Under a strict PD rule, replace it (e.g. statue file) ; keeping it is a US-only judgement.
+- B05: the crowned man is the enthroned figure in a 1915 scene titled Glyndŵr's Parliament, so reasonably Owain (imagined, not a likeness). Cropped alone he could read as a king; widen if possible.
+- B08: Kentchurch is one tradition (Monnington is the other); engraving shows the remodelled house. "?" is adequate.
+
+STAMP: honest. No grave identified; no 2025-26 solution found. No wall problems.
+Licences for the other pictures: acceptable.

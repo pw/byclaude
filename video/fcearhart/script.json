@@ -1,0 +1,478 @@
+{
+ "title": "Heard, Never Seen",
+ "subtitle": "Amelia Earhart · central Pacific · 2 July 1937",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "They heard her. They never saw her.",
+   "cap": "HEARD.\nNEVER SEEN",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, probably March 1937, Underwood & Underwood: head-and-shoulders portrait of Amelia Earhart, smiling, standing under the nose of her Lockheed 10-E Electra (NR16020), riveted metal behind her. Tight 9:16 crop on her face. Taken months before 2 July 1937, not on the day."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Amelia Earhart, world famous.",
+   "cap": "AMELIA\nEARHART",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 20 July 1928, Underwood & Underwood (National Portrait Gallery, CC0): Earhart standing on a grand piano before a hall of cheering young people with raised arms, weeks after her 1928 transatlantic flight. Nine years before the disappearance: shows her fame, not 1937."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Nineteen thirty-seven, around the world.",
+   "cap": "AROUND\nTHE WORLD",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, undated (Library of Congress New York World-Telegram & Sun collection, filed under 1937), unknown photographer: Earhart in a leather jacket sitting in the cockpit of an Electra, instrument panel and control wheel at left. Not taken during the 1937 flight's last leg; do not say where or when exactly."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Next stop: Howland Island.",
+   "cap": "HOWLAND\nISLAND",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 9 March 2004, NASA (ISS Expedition 8 crew): Howland Island seen from orbit, a small pale crescent of land in open blue ocean with scattered cloud. A modern view of the island, not of 1937."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A Coast Guard ship was listening.",
+   "cap": "LISTENING",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, undated (between 1930 and 1941, while she was the Itasca), US Coast Guard: the cutter USCGC Itasca (commissioned 1930) moored at a pier, white hull, tall mast, funnel and bridge. This IS the ship that listened for Earhart, but the photo is NOT from 2 July 1937 and NOT at Howland Island. Small original (582x540): the 9:16 crop is the full height, upscaled 3.55x, so it is soft."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Her voice: \"We must be on you, but cannot see you.\"",
+   "cap": "\"CANNOT\nSEE YOU\"",
+   "img": "B06",
+   "picture": "PHOTOGRAPH, 1936, Harris & Ewing (Library of Congress): Earhart smiling from the open cockpit door of a Stearman-Hammond Y-1, tight crop on face and shoulders so the 'HAMMOND-Y' lettering and the Bureau of Air Commerce emblem are cut out. A different, earlier aircraft on the ground: it is NOT the Electra and NOT the moment of the radio call; the quote is over it as illustration only."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "An hour later, her last message.",
+   "cap": "HER LAST\nMESSAGE",
+   "img": "B07",
+   "picture": "PHOTOGRAPH, circa 1928, Underwood & Underwood (copyright not renewed): studio portrait of Earhart, short curls, patterned scarf, looking at the camera. Years earlier; not 1937."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Some think she reached this atoll.",
+   "cap": "NIKUMARORO?",
+   "img": "B08",
+   "picture": "SATELLITE IMAGE, 28 July 2014, NASA Earth Observatory (Landsat 8 OLI, Joshua Stevens): Nikumaroro atoll (formerly Gardner Island, Kiribati), a ring of land around a green lagoon, alone in deep blue ocean. A modern image; nothing of Earhart's has been confirmed there."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Her plane has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B09",
+   "picture": "PHOTOGRAPH, same LOC New York World-Telegram & Sun print as B03 (detail crop): Earhart's face and leather jacket in the Electra cockpit, looking back over her shoulder. Undated; not the last flight."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 2 July 1937 Earhart and navigator Fred Noonan took off from Lae, New Guinea, for Howland Island on the round-the-world flight and never arrived; about 22,000 miles of the journey had been completed, 7,000 remained ('Flying around the world, nineteen thirty-seven'; 'Next stop: Howland Island'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.history.com/this-day-in-history/july-2/amelia-earhart-disappears",
+    "https://en.wikipedia.org/wiki/Fred_Noonan"
+   ]
+  },
+  {
+   "claim": "Earhart was world famous by the 1930s (B02 shows her cheered by a crowd in July 1928, after her first Atlantic crossing) ('Amelia Earhart, world famous'). Wikipedia: 'one of the most inspirational American figures from the late 1920s and throughout the 1930s'; NPG record of the 1928 photograph",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://commons.wikimedia.org/wiki/File:Smithsonian_-_NPG-_Earhart_-_NPG.2011.77.2.jpg",
+    "https://www.history.com/this-day-in-history/july-2/amelia-earhart-disappears"
+   ]
+  },
+  {
+   "claim": "Howland Island is a flat sliver of land about 6,500 ft (2,000 m) long and 1,600 ft wide in the central Pacific; B04 is a 2004 ISS photograph of it",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Howland_Island",
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.fws.gov/refuge/howland-island"
+   ]
+  },
+  {
+   "claim": "The US Coast Guard cutter Itasca was stationed at Howland Island to provide radio communication and navigation support, listening for Earhart ('A Coast Guard ship was listening') (B05 is a US Coast Guard photograph of USCGC Itasca, the 1929/1930 Lake-class cutter, not the 1907 USRC Itasca)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.docsteach.org/documents/document/earhart-radio-log",
+    "https://www.history.com/this-day-in-history/july-2/amelia-earhart-disappears",
+    "https://en.wikipedia.org/wiki/USCGC_Itasca_(1929)",
+    "https://commons.wikimedia.org/wiki/File:USCGC_Itasca.jpg"
+   ]
+  },
+  {
+   "claim": "Itasca received strong, clear voice transmissions from Earhart (reported as the loudest possible signal) but she never arrived and the ship never sighted the plane ('They heard her. They never saw her.'; cap 'HEARD. NEVER SEEN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.docsteach.org/documents/document/earhart-radio-log",
+    "https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/37_ItascaLogs/pos2page2.html"
+   ]
+  },
+  {
+   "claim": "At 7:42 a.m. the Itasca radio log records Earhart: 'We must be on you but cannot see you' (followed by 'but gas is running low'); VO quotes only the first part",
+   "sources": [
+    "https://www.docsteach.org/documents/document/earhart-radio-log",
+    "https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/37_ItascaLogs/pos2page2.html",
+    "https://www.history.com/this-day-in-history/july-2/amelia-earhart-disappears"
+   ]
+  },
+  {
+   "claim": "Her last message heard by Itasca came at 8:43 a.m. (the 'line 157 337' position report), about an hour after the 7:42 call ('An hour later, her last message'). Worded 'last message' (to the ship), not 'silence', because later radio reports by others are disputed",
+   "sources": [
+    "https://www.docsteach.org/documents/document/earhart-radio-log",
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/37_ItascaLogs/pos2page2.html"
+   ]
+  },
+  {
+   "claim": "Official search efforts lasted until 19 July 1937 and found no physical evidence of Earhart, Noonan or the Electra (caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.history.com/this-day-in-history/july-2/amelia-earhart-disappears"
+   ]
+  },
+  {
+   "claim": "Theories, none proven: the plane ran out of fuel and went into the ocean; or Earhart and Noonan reached Gardner Island, now Nikumaroro, and died there as castaways; no definitive link to the island has been found ('Some think she reached this atoll'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.nationalgeographic.com/history/article/amelia-earhart-plane-nikumaroro-taraia-object",
+    "https://www.history.com/articles/amelia-earhart-disappearance-theories"
+   ]
+  },
+  {
+   "claim": "Status Dec 2026: the plane has never been found. Deep Sea Vision's January 2024 sonar target turned out to be a rock formation (Nov 2024); the October 2026 Purdue University / Archaeological Legacy Institute expedition to Nikumaroro ruled out the 'Taraia Object' (trees, not metal); a steel tube found in the lagoon is unidentified; Purdue says the search continues ('Her plane has never been found'; caption)",
+   "sources": [
+    "https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis",
+    "https://www.nationalgeographic.com/history/article/amelia-earhart-plane-nikumaroro-taraia-object",
+    "https://www.nbcnews.com/news/us-news/image-believed-show-amelia-earharts-plane-was-rock-formation-not-crash-rcna181578",
+    "https://en.wikipedia.org/wiki/Amelia_Earhart"
+   ]
+  },
+  {
+   "claim": "All images are public domain or CC0 per Commons (PD-US-no notice, CC0 NPG, PD-USGov-NASA, PD-USCG, PD-Harris-Ewing, PD-Underwood) (caption image sentence)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+    "https://commons.wikimedia.org/wiki/File:ISS008-E-18272_-_View_of_Howland_Island.jpg",
+    "https://commons.wikimedia.org/wiki/File:Smithsonian_-_NPG-_Earhart_-_NPG.2011.77.2.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAmelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg/3840px-Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-no-notice",
+    "PD-US-no notice",
+    "PD-US-no notice/en",
+    "PD-US-no notice/lang",
+    "PD-US-no notice/layout"
+   ],
+   "licence_url": "",
+   "author": "Underwood &amp; Underwood (active 1880 – c. 1950)[1]",
+   "date": "1937-03",
+   "depicts": "PHOTOGRAPH, probably March 1937, Underwood & Underwood: head-and-shoulders portrait of Amelia Earhart, smiling, standing under the nose of her Lockheed 10-E Electra (NR16020), riveted metal behind her. Tight 9:16 crop on her face. Taken months before 2 July 1937, not on the day.",
+   "orig_size": "4824x3514",
+   "downloaded_size": "3840x2797",
+   "crop": [
+    768,
+    246,
+    3072,
+    2550
+   ],
+   "crop916": [
+    1317,
+    775,
+    2292,
+    2509
+   ],
+   "upscale916": 1.11,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Smithsonian - NPG- Earhart - NPG.2011.77.2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASmithsonian_-_NPG-_Earhart_-_NPG.2011.77.2.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Smithsonian_-_NPG-_Earhart_-_NPG.2011.77.2.jpg/3840px-Smithsonian_-_NPG-_Earhart_-_NPG.2011.77.2.jpg",
+   "licence": "CC0",
+   "licence_templates": [
+    "CC0",
+    "Cc-zero"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Underwood &amp; Underwood",
+   "date": "20 July 1928date QS:P571,+1928-07-20T00:00:00Z/11",
+   "depicts": "PHOTOGRAPH, 20 July 1928, Underwood & Underwood (National Portrait Gallery, CC0): Earhart standing on a grand piano before a hall of cheering young people with raised arms, weeks after her 1928 transatlantic flight. Nine years before the disappearance: shows her fame, not 1937.",
+   "orig_size": "4000x3201",
+   "downloaded_size": "3840x3073",
+   "crop": [
+    0,
+    0,
+    3840,
+    3073
+   ],
+   "crop916": [
+    172,
+    0,
+    1901,
+    3073
+   ],
+   "upscale916": 0.62,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Amelia Earhart 1937.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAmelia_Earhart_1937.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Amelia_Earhart_1937.tif/lossy-page1-3840px-Amelia_Earhart_1937.tif.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Layout",
+    "PD-US-no notice",
+    "PD-US-no notice/en",
+    "PD-US-no notice/lang",
+    "PD-US-no notice/layout"
+   ],
+   "licence_url": "",
+   "author": "New York World-Telegram and the Sun Newspaper",
+   "date": "",
+   "depicts": "PHOTOGRAPH, undated (Library of Congress New York World-Telegram & Sun collection, filed under 1937), unknown photographer: Earhart in a leather jacket sitting in the cockpit of an Electra, instrument panel and control wheel at left. Not taken during the 1937 flight's last leg; do not say where or when exactly.",
+   "orig_size": "5491x4330",
+   "downloaded_size": "3840x3028",
+   "crop": [
+    115,
+    91,
+    3725,
+    2937
+   ],
+   "crop916": [
+    1495,
+    76,
+    3113,
+    2953
+   ],
+   "upscale916": 0.67,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:ISS008-E-18272 - View of Howland Island.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AISS008-E-18272_-_View_of_Howland_Island.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/ISS008-E-18272_-_View_of_Howland_Island.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Layout",
+    "PD-USGov-NASA",
+    "PD-USGov-NASA/en",
+    "PD-USGov-NASA/layout"
+   ],
+   "licence_url": "",
+   "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+   "date": "2004-03-09 19:54:26",
+   "depicts": "PHOTOGRAPH, 9 March 2004, NASA (ISS Expedition 8 crew): Howland Island seen from orbit, a small pale crescent of land in open blue ocean with scattered cloud. A modern view of the island, not of 1937.",
+   "orig_size": "3032x2064",
+   "downloaded_size": "3032x2064",
+   "crop": [
+    455,
+    206,
+    2577,
+    1858
+   ],
+   "crop916": [
+    982,
+    21,
+    2050,
+    1920
+   ],
+   "upscale916": 1.01,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:USCGC Itasca.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:USCGC_Itasca.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/USCGC_Itasca.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-USCG",
+    "PD-USGov-Military-Coast Guard",
+    "PD-Layout"
+   ],
+   "licence_url": "",
+   "author": "US Coast Guard (no photographer named; credit: USCG Historian's Office, Itasca 1930 page)",
+   "date": "undated",
+   "depicts": "PHOTOGRAPH, undated (between 1930 and 1941, while she was the Itasca), US Coast Guard: the cutter USCGC Itasca (commissioned 1930) moored at a pier, white hull, tall mast, funnel and bridge. This IS the ship that listened for Earhart, but the photo is NOT from 2 July 1937 and NOT at Howland Island. Small original (582x540): the 9:16 crop is the full height, upscaled 3.55x, so it is soft.",
+   "orig_size": "582x540",
+   "downloaded_size": "582x540",
+   "crop": [
+    0,
+    0,
+    582,
+    540
+   ],
+   "crop916": [
+    48,
+    0,
+    352,
+    540
+   ],
+   "upscale916": 3.55,
+   "note": "crop boxes in source px; 916 crop upscale 3.55x exceeds the 1.6x guide (no larger PD photo of this cutter on Commons; a real picture of the actual ship chosen over a sharper wrong one)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Amelia Earhart LOC hec.40747.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAmelia_Earhart_LOC_hec.40747.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amelia_Earhart_LOC_hec.40747.jpg/3840px-Amelia_Earhart_LOC_hec.40747.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Harris-Ewing",
+    "PD-Layout"
+   ],
+   "licence_url": "",
+   "author": "Harris &amp; Ewing",
+   "date": "1936date QS:P571,+1936-00-00T00:00:00Z/9",
+   "depicts": "PHOTOGRAPH, 1936, Harris & Ewing (Library of Congress): Earhart smiling from the open cockpit door of a Stearman-Hammond Y-1, tight crop on face and shoulders so the 'HAMMOND-Y' lettering and the Bureau of Air Commerce emblem are cut out. A different, earlier aircraft on the ground: it is NOT the Electra and NOT the moment of the radio call; the quote is over it as illustration only.",
+   "orig_size": "4703x3773",
+   "downloaded_size": "3840x3081",
+   "crop": [
+    1050,
+    700,
+    2440,
+    1812
+   ],
+   "crop916": [
+    1550,
+    690,
+    2450,
+    2290
+   ],
+   "upscale916": 1.2,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Earhart.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEarhart.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Earhart.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Layout",
+    "PD-Underwood"
+   ],
+   "licence_url": "",
+   "author": "Copyright by Underwood and Underwood (not renewed)",
+   "date": "circa 1928date QS:P,+1928-00-00T00:00:00Z/9,P1480,Q5727902",
+   "depicts": "PHOTOGRAPH, circa 1928, Underwood & Underwood (copyright not renewed): studio portrait of Earhart, short curls, patterned scarf, looking at the camera. Years earlier; not 1937.",
+   "orig_size": "1126x1509",
+   "downloaded_size": "1126x1509",
+   "crop": [
+    0,
+    3,
+    1126,
+    1129
+   ],
+   "crop916": [
+    105,
+    0,
+    954,
+    1509
+   ],
+   "upscale916": 1.27,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Nikumaroro oli 2014209 lrg cropped.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ANikumaroro_oli_2014209_lrg_cropped.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Nikumaroro_oli_2014209_lrg_cropped.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-NASA",
+    "PD-USGov-NASA/en",
+    "PD-USGov-NASA/layout"
+   ],
+   "licence_url": "",
+   "author": "NASA Earth Observatory image by Joshua Stevens, using Landsat data from the U.S. Geological Survey. Instrument(s): Landsat 8 - OLI",
+   "date": "2014-07-28",
+   "depicts": "SATELLITE IMAGE, 28 July 2014, NASA Earth Observatory (Landsat 8 OLI, Joshua Stevens): Nikumaroro atoll (formerly Gardner Island, Kiribati), a ring of land around a green lagoon, alone in deep blue ocean. A modern image; nothing of Earhart's has been confirmed there.",
+   "orig_size": "1585x1585",
+   "downloaded_size": "1585x1585",
+   "crop": [
+    158,
+    317,
+    1426,
+    1268
+   ],
+   "crop916": [
+    267,
+    0,
+    1159,
+    1585
+   ],
+   "upscale916": 1.21,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Amelia Earhart 1937.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAmelia_Earhart_1937.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Amelia_Earhart_1937.tif/lossy-page1-3840px-Amelia_Earhart_1937.tif.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Fallback",
+    "PD-Layout",
+    "PD-US-no notice",
+    "PD-US-no notice/en",
+    "PD-US-no notice/lang",
+    "PD-US-no notice/layout"
+   ],
+   "licence_url": "",
+   "author": "New York World-Telegram and the Sun Newspaper",
+   "date": "",
+   "depicts": "PHOTOGRAPH, same LOC New York World-Telegram & Sun print as B03 (detail crop): Earhart's face and leather jacket in the Electra cockpit, looking back over her shoulder. Undated; not the last flight.",
+   "orig_size": "5491x4330",
+   "downloaded_size": "3840x3028",
+   "crop": [
+    1344,
+    91,
+    3725,
+    2271
+   ],
+   "crop916": [
+    2177,
+    182,
+    3199,
+    1999
+   ],
+   "upscale916": 1.06,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real archival photographs and NASA images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-29; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model); images916 = hand-chosen 9:16 crops (crop916 in source px; max upscale 1.2x except B05 at 3.55x, the only PD photo of the cutter Itasca on Commons, 582x540). B03 and B09 are two crops of one print."
+}

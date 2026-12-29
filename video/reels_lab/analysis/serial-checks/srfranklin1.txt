@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+WORDS:
+1. caption: "sailed from England with HMS Erebus and HMS Terror and 129 men to find the Northwest Passage." -> "sailed from England with HMS Erebus and HMS Terror to find the Northwest Passage; 129 men went on past Greenland." (About 134 left England; five were sent home.) https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition
+2. Optional, su vo B03: "waiting for the ice." -> "waiting for the ice to clear." https://www.rmg.co.uk/discover/explore/john-franklin-final-north-west-passage-expedition-1845
+
+PICTURES:
+1. B06: Browne's "The Bivouac" (published Jan 1850) is an earlier search party under a different cliff. Under "WHERE DID THEY GO?" it reads as Franklin's men. Replace, best by moving the current B05 (Beechey bay) here.
+2. B05: then use File:Graves of Franklin's men on Beechey Island.jpg (James Hamilton after Kane, 1854, PD) for "THREE GRAVES"; the current crop is mostly blank paper and shows no graves. Look at the new file first to confirm the graves are visible; I only read its description page. https://commons.wikimedia.org/wiki/File:Graves_of_Franklin%27s_men_on_Beechey_Island.jpg
+   If swapped, caption: "lithographs of Beechey Island and of an 1849 search party" -> "two views of Beechey Island from the searches".
+3. B03 (minor, can stay): May departure from Britain under "LAST SEEN JULY 1845"; the caption discloses it.
+
+CHECKED: "None of the men in these photographs came home" holds (the 1845 Beard sitters are expedition officers, all lost). Late July 1845 Baffin Bay whaler sighting; £20,000 poster of 7 March 1850; Beechey camp and three graves, August 1850, no note: all hold. No Franklin grave reported as of Dec 2026; 2026 news is DNA identifications only. Cliffhanger is true: part 2 answers some of it (wintering, desertion, march south) and part 3 the ships. "Some of that is still unknown" makes the open status clear. No wall problems.
+
+LICENCE: all six PD, plausible. API was rate-limited for B04-B06; B04-B06 read from their file pages.

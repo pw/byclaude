@@ -1,0 +1,16 @@
+VERDICT: FIX
+
+No 2025-26 discovery or solution turned up; "Still unsolved" is fair.
+
+WORDS
+- title.txt: "Cardenio, Shakespeare's play performed at court in 1613. No copy is known to survive." -> "Cardenio, the lost play credited to Shakespeare and Fletcher, played at court in 1613." (authorship rests on publisher Moseley's 1653 entry, and he misused Shakespeare's name elsewhere) https://en.wikipedia.org/wiki/The_History_of_Cardenio
+- su vo, B10 (recommended): "How much is Shakespeare? Still argued." -> "Any of it Shakespeare? Still argued." ("it" is Theobald's play; "how much" assumes some is) https://en.wikipedia.org/wiki/Double_Falsehood
+- su vo, B09 (optional): "Perhaps lost in a fire." -> "Perhaps they burned." (makes clear it means the manuscripts; still a conjecture)
+
+PICTURES
+- B05: a 1647 Beaumont and Fletcher title page, dated on screen, under "registered / 1653". It reads as the registration record or a printing of Cardenio; it is neither (the folio does not contain Cardenio). -> Drop B05 and hold B06 (Fletcher portrait) across both beats (beat 5 img = B06).
+
+Licences: all tagged public domain on Commons. B02 is weakest: the British Museum asserts CC BY-NC-SA on its photo; it is a flat c.1726 Hogarth print, so PD-Art is defensible (US). https://commons.wikimedia.org/wiki/File:Print,_book-illustration_(BM_Cc,2.249).jpg
+Walls: clear.
+
+Checked: 1613 court performance (incl. 8 June 1613 for Savoy's ambassador); 9 Sept 1653 entry "by Mr. Fletcher & Shakespeare"; Theobald's three manuscripts, 1728 title page. Double Falsehood does not use the name Cardenio (he is "Julio"); the film does not say it does. 1808 fire loss is conjecture and is hedged. No copy of Cardenio known.

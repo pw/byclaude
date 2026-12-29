@@ -1,0 +1,232 @@
+{
+ "title": "Franklin's Lost Ships (part 3 of 3)",
+ "subtitle": "Queen Maud Gulf 2014 · Terror Bay 2016 · part 3 of 3",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srfranklin",
+ "part": 3,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Both ships Sir John Franklin took to the Arctic in eighteen forty-five have been found. The man himself never has.",
+   "cap": "BOTH SHIPS\nFOUND",
+   "amber": true,
+   "img": "B01",
+   "picture": "DAGUERREOTYPE (PHOTOGRAPH), May 1845, studio of Richard Beard: Sir John Franklin in naval uniform and cocked hat, the star of an order on his chest, holding a telescope; one of the same set of 14 officers' portraits made before the ships sailed. Taken in England, before the voyage."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Erebus, shown here in Antarctica, was found in the Arctic in twenty fourteen, near where Inuit testimony from eighteen sixty-nine said a ship sank.",
+   "cap": "EREBUS\n2014",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1847, John Wilson Carmichael: 'HMS Erebus and Terror in the Antarctic': the ships in a heavy sea below ice cliffs and a glowing sky, from their earlier Antarctic voyage (1839-43). NOT the 2014 wreck, NOT the Arctic."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Terror, shown here in eighteen thirty-seven, was found upright in twenty sixteen, after an Inuk hunter remembered a mast in the ice.",
+   "cap": "TERROR\n2016",
+   "img": "B03",
+   "picture": "OIL PAINTING, mid-19th century, William Smyth (Royal Museums Greenwich BHC3655): 'Perilous position of H.M.S. Terror, Captain Back, in the Arctic Regions in the summer of 1837': Terror heeled and gripped in broken ice under a dark sky, on George Back's voyage eight years before the Franklin expedition. NOT the wreck as found in 2016."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Divers have brought up hundreds of objects from Erebus. No logbook from the expedition has ever been found.",
+   "cap": "NO\nLOGBOOKS",
+   "img": "B04",
+   "picture": "ADMIRALTY SHIP PLAN, September 1839 (Royal Museums Greenwich J1412): 'Terror and Erebus, midship section', ink and wash half-section showing the extra wooden sheathing and fittings added when both ships were strengthened for polar service. A plan of the ships, not a picture of the wreck or of any object recovered."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "And where Sir John Franklin lies, a hundred and seventy-nine years on, no one knows.",
+   "cap": "GRAVE\nNEVER FOUND",
+   "amber": true,
+   "img": "B05",
+   "picture": "WATERCOLOUR ON PARCHMENT (portrait miniature), c.1835, artist unknown (State Library of New South Wales, MIN 25): Sir John Franklin in naval uniform with orders, holding a paper. Painted about ten years before the expedition, when he was governor of Van Diemen's Land."
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "Both expedition ships have been found on the seabed: Erebus (2014, Wilmot and Crampton Bay, Queen Maud Gulf, ~11 m) and Terror (2016, Terror Bay, ~24 m); Franklin's body/grave has never been found ('Both ships Sir John Franklin took to the Arctic in eighteen forty-five have been found. The man himself never has', cap 'BOTH SHIPS FOUND') [vo: Franklin took both ships to the Arctic in 1845]",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks",
+    "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified"
+   ]
+  },
+  {
+   "claim": "Erebus was found in September 2014 (announced 9 Sept); Parks Canada: it was found near where the Inuk Inukpujijuk said it sank, testimony he gave (marking an Admiralty chart, drawing a map) to Charles Francis Hall in 1869 ('Erebus, shown here in Antarctica, was found in the Arctic in twenty fourteen, near where Inuit testimony from eighteen sixty-nine said a ship sank', cap 'EREBUS 2014') [B02 painting is the ships in the Antarctic (1839-43 voyage), said so in the vo]",
+   "sources": [
+    "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit/qaujimajatuqangit",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+   ]
+  },
+  {
+   "claim": "Terror was found in Terror Bay in September 2016, two years after Erebus; it sits upright on the seafloor (National Geographic); the search went there after Inuk crewman and hunter Sammy Kogvik reported seeing a mast/wooden pole sticking out of the ice on a hunting trip years earlier (2010) ('Terror, shown here in eighteen thirty-seven, was found upright in twenty sixteen, after an Inuk hunter remembered a mast in the ice', cap 'TERROR 2016'; living-person caution: Kogvik not named in vo) [B03 painting shows Terror on George Back's 1837 Arctic voyage, dated in the vo]",
+   "sources": [
+    "https://www.nationalgeographic.com/news/2016/09/shipwreck-discovered-hms-terror-franklin-arctic-canada/",
+    "https://en.wikipedia.org/wiki/Terror_Bay",
+    "https://www.cbc.ca/news/canada/north/hms-terror-confirmed-1.3779127"
+   ]
+  },
+  {
+   "claim": "Parks Canada divers have recovered hundreds of artifacts from Erebus (350+ by 2019; 275 in the 2022 season alone) ('Divers have brought up hundreds of objects from Erebus')",
+   "sources": [
+    "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/artefacts-artifacts/2022",
+    "https://www.airspacemag.com/science-nature/divers-recover-more-than-350-artifacts-from-hms-erebus-shipwreck-180974251/"
+   ]
+  },
+  {
+   "claim": "No logbook of the expedition has been found: searches never recovered the expedition's papers (Schwatka 1878-80 'failed to find the hoped-for papers'); Parks Canada hoped in 2019 that logbooks might survive inside Terror; National Geographic (May 2026) reports the expedition's records still unfound. CAVEAT: a leather folio recovered from Erebus's steward's pantry in 2022 was under conservation and its contents unreported ('No logbook from the expedition has ever been found', cap 'NO LOGBOOKS')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.cbc.ca/news/canada/north/hms-terror-franklin-expedition-parks-canada-1.5252023",
+    "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified"
+   ]
+  },
+  {
+   "claim": "Franklin died 11 June 1847 (per the note); his grave/body has never been located: 1847 to 2026 = 179 years ('And where Sir John Franklin lies, a hundred and seventy-nine years on, no one knows', cap 'GRAVE NEVER FOUND')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Daguerreotypes of the officers of the Franklin expedition, 1845 - 06.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADaguerreotypes_of_the_officers_of_the_Franklin_expedition%2C_1845_-_06.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Daguerreotypes_of_the_officers_of_the_Franklin_expedition%2C_1845_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-old-70-expired, PD-old missing SDC copyright status)",
+   "licence_url": "",
+   "author": "Studio of Richard Beard",
+   "date": "1845",
+   "depicts": "DAGUERREOTYPE (PHOTOGRAPH), May 1845, studio of Richard Beard: Sir John Franklin in naval uniform and cocked hat, the star of an order on his chest, holding a telescope; one of the same set of 14 officers' portraits made before the ships sailed. Taken in England, before the voyage.",
+   "orig_size": "1709x2000",
+   "crop": [
+    290,
+    300,
+    1440,
+    1450
+   ],
+   "crop916": [
+    573,
+    300,
+    1276,
+    1550
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:HMS Erebus and Terror in the Antarctic by John Wilson Carmichael.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHMS_Erebus_and_Terror_in_the_Antarctic_by_John_Wilson_Carmichael.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/HMS_Erebus_and_Terror_in_the_Antarctic_by_John_Wilson_Carmichael.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-Art (PD-old-auto-expired), PD-old-100-expired)",
+   "licence_url": "",
+   "author": "James Wilson Carmichael",
+   "date": "1847",
+   "depicts": "OIL PAINTING, 1847, John Wilson Carmichael: 'HMS Erebus and Terror in the Antarctic': the ships in a heavy sea below ice cliffs and a glowing sky, from their earlier Antarctic voyage (1839-43). NOT the 2014 wreck, NOT the Arctic.",
+   "orig_size": "2500x1661",
+   "crop": [
+    0,
+    0,
+    2500,
+    1661
+   ],
+   "crop916": [
+    1440,
+    450,
+    2121,
+    1661
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:'Perilous position of H.M.S. Terror, Captain Back, in the Arctic Regions in the summer of 1837' RMG BHC3655.tiff",
+   "url": "https://commons.wikimedia.org/wiki/File%3A%27Perilous_position_of_H.M.S._Terror%2C_Captain_Back%2C_in_the_Arctic_Regions_in_the_summer_of_1837%27_RMG_BHC3655.tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%27Perilous_position_of_H.M.S._Terror%2C_Captain_Back%2C_in_the_Arctic_Regions_in_the_summer_of_1837%27_RMG_BHC3655.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-Art (PD-old-100-expired), PD-old-100-expired)",
+   "licence_url": "",
+   "author": "William Smyth",
+   "date": "mid 19th century",
+   "depicts": "OIL PAINTING, mid-19th century, William Smyth (Royal Museums Greenwich BHC3655): 'Perilous position of H.M.S. Terror, Captain Back, in the Arctic Regions in the summer of 1837': Terror heeled and gripped in broken ice under a dark sky, on George Back's voyage eight years before the Franklin expedition. NOT the wreck as found in 2016.",
+   "orig_size": "3800x2602 (Commons 2400px thumbnail used: 1920x1315)",
+   "crop": [
+    0,
+    0,
+    1920,
+    1315
+   ],
+   "crop916": [
+    600,
+    115,
+    1275,
+    1315
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Terror (1813); Erebus (1826) RMG J1412.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3ATerror_%281813%29%3B_Erebus_%281826%29_RMG_J1412.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Terror_%281813%29%3B_Erebus_%281826%29_RMG_J1412.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-Art (PD-old-100-expired), PD-Art missing SDC copyright status, PD-old-100-expired, PD-old missing SDC copyright status)",
+   "licence_url": "",
+   "author": "Admiralty draughtsman (unknown)",
+   "date": "September 1839",
+   "depicts": "ADMIRALTY SHIP PLAN, September 1839 (Royal Museums Greenwich J1412): 'Terror and Erebus, midship section', ink and wash half-section showing the extra wooden sheathing and fittings added when both ships were strengthened for polar service. A plan of the ships, not a picture of the wreck or of any object recovered.",
+   "orig_size": "5529x8240 (Commons 2400px thumbnail used: 3840x5723)",
+   "crop": [
+    300,
+    1400,
+    3540,
+    3200
+   ],
+   "crop916": [
+    300,
+    0,
+    3519,
+    5723
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Sir John Franklin SLNSW FL3318446.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ASir_John_Franklin_SLNSW_FL3318446.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Sir_John_Franklin_SLNSW_FL3318446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-1996, PD-1996 (with a reason), PD-Australia, PD-old-70-expired)",
+   "licence_url": "",
+   "author": "Unknown artist",
+   "date": "circa 1835",
+   "depicts": "WATERCOLOUR ON PARCHMENT (portrait miniature), c.1835, artist unknown (State Library of New South Wales, MIN 25): Sir John Franklin in naval uniform with orders, holding a paper. Painted about ten years before the expedition, when he was governor of Van Diemen's Land.",
+   "orig_size": "2517x3303",
+   "crop": [
+    150,
+    250,
+    2367,
+    1650
+   ],
+   "crop916": [
+    330,
+    0,
+    2188,
+    3303
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + categories/templates) on 2026-12-29; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching, no upscaler model). images/ = band versions (1800 px wide); images916/ = hand-chosen 9:16 crops (crop916 in source px), capped at 1.6x upscale, so the departure engraving (907x1614) and the reward poster (1006x1790) are smaller than 1080x1920. Crop boxes: images_source crop / crop916."
+}

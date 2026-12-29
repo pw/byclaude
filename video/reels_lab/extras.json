@@ -280,6 +280,148 @@
     "series": "srleprince",
     "part": 3
    }
+  },
+  "4149663742009491": {
+   "name": "fcearhart",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "short",
+    "kind": "person"
+   }
+  },
+  "1505158448466641": {
+   "name": "fcglyndwr",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "short",
+    "kind": "person"
+   }
+  },
+  "2385312575626099": {
+   "name": "fcark",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "short",
+    "kind": "object"
+   }
+  },
+  "1007622922124952": {
+   "name": "fccardenio",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "short",
+    "kind": "object"
+   }
+  },
+  "1213591764529802": {
+   "name": "srfranklin1",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "next-part",
+    "length": "long",
+    "series": "srfranklin",
+    "part": 1,
+    "kind": "place"
+   }
+  },
+  "2117939912242268": {
+   "name": "srfranklin2",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "next-part",
+    "length": "long",
+    "series": "srfranklin",
+    "part": 2,
+    "kind": "place"
+   }
+  },
+  "2278341969767347": {
+   "name": "srfranklin3",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "series": "srfranklin",
+    "part": 3,
+    "kind": "place"
+   }
+  },
+  "4403935459738312": {
+   "name": "fcpaititi",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "short",
+    "kind": "place"
+   }
   }
  },
  "graded": {

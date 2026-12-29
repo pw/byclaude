@@ -1,0 +1,58 @@
+{
+ "out": "short-su-srfranklin1",
+ "concept": "serial",
+ "series": "srfranklin",
+ "part": 1,
+ "badge": "PART 1/3",
+ "kicker": "FRANKLIN'S LOST SHIPS",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srfranklin1",
+   "img": "B01",
+   "vo": "None of the men in these photographs came home. They were taken in May, eighteen forty-five, before they sailed.",
+   "cap": "NONE OF THEM\nCAME HOME",
+   "amber": true
+  },
+  {
+   "src": "srfranklin1",
+   "img": "B02",
+   "vo": "Sir John Franklin led them: two ships, a hundred and twenty-nine men, sent to find the Northwest Passage.",
+   "cap": "129 MEN"
+  },
+  {
+   "src": "srfranklin1",
+   "img": "B03",
+   "vo": "That July, whalers met them in Baffin Bay, waiting for the ice to clear. After that, no European saw them again.",
+   "cap": "LAST SEEN\nJULY 1845"
+  },
+  {
+   "src": "srfranklin1",
+   "img": "B04",
+   "vo": "In eighteen fifty, the Admiralty offered twenty thousand pounds to anyone who could help them.",
+   "cap": "20,000\nPOUNDS"
+  },
+  {
+   "src": "srfranklin1",
+   "img": "B05",
+   "vo": "That summer, searchers found their first winter camp on Beechey Island, and three graves.",
+   "cap": "THREE\nGRAVES"
+  },
+  {
+   "src": "srfranklin1",
+   "img": "B06",
+   "vo": "The searchers found no note to say where the ships went next. Where did they go? Some of that is still unknown.",
+   "cap": "WHERE DID\nTHEY GO?",
+   "amber": true
+  },
+  {
+   "vo": "Part two, tomorrow. Follow so you see it.",
+   "cap": "PART 2\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

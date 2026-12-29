@@ -1,0 +1,74 @@
+{
+ "out": "short-su-fcark",
+ "concept": "fast",
+ "tail": 0.12,
+ "kicker": "ARK OF THE COVENANT",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fcark",
+   "img": "B01",
+   "vo": "The Ark of the Covenant vanished.",
+   "cap": "VANISHED",
+   "amber": true
+  },
+  {
+   "src": "fcark",
+   "img": "B02",
+   "vo": "In scripture, a gold-covered chest.",
+   "cap": "COVERED\nIN GOLD"
+  },
+  {
+   "src": "fcark",
+   "img": "B03",
+   "vo": "Said to hold the Ten Commandments.",
+   "cap": "TEN\nCOMMANDMENTS"
+  },
+  {
+   "src": "fcark",
+   "img": "B04",
+   "vo": "The Bible says David brought it.",
+   "cap": "JERUSALEM"
+  },
+  {
+   "src": "fcark",
+   "img": "B05",
+   "vo": "Then Babylon took the city.",
+   "cap": "BABYLON"
+  },
+  {
+   "src": "fcark",
+   "img": "B06",
+   "vo": "The Bible's loot list omits it.",
+   "cap": "NOT ON\nTHE LIST"
+  },
+  {
+   "src": "fcark",
+   "img": "B07",
+   "vo": "An old text says Jeremiah hid it.",
+   "cap": "HIDDEN?"
+  },
+  {
+   "src": "fcark",
+   "img": "B08",
+   "vo": "Ethiopia's church says it has it.",
+   "cap": "ETHIOPIA?"
+  },
+  {
+   "src": "fcark",
+   "img": "B09",
+   "vo": "Neither story has ever been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,288 @@
+{
+ "title": "Franklin's Lost Ships (part 1 of 3)",
+ "subtitle": "Greenhithe 1845 · Baffin Bay · Beechey Island 1850 · part 1 of 3",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srfranklin",
+ "part": 1,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "None of the men in these photographs came home. They were taken in May, eighteen forty-five, before they sailed.",
+   "cap": "NONE OF THEM\nCAME HOME",
+   "amber": true,
+   "img": "B01",
+   "picture": "DAGUERREOTYPE (PHOTOGRAPH), May 1845, studio of Richard Beard: Commander James Fitzjames of HMS Erebus, three-quarter length in uniform with epaulettes, holding a telescope and his cap; one of a set of 14 hand-tinted sixth-plate portraits of the expedition's officers made before the ships sailed (sold at Sotheby's 2023; which surviving set is the first one is debated by historians, the sitting itself is May 1845). Gold tint on the epaulettes is period hand-colouring. Shown as a photograph of a man who did not return; never present it as taken in the Arctic."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Sir John Franklin led them: two ships, a hundred and twenty-nine men, sent to find the Northwest Passage.",
+   "cap": "129 MEN",
+   "img": "B02",
+   "picture": "DAGUERREOTYPE (PHOTOGRAPH), May 1845, studio of Richard Beard: Sir John Franklin in naval uniform and cocked hat, the star of an order on his chest, holding a telescope; one of the same set of 14 officers' portraits made before the ships sailed. Taken in England, before the voyage."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "That July, whalers met them in Baffin Bay, waiting for the ice to clear. After that, no European saw them again.",
+   "cap": "LAST SEEN\nJULY 1845",
+   "img": "B03",
+   "picture": "WOOD ENGRAVING, Illustrated London News, 24 May 1845: 'Departure of the Erebus and Terror on the Arctic Expedition': three-masted ships under sail in harbour, a rowing boat full of men in the foreground. A news engraving of the departure in May 1845, NOT of the July meeting with the whalers; the engraving does not label which ship is which."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen fifty, the Admiralty offered twenty thousand pounds to anyone who could help them.",
+   "cap": "20,000\nPOUNDS",
+   "img": "B04",
+   "picture": "PRINTED POSTER, Admiralty, London, dated 7 March 1850, signed W. A. B. Hamilton: '£20,000 Reward will be given by Her Majesty's Government to any party or parties, of any country, who shall render efficient assistance to the crews of the discovery ships under the command of Sir John Franklin', with lesser rewards of £10,000. Real document; stains and foxing are the poster's own."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "That summer, searchers found their first winter camp on Beechey Island, and three graves.",
+   "cap": "THREE\nGRAVES",
+   "img": "B05",
+   "picture": "TINTED PRINT, published 1854 in Elisha Kent Kane's 'The U.S. Grinnell Expedition in Search of Sir John Franklin' (p.163), drawn by James Hamilton from a sketch by Dr Kane, surgeon of the first US Grinnell search (1850-51): 'Graves of Franklin's men on Beechey Island': three headboards on the low shore under the Beechey cliffs, moonlit sea at left. An artist's view drawn from a searcher's sketch, NOT a photograph; the 9:16 version is a detail crop placed at the top of the frame with plain black below (under the caption scrim), nothing added to the picture."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "The searchers found no note to say where the ships went next. Where did they go? Some of that is still unknown.",
+   "cap": "WHERE DID\nTHEY GO?",
+   "amber": true,
+   "img": "B06",
+   "picture": "LITHOGRAPH (Vincent Brooks; Commons dates it 1860) from a sketch by Dr Robert McCormick RN, who commanded a boat search up Wellington Channel (1852): 'Erebus & Terror Bay, the Winter Quarters of Sir John Franklin': the flat-topped bluff of Beechey Island across a frozen bay, a search ship at anchor; the full print labels 'The Graves on the low point'. The ship in it is a search vessel, NOT Erebus or Terror; the graves are too small to see in the 9:16 crop. Shown under the line about no note at the winter camp, which is what it is."
+  }
+ ],
+ "end_beat": {
+  "vo": "Part two, tomorrow. Follow so you see it.",
+  "cap": "PART 2\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "None of the expedition's men came home: all 129 were lost; Fitzjames (B01) and Franklin (B02) among them ('None of the men in these photographs came home')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified"
+   ]
+  },
+  {
+   "claim": "The officers' daguerreotypes (B01, B02) were made in May 1845, before the ships sailed on 19 May 1845, by Richard Beard's studio; a set of 14 sold at Sotheby's in 2023 ('They were taken in May, eighteen forty-five, before they sailed')",
+   "sources": [
+    "https://finebooksmagazine.com/news/final-photographs-doomed-franklin-expedition-auction",
+    "https://news.artnet.com/market/rare-daguerrotypes-linked-to-british-naval-disaster-500k-sothebys-2366622?amp=1",
+    "https://commons.wikimedia.org/wiki/Category:Daguerreotypes_of_the_officers_of_the_Franklin_expedition,_1845"
+   ]
+  },
+  {
+   "claim": "Franklin commanded two ships, HMS Erebus and HMS Terror, sent to find (complete) the Northwest Passage; 129 men after five were sent home sick ('two ships, a hundred and twenty-nine men, sent to find the Northwest Passage', cap '129 MEN') [caption wording: about 134 left England; five were sent home from Greenland; 129 went on past Greenland]",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks"
+   ]
+  },
+  {
+   "claim": "In late July 1845 the whalers Prince of Wales and Enterprise met Erebus and Terror in Baffin Bay, waiting for good conditions to cross to Lancaster Sound; it was the last sighting by Europeans ('That July, whalers met them in Baffin Bay, waiting for the ice to clear. After that, no European saw them again', cap 'LAST SEEN JULY 1845')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://en.wikipedia.org/wiki/John_Franklin"
+   ]
+  },
+  {
+   "claim": "In 1850 (poster dated Admiralty, 7 March 1850) the government offered £20,000 to anyone, of any country, who rendered efficient assistance to the crews ('In eighteen fifty, the Admiralty offered twenty thousand pounds to anyone who could help them', cap '20,000 POUNDS')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://commons.wikimedia.org/wiki/File:Reward_for_finding_Franklin_Expedition.jpg"
+   ]
+  },
+  {
+   "claim": "In August 1850 (Ommanney at Cape Riley 23 August; graves reported 27 August) searchers found the expedition's 1845-46 winter camp on Beechey Island and the graves of three men (Torrington, Hartnell, Braine) ('That summer, searchers found their first winter camp on Beechey Island, and three graves', cap 'THREE GRAVES')",
+   "sources": [
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search",
+    "https://en.wikipedia.org/wiki/Beechey_Island",
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+   ]
+  },
+  {
+   "claim": "No written record or message was found at Beechey Island saying where the expedition went next ('The searchers found no note to say where the ships went next')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beechey_Island",
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+   ]
+  },
+  {
+   "claim": "Much of the expedition's fate is still unknown: Franklin's grave and the expedition's logbooks/records have never been found ('Some of that is still unknown')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+    "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified",
+    "https://www.thecanadianencyclopedia.ca/en/article/franklin-search"
+   ]
+  },
+  {
+   "claim": "B05 shows the three Beechey Island graves as drawn for Kane's 1854 account of the first US Grinnell search; B06 shows Erebus & Terror Bay, the 1845-46 winter quarters, from a searcher's sketch (McCormick)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Graves_of_Franklin%27s_men_on_Beechey_Island.jpg",
+    "https://archive.org/details/usgrinnellexped00kanea",
+    "https://commons.wikimedia.org/wiki/File:Beechy_Island_-_the_winter_quarters_(1845-46)_of_Sir_Franklin.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Daguerreotypes of the officers of the Franklin expedition, 1845 - 05.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADaguerreotypes_of_the_officers_of_the_Franklin_expedition%2C_1845_-_05.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Daguerreotypes_of_the_officers_of_the_Franklin_expedition%2C_1845_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-old-70-expired, PD-old missing SDC copyright status)",
+   "licence_url": "",
+   "author": "Studio of Richard Beard",
+   "date": "1845",
+   "depicts": "DAGUERREOTYPE (PHOTOGRAPH), May 1845, studio of Richard Beard: Commander James Fitzjames of HMS Erebus, three-quarter length in uniform with epaulettes, holding a telescope and his cap; one of a set of 14 hand-tinted sixth-plate portraits of the expedition's officers made before the ships sailed (sold at Sotheby's 2023; which surviving set is the first one is debated by historians, the sitting itself is May 1845). Gold tint on the epaulettes is period hand-colouring. Shown as a photograph of a man who did not return; never present it as taken in the Arctic.",
+   "orig_size": "1668x2000",
+   "crop": [
+    262,
+    300,
+    1400,
+    1438
+   ],
+   "crop916": [
+    474,
+    300,
+    1177,
+    1550
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Daguerreotypes of the officers of the Franklin expedition, 1845 - 06.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ADaguerreotypes_of_the_officers_of_the_Franklin_expedition%2C_1845_-_06.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Daguerreotypes_of_the_officers_of_the_Franklin_expedition%2C_1845_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-old-70-expired, PD-old missing SDC copyright status)",
+   "licence_url": "",
+   "author": "Studio of Richard Beard",
+   "date": "1845",
+   "depicts": "DAGUERREOTYPE (PHOTOGRAPH), May 1845, studio of Richard Beard: Sir John Franklin in naval uniform and cocked hat, the star of an order on his chest, holding a telescope; one of the same set of 14 officers' portraits made before the ships sailed. Taken in England, before the voyage.",
+   "orig_size": "1709x2000",
+   "crop": [
+    290,
+    300,
+    1440,
+    1450
+   ],
+   "crop916": [
+    573,
+    300,
+    1276,
+    1550
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Franklin Expedition 1845 - HMS Terror - Erebus.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AFranklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-old-70-expired, PD-old missing SDC copyright status)",
+   "licence_url": "",
+   "author": "Illustrated London News - Getty",
+   "date": "1845-05-24",
+   "depicts": "WOOD ENGRAVING, Illustrated London News, 24 May 1845: 'Departure of the Erebus and Terror on the Arctic Expedition': three-masted ships under sail in harbour, a rowing boat full of men in the foreground. A news engraving of the departure in May 1845, NOT of the July meeting with the whalers; the engraving does not label which ship is which.",
+   "orig_size": "1450x1009",
+   "crop": [
+    0,
+    0,
+    1450,
+    1009
+   ],
+   "crop916": [
+    680,
+    0,
+    1247,
+    1009
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Reward for finding Franklin Expedition.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AReward_for_finding_Franklin_Expedition.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Reward_for_finding_Franklin_Expedition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-old missing SDC copyright status, PD Old)",
+   "licence_url": "",
+   "author": "William Alexander Baillie Hamilton (1803-1881)",
+   "date": "1850-03-07",
+   "depicts": "PRINTED POSTER, Admiralty, London, dated 7 March 1850, signed W. A. B. Hamilton: '£20,000 Reward will be given by Her Majesty's Government to any party or parties, of any country, who shall render efficient assistance to the crews of the discovery ships under the command of Sir John Franklin', with lesser rewards of £10,000. Real document; stains and foxing are the poster's own.",
+   "orig_size": "726x1119",
+   "crop": [
+    0,
+    0,
+    726,
+    700
+   ],
+   "crop916": [
+    40,
+    0,
+    669,
+    1119
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Graves of Franklin's men on Beechey Island.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Graves_of_Franklin%27s_men_on_Beechey_Island.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Graves_of_Franklin%27s_men_on_Beechey_Island.jpg",
+   "licence": "Public domain (LicenseShortName \"Public domain\"; templates PD-old-70-expired, PD-US-expired, CC-PD-Mark), read from the Commons API 2026-12-29",
+   "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "author": "James Hamilton after a sketch by Elisha Kent Kane (1820-1857)",
+   "date": "1854",
+   "depicts": "TINTED PRINT, published 1854 in Elisha Kent Kane's 'The U.S. Grinnell Expedition in Search of Sir John Franklin' (p.163), drawn by James Hamilton from a sketch by Dr Kane, surgeon of the first US Grinnell search (1850-51): 'Graves of Franklin's men on Beechey Island': three headboards on the low shore under the Beechey cliffs, moonlit sea at left. An artist's view drawn from a searcher's sketch, NOT a photograph; the 9:16 version is a detail crop placed at the top of the frame with plain black below (under the caption scrim), nothing added to the picture.",
+   "orig_size": "1263x792",
+   "crop": [
+    0,
+    0,
+    1263,
+    792
+   ],
+   "crop916": [
+    490,
+    24,
+    1140,
+    792
+   ],
+   "crop916_note": "detail crop 650x768 pasted at the top of a 650x1156 (9:16) canvas, bottom 388 px plain black, Lanczos 1.6x to 1040x1850; graves sit at 57% of frame height, just above the caption"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Beechy Island - the winter quarters (1845-46) of Sir Franklin.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABeechy_Island_-_the_winter_quarters_%281845-46%29_of_Sir_Franklin.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Beechy_Island_-_the_winter_quarters_%281845-46%29_of_Sir_Franklin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain (CC-PD-Mark, PD-old-70-expired)",
+   "licence_url": "",
+   "author": "Vincent Brooks (lithographer) after a sketch by Dr Robert McCormick RN",
+   "date": "1860",
+   "depicts": "LITHOGRAPH (Vincent Brooks; Commons dates it 1860) from a sketch by Dr Robert McCormick RN, who commanded a boat search up Wellington Channel (1852): 'Erebus & Terror Bay, the Winter Quarters of Sir John Franklin': the flat-topped bluff of Beechey Island across a frozen bay, a search ship at anchor; the full print labels 'The Graves on the low point'. The ship in it is a search vessel, NOT Erebus or Terror; the graves are too small to see in the 9:16 crop. Shown under the line about no note at the winter camp, which is what it is.",
+   "orig_size": "2153x1458",
+   "crop": [
+    0,
+    0,
+    2153,
+    1458
+   ],
+   "crop916": [
+    322,
+    258,
+    997,
+    1458
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + categories/templates) on 2026-12-29; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching, no upscaler model). images/ = band versions (1800 px wide); images916/ = hand-chosen 9:16 crops (crop916 in source px), capped at 1.6x upscale, so the departure engraving (907x1614) and the reward poster (1006x1790) are smaller than 1080x1920. B05 (Kane graves, a small 1263x792 scan with the graves near its lower edge) is the one 9:16 frame padded with plain black below the picture so the graves stay above the caption scrim; no pixels invented. Crop boxes: images_source crop / crop916."
+}

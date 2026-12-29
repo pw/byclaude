@@ -1,0 +1,396 @@
+{
+ "title": "The Grave of Owain Glyndŵr",
+ "subtitle": "Wales · 1400-1415",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The last Welshman called Prince of Wales vanished.",
+   "cap": "VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING (book illustration), 1918, Arthur Cadwgan Michael, 'Glendower': Owain Glyndwr imagined in armour on a rearing horse, sword raised, spearmen around him. An imagining painted five centuries later: not a likeness, not a record of any real battle; do not present it as a specific event."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Proclaimed prince in fourteen hundred.",
+   "cap": "OWAIN\nGLYNDŴR",
+   "img": "B02",
+   "picture": "ENGRAVING, 19th century, unknown engraver (National Library of Wales portrait collection): 'Portrait of Owen Glyndwr, from his Great Seal, engraved from the Archaeologia' - Owain enthroned with a sword under a Gothic canopy, copied from the image on his seal. A later engraving after the seal, not a portrait from life; not the proclamation itself.",
+   "note_owner": "2026-12-29: TTS could not say Glyndwr (heard 'A Wayne Glendour', 'A wine Glencor'); name carried on screen only"
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "He rose against England's king.",
+   "cap": "AGAINST\nTHE KING",
+   "img": "B03",
+   "picture": "PAINTING, oil on panel, late 16th or early 17th century, anonymous (National Portrait Gallery, London): Henry IV, king of England 1399-1413, red hood, sceptre, a rose in his hand, inscribed 'HENRICUS IIII'. Painted about two centuries after his death; a later likeness."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Much of Wales followed him.",
+   "cap": "MUCH OF\nWALES",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 2008, Seth Whales (released into the public domain): the marble statue of Owain Glyndwr by Alfred Turner in the Marble Hall of Cardiff City Hall (unveiled 1916), a stained-glass window behind. A 20th-century statue: not a likeness from life, not his followers."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He called his own parliament.",
+   "cap": "HIS OWN\nPARLIAMENT",
+   "img": "B05",
+   "picture": "ILLUSTRATION, 1915, John Harris Valda, from Hutchinson's History of the Nations: 'Owain Glyndwr's Parliament at Machynlleth', an imagined scene of a crowned, white-bearded figure seated among lords and a sword-bearer. Imagined five centuries after 1404; not a record of the event or a likeness."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Harlech fell. His family was captured.",
+   "cap": "FAMILY\nCAPTURED",
+   "img": "B06",
+   "picture": "PAINTING, oil, between 1875 and 1925, Alfred Worthington (Ceredigion Museum): Harlech Castle on its crag above two cottages and a path, romanticised (the real crag and surroundings differ). Painted centuries later: not the siege of 1409, and the two small figures are not his family."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Never caught. The next king's pardon: silence.",
+   "cap": "HENRY V'S\nPARDON",
+   "img": "B07",
+   "picture": "PAINTING, oil on panel, late 16th or early 17th century, anonymous (National Portrait Gallery, London): Henry V, king of England 1413-1422, in profile, black cap, red robe and jewelled collar. Henry V offered the pardons; painted long after his death, a later likeness."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Tradition says he died at a daughter's home.",
+   "cap": "A DAUGHTER'S\nHOME?",
+   "img": "B08",
+   "picture": "ENGRAVING (steel), 1820s, after a drawing by John Preston Neale ('Views of the Seats of Noblemen and Gentlemen'): Kentchurch Park, Herefordshire, the house as it stood in the 1820s, deer in front; foxing spots on the print are real. Kentchurch Court was the Scudamore family home (Owain's daughter Alys married John Scudamore). Not the house as it was in 1415, and no grave is shown or known there."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Buried twice, a chronicler wrote. Never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B09",
+   "picture": "PHOTOGRAPH, 2008, Seth Whales (public domain): detail of the same 1916 Alfred Turner marble statue in Cardiff City Hall, head and shoulders. A statue, not a likeness from life; nothing here shows a burial."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Owain Glyndwr was the last native Welshman to hold / claim the title Prince of Wales; there were no further Welsh claimants ('The last Welsh Prince of Wales'; wales.com: 'the last native Welshman to hold the title'; Wikipedia infobox successor: 'No further Welsh claimants')",
+   "sources": [
+    "https://www.wales.com/about/history-and-heritage/welsh-traditions-myths-and-legends/owain-glyndwr",
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+    "https://www.history.co.uk/shows/al-murray-why-does-everyone-hate-the-english/articles/owain-glynd%C5%B5r-the-last-welsh-prince-of"
+   ]
+  },
+  {
+   "claim": "He disappeared from the record (after 1412) and his fate is unknown ('vanished'; Wikipedia: 'Owain was never captured, and he disappeared from the record after 1412'; History Hit: 'simply disappeared, his final fate unknown')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+    "https://www.historyhit.com/owain-glyndwr-the-welsh-rebel-who-almost-broke-england/"
+   ]
+  },
+  {
+   "claim": "His supporters proclaimed him Prince of Wales on 16 September 1400 at Glyndyfrdwy ('proclaimed in fourteen hundred')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+    "https://www.wales.com/about/history-and-heritage/welsh-traditions-myths-and-legends/owain-glyndwr",
+    "https://www.historyhit.com/owain-glyndwr-the-welsh-rebel-who-almost-broke-england/"
+   ]
+  },
+  {
+   "claim": "He led a revolt against Henry IV, king of England (B03 shows Henry IV) ('He rose against England's king', cap 'AGAINST THE KING')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion",
+    "https://www.historyhit.com/owain-glyndwr-the-welsh-rebel-who-almost-broke-england/",
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r"
+   ]
+  },
+  {
+   "claim": "At the revolt's height much of Wales supported / was controlled by him (Wikipedia: 'Owain exercised control over the majority of Wales'; History Hit: 'much of North and Mid-Wales supported Glyndwr's rebellion'; Wikipedia: 'Between 1404 and 1406 the revolt was at its height') ('Much of Wales followed him')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion",
+    "https://www.historyhit.com/owain-glyndwr-the-welsh-rebel-who-almost-broke-england/",
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r"
+   ]
+  },
+  {
+   "claim": "In 1404 he held his own parliament (Cynulliad) at Machynlleth ('He called his own parliament')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion",
+    "https://www.historyhit.com/owain-glyndwr-the-welsh-rebel-who-almost-broke-england/"
+   ]
+  },
+  {
+   "claim": "Harlech (with Aberystwyth) fell in 1408-1409 and his wife and several of his children and grandchildren were captured ('Harlech fell. His family was captured.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion",
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r"
+   ]
+  },
+  {
+   "claim": "Owain was never captured, and did not respond to the offers of pardon made to him in 1415 and 1416 (Henry V's reign) ('Never caught. Pardons went unanswered.'; owain-glyndwr.wales: Henry V offered a pardon, which Owain rejected)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+    "https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion",
+    "https://owain-glyndwr.wales/word_web_pages/GlyndwrFinalDays.htm",
+    "https://www.historyhit.com/owain-glyndwr-the-welsh-rebel-who-almost-broke-england/"
+   ]
+  },
+  {
+   "claim": "Traditions place his death at the home of a daughter in Herefordshire: Kentchurch Court, home of his son-in-law John Scudamore (married to Alys), or the Monnington family's house (17th-century source: 'some say he dyed at his daughter Scudamores, others, at his daughter Monington's house') ('Tradition says he died at a daughter's home'; stated as tradition only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+    "https://owain-glyndwr.wales/word_web_pages/GlyndwrFinalDays.htm"
+   ]
+  },
+  {
+   "claim": "The chronicler Adam of Usk wrote (1415) that Owain died after years in hiding and was buried by his followers at night; his enemies discovered the grave, he was reburied, and where he was laid could not be discovered ('Buried by night, a chronicler wrote.')",
+   "sources": [
+    "https://owain-glyndwr.wales/word_web_pages/GlyndwrFinalDays.htm",
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r"
+   ]
+  },
+  {
+   "claim": "His grave has never been found; burial place unknown (Wikipedia infobox burial 'Unknown'; Adam of Usk: 'impossible to discover where he was laid'; candidate sites such as Monnington Straddel unexcavated) ('Never found', end 'Still unsolved.'; status checked 2026-12-29: no 2024-26 report of a found grave)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+    "https://owain-glyndwr.wales/word_web_pages/GlyndwrFinalDays.htm",
+    "https://jpdavis9.substack.com/p/the-mystery-of-owain-glyndwrs-final"
+   ]
+  },
+  {
+   "claim": "B04/B09: the Owain Glyndwr statue in the Marble Hall of Cardiff City Hall is by Alfred Turner, unveiled with the other statues in 1916",
+   "sources": [
+    "https://en.wikipedia.org/wiki/City_Hall,_Cardiff",
+    "https://www.cardiffcityhall.com/marble-hall/marble-hall-history/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Glendower by A.C.Michael.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Glendower_by_A.C.Michael.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Glendower_by_A.C.Michael.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Arthur Cadwgan Michael (1881‒1965)",
+   "date": "1918-01-01",
+   "depicts": "PAINTING (book illustration), 1918, Arthur Cadwgan Michael, 'Glendower': Owain Glyndwr imagined in armour on a rearing horse, sword raised, spearmen around him. An imagining painted five centuries later: not a likeness, not a record of any real battle; do not present it as a specific event.",
+   "orig_size": "1065x1360",
+   "crop": [
+    0,
+    100,
+    1065,
+    1000
+   ],
+   "crop916": [
+    300,
+    0,
+    1065,
+    1360
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Portrait of Owen Glyndwr from his great seal (4671111).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Owen_Glyndwr_from_his_great_seal_(4671111).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Portrait_of_Owen_Glyndwr_from_his_great_seal_%284671111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "19th century",
+   "depicts": "ENGRAVING, 19th century, unknown engraver (National Library of Wales portrait collection): 'Portrait of Owen Glyndwr, from his Great Seal, engraved from the Archaeologia' - Owain enthroned with a sword under a Gothic canopy, copied from the image on his seal. A later engraving after the seal, not a portrait from life; not the proclamation itself.",
+   "orig_size": "1071x1424",
+   "crop": [
+    85,
+    80,
+    985,
+    980
+   ],
+   "crop916": [
+    180,
+    0,
+    855,
+    1200
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:King Henry IV from NPG.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:King_Henry_IV_from_NPG.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/King_Henry_IV_from_NPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "anonymous",
+   "date": "turn of the 17/ century",
+   "depicts": "PAINTING, oil on panel, late 16th or early 17th century, anonymous (National Portrait Gallery, London): Henry IV, king of England 1399-1413, red hood, sceptre, a rose in his hand, inscribed 'HENRICUS IIII'. Painted about two centuries after his death; a later likeness.",
+   "orig_size": "2400x3154",
+   "crop": [
+    100,
+    200,
+    2300,
+    1900
+   ],
+   "crop916": [
+    570,
+    250,
+    2032,
+    2850
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Owain Glyndŵr at Cardiff City Hall.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Owain_Glynd%C5%B5r_at_Cardiff_City_Hall.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Owain_Glynd%C5%B5r_at_Cardiff_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-user",
+   "author": "Seth Whales",
+   "date": "2008-05-20",
+   "depicts": "PHOTOGRAPH, 2008, Seth Whales (released into the public domain): the marble statue of Owain Glyndwr by Alfred Turner in the Marble Hall of Cardiff City Hall (unveiled 1916), a stained-glass window behind. A 20th-century statue: not a likeness from life, not his followers.",
+   "orig_size": "1966x2816",
+   "crop": [
+    200,
+    0,
+    1966,
+    1500
+   ],
+   "crop916": [
+    450,
+    50,
+    1575,
+    2050
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Owain Glyndŵr's Parliament at Machynlleth.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Owain_Glynd%C5%B5r%27s_Parliament_at_Machynlleth.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Owain_Glynd%C5%B5r%27s_Parliament_at_Machynlleth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "John Harris Valda (1874-1942)",
+   "date": "2020-10-09 02:06:29",
+   "depicts": "ILLUSTRATION, 1915, John Harris Valda, from Hutchinson's History of the Nations: 'Owain Glyndwr's Parliament at Machynlleth', an imagined scene of a crowned, white-bearded figure seated among lords and a sword-bearer. Imagined five centuries after 1404; not a record of the event or a likeness.",
+   "orig_size": "5121x3530",
+   "crop": [
+    0,
+    400,
+    5121,
+    3530
+   ],
+   "crop916": [
+    867,
+    400,
+    2627,
+    3530
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Alfred Worthington (1834-1927) - Harlech Castle - 1986.151.2 - Ceredigion Museum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Alfred_Worthington_(1834-1927)_-_Harlech_Castle_-_1986.151.2_-_Ceredigion_Museum.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Alfred_Worthington_%281834-1927%29_-_Harlech_Castle_-_1986.151.2_-_Ceredigion_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "Alfred Worthington",
+   "date": "between 1875 and 1925",
+   "depicts": "PAINTING, oil, between 1875 and 1925, Alfred Worthington (Ceredigion Museum): Harlech Castle on its crag above two cottages and a path, romanticised (the real crag and surroundings differ). Painted centuries later: not the siege of 1409, and the two small figures are not his family.",
+   "orig_size": "834x1200",
+   "crop": [
+    0,
+    80,
+    834,
+    914
+   ],
+   "crop916": [
+    159,
+    0,
+    834,
+    1200
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:King Henry V from NPG.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:King_Henry_V_from_NPG.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/King_Henry_V_from_NPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "anonymous",
+   "date": "16th century",
+   "depicts": "PAINTING, oil on panel, late 16th or early 17th century, anonymous (National Portrait Gallery, London): Henry V, king of England 1413-1422, in profile, black cap, red robe and jewelled collar. Henry V offered the pardons; painted long after his death, a later likeness.",
+   "orig_size": "2400x3352",
+   "crop": [
+    300,
+    300,
+    2400,
+    2000
+   ],
+   "crop916": [
+    560,
+    300,
+    2022,
+    2900
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Neale(1827) p4.068 - Kentchurch Park, Herefordshire.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Neale(1827)_p4.068_-_Kentchurch_Park,_Herefordshire.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Neale%281827%29_p4.068_-_Kentchurch_Park%2C_Herefordshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "",
+   "author": "John Preston Neale",
+   "date": "1824",
+   "depicts": "ENGRAVING (steel), 1820s, after a drawing by John Preston Neale ('Views of the Seats of Noblemen and Gentlemen'): Kentchurch Park, Herefordshire, the house as it stood in the 1820s, deer in front; foxing spots on the print are real. Kentchurch Court was the Scudamore family home (Owain's daughter Alys married John Scudamore). Not the house as it was in 1415, and no grave is shown or known there.",
+   "orig_size": "1824x1228",
+   "crop": [
+    150,
+    80,
+    1700,
+    1100
+   ],
+   "crop916": [
+    700,
+    0,
+    1391,
+    1228
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Owain Glyndŵr at Cardiff City Hall.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Owain_Glynd%C5%B5r_at_Cardiff_City_Hall.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Owain_Glynd%C5%B5r_at_Cardiff_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "licence": "Public domain",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-user",
+   "author": "Seth Whales",
+   "date": "2008-05-20",
+   "depicts": "PHOTOGRAPH, 2008, Seth Whales (public domain): detail of the same 1916 Alfred Turner marble statue in Cardiff City Hall, head and shoulders. A statue, not a likeness from life; nothing here shows a burial.",
+   "orig_size": "1966x2816",
+   "crop": [
+    500,
+    100,
+    1500,
+    900
+   ],
+   "crop916": [
+    640,
+    100,
+    1315,
+    1300
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-29; PD only (B01 is PD-US-expired: published 1918, artist d. 1965). Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); images916 = hand-chosen 9:16 crops, max upscale 1.6x. Crop boxes in source px in images_source."
+}
