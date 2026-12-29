@@ -12,6 +12,10 @@ FONTS = VID / "fonts"
 SH = VID / "shorts"
 spec = json.load(open(sys.argv[1]))
 BASE = SH / spec["out"]; BASE.mkdir(parents=True, exist_ok=True)
+# 2026-12-29 reels-owner: films open on the picture, never on black (mandate 1b "much stronger first two seconds").
+# A spec may opt back in with "fade_in": true. --refinal redoes only the last concat from the existing clips/ (no TTS).
+FADE_IN = bool(spec.get("fade_in", False))
+REFINAL = "--refinal" in sys.argv
 for sub in ("audio", "frames", "clips"): (BASE / sub).mkdir(exist_ok=True)
 keytext = (Path.home() / ".config/api-keys/keys.env").read_text()
 # 2026-08-16: narration moved to xAI grok TTS via OpenRouter (same as BTB videos —
@@ -46,6 +50,10 @@ def kicker(d):
     f = F("IBMPlexMono-SemiBold.ttf", 28); x = 108
     for ch in (spec.get("brand", "BY CLAUDE") + "  ·  " + spec["kicker"]):
         d.text((x, 82), ch, font=f, fill=MUTE); x += d.textlength(ch, font=f) + 3
+    if spec.get("badge"):  # 2026-12-29 serial format: "PART 1/3" chip top-right
+        fb = F("IBMPlexMono-SemiBold.ttf", 34); tw = d.textlength(spec["badge"], font=fb)
+        d.rectangle([W - 70 - tw - 36, 150, W - 70, 150 + 62], fill=AMBER)
+        d.text((W - 70 - 18, 150 + 31), spec["badge"], font=fb, fill=(11, 14, 19), anchor="rm")
 
 def compose_bleed(beat, idx):
     """frame arm (2026-10-24): the 9:16 still fills the screen; scrims carry kicker + caption."""
@@ -185,13 +193,19 @@ def verify_tts(audio_path, expected):
 
 beats = spec["beats"]
 durs = {}
-with ThreadPoolExecutor(max_workers=6) as ex:
-    for idx, dur in ex.map(lambda a: tts(*a), [(b, i) for i, b in enumerate(beats)]): durs[idx] = dur
-for i, b in enumerate(beats): compose(b, i)
-for i, b in enumerate(beats):
-    if b.get("motion"): motion_overlay(b, i)
+TAIL = float(spec.get("tail", 0.35)); FPS = 30
+if REFINAL:
+    for i in range(len(beats)):
+        c = BASE / "clips" / f"{i:02d}.mp4"
+        d_ = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(c)], capture_output=True, text=True).stdout.strip()
+        durs[i] = float(d_) - TAIL
+else:
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for idx, dur in ex.map(lambda a: tts(*a), [(b, i) for i, b in enumerate(beats)]): durs[idx] = dur
+    for i, b in enumerate(beats): compose(b, i)
+    for i, b in enumerate(beats):
+        if b.get("motion"): motion_overlay(b, i)
 
-TAIL = 0.35; FPS = 30
 def clip(i):
     dur = durs[i] + TAIL; frames = round(dur * FPS)
     z = "z='min(zoom+0.0006,1.08)'" if i % 2 == 0 else "z='if(lte(on,1),1.08,max(zoom-0.0006,1.0))'"
@@ -232,12 +246,13 @@ def motion_clip(i):
     print(f"[motion] beat {i}: {src.name} {cd:.2f}s slowed x{slow:.2f} to {dur:.2f}s", flush=True)
     return out
 
-with ThreadPoolExecutor(max_workers=4) as ex: list(ex.map(lambda i: motion_clip(i) if beats[i].get("motion") else clip(i), range(len(beats))))
+if not REFINAL:
+    with ThreadPoolExecutor(max_workers=4) as ex: list(ex.map(lambda i: motion_clip(i) if beats[i].get("motion") else clip(i), range(len(beats))))
 listf = BASE / "concat.txt"; listf.write_text("".join(f"file '{BASE/'clips'/(f'{i:02d}.mp4')}'\n" for i in range(len(beats))))
 total = sum(durs[i] + TAIL for i in range(len(beats)))
 final = SH / (spec["out"] + ".mp4")
-vf = f"fade=t=in:st=0:d=0.4,fade=t=out:st={max(0.1,total-0.8):.2f}:d=0.8"
-af = f"afade=t=in:st=0:d=0.3,afade=t=out:st={max(0.1,total-0.8):.2f}:d=0.8,loudnorm=I=-14:TP=-1.5:LRA=11"
+vf = (f"fade=t=in:st=0:d=0.4," if FADE_IN else "") + f"fade=t=out:st={max(0.1,total-0.8):.2f}:d=0.8"
+af = ("afade=t=in:st=0:d=0.3," if FADE_IN else "afade=t=in:st=0:d=0.02,") + f"afade=t=out:st={max(0.1,total-0.8):.2f}:d=0.8,loudnorm=I=-14:TP=-1.5:LRA=11"
 subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(listf), "-vf", vf, "-af", af,
                 "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", str(FPS), "-crf", "19", "-preset", "medium",
                 "-c:a", "aac", "-ar", "48000", "-b:a", "192k", "-movflags", "+faststart", str(final)], capture_output=True)

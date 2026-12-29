@@ -1,0 +1,18 @@
+{
+ "name": "formats-0128",
+ "opened": "2026-12-29",
+ "ends": "2027-01-28",
+ "by": "reels-owner (cron/reels-owner.md 1a-1c, Patrick voice 2026-12-29)",
+ "bar": "a format whose median film reaches >=516 plays at 72h (2x December's 258) on ~13 films, OR >=~6 follows per 1,000 plays on films under 4,000 plays (3x today's 2.1). One breakout does not meet the bar.",
+ "decision_2027_01_28": "met -> tell Patrick which, keep going; not met -> one plain stop-or-continue question with numbers + recommendation. No extension, no softened bar.",
+ "formats": {
+  "house": "the old film (5 archival pictures in a band, ~37 s). At most 1/day at 23:00Z (ig.py cron) while its 15-film queue lasts, then stops unless it earns a place.",
+  "serial": "one case in 3 parts on 3 consecutive days, each part ends on a true open question + 'Part N tomorrow. Follow so you see it.' Full-screen pictures, PART N/3 badge. briefs/SERIAL_BRIEF.md. Slot ~01:45Z via post_reel.py --at.",
+  "fast": "fast archive: ~20 s, 9-10 real pictures full screen, a new one every ~2 s, claim in the first 8 words. briefs/FASTCUT_BRIEF.md. Slot ~19:00Z via post_reel.py --at.",
+  "chart": "code-drawn sea/land charts carry the telling (tools/chart.py). 3 scheduled 12-29/12-31/01-02 23:45Z; more only if it shows life.",
+  "copywin": "structure copied from winning mystery-shorts creators (research in briefs/COPYWIN_RESEARCH.md, spec COPYWIN_FORMAT.md). Built from 12-30."
+ },
+ "also_running_no_slot_hold": "long-form (3, 12-30/01-01/01-03 23:45Z), one-picture (3, done). They finish; they hold no slot and no decision.",
+ "rules": "~13 films a format; mix across days/slots; a format far ahead early gets more films at once; a format clearly dead on plays, watch and follows after ~8 films gives its slots to a new idea. Every new film opens on the picture (build_short.py no fade-in since 2026-12-29), strange fact in the first 8 words. Tag concept in extras.json/arms.json; read with lab.py report (format lines + follower views).",
+ "volume": "~4/day: 23:00 house, ~01:45 serial, ~19:00 fast, 23:45 chart/long-form/copywin."
+}

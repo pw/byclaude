@@ -101,7 +101,7 @@
     "class": "enigma"
    }
   },
-  "2608872226285345": {
+  "2736247620154363": {
    "name": "chartceleste",
    "arms": {
     "end": "stamp",
@@ -117,48 +117,12 @@
     "test": "chart-0103",
     "kind": "anomaly",
     "voice": "male",
-    "class": "ship"
-   }
+    "class": "ship",
+    "fadein": "no"
+   },
+   "replaced": "2608872226285345"
   },
-  "1728903668595120": {
-   "name": "chartbaychimo",
-   "arms": {
-    "end": "stamp",
-    "topic": "unsolved",
-    "origin": "fresh",
-    "frame": "band",
-    "format": "reel",
-    "length": "long",
-    "imagery": "chart",
-    "hook": "detail",
-    "title": "yes",
-    "concept": "chart",
-    "test": "chart-0103",
-    "kind": "anomaly",
-    "voice": "female",
-    "class": "ship"
-   }
-  },
-  "3804924062999428": {
-   "name": "chartwaratah",
-   "arms": {
-    "end": "stamp",
-    "topic": "unsolved",
-    "origin": "fresh",
-    "frame": "band",
-    "format": "reel",
-    "length": "long",
-    "imagery": "chart",
-    "hook": "detail",
-    "title": "yes",
-    "concept": "chart",
-    "test": "chart-0103",
-    "kind": "anomaly",
-    "voice": "male",
-    "class": "ship"
-   }
-  },
-  "2250268372587976": {
+  "30886199007637006": {
    "name": "lfoak",
    "arms": {
     "end": "stamp",
@@ -174,10 +138,33 @@
     "test": "longform-0105",
     "kind": "anomaly",
     "voice": "male",
-    "class": "place"
-   }
+    "class": "place",
+    "fadein": "no"
+   },
+   "replaced": "2250268372587976"
   },
-  "2424604278288047": {
+  "1481980246879328": {
+   "name": "chartbaychimo",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "chart",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "chart",
+    "test": "chart-0103",
+    "kind": "anomaly",
+    "voice": "female",
+    "class": "ship",
+    "fadein": "no"
+   },
+   "replaced": "1728903668595120"
+  },
+  "29632833906367514": {
    "name": "lfthomson",
    "arms": {
     "end": "stamp",
@@ -193,10 +180,33 @@
     "test": "longform-0105",
     "kind": "person",
     "voice": "female",
-    "class": "painter"
-   }
+    "class": "painter",
+    "fadein": "no"
+   },
+   "replaced": "2424604278288047"
   },
-  "3512563385594547": {
+  "2408695863230042": {
+   "name": "chartwaratah",
+   "arms": {
+    "end": "stamp",
+    "topic": "unsolved",
+    "origin": "fresh",
+    "frame": "band",
+    "format": "reel",
+    "length": "long",
+    "imagery": "chart",
+    "hook": "detail",
+    "title": "yes",
+    "concept": "chart",
+    "test": "chart-0103",
+    "kind": "anomaly",
+    "voice": "male",
+    "class": "ship",
+    "fadein": "no"
+   },
+   "replaced": "3804924062999428"
+  },
+  "1166888576191130": {
    "name": "lfloewenstein",
    "arms": {
     "end": "stamp",
@@ -212,8 +222,10 @@
     "test": "longform-0105",
     "kind": "person",
     "voice": "female",
-    "class": "person"
-   }
+    "class": "person",
+    "fadein": "no"
+   },
+   "replaced": "3512563385594547"
   }
  },
  "graded": {
