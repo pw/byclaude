@@ -56,7 +56,7 @@ def main():
         mid = "MEDIA_ID_PLACEHOLDER"
         payload = {"bulk": {"state": args.state,
                              "posts": [{"networks": {"youtube": net_youtube_long(c, mid)},
-                                        "accounts": [{"id": "<youtube_account_id>"}]}]}}
+                                        "accounts": [{"id": "<youtube_account_id>", "ai_generated": True}]}]}}
         print(json.dumps(payload, indent=2, ensure_ascii=False))
         return
 
@@ -71,7 +71,7 @@ def main():
     mid = publer.upload_media(key, wsid, args.video)
     print(f"media id: {mid}")
 
-    account_entry = {"id": yt["id"]}
+    account_entry = {"id": yt["id"], "ai_generated": True}
     if args.state == "scheduled":
         if not args.at:
             sys.exit("--state scheduled requires --at <ISO8601 UTC>")

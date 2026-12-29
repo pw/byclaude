@@ -230,7 +230,7 @@ def cmd_post(args):
     if args.dry_run:
         mid = "MEDIA_ID_PLACEHOLDER"
         networks = {p: NET_BUILDERS[p](c, mid) for p in want}
-        accounts = [{"id": f"<{p}_account_id>"} for p in want]
+        accounts = [{"id": f"<{p}_account_id>", "ai_generated": True} for p in want]
         payload = {"bulk": {"state": args.state,
                             "posts": [{"networks": networks, "accounts": accounts}]}}
         print(json.dumps(payload, indent=2, ensure_ascii=False))
@@ -257,7 +257,7 @@ def cmd_post(args):
     networks = {p: NET_BUILDERS[p](c, mid) for p, _ in targets}
     accounts = []
     for p, a in targets:
-        entry = {"id": a["id"]}
+        entry = {"id": a["id"], "ai_generated": True}   # AI voice/pictures: each network's AI label (accounts[] only, JSON boolean)
         if args.state == "scheduled":
             if not args.at:
                 sys.exit("--state scheduled requires --at <ISO8601 UTC>")
