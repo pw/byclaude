@@ -1,0 +1,12 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B05: "He never reached Paris. Friends waiting there found he was not on board. What happened on that train has never been proved." -> "Friends waiting in Paris found he was not on board. He was never seen again. What happened to him has never been proved." Arrival is unknown, some doubt he boarded, and part 3 raises a 1890 Seine lookalike. https://en.wikipedia.org/wiki/Louis_Le_Prince
+2. su cap B05: "NEVER\nARRIVED" -> "NEVER\nSEEN AGAIN" (same source).
+3. caption.txt: "What happened on that train has never been proved." -> "What happened to him has never been proved."
+4. title.txt: "The oldest surviving film, Leeds 1888." -> "Maybe the oldest surviving film: Leeds, 1888." (only "believed to be") https://en.wikipedia.org/wiki/Roundhay_Garden_Scene
+5. Recommended, su vo B01: "vanished from a train" -> "boarded a train and vanished" (matches title; less implies it happened aboard). Part 2 B01 has the same phrase.
+
+PICTURES: none need replacing. B01 motion is the real 1888 footage. B02: white-haired portrait looks older than 48, but Commons (from NYT), BBC-sourced upload and ACMI all name him Le Prince. https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/ B05 is an 1855-75 engine at Gare de Lyon, not his train: acceptable illustration (caption.txt "period photographs" -> "old photographs" if touched). Licences: all five PD/CC0 on Commons; B04 (1916-postmarked card, unknown photographer) is the weakest but plausible.
+
+Cliffhanger: true and open; part 2 deepens it. No 2025-26 solution found. No wall breaches.

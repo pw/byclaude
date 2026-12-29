@@ -1,0 +1,50 @@
+{
+ "out": "short-su-srleprince2",
+ "concept": "serial",
+ "series": "srleprince",
+ "part": 2,
+ "badge": "PART 2/3",
+ "kicker": "LOUIS LE PRINCE",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srleprince2",
+   "img": "B01",
+   "vo": "Louis Le Prince filmed moving pictures, then vanished in eighteen ninety. His wife came to suspect Thomas Edison. No evidence against him was ever found.",
+   "cap": "SHE SUSPECTED\nEDISON",
+   "amber": true
+  },
+  {
+   "src": "srleprince2",
+   "img": "B02",
+   "vo": "He had boarded at Dijon for Paris. French police, Scotland Yard and his family all searched. Neither he nor his luggage was found.",
+   "cap": "NEVER\nFOUND"
+  },
+  {
+   "src": "srleprince2",
+   "img": "B03",
+   "vo": "Edison's workers were already experimenting with moving pictures before he vanished. By eighteen ninety-four, this was his film studio.",
+   "cap": "EDISON'S\nFILM STUDIO"
+  },
+  {
+   "src": "srleprince2",
+   "img": "B04",
+   "vo": "In eighteen ninety-eight, Edison went to court over his movie camera patent. Le Prince's son Adolphe testified about his father's inventions.",
+   "cap": "LE PRINCE'S SON\nTESTIFIED"
+  },
+  {
+   "vo": "Then, in two thousand three, a police photograph from eighteen ninety turned up in the Paris archives.",
+   "cap": "A PHOTOGRAPH\nFROM 1890",
+   "amber": true
+  },
+  {
+   "vo": "Part three, tomorrow. Follow so you see it.",
+   "cap": "PART 3\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

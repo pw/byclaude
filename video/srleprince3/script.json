@@ -1,0 +1,248 @@
+{
+ "title": "The Man Who Filmed First (part 3 of 3)",
+ "subtitle": "Paris 2003 · the photograph and the theories · part 3 of 3",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srleprince",
+ "part": 3,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Louis Le Prince vanished in eighteen ninety. A man pulled from the Seine that year looked strikingly like him.",
+   "cap": "HE VANISHED.\nA LOOKALIKE?",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, circa 1889, anonymous (a halftone reproduction): Louis Le Prince standing in a garden (tighter crop of the same picture as part 1). This is Le Prince himself; the 1890 police photograph is NEVER shown."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "A police photograph of that man turned up in Paris in two thousand three. Some say he was too short to be Le Prince.",
+   "cap": "TOO SHORT\nTO BE HIM?",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 1898-1899, anonymous (BnF): barges moored in the small arm of the Seine at the Pont Neuf, Paris, a person on the quay. Paris a few years after 1890; NOT the police photograph and NOT where anyone was found."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Other theories: that he chose to disappear, over money. That his brother, the last known to see him, knew more.",
+   "cap": "ONLY\nTHEORIES",
+   "img": "B03",
+   "picture": "POSTCARD, postmarked 1915, anonymous publisher: general view of Dijon from above, the railway yards and station buildings in the foreground. A later postcard; NOT 1890."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "That Thomas Edison was behind it, as his wife suspected. No evidence shows that. Nothing is proved.",
+   "cap": "NONE\nPROVED",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (cyanotype), 23 November 1892, by W. K. L. Dickson (Library of Congress): Thomas Edison listening to a phonograph. Shown over the 'rival inventor' theory because his wife suspected him; it is a theory and the picture is NOT evidence."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "What he made survives: two seconds of a garden in Leeds, four people walking, October eighteen eighty-eight.",
+   "cap": "LEEDS · 1888",
+   "img": "B05",
+   "picture": "FILM FRAME, 14 October 1888, Louis Le Prince: a later frame of the Roundhay Garden Scene (four people walking in the Oakwood Grange garden, Leeds), letterboxed on black."
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "A photograph of a drowned man pulled from the Seine in 1890, strongly resembling Le Prince, was found in the Paris police archives in 2003 ('A man pulled from the Seine in eighteen ninety looked strikingly like this man', 'turned up in Paris police archives in two thousand three'). The photograph itself is never shown or described beyond this.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "Some have argued the man in that photograph was too short to be Le Prince ('Some say that man was too short to be him')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "Theory: voluntary disappearance for financial reasons (Jacques Deslandes, 1966) ('That he chose to disappear, over money')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/",
+    "https://fstoppers.com/originals/mysterious-disappearance-louis-le-prince-father-cinematography-156151"
+   ]
+  },
+  {
+   "claim": "Theory: his brother, the last person to see him at Dijon station, has been questioned (Jean Mitry, 1967, asked why the brother did not raise the alarm; 'fratricide' is among the listed theories) ('his brother, the last to see him, knew more' -- told as a theory only)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+   ]
+  },
+  {
+   "claim": "Theory: a rival (Edison) was behind it, held by his wife; unsubstantiated ('a rival inventor was behind it, as his wife believed')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "No theory about his fate has been proved; the theories are 'mostly unsubstantiated' ('has never been proved', 'not one has ever been proved')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/"
+   ]
+  },
+  {
+   "claim": "The Roundhay Garden Scene survives: 20 frames copied by the Science Museum in the 1930s, running time about 2.11 seconds, four people walking, 14 October 1888, Leeds ('two seconds of a garden in Leeds, four people walking, October eighteen eighty-eight')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roundhay_Garden_Scene",
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince"
+   ]
+  },
+  {
+   "claim": "(caption only) Le Prince was declared legally dead in 1897",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+   ]
+  },
+  {
+   "claim": "STATUS GATE 2026-12-29: searches of 2024-2026 news found no new evidence, identification or 'solved' headline; every source still calls his fate unknown/unresolved and the theories unsubstantiated. Unsolved claim told: what happened to Le Prince after he boarded the Dijon-Paris train on 16 September 1890.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Louis Le Prince circa 1889.webp",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALouis_Le_Prince_circa_1889.webp",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Louis_Le_Prince_circa_1889.webp",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Anonymous",
+   "date": "circa 1889",
+   "depicts": "PHOTOGRAPH, circa 1889, anonymous (a halftone reproduction): Louis Le Prince standing in a garden (tighter crop of the same picture as part 1). This is Le Prince himself; the 1890 police photograph is NEVER shown.",
+   "orig_size": "1438x2048",
+   "crop": [
+    0,
+    100,
+    1438,
+    1538
+   ],
+   "crop916": [
+    300,
+    0,
+    1080,
+    1387
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Petit bras de la Seine au Pont Neuf - btv1b10506876q.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APetit_bras_de_la_Seine_au_Pont_Neuf_-_btv1b10506876q.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Petit_bras_de_la_Seine_au_Pont_Neuf_-_btv1b10506876q.jpg/3840px-Petit_bras_de_la_Seine_au_Pont_Neuf_-_btv1b10506876q.jpg",
+   "licence": "Public domain (PD-France, PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-France",
+   "author": "Anonymous (Bibliothèque nationale de France, btv1b10506876q)",
+   "date": "between 1898 and 1899",
+   "depicts": "PHOTOGRAPH, 1898-1899, anonymous (BnF): barges moored in the small arm of the Seine at the Pont Neuf, Paris, a person on the quay. Paris a few years after 1890; NOT the police photograph and NOT where anyone was found.",
+   "orig_size": "5192x4024 (crop px are of the 3840x2976 API thumbnail)",
+   "crop": [
+    0,
+    350,
+    3840,
+    2450
+   ],
+   "crop916": [
+    0,
+    660,
+    1000,
+    2438
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:RG DIJON 100 - DIJON - Vue générale.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARG_DIJON_100_-_DIJON_-_Vue_g%C3%A9n%C3%A9rale.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/RG_DIJON_100_-_DIJON_-_Vue_g%C3%A9n%C3%A9rale.JPG",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old",
+   "author": "Unknown postcard publisher (scan by Claude_villetaneuse)",
+   "date": "postmarked 10 Feb 1915",
+   "depicts": "POSTCARD, postmarked 1915, anonymous publisher: general view of Dijon from above, the railway yards and station buildings in the foreground. A later postcard; NOT 1890.",
+   "orig_size": "1628x1018",
+   "crop": [
+    0,
+    120,
+    1628,
+    1018
+   ],
+   "crop916": [
+    700,
+    120,
+    1205,
+    1018
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Thomas Alva Edison, 1847-1931 LCCN2004676415.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Alva_Edison%2C_1847-1931_LCCN2004676415.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Thomas_Alva_Edison%2C_1847-1931_LCCN2004676415.jpg",
+   "licence": "Public domain (PD-old-70 / PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+   "author": "W. K. L. Dickson (inscribed on the print; Library of Congress LCCN 2004676415)",
+   "date": "23 November 1892",
+   "depicts": "PHOTOGRAPH (cyanotype), 23 November 1892, by W. K. L. Dickson (Library of Congress): Thomas Edison listening to a phonograph. Shown over the 'rival inventor' theory because his wife suspected him; it is a theory and the picture is NOT evidence.",
+   "orig_size": "1536x1320",
+   "crop": [
+    580,
+    0,
+    1536,
+    956
+   ],
+   "crop916": [
+    830,
+    0,
+    1536,
+    1255
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Roundhay Garden Scene (1888) 7fps.webm",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARoundhay_Garden_Scene_%281888%29_7fps.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Roundhay_Garden_Scene_%281888%29_7fps.webm",
+   "licence": "Public domain (PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100-expired",
+   "author": "Louis Le Prince",
+   "date": "1888-10-14",
+   "depicts": "FILM FRAME, 14 October 1888, Louis Le Prince: a later frame of the Roundhay Garden Scene (four people walking in the Oakwood Grange garden, Leeds), letterboxed on black.",
+   "orig_size": "980x720 (webm, 20 distinct frames at the 7 fps analysis speed)",
+   "crop": [
+    0,
+    0,
+    980,
+    720
+   ],
+   "crop916": "letterbox: full frame scaled x1.10 to 1080 wide, pasted at y=293 on black 1080x1920",
+   "frame": "fr/f06.png"
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-29; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model). images/ = band versions; images916/ = hand-chosen 9:16 crops (crop916 in source px); film frames letterboxed on black. Postcard sources (~1040 px tall) needed ~2.0-2.15x for a full 9:16 frame (see build-serial.md)."
+}

@@ -1,0 +1,53 @@
+{
+ "out": "short-su-srleprince1",
+ "concept": "serial",
+ "series": "srleprince",
+ "part": 1,
+ "badge": "PART 1/3",
+ "kicker": "LOUIS LE PRINCE",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srleprince1",
+   "img": "B01",
+   "vo": "The man who filmed this boarded a train and vanished. It may be the oldest film that survives: Leeds, October eighteen eighty-eight.",
+   "cap": "HE FILMED THIS\nTHEN VANISHED",
+   "amber": true,
+   "motion": "srleprince1/motion/roundhay.mp4"
+  },
+  {
+   "src": "srleprince1",
+   "img": "B02",
+   "vo": "His name was Louis Le Prince, a French inventor in Leeds. Edison and the Lumière brothers showed their films years later.",
+   "cap": "LOUIS\nLE PRINCE"
+  },
+  {
+   "src": "srleprince1",
+   "img": "B03",
+   "vo": "In September eighteen ninety, he was preparing to show his films in New York, at this house, the Morris-Jumel Mansion.",
+   "cap": "BOUND FOR\nNEW YORK"
+  },
+  {
+   "src": "srleprince1",
+   "img": "B04",
+   "vo": "First, he visited his brother in Dijon. On September the sixteenth, his brother saw him onto a train for Paris.",
+   "cap": "DIJON\n16 SEPT 1890"
+  },
+  {
+   "src": "srleprince1",
+   "img": "B05",
+   "vo": "Friends waiting in Paris found he was not on board. He was never seen again. What happened to him has never been proved.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true
+  },
+  {
+   "vo": "Part two, tomorrow. Follow so you see it.",
+   "cap": "PART 2\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,13 @@
+VERDICT: FIX (case still unsolved; no 2025-26 solution found; licences OK; no body shown or described; cliffhanger paid off)
+
+WORDS:
+1. su B01 vo (never says he vanished; a stranger is lost): "A man pulled from the Seine in eighteen ninety looked strikingly like this man: Louis Le Prince." -> "Louis Le Prince vanished in eighteen ninety. A man pulled from the Seine that year looked strikingly like him." https://en.wikipedia.org/wiki/Louis_Le_Prince
+2. su B01 cap (over his portrait, reads as if HE is the lookalike): "A LOOKALIKE\nFROM 1890" -> "HE VANISHED.\nA LOOKALIKE?"
+3. su B02 vo ("The photograph" was never introduced): "The photograph turned up in Paris police archives in two thousand three. Some say that man was too short to be him." -> "A police photograph of that man turned up in Paris in two thousand three. Some say he was too short to be Le Prince." https://www.victorian-cinema.net/leprince
+4. su B03 vo ("The rest" implies the photo lead is not a theory): "The rest are theories." -> "Other theories:"; "That his brother, the last to see him, knew more." -> "That his brother, the last known to see him, knew more." Caption likewise: "The rest are theories:" -> "Other theories:"; "the last person to see him" -> "the last person known to see him".
+5. su B04 vo (Edison's face shown, unnamed, no plain "no evidence"): "That a rival inventor was behind it, as his wife believed. Not one has ever been proved." -> "That Thomas Edison was behind it, as his wife suspected. No evidence shows that. Nothing is proved." Caption: "a rival inventor was behind it, as his wife believed" -> "Thomas Edison was behind it, as his wife suspected, though no evidence shows that". https://en.wikipedia.org/wiki/Louis_Le_Prince
+6. caption: "two postcards" -> "a postcard" (only one in this part).
+
+PICTURES: none. B02 is Atget's Seine, 1898-99; B03 a Dijon card postmarked 1915 (anonymous, PD basis reasonable). Neither is claimed as the moment.
+
+Brother theory is published (Fischer 2022, https://www.csmonitor.com/Books/Book-Reviews/2022/0531/Who-invented-motion-pictures-Hint-Not-Edison-nor-the-Lumieres); "knew more", framed as theory, is restrained.

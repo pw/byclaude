@@ -1,0 +1,17 @@
+VERDICT: FIX (one factual line in caption.txt; the rest is optional polish)
+
+WORDS:
+1. caption.txt, REQUIRED: "and an 1842 watercolour of the two ships in Antarctic ice" -> "and a watercolour of the two ships in Antarctic ice". The painting is undated; 1842 is the scene, and Smith was not there. https://collections.britishart.yale.edu/catalog/tms:18924
+2. su vo B01, optional, for strangers: "from Franklin's lost ships." -> "from Franklin's lost Arctic expedition." As written, the first beat never says Arctic.
+
+PICTURES:
+- B02, recommended: tiny but legible French mid-frame reads "Chaloupe avec 2 squelettes" (boat with 2 skeletons), a body detail. Re-crop to the upper map so that line falls below the frame or under the scrim; keep Victory Point / "Dernieres Nouvelles de Franklin".
+- B04, optional: under "SHIPS DESERTED" the largest words are "All well"; the desertion sentence is in the left margin, out of frame. The Franklin death line is visible, so not false.
+- B06: an Antarctic scene under "WHERE ARE THE SHIPS?"; real ships, obvious painting, disclosed in caption. Keep.
+
+CHECKED AND HOLDS:
+- Note: 28 May 1847 Gore, "All well"; 25 April 1848 deserted, Franklin died 11 June 1847, 105 souls under Crozier, start "tomorrow 26th" for Back's Fish River; eleven months. Matches the scan and https://en.wikipedia.org/wiki/Victory_Point_note . The note's own Beechey winter date is wrong; the film's wording avoids it.
+- Found May 1859 by Hobson of the Fox, which Lady Franklin bought: https://en.wikipedia.org/wiki/Fox_(ship)
+- B03 is Gore and B05 is Crozier per Commons descriptions.
+- Cliffhanger honest: part 3 answers the ships (2014, 2016) and leaves Franklin's grave open. Searches show 2026 news is crew DNA IDs, no grave: https://archaeology.org/news/2026/05/11/remains-of-additional-sailors-from-doomed-franklin-expedition-identified/
+- Licences: all PD/CC0 on Commons, plausible.

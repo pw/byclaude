@@ -1,0 +1,51 @@
+{
+ "out": "short-su-srleprince3",
+ "concept": "serial",
+ "series": "srleprince",
+ "part": 3,
+ "badge": "PART 3/3",
+ "kicker": "LOUIS LE PRINCE",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srleprince3",
+   "img": "B01",
+   "vo": "Louis Le Prince vanished in eighteen ninety. A man pulled from the Seine that year looked strikingly like him.",
+   "cap": "HE VANISHED.\nA LOOKALIKE?",
+   "amber": true
+  },
+  {
+   "src": "srleprince3",
+   "img": "B02",
+   "vo": "A police photograph of that man turned up in Paris in two thousand three. Some say he was too short to be Le Prince.",
+   "cap": "TOO SHORT\nTO BE HIM?"
+  },
+  {
+   "src": "srleprince3",
+   "img": "B03",
+   "vo": "Other theories: that he chose to disappear, over money. That his brother, the last known to see him, knew more.",
+   "cap": "ONLY\nTHEORIES"
+  },
+  {
+   "src": "srleprince3",
+   "img": "B04",
+   "vo": "That Thomas Edison was behind it, as his wife suspected. No evidence shows that. Nothing is proved.",
+   "cap": "NONE\nPROVED"
+  },
+  {
+   "src": "srleprince3",
+   "img": "B05",
+   "vo": "What he made survives: two seconds of a garden in Leeds, four people walking, October eighteen eighty-eight.",
+   "cap": "LEEDS · 1888"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

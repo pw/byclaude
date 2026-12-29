@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS
+1. su vo B03 (false: Dickson got the job June 1889, Edison's caveat was Oct 1888, not 1890): "Edison's workers had begun experimenting with moving pictures that same year." -> "Edison's workers were already experimenting with moving pictures before he vanished." https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/
+2. caption.txt, same error: "whose workers had begun experimenting with moving pictures that year" -> "whose workers had been experimenting with moving pictures since 1889" (same URL)
+3. su vo B01 (a stranger can't tell why Edison matters): "When Louis Le Prince vanished from a train in eighteen ninety, his wife came to suspect Thomas Edison. No evidence was ever found." -> "Louis Le Prince filmed moving pictures, then vanished in eighteen ninety. His wife came to suspect Thomas Edison. No evidence against him was ever found." https://en.wikipedia.org/wiki/Louis_Le_Prince
+4. su cap B04 ("HIS SON" over Edison's portrait reads as Edison's son): "HIS SON\nTESTIFIED" -> "LE PRINCE'S SON\nTESTIFIED". Optional vo: "testified about" -> "testified for the other side about" (same URL).
+
+PICTURES
+B05: Atget's Seine view ("La Seine 1898"), shown under "a photograph from 1890 turned up... A PHOTOGRAPH", will be read as THAT photograph. It is not, and not from 1890. Replace with a picture that cannot pass for it (Paris Prefecture de police exterior or an archive file/shelves, PD/CC0; no Commons file vetted). If it stays, cap -> "PARIS · 2003\nIN POLICE FILES" and add "(The river view is not that photograph.)" to caption.txt; a weaker fix.
+B01-B04 are what they appear to be. Licences (Commons file pages): B01-B04 PD, B05 CC0; all plausible. B02 is a later (c.1920s) postcard, acceptable.
+
+CLIFFHANGER: honest. Part 3 beats 1-2 deliver the 2003 photo (drowned lookalike, disputed) and end unsolved. Part 2 says never found / no evidence.
+FAIRNESS: Edison suspicion is attributed and denied in the same beat; 1901/1902 rulings in caption are correct; no living people; no walls hit. No 2025-26 solution found.

@@ -1,0 +1,264 @@
+{
+ "title": "The Man Who Filmed First (part 2 of 3)",
+ "subtitle": "Dijon 1890 · the search and the patent fight · part 2 of 3",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srleprince",
+ "part": 2,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Louis Le Prince filmed moving pictures, then vanished in eighteen ninety. His wife came to suspect Thomas Edison. No evidence against him was ever found.",
+   "cap": "SHE SUSPECTED\nEDISON",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 16 June 1888, unattributed: Thomas Edison seated at his phonograph, head on his hand, at his laboratory in Orange, New Jersey (oval print, inscription at lower left). Edison is the man his wife suspected; this picture is NOT evidence of anything."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "He had boarded at Dijon for Paris. French police, Scotland Yard and his family all searched. Neither he nor his luggage was found.",
+   "cap": "NEVER\nFOUND",
+   "img": "B02",
+   "picture": "POSTCARD, tinted, ND (Neurdein), before 1935 (motor cars in the square, so about 1910s-1920s): Dijon station and the square in front of it. A later postcard of the station he left from; NOT 1890."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Edison's workers were already experimenting with moving pictures before he vanished. By eighteen ninety-four, this was his film studio.",
+   "cap": "EDISON'S\nFILM STUDIO",
+   "img": "B03",
+   "picture": "PHOTOGRAPH (printed halftone), circa 1894, unknown: Edison's 'Black Maria', the tar-paper-covered film studio at his laboratory in West Orange, New Jersey, with men on the roof."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In eighteen ninety-eight, Edison went to court over his movie camera patent. Le Prince's son Adolphe testified about his father's inventions.",
+   "cap": "LE PRINCE'S SON\nTESTIFIED",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 1899, unknown (Library of Congress): Thomas Edison seated in a wooden chair in his laboratory, a large sheet of paper on his knee. NOT a courtroom picture."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Then, in two thousand three, a police photograph from eighteen ninety turned up in the Paris archives.",
+   "cap": "A PHOTOGRAPH\nFROM 1890",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, Eugène Atget, undated on Commons (the mount appears inscribed 'La Seine 1898'): the Seine in Paris from the quai de Conti, a man on the stone quay, the Pont des Arts beyond. Paris around the 1890s; NOT a police photograph, NOT the place anything was found.",
+   "note_owner": "2026-12-29 owner: picture dropped (river view read as the police photograph); plain dark card"
+  }
+ ],
+ "end_beat": {
+  "vo": "Part three, tomorrow. Follow so you see it.",
+  "cap": "PART 3\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "His widow/wife (Lizzie, Elizabeth Whitley) suspected Edison was behind the disappearance; the theory is unsubstantiated and no concrete evidence has ever emerged ('his wife came to suspect Thomas Edison. No evidence was ever found', 'SHE SUSPECTED EDISON')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "On 16 September 1890 Le Prince boarded a train at Dijon for Paris, after visiting his brother (Albert), who was the last person to see him, at Dijon station; friends in Paris found he was not on board; he was never seen again and his luggage was never found ('his brother saw him onto a train for Paris', 'never reached Paris', 'not on board', 'neither he nor his luggage')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/",
+    "https://time.com/5517082/louis-le-prince-first-filmmaker/"
+   ]
+  },
+  {
+   "claim": "The French police, Scotland Yard and the family searched but never found him ('French police, Scotland Yard and his family all searched')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+   ]
+  },
+  {
+   "claim": "In early 1890 Edison's workers had begun experimenting with film to capture moving images; first public results May 1891 ('Edison's workers had begun experimenting with moving pictures that same year')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://en.wikipedia.org/wiki/Kinetoscope"
+   ]
+  },
+  {
+   "claim": "Edison's Black Maria, the tar-paper-covered film studio at his West Orange, New Jersey laboratory, was completed in 1893 and is called the world's first film studio; B03 is a c.1894 photograph of it ('By eighteen ninety-four, this was his film studio')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edison%27s_Black_Maria",
+    "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/"
+   ]
+  },
+  {
+   "claim": "In 1898 Edison's patent suit against the American Mutoscope Company was under way; Adolphe Le Prince testified as a witness for Mutoscope about his late father's inventions, challenging Edison's claim ('In eighteen ninety-eight, Edison went to court over his movie camera patent. Le Prince's son Adolphe testified about his father's inventions')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adolphe_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "(caption only) The court first ruled for Edison (July 1901); in March 1902 the appeals court overturned it, holding that Edison was not the pioneer/first inventor of the motion-picture camera",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.digitalhistory.uh.edu/teachers/historyonline/edison_mutoscope.cfm",
+    "https://edison.rutgers.edu/research/motion-picture-catalogs/catalogs-and-the-early-motion-picture-industry/continued-legal-battles"
+   ]
+  },
+  {
+   "claim": "In 2003 a photograph of a man pulled from the Seine in 1890, resembling Le Prince, was found in the Paris police archives ('in two thousand three, a photograph from eighteen ninety turned up in the Paris police archives'; answered in part 3)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "No theory about his fate has been proved; the theories are 'mostly unsubstantiated' ('has never been proved', 'not one has ever been proved')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/"
+   ]
+  },
+  {
+   "claim": "STATUS GATE 2026-12-29: searches of 2024-2026 news found no new evidence, identification or 'solved' headline; every source still calls his fate unknown/unresolved and the theories unsubstantiated. Unsolved claim told: what happened to Le Prince after he boarded the Dijon-Paris train on 16 September 1890.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Thomas Edison listening to wax cylinder, 1888.png",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Edison_listening_to_wax_cylinder%2C_1888.png",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Thomas_Edison_listening_to_wax_cylinder%2C_1888.png/3840px-Thomas_Edison_listening_to_wax_cylinder%2C_1888.png",
+   "licence": "Public domain (PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US",
+   "author": "unattributed",
+   "date": "1888-06-16",
+   "depicts": "PHOTOGRAPH, 16 June 1888, unattributed: Thomas Edison seated at his phonograph, head on his hand, at his laboratory in Orange, New Jersey (oval print, inscription at lower left). Edison is the man his wife suspected; this picture is NOT evidence of anything.",
+   "orig_size": "4044x5230 (crop px are of the 3840x4966 API thumbnail)",
+   "crop": [
+    300,
+    600,
+    3840,
+    4140
+   ],
+   "crop916": [
+    900,
+    0,
+    3693,
+    4966
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:ND 98 - DIJON - La Gare.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AND_98_-_DIJON_-_La_Gare.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/ND_98_-_DIJON_-_La_Gare.jpg",
+   "licence": "Public domain (PD-US-expired, PD-anon-70-EU)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "ND (Neurdein) postcard, anonymous (scan by Claude_villetaneuse)",
+   "date": "before 1935 (motor cars in the square: about 1910s-1920s)",
+   "depicts": "POSTCARD, tinted, ND (Neurdein), before 1935 (motor cars in the square, so about 1910s-1920s): Dijon station and the square in front of it. A later postcard of the station he left from; NOT 1890.",
+   "orig_size": "1634x1046",
+   "crop": [
+    0,
+    100,
+    1634,
+    1046
+   ],
+   "crop916": [
+    680,
+    100,
+    1212,
+    1046
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Edison kinetographic theatre, the \"Black Maria.\" (c6265524-6fdb-4380-957f-6bfcb8754d58).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEdison_kinetographic_theatre%2C_the_%22Black_Maria.%22_%28c6265524-6fdb-4380-957f-6bfcb8754d58%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Edison_kinetographic_theatre%2C_the_%22Black_Maria.%22_%28c6265524-6fdb-4380-957f-6bfcb8754d58%29.jpg",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Unknown (Thomas Edison National Historical Park photo series)",
+   "date": "circa 1894",
+   "depicts": "PHOTOGRAPH (printed halftone), circa 1894, unknown: Edison's 'Black Maria', the tar-paper-covered film studio at his laboratory in West Orange, New Jersey, with men on the roof.",
+   "orig_size": "2736x2068",
+   "crop": [
+    150,
+    180,
+    2600,
+    1900
+   ],
+   "crop916": [
+    860,
+    380,
+    1704,
+    1880
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Thomas Alva Edison, 1847-1931 LCCN2004676419.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AThomas_Alva_Edison%2C_1847-1931_LCCN2004676419.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Thomas_Alva_Edison%2C_1847-1931_LCCN2004676419.jpg",
+   "licence": "Public domain (PD-old-70 / PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+   "author": "Unknown (Library of Congress, LCCN 2004676419)",
+   "date": "1899",
+   "depicts": "PHOTOGRAPH, 1899, unknown (Library of Congress): Thomas Edison seated in a wooden chair in his laboratory, a large sheet of paper on his knee. NOT a courtroom picture.",
+   "orig_size": "1133x1536",
+   "crop": [
+    0,
+    200,
+    1133,
+    1333
+   ],
+   "crop916": [
+    0,
+    0,
+    864,
+    1536
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:La Seine et le pont des arts, vue du quai de Conti, 6ème arrondissement, Paris, PH15789.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALa_Seine_et_le_pont_des_arts%2C_vue_du_quai_de_Conti%2C_6%C3%A8me_arrondissement%2C_Paris%2C_PH15789.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/La_Seine_et_le_pont_des_arts%2C_vue_du_quai_de_Conti%2C_6%C3%A8me_arrondissement%2C_Paris%2C_PH15789.jpg/3840px-La_Seine_et_le_pont_des_arts%2C_vue_du_quai_de_Conti%2C_6%C3%A8me_arrondissement%2C_Paris%2C_PH15789.jpg",
+   "licence": "CC0 (Paris Musées)",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Eugène Atget",
+   "date": "undated on Commons (mount appears inscribed \"La Seine 1898\"); Atget worked c.1890s-1927",
+   "depicts": "PHOTOGRAPH, Eugène Atget, undated on Commons (the mount appears inscribed 'La Seine 1898'): the Seine in Paris from the quai de Conti, a man on the stone quay, the Pont des Arts beyond. Paris around the 1890s; NOT a police photograph, NOT the place anything was found.",
+   "orig_size": "5473x4355 (crop px are of the 3840x3056 API thumbnail)",
+   "crop": [
+    450,
+    450,
+    3170,
+    2420
+   ],
+   "crop916": [
+    520,
+    460,
+    1623,
+    2420
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-29; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model). images/ = band versions; images916/ = hand-chosen 9:16 crops (crop916 in source px); film frames letterboxed on black. Postcard sources (~1040 px tall) needed ~2.0-2.15x for a full 9:16 frame (see build-serial.md)."
+}

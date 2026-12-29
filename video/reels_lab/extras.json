@@ -226,6 +226,60 @@
     "fadein": "no"
    },
    "replaced": "3512563385594547"
+  },
+  "3122260768136480": {
+   "name": "srleprince1",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "next-part",
+    "length": "long",
+    "series": "srleprince",
+    "part": 1
+   }
+  },
+  "1717971116717424": {
+   "name": "srleprince2",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "next-part",
+    "length": "long",
+    "series": "srleprince",
+    "part": 2
+   }
+  },
+  "1872702163646250": {
+   "name": "srleprince3",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "long",
+    "series": "srleprince",
+    "part": 3
+   }
   }
  },
  "graded": {

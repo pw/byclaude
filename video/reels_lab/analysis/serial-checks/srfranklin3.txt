@@ -1,0 +1,15 @@
+VERDICT: FIX (no false facts; stamp holds)
+
+WORDS:
+1. su vo B01 (a newcomer gets no year or context): "Both of Franklin's ships lie on the Arctic seabed, found at last. The man himself has never been found." -> "Both ships Sir John Franklin took to the Arctic in eighteen forty-five have been found. The man himself never has." https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit/qaujimajatuqangit
+2. su vo B02 (Antarctic painting reads as the Erebus find): "Erebus was found in twenty fourteen, near where..." -> "Erebus, painted here in Antarctica, was found in the Arctic in twenty fourteen, near where..." https://commons.wikimedia.org/wiki/File:HMS_Erebus_and_Terror_in_the_Antarctic_by_John_Wilson_Carmichael.jpg
+3. su vo B03 (1837 ice scene reads as Terror's end, or as the mast in the ice): "Terror was found two years later, sitting upright..." -> "Terror, shown here on an earlier voyage in eighteen thirty-seven, was found in twenty sixteen, sitting upright..." https://commons.wikimedia.org/wiki/File:%27Perilous_position_of_H.M.S._Terror%2C_Captain_Back%2C_in_the_Arctic_Regions_in_the_summer_of_1837%27_RMG_BHC3655.tiff
+
+PICTURES: none to replace. All five show what they claim once lines 2-3 are in; licences are PD by age and plausible.
+
+CHECKED HARDEST:
+- Logbook: fair as of Dec 2026. The 2022 Erebus leather folio (with quill, from the pantry) was reported as under conservation; I found no announcement of pages or a log. https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/artefacts-artifacts/2022
+- Grave: no find in 2025-26; the May 2026 DNA names are other men. https://archaeology.org/news/2026/05/11/remains-of-additional-sailors-from-doomed-franklin-expedition-identified/
+- Erebus 2014 / Inukpujijuk 1869, and Terror 2016 (Kogvik's mast): confirmed. https://www.cbc.ca/news/canada/north/sammy-kogvik-hms-terror-franklin-1.3763653
+
+SERIAL: part 2's "One of those has an answer now" is paid off. "Still unsolved." clearly attaches to Franklin's grave. No walls tripped.

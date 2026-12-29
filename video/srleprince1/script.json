@@ -1,0 +1,252 @@
+{
+ "title": "The Man Who Filmed First (part 1 of 3)",
+ "subtitle": "Leeds 1888 · Dijon 1890 · part 1 of 3",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srleprince",
+ "part": 1,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The man who filmed this boarded a train and vanished. It may be the oldest film that survives: Leeds, October eighteen eighty-eight.",
+   "cap": "HE FILMED THIS\nTHEN VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "FILM, 14 October 1888, by Louis Le Prince (the Roundhay Garden Scene, from the 1930 Science Museum copy of the surviving frames, as hosted on Commons): Adolphe Le Prince, Sarah and Joseph Whitley and Annie Hartley walking in the garden of Oakwood Grange, Roundhay, Leeds. Shown letterboxed on black (the 4:3 film cannot survive a 9:16 crop with all four people). B01 still = frame 1 of the 20; the motion clip is the same film looped three times, no interpolation.",
+   "motion": "srleprince1/motion/roundhay.mp4"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "His name was Louis Le Prince, a French inventor in Leeds. Edison and the Lumière brothers showed their films years later.",
+   "cap": "LOUIS\nLE PRINCE",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, circa 1889, anonymous (a halftone reproduction): Louis Le Prince standing in a garden, full white beard, dark suit. Taken around the time of his films; not taken on the day he vanished."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In September eighteen ninety, he was preparing to show his films in New York, at this house, the Morris-Jumel Mansion.",
+   "cap": "BOUND FOR\nNEW YORK",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 10 September 1936, Arnold Moses for the Historic American Buildings Survey: the Morris-Jumel Mansion, Manhattan, from the southwest. A 1936 photograph, NOT 1890; the house where Le Prince planned to show his films."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "First, he visited his brother in Dijon. On September the sixteenth, his brother saw him onto a train for Paris.",
+   "cap": "DIJON\n16 SEPT 1890",
+   "img": "B04",
+   "picture": "POSTCARD, postmarked 1916, anonymous publisher: the main building of Dijon-Ville station, clock and arched entrances, a few people in front. A later postcard of the station, NOT taken in 1890 and NOT showing Le Prince or his brother."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Friends waiting in Paris found he was not on board. He was never seen again. What happened to him has never been proved.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true,
+   "img": "B05",
+   "picture": "STEREO PHOTOGRAPH (right half), between 1855 and 1875, anonymous (Rijksmuseum card titled 'Le gare de Lyon'): a PLM steam locomotive on the tracks of a railway yard, two men standing on the line. Decades before 1890; the railway company (PLM) that ran Dijon to Paris, NOT his train and NOT the day."
+  }
+ ],
+ "end_beat": {
+  "vo": "Part two, tomorrow. Follow so you see it.",
+  "cap": "PART 2\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "The Roundhay Garden Scene was filmed by Louis Le Prince on 14 October 1888 at Oakwood Grange, Roundhay, Leeds; it is believed to be the oldest surviving film; four people appear (Adolphe Le Prince, Joseph and Sarah Whitley, Annie Hartley) ('the man who filmed this', 'may be the oldest film that survives', 'Leeds, October eighteen eighty-eight', '4 people walking')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roundhay_Garden_Scene",
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://time.com/5517082/louis-le-prince-first-filmmaker/"
+   ]
+  },
+  {
+   "claim": "Le Prince was a French inventor (born Metz, 1841) working in Leeds ('a French inventor in Leeds')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/"
+   ]
+  },
+  {
+   "claim": "Edison's first public showing of motion-picture results was in May 1891 and the Lumière brothers' first public screening in December 1895, i.e. years after the 1888 Leeds films ('Edison and the Lumière brothers showed their films years later')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://en.wikipedia.org/wiki/Kinetoscope",
+    "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re"
+   ]
+  },
+  {
+   "claim": "In September 1890 Le Prince was preparing to go to the United States to premiere his work and join his wife and children; he planned a public exhibition of his films at the Morris-Jumel Mansion in Manhattan, which he never held ('preparing to show his films in New York, at this house, the Morris-Jumel Mansion')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://morrisjumel.org/exhibitions/from-silver-spoon-to-silver-screen/",
+    "https://www.themagazineantiques.com/?p=13342"
+   ]
+  },
+  {
+   "claim": "He first went to visit his brother in Dijon ('First, he visited his brother in Dijon')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/"
+   ]
+  },
+  {
+   "claim": "On 16 September 1890 Le Prince boarded a train at Dijon for Paris, after visiting his brother (Albert), who was the last person to see him, at Dijon station; friends in Paris found he was not on board; he was never seen again and his luggage was never found ('his brother saw him onto a train for Paris', 'never reached Paris', 'not on board', 'neither he nor his luggage')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://www.acmi.net.au/stories-and-ideas/tragedy-louis-le-prince/",
+    "https://time.com/5517082/louis-le-prince-first-filmmaker/"
+   ]
+  },
+  {
+   "claim": "No theory about his fate has been proved; the theories are 'mostly unsubstantiated' ('has never been proved', 'not one has ever been proved')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/"
+   ]
+  },
+  {
+   "claim": "Trains from Dijon to Paris were run by the PLM (Paris-Lyon-Méditerranée) company on its Paris-Lyon line into the Gare de Lyon; B05 shows a PLM locomotive (stereo card titled 'Le gare de Lyon', 1855-75), not his train",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paris%E2%80%93Marseille_railway",
+    "https://en.wikipedia.org/wiki/Chemins_de_fer_de_Paris_%C3%A0_Lyon_et_%C3%A0_la_M%C3%A9diterran%C3%A9e"
+   ]
+  },
+  {
+   "claim": "STATUS GATE 2026-12-29: searches of 2024-2026 news found no new evidence, identification or 'solved' headline; every source still calls his fate unknown/unresolved and the theories unsubstantiated. Unsolved claim told: what happened to Le Prince after he boarded the Dijon-Paris train on 16 September 1890.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+    "https://blog.scienceandmediamuseum.org.uk/louis-le-prince-created-the-first-ever-moving-pictures/",
+    "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Roundhay Garden Scene (1888) 7fps.webm",
+   "url": "https://commons.wikimedia.org/wiki/File%3ARoundhay_Garden_Scene_%281888%29_7fps.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Roundhay_Garden_Scene_%281888%29_7fps.webm",
+   "licence": "Public domain (PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100-expired",
+   "author": "Louis Le Prince",
+   "date": "1888-10-14",
+   "depicts": "FILM, 14 October 1888, by Louis Le Prince (the Roundhay Garden Scene, from the 1930 Science Museum copy of the surviving frames, as hosted on Commons): Adolphe Le Prince, Sarah and Joseph Whitley and Annie Hartley walking in the garden of Oakwood Grange, Roundhay, Leeds. Shown letterboxed on black (the 4:3 film cannot survive a 9:16 crop with all four people). B01 still = frame 1 of the 20; the motion clip is the same film looped three times, no interpolation.",
+   "orig_size": "980x720 (webm, 20 distinct frames at the 7 fps analysis speed)",
+   "crop": [
+    0,
+    0,
+    980,
+    720
+   ],
+   "crop916": "letterbox: full frame scaled x1.10 to 1080 wide, pasted at y=293 on black 1080x1920",
+   "frame": "fr/f01.png",
+   "motion": "srleprince1/motion/roundhay.mp4: the 7 fps webm looped 3x (8.57 s), scaled x1.10 (Lanczos) and padded on black to 1080x1920 at y=293, 28 fps, no audio, no interpolation"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Louis Le Prince circa 1889.webp",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALouis_Le_Prince_circa_1889.webp",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Louis_Le_Prince_circa_1889.webp",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Anonymous",
+   "date": "circa 1889",
+   "depicts": "PHOTOGRAPH, circa 1889, anonymous (a halftone reproduction): Louis Le Prince standing in a garden, full white beard, dark suit. Taken around the time of his films; not taken on the day he vanished.",
+   "orig_size": "1438x2048",
+   "crop": [
+    0,
+    0,
+    1438,
+    1438
+   ],
+   "crop916": [
+    200,
+    0,
+    1100,
+    1600
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Historic American Buildings Survey, Arnold Moses, Photographer September 10, 1936, VIEW FROM THE SOUTHWEST. - Morris-Jumel Mansion, Edgecomb Avenue and 160th-162nd Streets, New HABS NY,31-NEYO,51-1.tif",
+   "url": "https://commons.wikimedia.org/wiki/File%3AHistoric_American_Buildings_Survey%2C_Arnold_Moses%2C_Photographer_September_10%2C_1936%2C_VIEW_FROM_THE_SOUTHWEST._-_Morris-Jumel_Mansion%2C_Edgecomb_Avenue_and_160th-162nd_Streets%2C_New_HABS_NY%2C31-NEYO%2C51-1.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Historic_American_Buildings_Survey%2C_Arnold_Moses%2C_Photographer_September_10%2C_1936%2C_VIEW_FROM_THE_SOUTHWEST._-_Morris-Jumel_Mansion%2C_Edgecomb_Avenue_and_160th-162nd_Streets%2C_New_HABS_NY%2C31-NEYO%2C51-1.tif/lossy-page1-3840px-thumbnail.tif.jpg",
+   "licence": "Public domain (PD-USGov-NPS, Historic American Buildings Survey)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NPS",
+   "author": "Arnold Moses, Historic American Buildings Survey",
+   "date": "1936-09-10",
+   "depicts": "PHOTOGRAPH, 10 September 1936, Arnold Moses for the Historic American Buildings Survey: the Morris-Jumel Mansion, Manhattan, from the southwest. A 1936 photograph, NOT 1890; the house where Le Prince planned to show his films.",
+   "orig_size": "5000x3362 (crop px are of the 3840x2582 API thumbnail)",
+   "crop": [
+    140,
+    120,
+    3700,
+    2190
+   ],
+   "crop916": [
+    1850,
+    110,
+    3020,
+    2190
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:R1 2 - DIJON - Gare de Dijon-Ville, inaugurée le 1er juin 1851 en présence du Prince Louis Napoléon, Président de la République.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AR1_2_-_DIJON_-_Gare_de_Dijon-Ville%2C_inaugur%C3%A9e_le_1er_juin_1851_en_pr%C3%A9sence_du_Prince_Louis_Napol%C3%A9on%2C_Pr%C3%A9sident_de_la_R%C3%A9publique.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/R1_2_-_DIJON_-_Gare_de_Dijon-Ville%2C_inaugur%C3%A9e_le_1er_juin_1851_en_pr%C3%A9sence_du_Prince_Louis_Napol%C3%A9on%2C_Pr%C3%A9sident_de_la_R%C3%A9publique.JPG",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old",
+   "author": "Unknown postcard publisher (scan by Claude_villetaneuse)",
+   "date": "postmarked 1916",
+   "depicts": "POSTCARD, postmarked 1916, anonymous publisher: the main building of Dijon-Ville station, clock and arched entrances, a few people in front. A later postcard of the station, NOT taken in 1890 and NOT showing Le Prince or his brother.",
+   "orig_size": "1684x1040",
+   "crop": [
+    0,
+    150,
+    1684,
+    1040
+   ],
+   "crop916": [
+    520,
+    150,
+    1023,
+    1044
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Le gare de Lyon onz, RP-F-F09409.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALe_gare_de_Lyon_onz%2C_RP-F-F09409.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Le_gare_de_Lyon_onz%2C_RP-F-F09409.jpg",
+   "licence": "CC0 (Rijksmuseum)",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "author": "Anonymous photographer (Rijksmuseum RP-F-F09409)",
+   "date": "between 1855 and 1875",
+   "depicts": "STEREO PHOTOGRAPH (right half), between 1855 and 1875, anonymous (Rijksmuseum card titled 'Le gare de Lyon'): a PLM steam locomotive on the tracks of a railway yard, two men standing on the line. Decades before 1890; the railway company (PLM) that ran Dijon to Paris, NOT his train and NOT the day.",
+   "orig_size": "4712x2416",
+   "crop": [
+    2420,
+    440,
+    3940,
+    1940
+   ],
+   "crop916": [
+    2880,
+    420,
+    3757,
+    1980
+   ]
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-29; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model). images/ = band versions; images916/ = hand-chosen 9:16 crops (crop916 in source px); film frames letterboxed on black. Postcard sources (~1040 px tall) needed ~2.0-2.15x for a full 9:16 frame (see build-serial.md)."
+}

@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+STATUS: still unsolved, "Still unsolved." stands. The Oct 2026 Nikumaroro/Taraia trip found no plane, probably trees (https://www.wfyi.org/statewide/2026-10-18/amelia-earhart-search-plane-nikumaroro-taraia-object). Deep Sea Vision's 2024 sonar target was natural rock (https://www.cbsnews.com/news/sonar-not-amelia-earhart-plane-rock-formation-exploration-team/). Found no Nov-Dec 2026 solved claim.
+7:42 QUOTE: faithful excerpt. Log goes on "...but gas is running low". Last message 8:43, "an hour later" is right.
+
+WORDS:
+- su vo B09: "No plane has ever been found." -> "Her plane has never been found." ("No plane" is an unclear absolute.) https://en.wikipedia.org/wiki/Amelia_Earhart
+Title and caption.txt facts check out.
+
+PICTURES:
+- B05: huts on land under "A Coast Guard ship was listening"; no ship. Replace with File:USCGC Itasca.jpg (the 1929 cutter, PD US Coast Guard, undated, no photographer named). Only 582x540: centre on bridge/mast or fit width, check softness. NOT "USRC Itasca 190726..." (a different 1907 ship). Then caption.txt "Howland Island in January 1937" -> "Howland Island in January 1937, the cutter Itasca". https://commons.wikimedia.org/wiki/File:USCGC_Itasca.jpg
+- B06: 1936 Stearman-Hammond, "HAMMOND-Y" large, under her radio words; reads as her calling from that plane. Re-crop tight on face/shoulders so the lettering is gone, or use another portrait.
+- B01-B04, B07-B09: OK.
+LICENCE: all marked PD/CC0. B01 (Underwood 1937, "no notice") is the weakest basis, acceptable.
+WALLS: clear.
