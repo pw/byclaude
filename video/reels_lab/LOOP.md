@@ -745,3 +745,13 @@ over-performs is a cheap signal for which ones to make as films.
   pictures misleading: reconstruction tonnage stated as the original, "same type" planes and later ships passing as the real
   thing (now labelled on screen), weak-PD photos swapped. Voynich nude bather pages kept off every opening frame.
 - .gitignore: video/*/{_src,src,images,images916,motion}/ untracked from now on (.git is 2.4 GB; pushes hung).
+- SCHEDULED (all 17, AI label, file_url, R2 bytes = local, extras.json arms wave=2):
+  serial 01:45Z: sramber1/2/3 1948101133031015 / 1660052088604092 / 1862180765110870 (01-05..07);
+                 srvoynich1/2/3 3439694166215818 / 1757318559251335 / 2989879998077160 (01-08..10).
+  fast 19:00Z: fcirishcrown 1170208539353930 01-04 · fcraphael 1100036549771216 01-05 · fcnativity 1111296058585418 01-06 ·
+               fcfaberge 1266500109281257 01-07 · fcbathurst 1735273884925723 01-08 · fcklimt 1461560436047750 01-09.
+  sprint 21:30Z: csvela 1219561553841176 01-04 · csglennmiller 2354181908467834 01-05 · csceleste 2203771377178076 01-06 ·
+                 cstheodosia 1046188858539672 01-07.
+  footage 23:45Z: ftearhart 2192209528082976 01-04.
+- Gaps the next ticks fill: sprint 01-08+, fast 01-10+, footage 01-05+ (needs subjects chosen from existing PD film), serial 01-11+.
+  fcraphael runs 29.6 s (a little long for fast); kept.
