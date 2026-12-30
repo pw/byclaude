@@ -1,0 +1,2 @@
+#!/bin/bash
+for s in "$@"; do echo "### $s"; for try in 1 2 3 4; do r=$(./capi.sh "action=query&list=search&srsearch=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$s")&srnamespace=6&srlimit=25"); if echo "$r" | grep -q '"query"'; then echo "$r" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(' ',m['title']) for m in d['query']['search'] if not m['title'].lower().endswith(('.pdf','.djvu'))]"; break; fi; sleep 20; done; sleep 5; done

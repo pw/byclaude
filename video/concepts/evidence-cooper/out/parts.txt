@@ -1,0 +1,4 @@
+file '/home/exedev/byclaude/video/concepts/evidence-cooper/out/part_00000.mp4'
+file '/home/exedev/byclaude/video/concepts/evidence-cooper/out/part_00695.mp4'
+file '/home/exedev/byclaude/video/concepts/evidence-cooper/out/part_01390.mp4'
+file '/home/exedev/byclaude/video/concepts/evidence-cooper/out/part_02085.mp4'
