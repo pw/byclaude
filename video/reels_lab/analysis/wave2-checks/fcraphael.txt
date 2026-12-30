@@ -1,0 +1,17 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B02 + picture (see below): "Raphael painted it around fifteen thirteen." -> "Its painter was Raphael, seen here younger." su cap "RAPHAEL\nC. 1513" -> "THE PAINTER\nRAPHAEL". https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg
+2. su vo B06: "The Gestapo found it, for Hans Frank." -> "The Gestapo found it. Later, Frank had it." The 1939 seizure fed Muhlmann (Goring's agent) and Berlin; Frank received it afterwards. Wikipedia does say "working for Hans Frank", so this is contested, not flatly false. https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man ; https://iconotheca.com/artworks/raphael/raphael-portrait-of-a-young-man/
+3. caption.txt: "and the painting went to Hans Frank" -> "and the painting later reached Hans Frank" (same sources).
+
+PICTURES:
+- B02: a c.1504-06 self-portrait under "painted it around 1513" reads as THE lost painting (or as made in 1513). The word fix in 1 solves it; or use another crop of Raphael-Young man-1.jpg and keep the old line.
+- B06, B08: weak licence. Commons tags both PD-Poland, author unknown, no first publication shown; 1940 pictures of German officials at Wawel may well be by a German photographer, and the NAC notice says it does not settle copyright. Low practical risk, but not proven PD. Keep knowingly or replace. https://commons.wikimedia.org/wiki/File:Genera%C5%82_niemiecki_Johannes_Blaskowitz_na_Wawelu.jpg
+- Others: match their lines; PD plausible.
+
+NOTE: B08 then "last seen" suggests last seen at Wawel. Wikipedia says so; MMWF and Iconotheca place the last sighting at Morawa, Silesia, late January 1945. The film never states a place, so it stands.
+
+STAMP: honest. No recovery found as of December 2026; the 2012 "found" story was not borne out. https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)
+
+Walls: clear.

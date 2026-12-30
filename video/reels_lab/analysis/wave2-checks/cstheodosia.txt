@@ -1,0 +1,15 @@
+VERDICT: FIX (stamp holds: no wreck or proof found as of 30 Dec 2026)
+
+WORDS
+1. su vo B18 "Burr believed none of them." -> "Burr had rejected the pirate rumors." (cap "NONE\nOF THEM" -> "PIRATE\nRUMORS"). After the confession beats, "them" means those confessions; Burr died in 1836, before the Burdick one shown and many others. https://www.gutenberg.org/cache/epub/7851/pg7851.txt
+2. caption.txt "the only daughter of former vice president Aaron Burr" -> "the daughter of former vice president Aaron Burr" (he had other daughters). https://en.wikipedia.org/wiki/Aaron_Burr
+
+PICTURES
+1. B22: the 1802 engraving is certainly Theodosia, shown under "It was never confirmed as her." Viewer reads the reverse of the truth. Use the Nag's Head portrait (B20 file).
+2. B07-B09: an 1846 pilot boat reads as the Patriot; "Wm J. Romer" is legible in B09. Crop the name pennant out of B07/B09 and label all three "SIMILAR SCHOONER, 1846".
+3. B05: anonymous, undated, no source on Commons; sitter ID unsupported and dress/hair look later than 1812 (my judgment). Weak CC0 basis too. Replace with a B01 or B06 crop. https://commons.wikimedia.org/wiki/File:Theodosia_Burr_(Mrs._Joseph_Alston)-Anonymous,_American_School-FARL19071.jpg
+4. B16: clipping visibly says she sailed "from Charleston... December 30", contradicting B02. Crop to the headline "The Fate of Aaron Burr's Daughter."
+Minor, optional: B11/13/19 map is later than 1812 (shows Oregon Inlet, opened 1846).
+
+Checked: Alston's "guns under deck" (19 Jan 1813) and "My boy--my wife--gone, both!" (25 Feb) match Davis's Memoirs; 31 Dec, 2 Jan storm, son's age, 1869 portrait hold. https://en.wikipedia.org/wiki/Theodosia_Burr_Alston
+Licences: others read as PD/CC0.

@@ -1,0 +1,400 @@
+{
+ "title": "Stolen from the Castle",
+ "subtitle": "Irish Crown Jewels · Dublin Castle · 6 July 1907",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Stolen from a safe inside Dublin Castle.",
+   "cap": "STOLEN",
+   "amber": true,
+   "img": "B01",
+   "picture": "POLICE NOTICE (printed document with halftone photographs), Dublin Metropolitan Police, Detective Department, dated Dublin 8 July 1907: headed 'STOLEN From a Safe in the Office of Arms, Dublin Castle, during the past month, supposed by means of a false key', with an engraving of the Grand Master's Diamond Star and its printed description below. The real 1907 notice about these jewels (9:16 crop of its left half). Small original (630x417): 4.6x upscale, soft."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Ireland's Crown Jewels: diamonds, rubies, emeralds.",
+   "cap": "CROWN\nJEWELS",
+   "img": "B02",
+   "picture": "PHOTOGRAPHS from the same 1907 Dublin police notice (right half of the file): part of a knight's collar of the Order of St Patrick (top left), the Grand Master's jewelled badge with crown and harp (top right), the Grand Master's diamond star (bottom). Photographs of the stolen regalia, taken before the theft. Same small file: 4.6x upscale, soft."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Worn by the King's viceroy.",
+   "cap": "THE\nVICEROY",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, between 1902 and 1905, unidentified photographer (National Library of Australia print, signed 'Dudley'): William Ward, 2nd Earl of Dudley, Lord Lieutenant of Ireland 1902-05 and so Grand Master of the Order of St Patrick, standing full length in the order's robes with collar and badge. Commons says 'apparently ... wearing the Irish Crown Jewels'; which pieces he wears is not confirmed. Not 1907; he had nothing to do with the theft."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "They were kept in this tower.",
+   "cap": "BEDFORD\nTOWER",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (halftone), published 1889 in M. O'Connor Morris, 'Dublin Castle' (British Library scan): the Upper Castle Yard, Dublin Castle, with the domed Bedford (clock) Tower at centre over its arched entrance. The Office of Arms moved into this tower in 1903; the photo is from 1889, before that, not 1907."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Found gone: sixth of July, nineteen-oh-seven.",
+   "cap": "6 JULY\n1907",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (halftone), published 1889 in Morris, 'Dublin Castle' (same file as B04, closer crop): the Bedford (clock) Tower, its clock faces, pediment, columns and ground-floor arches, Upper Castle Yard. The building that held the Office of Arms from 1903; photographed in 1889, eighteen years before 6 July 1907, so it shows nothing of that day. Upscaled 2.74x, soft."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "The safe was unlocked. Not forced.",
+   "cap": "NOT\nFORCED",
+   "img": "B06",
+   "picture": "WATERCOLOUR, 1894, Rose Barton, 'Guards Parade, Dublin Castle': soldiers and pipers on parade in a Dublin Castle yard before the brick state apartments and an arched entrance (9:16 crop of the centre). A painting thirteen years before the theft, not the Office of Arms and not the safe. Upscaled 2.14x."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "The King was due in four days.",
+   "cap": "KING DUE\n4 DAYS",
+   "img": "B07",
+   "picture": "OIL PAINTING, c.1906-07, Tennyson Cole (Royal Collection RCIN 406712): King Edward VII standing in the ceremonial robes of the Order of the Garter (crop on upper body and face). A portrait of the King, not his 1907 Dublin visit."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "No one was ever charged.",
+   "cap": "NEVER\nCHARGED",
+   "img": "B08",
+   "picture": "PHOTOGRAPH (halftone), published 1889 in Morris, 'Dublin Castle': the Gate of the Upper Castle Yard, a stone arch with an iron lamp, topped by the statue of Justice holding scales and a sword. A view of the castle; NOT a picture of any person, suspect or court."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "They have never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B09",
+   "picture": "ENGRAVING printed on the same 1907 Dublin police notice as B01 (closer crop below the 'STOLEN' heading): the police drawing of the Grand Master's Diamond Star, the stolen star itself as the notice drew it, with the top of its printed description below. Same small file: 6.8x upscale, soft."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The jewels were stolen from a safe in the Office of Arms inside Dublin Castle ('Stolen from a safe inside Dublin Castle'; B01 notice reads 'Stolen from a Safe in the Office of Arms, Dublin Castle').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://dublincastle.ie/?p=8844",
+    "https://commons.wikimedia.org/wiki/File:Irish_Crown_Jewels.jpg"
+   ]
+  },
+  {
+   "claim": "They were known as Ireland's Crown Jewels: the jewelled star and badge of the Grand Master of the Order of St Patrick; the star of Brazilian brilliants with a ruby cross and emerald trefoil, the badge with an emerald shamrock and ruby saltire on diamonds ('Ireland's Crown Jewels: diamonds, rubies, emeralds').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery",
+    "https://commons.wikimedia.org/wiki/File:Irish_Crown_Jewels.jpg"
+   ]
+  },
+  {
+   "claim": "The office of Grand Master of the Order was held by the Lord Lieutenant (the viceroy), who wore the regalia at the order's ceremonies; they were last worn by the Lord Lieutenant, the Earl of Aberdeen, on 15 March 1907 ('Worn by the King's viceroy').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://en.wikipedia.org/wiki/Order_of_St_Patrick"
+   ]
+  },
+  {
+   "claim": "B03: William Ward, 2nd Earl of Dudley, was Lord Lieutenant of Ireland 1902-1905 (hence Grand Master); the photo dates between 1902 and 1905.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Ward,_2nd_Earl_of_Dudley",
+    "https://commons.wikimedia.org/wiki/File:Lord_Dudley,_Grand_Master_of_the_Order_of_St._Patrick.jpg"
+   ]
+  },
+  {
+   "claim": "From 1903 the Office of Arms was in the Bedford (clock) Tower, and the safe stood in its library ('They were kept in this tower').",
+   "sources": [
+    "https://dublincastle.ie/?p=8844",
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels"
+   ]
+  },
+  {
+   "claim": "The loss was discovered on 6 July 1907 ('Found gone: sixth of July, nineteen-oh-seven'); they were last known to be in the safe on 11 June.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://dublincastle.ie/?p=8844",
+    "https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery"
+   ]
+  },
+  {
+   "claim": "The safe was found closed but unlocked and had not been forced; police supposed a false key ('The safe was unlocked. Not forced.'; notice: 'supposed by means of a false key').",
+   "sources": [
+    "https://dublincastle.ie/?p=8844",
+    "https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery",
+    "https://commons.wikimedia.org/wiki/File:Irish_Crown_Jewels.jpg",
+    "https://www.mentalfloss.com/crime/irish-crown-jewels-theft-gay-scandal"
+   ]
+  },
+  {
+   "claim": "The theft was discovered four days before the start of King Edward VII and Queen Alexandra's visit to Dublin ('The King was due in four days').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://dublincastle.ie/?p=8844",
+    "https://www.irishtimes.com/culture/the-mystery-of-the-missing-crown-jewels-1.1055099"
+   ]
+  },
+  {
+   "claim": "Five gold collars of knights of the order were taken as well (caption only).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://dublincastle.ie/?p=8844"
+   ]
+  },
+  {
+   "claim": "No one was ever charged with the theft ('No one was ever charged').",
+   "sources": [
+    "https://www.irishtimes.com/ireland/2025/10/26/louvre-heist-thieves-take-note-irish-crown-jewels-were-never-found-and-culprits-never-caught",
+    "https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery",
+    "https://www.mentalfloss.com/crime/irish-crown-jewels-theft-gay-scandal"
+   ]
+  },
+  {
+   "claim": "The jewels have never been recovered ('They have never been found'); status 2024-2026: Irish Times 26 Oct 2025 'never found and culprits never caught'; IrishCentral (updated July 2026) 'never been recovered'; no recovery or charge reported in 2026 searches.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_Crown_Jewels",
+    "https://dublincastle.ie/?p=8844",
+    "https://www.irishtimes.com/ireland/2025/10/26/louvre-heist-thieves-take-note-irish-crown-jewels-were-never-found-and-culprits-never-caught",
+    "https://www.irishcentral.com/roots/history/the-unsolved-mystery-of-the-irish-crown-jewels"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Irish Crown Jewels.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Irish_Crown_Jewels.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Irish_Crown_Jewels.jpg",
+   "licence": "Public domain (PD-US-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Dublin Metropolitan Police (immediate source: thejournal.ie)",
+   "date": "1907 (notice dated 8 July 1907)",
+   "depicts": "POLICE NOTICE (printed document with halftone photographs), Dublin Metropolitan Police, Detective Department, dated Dublin 8 July 1907: headed 'STOLEN From a Safe in the Office of Arms, Dublin Castle, during the past month, supposed by means of a false key', with an engraving of the Grand Master's Diamond Star and its printed description below. The real 1907 notice about these jewels (9:16 crop of its left half). Small original (630x417): 4.6x upscale, soft.",
+   "orig_size": "630x417",
+   "crop": [
+    0,
+    0,
+    630,
+    417
+   ],
+   "crop916": [
+    28,
+    0,
+    262,
+    417
+   ],
+   "upscale916": 4.6
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Irish Crown Jewels.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Irish_Crown_Jewels.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Irish_Crown_Jewels.jpg",
+   "licence": "Public domain (PD-US-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Dublin Metropolitan Police (immediate source: thejournal.ie)",
+   "date": "1907 (notice dated 8 July 1907)",
+   "depicts": "PHOTOGRAPHS from the same 1907 Dublin police notice (right half of the file): part of a knight's collar of the Order of St Patrick (top left), the Grand Master's jewelled badge with crown and harp (top right), the Grand Master's diamond star (bottom). Photographs of the stolen regalia, taken before the theft. Same small file: 4.6x upscale, soft.",
+   "orig_size": "630x417",
+   "crop": [
+    290,
+    0,
+    630,
+    330
+   ],
+   "crop916": [
+    362,
+    0,
+    596,
+    417
+   ],
+   "upscale916": 4.6
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Lord Dudley, Grand Master of the Order of St. Patrick.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lord_Dudley,_Grand_Master_of_the_Order_of_St._Patrick.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lord_Dudley%2C_Grand_Master_of_the_Order_of_St._Patrick.jpg",
+   "licence": "Public domain (PD-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Unidentified photographer (source: National Library of Australia nla.obj-136667649)",
+   "date": "between 1902 and 1905",
+   "depicts": "PHOTOGRAPH, between 1902 and 1905, unidentified photographer (National Library of Australia print, signed 'Dudley'): William Ward, 2nd Earl of Dudley, Lord Lieutenant of Ireland 1902-05 and so Grand Master of the Order of St Patrick, standing full length in the order's robes with collar and badge. Commons says 'apparently ... wearing the Irish Crown Jewels'; which pieces he wears is not confirmed. Not 1907; he had nothing to do with the theft.",
+   "orig_size": "952x1300",
+   "crop": [
+    0,
+    40,
+    952,
+    940
+   ],
+   "crop916": [
+    220,
+    60,
+    895,
+    1260
+   ],
+   "upscale916": 1.6
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:MORRIS(1889) p234 UPPER CASTLE YARD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:MORRIS(1889)_p234_UPPER_CASTLE_YARD.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/MORRIS%281889%29_p234_UPPER_CASTLE_YARD.jpg",
+   "licence": "Public domain (PD-old-70-1923; British Library Mechanical Curator scan)",
+   "licence_url": "",
+   "author": "Unknown photographer, in Maurice O'Connor Morris, Dublin Castle (1889), p.234",
+   "date": "1889",
+   "depicts": "PHOTOGRAPH (halftone), published 1889 in M. O'Connor Morris, 'Dublin Castle' (British Library scan): the Upper Castle Yard, Dublin Castle, with the domed Bedford (clock) Tower at centre over its arched entrance. The Office of Arms moved into this tower in 1903; the photo is from 1889, before that, not 1907.",
+   "orig_size": "2049x1497",
+   "crop": [
+    40,
+    42,
+    2010,
+    1366
+   ],
+   "crop916": [
+    612,
+    42,
+    1357,
+    1366
+   ],
+   "upscale916": 1.45
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:MORRIS(1889) p234 UPPER CASTLE YARD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:MORRIS(1889)_p234_UPPER_CASTLE_YARD.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/MORRIS%281889%29_p234_UPPER_CASTLE_YARD.jpg",
+   "licence": "Public domain (PD-old-70-1923; British Library Mechanical Curator scan)",
+   "licence_url": "",
+   "author": "Unknown photographer, in Maurice O'Connor Morris, Dublin Castle (1889), p.234",
+   "date": "1889",
+   "depicts": "PHOTOGRAPH (halftone), published 1889 in Morris, 'Dublin Castle' (same file as B04, closer crop): the Bedford (clock) Tower, its clock faces, pediment, columns and ground-floor arches, Upper Castle Yard. The building that held the Office of Arms from 1903; photographed in 1889, eighteen years before 6 July 1907, so it shows nothing of that day. Upscaled 2.74x, soft.",
+   "orig_size": "2049x1497",
+   "crop": [
+    700,
+    420,
+    1300,
+    1050
+   ],
+   "crop916": [
+    790,
+    420,
+    1184,
+    1120
+   ],
+   "upscale916": 2.74
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:'Guards Parade, Dublin Castle' by Rose Barton, 1894, watercolor.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:'Guards_Parade,_Dublin_Castle'_by_Rose_Barton,_1894,_watercolor.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%27Guards_Parade%2C_Dublin_Castle%27_by_Rose_Barton%2C_1894%2C_watercolor.jpg",
+   "licence": "Public domain (PD-Art / PD-old-auto-expired, artist d.1929)",
+   "licence_url": "",
+   "author": "Rose Maynard Barton (source: Sotheby's)",
+   "date": "1894",
+   "depicts": "WATERCOLOUR, 1894, Rose Barton, 'Guards Parade, Dublin Castle': soldiers and pipers on parade in a Dublin Castle yard before the brick state apartments and an arched entrance (9:16 crop of the centre). A painting thirteen years before the theft, not the Office of Arms and not the safe. Upscaled 2.14x.",
+   "orig_size": "1458x898",
+   "crop": [
+    0,
+    0,
+    1458,
+    898
+   ],
+   "crop916": [
+    350,
+    0,
+    855,
+    898
+   ],
+   "upscale916": 2.14
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:King Edward VII in Garter Ceremonial Robes.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:King_Edward_VII_in_Garter_Ceremonial_Robes.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/King_Edward_VII_in_Garter_Ceremonial_Robes.jpg",
+   "licence": "Public domain (PD-Art / PD-old-auto-1923, artist d.1939)",
+   "licence_url": "",
+   "author": "Tennyson Cole (Royal Collection RCIN 406712)",
+   "date": "c.1906-1907",
+   "depicts": "OIL PAINTING, c.1906-07, Tennyson Cole (Royal Collection RCIN 406712): King Edward VII standing in the ceremonial robes of the Order of the Garter (crop on upper body and face). A portrait of the King, not his 1907 Dublin visit.",
+   "orig_size": "1515x2250",
+   "crop": [
+    0,
+    150,
+    1515,
+    1350
+   ],
+   "crop916": [
+    380,
+    200,
+    1170,
+    1605
+   ],
+   "upscale916": 1.37
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:MORRIS(1889) p224 GATE OF THE UPPER CASTLE YARD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:MORRIS(1889)_p224_GATE_OF_THE_UPPER_CASTLE_YARD.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/MORRIS%281889%29_p224_GATE_OF_THE_UPPER_CASTLE_YARD.jpg",
+   "licence": "Public domain (PD-old-70-1923; British Library scan)",
+   "licence_url": "",
+   "author": "Unknown photographer, in Morris, Dublin Castle (1889), p.224",
+   "date": "1889",
+   "depicts": "PHOTOGRAPH (halftone), published 1889 in Morris, 'Dublin Castle': the Gate of the Upper Castle Yard, a stone arch with an iron lamp, topped by the statue of Justice holding scales and a sword. A view of the castle; NOT a picture of any person, suspect or court.",
+   "orig_size": "2067x1551",
+   "crop": [
+    40,
+    45,
+    2025,
+    1370
+   ],
+   "crop916": [
+    555,
+    45,
+    1300,
+    1370
+   ],
+   "upscale916": 1.45
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Irish Crown Jewels.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Irish_Crown_Jewels.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Irish_Crown_Jewels.jpg",
+   "licence": "Public domain (PD-US-1923 / PD-US-expired)",
+   "licence_url": "",
+   "author": "Dublin Metropolitan Police (immediate source: thejournal.ie)",
+   "date": "1907 (notice dated 8 July 1907)",
+   "depicts": "ENGRAVING printed on the same 1907 Dublin police notice as B01 (closer crop below the 'STOLEN' heading): the police drawing of the Grand Master's Diamond Star, the stolen star itself as the notice drew it, with the top of its printed description below. Same small file: 6.8x upscale, soft.",
+   "orig_size": "630x417",
+   "crop": [
+    30,
+    160,
+    262,
+    390
+   ],
+   "crop916": [
+    63,
+    133,
+    223,
+    417
+   ],
+   "upscale916": 6.76
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-30; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model); images916 = hand-chosen 9:16 crops (crop916 in source px). B01, B02 and B09 are three crops of the one small 1907 police-notice file (630x417), upscaled 4.6-6.8x and soft; B04 and B05 are two crops of the 1889 Upper Castle Yard photo (B05 2.74x); B06 upscaled 2.14x; the rest <=1.6x. 6 distinct source files for 9 pictures."
+}

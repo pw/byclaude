@@ -1,0 +1,12 @@
+VERDICT: FIX (one false line, in two places)
+
+WORDS:
+1. su vo B04: "If he knew where the crates went, he never said." -> "What he told Soviet officers about the crates kept changing." Rohde did say: south wing first, then north wing, where he agreed it burned. https://www.theartnewspaper.com/1992/01/01/forty-five-years-later-and-theyre-still-hunting-for-the-legendary-amber-room ; https://www.berliner-zeitung.de/article/tagebuecher-des-historikers-brjussow-das-bernsteinzimmer-ist-im-koenigsberger-schloss-verbrannt-die-schatzsucher-jagen-ein-phantom-27291
+2. caption.txt: "died that December; if he knew where the crates went, he never said." -> "died that December; what he told Soviet officers about the crates kept changing." Same sources.
+
+PICTURES: no changes required.
+- B05 is an intact 1931 mosaic beside "damaged remains". It reads as the room before the war. Compared with the museum's photo, it is not Touch and Smell (the survivor), so it does not contradict the line: https://www.tzar.ru/en/news/1682801594
+- Licences: all five files are tagged public domain on Commons. Weakest basis: B03 (1925, unknown author, taken from a 1992 book); low risk.
+
+CHECKED AND HOLDING: crates, January 1945 (Rohde's note of 12 Jan) and remains of three of four mosaics (https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room); August 1944 RAF raids; April 1945 capture and castle fire. No recovery or solution found for 2025-26; the Dziemiany, Poland search has produced no confirmed find. "Never been proved" is fair.
+SERIAL: the cliffhanger is true and part 3 answers it (Bremen, 1997). Beat 1 re-establishes what, where and when. It is clear the case is open.

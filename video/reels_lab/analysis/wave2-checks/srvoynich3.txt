@@ -1,0 +1,13 @@
+VERDICT: CLEAN
+
+Checked hardest:
+1. "Whose team broke Japan's Purple cipher" is true as worded. Friedman headed the Army's Signal Intelligence Service; Rowlett's group under him made the 1940 break. The line does not say Friedman cracked it. https://en.wikipedia.org/wiki/William_F._Friedman (same page supports "four decades... admit defeat").
+2. Newbold 1921 (Greek shorthand) and Manly 1931 (ink cracking as it dried on vellum) are confirmed. https://en.wikipedia.org/wiki/Voynich_manuscript
+3. Greshko's 2025 card cipher is properly hedged, and no accepted decipherment turned up as of Dec 2026. The 2026 Davis/Layfield misbinding study supports "perhaps". https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds (seen via search summary; direct fetch refused). https://www.schneier.com/blog/archives/2025/12/substitution-cipher-based-on-the-voynich-manuscript.html
+
+WORDS: no required changes.
+Optional (su vo B02 and caption.txt): "Before him" -> "Back in". Friedman's own interest reaches to about the 1920s, so the ordering is a bit loose.
+
+PICTURES: none need replacing. No picture reads as something it isn't; B05 is a later binding but the line claims nothing about the cover. All five Commons files are tagged public domain. The Friedman portrait's basis is PD-USGov with only an old nsa.gov link as source (adequate, not airtight). B02 and B04 show small medieval nude bathers: manuscript art, noted only in case Meta's filter reacts.
+
+Serial: Part 3 delivers Part 2's "Then the codebreakers came", and a newcomer gets enough context. Walls: no issues.

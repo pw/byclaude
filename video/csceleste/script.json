@@ -1,0 +1,785 @@
+{
+ "title": "The Mary Celeste",
+ "subtitle": "The Atlantic off the Azores · 4 December 1872",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This ship was found at sea with no one aboard.",
+   "cap": "NO ONE\nABOARD",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ. [crop: the whole ship, sails to hull, framed at 1.08x; label burned in at top: 'PAINTED 1861 · AS AMAZON']"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "December eighteen seventy-two, between the Azores and Portugal.",
+   "cap": "DECEMBER\n1872",
+   "img": "B02",
+   "picture": "CODE-DRAWN MAP (our own graphic): the Azores, Portugal and Gibraltar; a white marker LAST LOG ENTRY 25 NOV off Santa Maria, a dashed line east to an amber marker FOUND ADRIFT 4 DEC 1872 midway between the Azores and Portugal, an arrow FROM NEW YORK. The dashed line joins two positions; her real track between them is unknown."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "She was the Mary Celeste.",
+   "cap": "MARY\nCELESTE",
+   "img": "B03",
+   "picture": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ. [crop: the stern half, the red ensign and the open water, framed at 1.39x; label burned in at top: 'PAINTED 1861 · AS AMAZON']"
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Captain Benjamin Briggs sailed from New York.",
+   "cap": "CAPTAIN\nBRIGGS",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, before 1872, unknown photographer: Captain Benjamin Spooner Briggs (1835-1872), master of the Mary Celeste. [framed at 2.5x, plain Lanczos (BENT past 1.6x: the only portrait is a tiny scan)]"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "His wife Sarah came,",
+   "cap": "SARAH",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, before 1872, unknown photographer: Sarah Elizabeth Briggs, the captain's wife, standing. [framed at 2.5x, plain Lanczos (BENT past 1.6x: the only portrait is a tiny scan)]"
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "and their two-year-old, Sophia.",
+   "cap": "SOPHIA",
+   "img": "B06",
+   "picture": "PHOTOGRAPH, c. 1871-72, unknown photographer: Sophia Matilda Briggs, the captain's daughter, as a small child. [framed at 2.5x, plain Lanczos (BENT past 1.6x: the only portrait is a tiny scan)]"
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Seven crew. Ten people in all.",
+   "cap": "TEN\nPEOPLE",
+   "img": "B07",
+   "picture": "PHOTOGRAPH, before 1872, unknown photographer: Albert G. Richardson, first mate of the Mary Celeste, one of the seven crew. [framed at 2.5x, plain Lanczos (BENT past 1.6x: the only portrait is a tiny scan); the first mate, standing for the crew]"
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "In the hold: seventeen hundred barrels of alcohol.",
+   "cap": "1,700\nBARRELS",
+   "img": "B08",
+   "picture": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ. [crop: the hull, deck and lower sails, framed at 1.10x; label burned in at top: 'PAINTED 1861 · AS AMAZON']"
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Weeks later, a ship found her drifting.",
+   "cap": "DRIFTING",
+   "img": "B09",
+   "picture": "ENGRAVING, c. 1870-1890, unknown engraver: a two-masted sailing ship on a rough sea with partly set sails, captioned on Commons as the Mary Celeste. A period illustration, not a photograph; its exact source is not given on Commons. [whole engraving (partly set sails, rough sea), framed at 1.02x]"
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "Nobody on deck. Two men rowed over.",
+   "cap": "ROWED\nOVER",
+   "img": "B10",
+   "picture": "ENGRAVING, c. 1870-1890, unknown engraver: a two-masted sailing ship on a rough sea with partly set sails, captioned on Commons as the Mary Celeste. A period illustration, not a photograph; its exact source is not given on Commons. [crop: the deck rail and mainmast, framed at 1.6x]"
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "But the ship was deserted.",
+   "cap": "DESERTED",
+   "amber": true,
+   "img": "B11",
+   "picture": "ENGRAVING, c. 1870-1890, unknown engraver: a two-masted sailing ship on a rough sea with partly set sails, captioned on Commons as the Mary Celeste. A period illustration, not a photograph; its exact source is not given on Commons. [crop: the bow, headsails and sea, framed at 1.6x]"
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "Belongings were left behind,",
+   "cap": "LEFT\nBEHIND",
+   "img": "B12",
+   "picture": "PHOTOGRAPH (modern, museum display), a second view: Captain Briggs's lap writing desk from the Mary Celeste, open in its case at the Peabody Essex Museum. Some papers displayed with it are reproductions. [crop: the desk's wooden rim, brass hinge and green writing surface only, no papers, framed at 0.83x]"
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "even the captain's writing desk.",
+   "cap": "WRITING\nDESK",
+   "img": "B13",
+   "picture": "PHOTOGRAPH (modern, museum display): Captain Benjamin Briggs's lap writing desk, recovered from the Mary Celeste in 1872, open in a glass case at the Peabody Essex Museum with an envelope addressed to Capt Benjamin S. Briggs, letters and small photographs. The desk is the real one; the museum notes that some of the papers shown with it are reproductions. [crop: the whole open desk in its museum case (some papers shown are reproductions); label burned in at top: 'HIS DESK · MUSEUM DISPLAY']"
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "Food and water were plentiful.",
+   "cap": "PLENTIFUL",
+   "img": "B14",
+   "picture": "CODE-DRAWN CARD (our own graphic): header ON BOARD WHEN FOUND, big amber PROVISIONS, below FOOD AND WATER FOR ABOUT SIX MONTHS."
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "Also gone: the ship's only lifeboat.",
+   "cap": "THE\nLIFEBOAT",
+   "amber": true,
+   "img": "B15",
+   "picture": "CODE-DRAWN CARD (our own graphic): header THE SHIP'S ONE LIFEBOAT, big amber MISSING, below A SMALL YAWL, APPARENTLY STOWED ACROSS THE MAIN HATCH."
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "The last log entry was nine days old.",
+   "cap": "NINE\nDAYS",
+   "img": "B16",
+   "picture": "CODE-DRAWN CARD (our own graphic): header SHIP'S LOG · LAST ENTRY, big amber 25 NOV, below 8 AM · OFF SANTA MARIA, THE AZORES. A card, not a facsimile of the log."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "It placed her off the Azores,",
+   "cap": "THE AZORES",
+   "img": "B17",
+   "picture": "PHOTOGRAPH, 2008, NASA astronaut photo from the International Space Station: the coast of one of the Azores islands (which island is not identified on Commons) and open Atlantic with cloud. A modern view, not 1872 and not necessarily Santa Maria. [crop: an Azores island's coast and the sea below]"
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "hundreds of miles from where she was found.",
+   "cap": "HUNDREDS\nOF MILES",
+   "img": "B18",
+   "picture": "PHOTOGRAPH, 2008, NASA astronaut photo from the International Space Station: the coast of one of the Azores islands (which island is not identified on Commons) and open Atlantic with cloud. A modern view, not 1872 and not necessarily Santa Maria. [crop: open sea and cloud beside the island]"
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "A Gibraltar court looked for foul play.",
+   "cap": "GIBRALTAR",
+   "img": "B19",
+   "picture": "PHOTOGRAPH, 19th century, unknown photographer: Sir James Cochrane, Chief Justice of Gibraltar, who presided over the 1872-73 Mary Celeste salvage hearings; seated, white-bearded. [crop: the chief justice seated, full figure]"
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "It found no convincing proof.",
+   "cap": "NO\nPROOF",
+   "img": "B20",
+   "picture": "PHOTOGRAPH, 19th century, unknown photographer: Sir James Cochrane, Chief Justice of Gibraltar, who presided over the 1872-73 Mary Celeste salvage hearings; seated, white-bearded. [crop: the face]"
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "Newspapers called it a mystery of the sea.",
+   "cap": "MYSTERY\nOF THE SEA",
+   "img": "B21",
+   "picture": "NEWSPAPER, The New York Times, 25 March 1873: headline 'A MYSTERY OF THE SEA. Fate of the Captain, His Wife, the Mate and Crew of the Mary Celeste.' Only the headline and subhead are shown (crop); the article body is not. [crop: the headline only, framed at 1.38x]"
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "Conan Doyle later wrote a story about it.",
+   "cap": "CONAN\nDOYLE",
+   "img": "B22",
+   "picture": "PHOTOGRAPH, 1914, Arnold Genthe: Arthur Conan Doyle, the author, thirty years after his 1884 Mary Celeste story. [crop: head and shoulders]"
+  },
+  {
+   "id": "B23",
+   "vtype": "still",
+   "vo": "The lifeboat and all ten were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B23",
+   "picture": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ. [crop: the foremast's square sails, the bow and the sea ahead, framed at 1.6x; label burned in at top: 'PAINTED 1861 · AS AMAZON']"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Mary Celeste, an American-registered brigantine, was found adrift and deserted in the Atlantic off the Azores on 4 December 1872, at 38°20'N 17°15'W, midway between the Azores and mainland Portugal ('This ship was found at sea with no one aboard', 'December eighteen seventy-two, between the Azores and Portugal.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+   ]
+  },
+  {
+   "claim": "B01/B03/B08/B24 picture (labelled PAINTED 1861 · AS AMAZON): the 1861 painting shows the ship as Amazon, the same vessel renamed Mary Celeste in 1868 ('This ship')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg"
+   ]
+  },
+  {
+   "claim": "Captain Benjamin Briggs sailed from New York (left Pier 50 on 5 November, put to sea 7 November 1872) bound for Genoa ('Captain Benjamin Briggs sailed from New York')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+   ]
+  },
+  {
+   "claim": "Aboard were Briggs, his wife Sarah, their two-year-old daughter Sophia Matilda and seven crew: ten people ('His wife Sarah came, and their two-year-old, Sophia. Seven crew. Ten people in all.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.iflscience.com/new-experiment-may-have-finally-solved-the-mystery-of-the-mary-celeste"
+   ]
+  },
+  {
+   "claim": "The cargo was 1,701 barrels of (denatured) alcohol ('seventeen hundred barrels of alcohol')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+   ]
+  },
+  {
+   "claim": "About four weeks after sailing, the brigantine Dei Gratia sighted her heading unsteadily, discovered adrift ('Weeks later, a ship found her drifting')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://explorersweb.com/exploration-mysteries-the-mary-celeste/"
+   ]
+  },
+  {
+   "claim": "Captain Morehouse could see nobody on deck and sent first mate Oliver Deveau and second mate John Wright over in a ship's boat ('Nobody on deck. Two men rowed over.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://explorersweb.com/exploration-mysteries-the-mary-celeste/"
+   ]
+  },
+  {
+   "claim": "No one was aboard: deserted, though cargo and provisions were still there ('But the ship was deserted')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+   ]
+  },
+  {
+   "claim": "The captain's and crew's personal belongings were left aboard (Wikipedia: 'undisturbed'; Deveau found personal items scattered in Briggs's cabin) ('Belongings were left behind')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+   ]
+  },
+  {
+   "claim": "Captain Briggs's lap writing desk was recovered from the ship and is held by the Peabody Essex Museum ('even the captain's writing desk')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_(PEM_M6557)_01.jpg",
+    "https://en.wikipedia.org/wiki/Mary_Celeste"
+   ]
+  },
+  {
+   "claim": "The ship was amply provisioned: food and water aboard for about six months ('Food and water were plentiful')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste",
+    "https://explorersweb.com/exploration-mysteries-the-mary-celeste/"
+   ]
+  },
+  {
+   "claim": "The ship's single lifeboat, a small yawl apparently stowed across the main hatch, was missing; the captain's navigational instruments and most ship's papers were also gone ('Also gone: the ship's only lifeboat')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+   ]
+  },
+  {
+   "claim": "The final log entry was dated 8 am, 25 November, nine days before she was found ('The last log entry was nine days old')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+   ]
+  },
+  {
+   "claim": "That entry placed her off Santa Maria Island in the Azores, nearly 400 nautical miles from where Dei Gratia found her ('It placed her off the Azores, hundreds of miles from where she was found')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+   ]
+  },
+  {
+   "claim": "Salvage hearings in Gibraltar, presided over by Chief Justice Sir James Cochrane, considered foul play (mutiny, piracy, fraud); no convincing evidence supported those theories ('A Gibraltar court looked for foul play. It found no convincing proof.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://www.history.com/articles/what-happened-to-the-mary-celeste",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+   ]
+  },
+  {
+   "claim": "Newspapers ran it as a mystery: The New York Times, 25 March 1873, 'A Mystery of the Sea' ('Newspapers called it a mystery of the sea')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Mary_Celeste_NYTimes_1873March25.pdf",
+    "https://en.wikipedia.org/wiki/Mary_Celeste"
+   ]
+  },
+  {
+   "claim": "Arthur Conan Doyle wrote 'J. Habakuk Jephson's Statement' (Cornhill Magazine, January 1884), a story based on the case ('Conan Doyle later wrote a story about it')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Celeste",
+    "https://en.wikipedia.org/wiki/J._Habakuk_Jephson%27s_Statement",
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+   ]
+  },
+  {
+   "claim": "The lifeboat and the ten people were never found; what happened has never been established (2026 IFLScience on a new experiment still calls their fate unknown) ('The lifeboat and all ten were never found', 'Still unsolved.')",
+   "sources": [
+    "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+    "https://www.iflscience.com/new-experiment-may-have-finally-solved-the-mystery-of-the-mary-celeste",
+    "https://en.wikipedia.org/wiki/Mary_Celeste"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Mary Celeste as Amazon in 1861.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mary_Celeste_as_Amazon_in_1861.jpg",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown artist (possibly Honoré Pellegrin), Marseille",
+   "date": "November 1861",
+   "depicts": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ.",
+   "orig_size": "1187x900",
+   "downloaded_size": "1187x900",
+   "crop": [
+    180,
+    80,
+    1110,
+    700
+   ],
+   "frame": "framed",
+   "upscale916": 1.08,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "drawn": "csceleste/make.py map_card()",
+   "data": "Natural Earth 10m coastline (public domain); last log position 37°01'N 25°01'W (8 am, 25 Nov 1872) and found position 38°20'N 17°15'W (4 Dec 1872) from https://en.wikipedia.org/wiki/Mary_Celeste",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN MAP (our own graphic): the Azores, Portugal and Gibraltar; a white marker LAST LOG ENTRY 25 NOV off Santa Maria, a dashed line east to an amber marker FOUND ADRIFT 4 DEC 1872 midway between the Azores and Portugal, an arrow FROM NEW YORK. The dashed line joins two positions; her real track between them is unknown."
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Mary Celeste as Amazon in 1861.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mary_Celeste_as_Amazon_in_1861.jpg",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown artist (possibly Honoré Pellegrin), Marseille",
+   "date": "November 1861",
+   "depicts": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ.",
+   "orig_size": "1187x900",
+   "downloaded_size": "1187x900",
+   "crop": [
+    0,
+    230,
+    720,
+    800
+   ],
+   "frame": "framed",
+   "upscale916": 1.39,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Benjamin Briggs captain of Mary Celeste.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Briggs_captain_of_Mary_Celeste.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Benjamin_Briggs_captain_of_Mary_Celeste.jpg",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "19th century (before 1872)",
+   "depicts": "PHOTOGRAPH, before 1872, unknown photographer: Captain Benjamin Spooner Briggs (1835-1872), master of the Mary Celeste.",
+   "orig_size": "334x420",
+   "downloaded_size": "334x420",
+   "crop": [
+    0,
+    0,
+    334,
+    420
+   ],
+   "frame": "framed",
+   "upscale916": 2.5,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Sarah Briggs wife of Benjamin.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Sarah_Briggs_wife_of_Benjamin.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sarah_Briggs_wife_of_Benjamin.JPG",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "19th century (before 1872)",
+   "depicts": "PHOTOGRAPH, before 1872, unknown photographer: Sarah Elizabeth Briggs, the captain's wife, standing.",
+   "orig_size": "173x376",
+   "downloaded_size": "173x376",
+   "crop": [
+    0,
+    0,
+    173,
+    376
+   ],
+   "frame": "framed",
+   "upscale916": 2.5,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Sophia Briggs daughter of Benjamin.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Sophia_Briggs_daughter_of_Benjamin.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sophia_Briggs_daughter_of_Benjamin.JPG",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "c. 1871-72",
+   "depicts": "PHOTOGRAPH, c. 1871-72, unknown photographer: Sophia Matilda Briggs, the captain's daughter, as a small child.",
+   "orig_size": "189x245",
+   "downloaded_size": "189x245",
+   "crop": [
+    0,
+    0,
+    189,
+    245
+   ],
+   "frame": "framed",
+   "upscale916": 2.5,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Albert Richardson first mate Mary Celeste.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Richardson_first_mate_Mary_Celeste.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Albert_Richardson_first_mate_Mary_Celeste.JPG",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "19th century (before 1872)",
+   "depicts": "PHOTOGRAPH, before 1872, unknown photographer: Albert G. Richardson, first mate of the Mary Celeste, one of the seven crew.",
+   "orig_size": "267x440",
+   "downloaded_size": "267x440",
+   "crop": [
+    0,
+    0,
+    267,
+    440
+   ],
+   "frame": "framed",
+   "upscale916": 2.5,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Mary Celeste as Amazon in 1861.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mary_Celeste_as_Amazon_in_1861.jpg",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown artist (possibly Honoré Pellegrin), Marseille",
+   "date": "November 1861",
+   "depicts": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ.",
+   "orig_size": "1187x900",
+   "downloaded_size": "1187x900",
+   "crop": [
+    200,
+    300,
+    1110,
+    700
+   ],
+   "frame": "framed",
+   "upscale916": 1.1,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Mary Celeste engraving.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mary_Celeste_engraving.jpg",
+   "licence": "Public domain (PD-old; engraving 1870-1890, per the Commons file page)",
+   "licence_url": "",
+   "author": "Unknown engraver",
+   "date": "c. 1870-1890",
+   "depicts": "ENGRAVING, c. 1870-1890, unknown engraver: a two-masted sailing ship on a rough sea with partly set sails, captioned on Commons as the Mary Celeste. A period illustration, not a photograph; its exact source is not given on Commons.",
+   "orig_size": "984x808",
+   "downloaded_size": "984x808",
+   "crop": [
+    0,
+    0,
+    984,
+    808
+   ],
+   "frame": "framed",
+   "upscale916": 1.02,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Mary Celeste engraving.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mary_Celeste_engraving.jpg",
+   "licence": "Public domain (PD-old; engraving 1870-1890, per the Commons file page)",
+   "licence_url": "",
+   "author": "Unknown engraver",
+   "date": "c. 1870-1890",
+   "depicts": "ENGRAVING, c. 1870-1890, unknown engraver: a two-masted sailing ship on a rough sea with partly set sails, captioned on Commons as the Mary Celeste. A period illustration, not a photograph; its exact source is not given on Commons.",
+   "orig_size": "984x808",
+   "downloaded_size": "984x808",
+   "crop": [
+    380,
+    300,
+    984,
+    700
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B11",
+   "commons_file": "File:Mary Celeste engraving.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mary_Celeste_engraving.jpg",
+   "licence": "Public domain (PD-old; engraving 1870-1890, per the Commons file page)",
+   "licence_url": "",
+   "author": "Unknown engraver",
+   "date": "c. 1870-1890",
+   "depicts": "ENGRAVING, c. 1870-1890, unknown engraver: a two-masted sailing ship on a rough sea with partly set sails, captioned on Commons as the Mary Celeste. A period illustration, not a photograph; its exact source is not given on Commons.",
+   "orig_size": "984x808",
+   "downloaded_size": "984x808",
+   "crop": [
+    0,
+    300,
+    520,
+    740
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B12",
+   "commons_file": "File:Lap desk of Captain Benjamin Briggs from the Mary Celeste (PEM M6557) 02.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_(PEM_M6557)_02.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_%28PEM_M6557%29_02.jpg",
+   "licence": "CC0 1.0 (Peabody Essex Museum photo, per the Commons file page)",
+   "licence_url": "",
+   "author": "Photo of an object in the Peabody Essex Museum (M6557)",
+   "date": "object: before 1872; photo: modern",
+   "depicts": "PHOTOGRAPH (modern, museum display), a second view: Captain Briggs's lap writing desk from the Mary Celeste, open in its case at the Peabody Essex Museum. Some papers displayed with it are reproductions.",
+   "orig_size": "4578x3648",
+   "downloaded_size": "3840x3060",
+   "crop": [
+    2350,
+    1980,
+    3550,
+    2900
+   ],
+   "frame": "framed",
+   "upscale916": 0.83,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B13",
+   "commons_file": "File:Lap desk of Captain Benjamin Briggs from the Mary Celeste (PEM M6557) 01.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_(PEM_M6557)_01.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_%28PEM_M6557%29_01.jpg",
+   "licence": "CC0 1.0 (Peabody Essex Museum photo, per the Commons file page)",
+   "licence_url": "",
+   "author": "Photo of an object in the Peabody Essex Museum (M6557)",
+   "date": "object: before 1872; photo: modern",
+   "depicts": "PHOTOGRAPH (modern, museum display): Captain Benjamin Briggs's lap writing desk, recovered from the Mary Celeste in 1872, open in a glass case at the Peabody Essex Museum with an envelope addressed to Capt Benjamin S. Briggs, letters and small photographs. The desk is the real one; the museum notes that some of the papers shown with it are reproductions.",
+   "orig_size": "3684x3486",
+   "downloaded_size": "3840x3634",
+   "crop916": [
+    900,
+    0,
+    2944,
+    3634
+   ],
+   "frame": "bleed",
+   "upscale916": 0.53,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B14",
+   "drawn": "csceleste/make.py DRAWN['food'] (sprintlib.card)",
+   "data": "Amply provisioned when found; about six months' food and water — https://en.wikipedia.org/wiki/Mary_Celeste ; https://www.history.com/articles/what-happened-to-the-mary-celeste ; https://explorersweb.com/exploration-mysteries-the-mary-celeste/",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN CARD (our own graphic): header ON BOARD WHEN FOUND, big amber PROVISIONS, below FOOD AND WATER FOR ABOUT SIX MONTHS."
+  },
+  {
+   "img": "B15",
+   "drawn": "csceleste/make.py DRAWN['boat'] (sprintlib.card)",
+   "data": "The ship's single lifeboat, a small yawl apparently stowed across the main hatch, was missing — https://en.wikipedia.org/wiki/Mary_Celeste ; https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN CARD (our own graphic): header THE SHIP'S ONE LIFEBOAT, big amber MISSING, below A SMALL YAWL, APPARENTLY STOWED ACROSS THE MAIN HATCH."
+  },
+  {
+   "img": "B16",
+   "drawn": "csceleste/make.py DRAWN['log'] (sprintlib.card)",
+   "data": "Final log entry 8 am, 25 November 1872, off Santa Maria Island in the Azores, nine days before she was found — https://en.wikipedia.org/wiki/Mary_Celeste ; https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN CARD (our own graphic): header SHIP'S LOG · LAST ENTRY, big amber 25 NOV, below 8 AM · OFF SANTA MARIA, THE AZORES. A card, not a facsimile of the log."
+  },
+  {
+   "img": "B17",
+   "commons_file": "File:ISS017-E-5062 - View of the Azores.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:ISS017-E-5062_-_View_of_the_Azores.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/ISS017-E-5062_-_View_of_the_Azores.jpg",
+   "licence": "Public domain (PD-NASA)",
+   "licence_url": "",
+   "author": "NASA (ISS Expedition 17 crew)",
+   "date": "2008",
+   "depicts": "PHOTOGRAPH, 2008, NASA astronaut photo from the International Space Station: the coast of one of the Azores islands (which island is not identified on Commons) and open Atlantic with cloud. A modern view, not 1872 and not necessarily Santa Maria.",
+   "orig_size": "3032x2008",
+   "downloaded_size": "1920x1272",
+   "crop916": [
+    480,
+    0,
+    1196,
+    1272
+   ],
+   "frame": "bleed",
+   "upscale916": 1.51,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B18",
+   "commons_file": "File:ISS017-E-5062 - View of the Azores.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:ISS017-E-5062_-_View_of_the_Azores.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/ISS017-E-5062_-_View_of_the_Azores.jpg",
+   "licence": "Public domain (PD-NASA)",
+   "licence_url": "",
+   "author": "NASA (ISS Expedition 17 crew)",
+   "date": "2008",
+   "depicts": "PHOTOGRAPH, 2008, NASA astronaut photo from the International Space Station: the coast of one of the Azores islands (which island is not identified on Commons) and open Atlantic with cloud. A modern view, not 1872 and not necessarily Santa Maria.",
+   "orig_size": "3032x2008",
+   "downloaded_size": "1920x1272",
+   "crop916": [
+    1204,
+    0,
+    1920,
+    1272
+   ],
+   "frame": "bleed",
+   "upscale916": 1.51,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B19",
+   "commons_file": "File:Sir James Cochrane 1841-1877.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Sir_James_Cochrane_1841-1877.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sir_James_Cochrane_1841-1877.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "19th century",
+   "depicts": "PHOTOGRAPH, 19th century, unknown photographer: Sir James Cochrane, Chief Justice of Gibraltar, who presided over the 1872-73 Mary Celeste salvage hearings; seated, white-bearded.",
+   "orig_size": "2223x3040",
+   "downloaded_size": "1920x2626",
+   "crop916": [
+    221,
+    0,
+    1699,
+    2626
+   ],
+   "frame": "bleed",
+   "upscale916": 0.73,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B20",
+   "commons_file": "File:Sir James Cochrane 1841-1877.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Sir_James_Cochrane_1841-1877.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sir_James_Cochrane_1841-1877.jpg",
+   "licence": "Public domain (PD-old-70)",
+   "licence_url": "",
+   "author": "Unknown photographer",
+   "date": "19th century",
+   "depicts": "PHOTOGRAPH, 19th century, unknown photographer: Sir James Cochrane, Chief Justice of Gibraltar, who presided over the 1872-73 Mary Celeste salvage hearings; seated, white-bearded.",
+   "orig_size": "2223x3040",
+   "downloaded_size": "1920x2626",
+   "crop916": [
+    520,
+    80,
+    1240,
+    1360
+   ],
+   "frame": "bleed",
+   "upscale916": 1.5,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B21",
+   "commons_file": "File:Mary Celeste NYTimes 1873March25.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_NYTimes_1873March25.pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Mary_Celeste_NYTimes_1873March25.pdf",
+   "licence": "Public domain (PD-US: published 1873)",
+   "licence_url": "",
+   "author": "The New York Times",
+   "date": "1873-03-25",
+   "depicts": "NEWSPAPER, The New York Times, 25 March 1873: headline 'A MYSTERY OF THE SEA. Fate of the Captain, His Wife, the Mate and Crew of the Mary Celeste.' Only the headline and subhead are shown (crop); the article body is not.",
+   "orig_size": "PDF page (960 px render)",
+   "downloaded_size": "960x2848",
+   "crop": [
+    120,
+    35,
+    845,
+    110
+   ],
+   "frame": "framed",
+   "upscale916": 1.38,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:Conan doyle.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Conan_doyle.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Conan_doyle.jpg",
+   "licence": "Public domain (PD-old-80)",
+   "licence_url": "",
+   "author": "Arnold Genthe",
+   "date": "1914",
+   "depicts": "PHOTOGRAPH, 1914, Arnold Genthe: Arthur Conan Doyle, the author, thirty years after his 1884 Mary Celeste story.",
+   "orig_size": "1403x2238",
+   "downloaded_size": "1403x2238",
+   "crop916": [
+    72,
+    0,
+    1331,
+    2238
+   ],
+   "frame": "bleed",
+   "upscale916": 0.86,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B23",
+   "commons_file": "File:Mary Celeste as Amazon in 1861.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mary_Celeste_as_Amazon_in_1861.jpg",
+   "licence": "Public domain (PD-old-100: author died more than 100 years ago)",
+   "licence_url": "",
+   "author": "Unknown artist (possibly Honoré Pellegrin), Marseille",
+   "date": "November 1861",
+   "depicts": "PAINTING, November 1861, unknown artist in Marseille (possibly Honoré Pellegrin): the brigantine AMAZON under sail entering Marseille, red ensign flying, caption strip 'Amazon of Parrsboro'. This is the same ship, renamed Mary Celeste in 1868; she was painted eleven years before 1872 and refitted since, so details differ.",
+   "orig_size": "1187x900",
+   "downloaded_size": "1187x900",
+   "crop": [
+    600,
+    80,
+    1150,
+    720
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real public-domain / CC0 images from Wikimedia Commons (licences read from the Commons API 2026-12-30): the 1861 painting of the ship as Amazon, a c. 1870-90 engraving captioned as the Mary Celeste, period photographs of Captain Briggs, Sarah Briggs, Sophia Briggs and first mate Albert Richardson, the captain's lap desk at the Peabody Essex Museum (CC0; some papers shown are reproductions), Sir James Cochrane, The New York Times of 25 March 1873 (headline only), a 2008 NASA photo of an Azores island and Arnold Genthe's 1914 photo of Conan Doyle. 12 source files cropped (plain crop + Lanczos) into 19 beats; 4 code-drawn beats (a Natural Earth map and three cards). The four beats from the 1861 painting carry a burned-in 'PAINTED 1861 · AS AMAZON' label, the desk beat 'HIS DESK · MUSEUM DISPLAY'. The four portraits are enlarged 2.5x (plain Lanczos, bent past 1.6x because the scans are tiny); everything else <=1.6x."
+}

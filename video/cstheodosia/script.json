@@ -1,0 +1,963 @@
+{
+ "title": "Case 10: Theodosia Burr",
+ "subtitle": "Aaron Burr's daughter sailed for New York in 1812 and was never seen again",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This woman sailed from South Carolina and vanished.",
+   "cap": "VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PAINTING: Theodosia Burr Alston, oil portrait by John Vanderlyn (Yale University Art Gallery; PD-Art). She is exactly the woman the line names. Plain 9:16 crop, face in the top third."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Georgetown, the last day of eighteen twelve.",
+   "cap": "GEORGETOWN\n1812",
+   "amber": false,
+   "img": "B02",
+   "picture": "DRAWN BY US: map from public-domain Natural Earth outlines, Georgetown, South Carolina to New York, the Patriot's intended course past Cape Hatteras, dashed and labelled APPROXIMATE."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "She was Theodosia, Aaron Burr's daughter.",
+   "cap": "AARON BURR'S\nDAUGHTER",
+   "amber": false,
+   "img": "B03",
+   "picture": "ENGRAVINGS (19th century, H. Wright Smith): Aaron Burr and his daughter Theodosia on facing pages, each with a signature. Framed."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "He had been vice president.",
+   "cap": "VICE\nPRESIDENT",
+   "amber": false,
+   "img": "B04",
+   "picture": "PAINTING: Aaron Burr, official vice-presidential portrait by John Vanderlyn, 1802 (PD-Art). Plain 9:16 crop."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "That June, her ten-year-old son died.",
+   "cap": "HER SON",
+   "amber": false,
+   "img": "B05",
+   "picture": "Same Vanderlyn portrait of Theodosia as B01, head-and-shoulders crop. No picture of her son is shown."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "She sailed north to see her father.",
+   "cap": "HER\nFATHER",
+   "amber": false,
+   "img": "B06",
+   "picture": "ENGRAVING (published 1881, NYPL): Mrs. Theodosia Burr Alston after Vanderlyn's 1802 portrait, with her signature. Plain 9:16 crop."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Her ship was the Patriot, a fast schooner.",
+   "cap": "THE\nPATRIOT",
+   "amber": false,
+   "img": "B07",
+   "picture": "LITHOGRAPH (N. Currier, 1846; Metropolitan Museum, CC0): the pilot-boat schooner William J. Romer. A schooner of the same pilot-boat build as the Patriot; NOT the Patriot (no picture of the Patriot exists). Framed, cropped below the name pennant. On-picture label: SIMILAR SCHOONER, 1846."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "But it was no ordinary ship.",
+   "cap": "NO ORDINARY\nSHIP",
+   "amber": true,
+   "img": "B08",
+   "picture": "Same 1846 lithograph: masts and sails (stand-in, not the Patriot). On-picture label: SIMILAR SCHOONER, 1846."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "It had been a privateer.",
+   "cap": "PRIVATEER",
+   "amber": false,
+   "img": "B09",
+   "picture": "Same 1846 lithograph: the flag and foresail, cropped below the name pennant (stand-in, not the Patriot). On-picture label: SIMILAR SCHOONER, 1846."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "Her husband wrote: its guns were under deck.",
+   "cap": "GUNS UNDER\nDECK",
+   "amber": false,
+   "img": "B10",
+   "picture": "PAINTING: portrait miniature of Joseph Alston, her husband (PD-Art). Plain 9:16 crop."
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "Her course ran past the Outer Banks.",
+   "cap": "OUTER\nBANKS",
+   "amber": false,
+   "img": "B11",
+   "picture": "MAP: Cooke's New Map of the State of North Carolina (mid-19th century, PD-US): the Outer Banks, Albemarle and Pamlico Sounds. Later than 1812 (it shows Oregon Inlet, opened 1846). On-picture label: MAP · MID-1800s."
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "Two days out, British ships logged a storm.",
+   "cap": "A STORM",
+   "amber": false,
+   "img": "B12",
+   "picture": "DRAWN BY US: card, 2 Jan 1813, a severe storm off the Carolina coast, from the logbooks of the British blockading fleet."
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "The Patriot never reached New York.",
+   "cap": "NEVER\nREACHED",
+   "amber": false,
+   "img": "B13",
+   "picture": "Same Cooke map: Cape Hatteras and Hatteras Inlet. On-picture label: MAP · MID-1800s."
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "Her husband wrote to Burr:",
+   "cap": "WROTE\nTO BURR",
+   "amber": false,
+   "img": "B14",
+   "picture": "Same Joseph Alston miniature, closer crop."
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "My boy, my wife, gone, both.",
+   "cap": "GONE,\nBOTH",
+   "amber": false,
+   "img": "B15",
+   "picture": "DRAWN BY US: quote card, Alston's own words, 'My boy - my wife - gone, both!', letter to Aaron Burr of 25 February 1813."
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "Then came the confessions.",
+   "cap": "THE\nCONFESSIONS",
+   "amber": true,
+   "img": "B16",
+   "picture": "NEWSPAPER: Calhoun Times, 29 January 1880: only the headline 'The Fate of Aaron Burr's Daughter' and an archivist's handwritten note (the body text, which gives the port and date wrongly, is cropped out). Framed."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "Old sailors later claimed pirates took the ship.",
+   "cap": "PIRATES",
+   "amber": false,
+   "img": "B17",
+   "picture": "Same 1880 clipping: an old sailor, Benjamin F. Burdick, 'confessed on his death bed' to being one of a 'piratical crew' who overtook the Patriot. A claim never proved. Framed."
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "Burr had rejected the pirate rumors.",
+   "cap": "PIRATE\nRUMORS",
+   "amber": false,
+   "img": "B18",
+   "picture": "LITHOGRAPH: Aaron Burr around 1834, by J. Vandyke (PD-US-expired). Plain 9:16 crop."
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "Then it got stranger, at Nags Head.",
+   "cap": "NAGS\nHEAD",
+   "amber": true,
+   "img": "B19",
+   "picture": "Same Cooke map: Nags Head on the Outer Banks. On-picture label: MAP · MID-1800s."
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "In eighteen sixty-nine, a doctor received this portrait.",
+   "cap": "1869",
+   "amber": false,
+   "img": "B20",
+   "picture": "PAINTING: the Nag's Head Portrait, a Federal-era portrait of an unidentified woman by an unidentified artist (Lewis Walpole Library, Yale; PD-Art). Whole painting, framed at 1.6x (source 396 px)."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "It came, they said, from a wrecked ship.",
+   "cap": "WRECKED\nSHIP",
+   "amber": false,
+   "img": "B21",
+   "picture": "Same Cooke map (mid-19th century, later than 1812): Pamlico Sound and the banks south of Nags Head down to Cape Hatteras; a map, not a wreck. On-picture label: MAP · MID-1800s."
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "It was never confirmed as her.",
+   "cap": "NEVER\nCONFIRMED",
+   "amber": false,
+   "img": "B22",
+   "picture": "Same Nag's Head Portrait (unidentified sitter), head and shoulders, framed at 1.6x: the picture that was never confirmed as her."
+  },
+  {
+   "id": "B23",
+   "vtype": "still",
+   "vo": "The Patriot and everyone aboard were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B23",
+   "picture": "The B01 Vanderlyn portrait again, closer on her face (loop back to the opening)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Theodosia Burr Alston, only daughter of Aaron Burr, sailed from Georgetown, South Carolina, aboard the schooner Patriot on 31 December 1812, bound for New York to see her father ('This woman sailed from South Carolina and vanished'; 'Georgetown, the last day of eighteen twelve'; 'She was Theodosia, Aaron Burr's daughter'; 'She sailed north to see her father')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://schistory.org/?p=2796",
+    "https://archive.org/details/memoirsofaaronbu02burr (vol. 2 p.430: 'I parted with our Theo. near the bar about noon on Thursday, the last of December')"
+   ]
+  },
+  {
+   "claim": "Aaron Burr had been the third vice president of the United States ('He had been vice president')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aaron_Burr",
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston"
+   ]
+  },
+  {
+   "claim": "Her ten-year-old son died on 30 June 1812 ('That June, her ten-year-old son died')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://schistory.org/?p=2796",
+    "https://www.biography.com/history-culture/a71798069/theodosia-burr-ship-disappearance"
+   ]
+  },
+  {
+   "claim": "The Patriot was a pilot-boat-built schooner with a reputation for speed that had served as a privateer, and was returning with her guns under deck; her husband Joseph Alston wrote this to Burr on 19 Jan 1813 ('Her ship was the Patriot, a fast schooner'; 'It had been a privateer'; 'Her husband wrote: its guns were under deck')",
+   "sources": [
+    "https://archive.org/details/memoirsofaaronbu02burr (vol. 2 p.429: 'the privateer Patriot, a pilot-boat-built schooner ... returning home with her guns under deck. Her reputed swiftness')",
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://maritimequest.com/daily_event_archive/2005/dec/30_patriot.htm"
+   ]
+  },
+  {
+   "claim": "Her route to New York ran up the coast past the Outer Banks and Cape Hatteras ('Her course ran past the Outer Banks')",
+   "sources": [
+    "https://gardenandgun.com/whatever-happened-to-theodosia-burr-alston-ihamilton-is-most-mysterious-southerner",
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston"
+   ]
+  },
+  {
+   "claim": "Logbooks of the British blockading fleet record a severe storm off the Carolina coast beginning on the afternoon of 2 January 1813 ('Two days out, British ships logged a storm')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://www.biography.com/history-culture/a71798069/theodosia-burr-ship-disappearance",
+    "https://gardenandgun.com/whatever-happened-to-theodosia-burr-alston-ihamilton-is-most-mysterious-southerner"
+   ]
+  },
+  {
+   "claim": "The Patriot never arrived in New York and was never heard from again ('The Patriot never reached New York')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://www.biography.com/history-culture/a71798069/theodosia-burr-ship-disappearance",
+    "https://schistory.org/?p=2796"
+   ]
+  },
+  {
+   "claim": "On 25 February 1813 Joseph Alston wrote to Burr: 'My boy—my wife—gone, both!' ('Her husband wrote to Burr: My boy, my wife, gone, both')",
+   "sources": [
+    "https://archive.org/details/memoirsofaaronbu02burr (vol. 2 p.431)",
+    "https://allthatsinteresting.com/theodosia-burr-alston"
+   ]
+  },
+  {
+   "claim": "Decades later several sailors' 'confessions', some said to be deathbed confessions, claimed pirates had seized the Patriot; none was ever proved ('Then came the confessions'; 'Old sailors later claimed pirates took the ship.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://maritimequest.com/daily_event_archive/2005/dec/30_patriot.htm",
+    "https://library.ecu.edu/specialcollections/?p=12206",
+    "https://commons.wikimedia.org/wiki/File:Newspaper_clipping_about_Theodosia_Burr_Alston_published_January_29,_1880_-_DPLA_-_fe3f20d31130e56d949d9de2ac4337ad.pdf"
+   ]
+  },
+  {
+   "claim": "In his lifetime (he died in 1836) Burr rejected the rumours that pirates had captured her; he said that if she were alive no prison could keep her from her father ('Burr had rejected the pirate rumors')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://gardenandgun.com/whatever-happened-to-theodosia-burr-alston-ihamilton-is-most-mysterious-southerner",
+    "https://schistory.org/?p=2796"
+   ]
+  },
+  {
+   "claim": "In 1869 Dr. William G. Pool, treating an elderly woman at Nags Head, North Carolina, was given an oil portrait as payment; she said her first husband had found it on a wrecked ship in the War of 1812 ('Then it got stranger, at Nags Head'; 'In eighteen sixty-nine, a doctor received this portrait'; 'It came, they said, from a wrecked ship')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://allthatsinteresting.com/theodosia-burr-alston",
+    "https://library.ecu.edu/specialcollections/?p=12206",
+    "https://gardenandgun.com/whatever-happened-to-theodosia-burr-alston-ihamilton-is-most-mysterious-southerner"
+   ]
+  },
+  {
+   "claim": "The Nag's Head Portrait has never been confirmed as Theodosia; Mary Alston Pringle, the one person Pool contacted who had known her, could not recognise it ('It was never confirmed as her')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://www.biography.com/history-culture/a71798069/theodosia-burr-ship-disappearance",
+    "https://gardenandgun.com/whatever-happened-to-theodosia-burr-alston-ihamilton-is-most-mysterious-southerner"
+   ]
+  },
+  {
+   "claim": "Neither the Patriot nor anyone aboard was ever found; status checked 2026-12-30, no find reported ('The Patriot and everyone aboard were never found')",
+   "sources": [
+    "https://www.biography.com/history-culture/a71798069/theodosia-burr-ship-disappearance",
+    "https://en.wikipedia.org/wiki/Theodosia_Burr_Alston",
+    "https://blogs.loc.gov/headlinesandheroes/2019/01/the-unsolved-mystery-of-aaron-burrs-daughter/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:John Vanderlyn - Theodosia Burr (Mrs. Joseph Alston) (1783-1812) - 1947.434 - Yale University Art Gallery.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Theodosia_Burr_(Mrs._Joseph_Alston)_(1783-1812)_-_1947.434_-_Yale_University_Art_Gallery.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/John_Vanderlyn_-_Theodosia_Burr_%28Mrs._Joseph_Alston%29_%281783-1812%29_-_1947.434_-_Yale_University_Art_Gallery.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "John Vanderlyn",
+   "date": "",
+   "depicts": "Theodosia Burr Alston, oil portrait by John Vanderlyn (Yale University Art Gallery)",
+   "orig_size": "1434x1920",
+   "downloaded_size": "1434x1920",
+   "crop916": [
+    150,
+    0,
+    1230,
+    1920
+   ],
+   "frame": "bleed",
+   "upscale916": 1.0,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "drawn": "map: Georgetown SC to New York, the Patriot's intended course past Cape Hatteras, dashed, labelled approximate; Natural Earth outlines",
+   "data": "Natural Earth 1:10m admin-1 + coastline (public domain); Georgetown 33.376N 79.294W; Cape Hatteras 35.226N 75.529W; New York 40.700N 74.010W; sailing date 31 Dec 1812 (Alston letter, Memoirs of Aaron Burr vol 2 p.430; Wikipedia)",
+   "licence": "own work",
+   "depicts": "drawn map, Georgetown to New York, intended course"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Aaron and Theodosia Burr.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Aaron_and_Theodosia_Burr.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Aaron_and_Theodosia_Burr.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "H. Wright Smith",
+   "date": "Unknown date",
+   "depicts": "paired 19th-century engravings by H. Wright Smith: Aaron Burr and his daughter Theodosia, each with a signature",
+   "orig_size": "3112x2334",
+   "downloaded_size": "3112x2334",
+   "crop": [
+    330,
+    560,
+    2750,
+    1960
+   ],
+   "frame": "framed",
+   "upscale916": 0.41,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:John Vanderlyn - Official Portrait of Vice President Aaron Burr.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Official_Portrait_of_Vice_President_Aaron_Burr.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/John_Vanderlyn_-_Official_Portrait_of_Vice_President_Aaron_Burr.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-X-expired",
+    "PD-old-auto-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "John Vanderlyn",
+   "date": "1802date QS:P571,+1802-00-00T00:00:00Z/9",
+   "depicts": "Aaron Burr, official vice-presidential portrait by John Vanderlyn, 1802",
+   "orig_size": "2206x3000",
+   "downloaded_size": "2206x3000",
+   "crop916": [
+    650,
+    200,
+    2000,
+    2600
+   ],
+   "frame": "bleed",
+   "upscale916": 0.8,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:John Vanderlyn - Theodosia Burr (Mrs. Joseph Alston) (1783-1812) - 1947.434 - Yale University Art Gallery.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Theodosia_Burr_(Mrs._Joseph_Alston)_(1783-1812)_-_1947.434_-_Yale_University_Art_Gallery.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/John_Vanderlyn_-_Theodosia_Burr_%28Mrs._Joseph_Alston%29_%281783-1812%29_-_1947.434_-_Yale_University_Art_Gallery.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "John Vanderlyn",
+   "date": "",
+   "depicts": "the Vanderlyn portrait of Theodosia, mid crop (head and shoulders)",
+   "orig_size": "1434x1920",
+   "downloaded_size": "1434x1920",
+   "crop916": [
+    180,
+    300,
+    1080,
+    1900
+   ],
+   "frame": "bleed",
+   "upscale916": 1.2,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Mrs. Theodosia Burr Alston, 1802 (NYPL Hades-257239-EM15214).tiff",
+   "url": "https://commons.wikimedia.org/wiki/File:Mrs._Theodosia_Burr_Alston,_1802_(NYPL_Hades-257239-EM15214).tiff",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Mrs._Theodosia_Burr_Alston%2C_1802_%28NYPL_Hades-257239-EM15214%29.tiff",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-1923",
+    "PD-Layout",
+    "PD-US-expired",
+    "PD-US-expired-text",
+    "PD-US-expired/en",
+    "PD-US-expired/layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-scan",
+    "PD-scan/en",
+    "PD-scan/layout"
+   ],
+   "licence_url": "",
+   "author": "Scan by NYPL",
+   "date": "1881",
+   "depicts": "engraving of Mrs. Theodosia Burr Alston after Vanderlyn's 1802 portrait, with her signature (NYPL)",
+   "orig_size": "3495x6000",
+   "downloaded_size": "1920x3296",
+   "crop916": [
+    382,
+    650,
+    1253,
+    2200
+   ],
+   "frame": "bleed",
+   "upscale916": 1.24,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Extraordinary Express Across the Atlantic – Pilot Boat William J. Romer, Captain McGuire, Leaving for England February 9th, 1846 MET DP853636.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Extraordinary_Express_Across_the_Atlantic_–_Pilot_Boat_William_J._Romer,_Captain_McGuire,_Leaving_for_England_February_9th,_1846_MET_DP853636.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Extraordinary_Express_Across_the_Atlantic_%E2%80%93_Pilot_Boat_William_J._Romer%2C_Captain_McGuire%2C_Leaving_for_England_February_9th%2C_1846_MET_DP853636.jpg",
+   "licence": "CC0",
+   "licence_templates": [
+    "Cc-zero"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Nathaniel Currier",
+   "date": "1846date QS:P571,+1846-00-00T00:00:00Z/9",
+   "depicts": "1846 lithograph of the pilot-boat schooner William J. Romer: the same pilot-boat build as the Patriot, NOT the Patriot",
+   "orig_size": "3625x2729",
+   "downloaded_size": "3625x2729",
+   "crop": [
+    700,
+    450,
+    3150,
+    2330
+   ],
+   "frame": "framed",
+   "upscale916": 0.41,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Extraordinary Express Across the Atlantic – Pilot Boat William J. Romer, Captain McGuire, Leaving for England February 9th, 1846 MET DP853636.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Extraordinary_Express_Across_the_Atlantic_–_Pilot_Boat_William_J._Romer,_Captain_McGuire,_Leaving_for_England_February_9th,_1846_MET_DP853636.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Extraordinary_Express_Across_the_Atlantic_%E2%80%93_Pilot_Boat_William_J._Romer%2C_Captain_McGuire%2C_Leaving_for_England_February_9th%2C_1846_MET_DP853636.jpg",
+   "licence": "CC0",
+   "licence_templates": [
+    "Cc-zero"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Nathaniel Currier",
+   "date": "1846date QS:P571,+1846-00-00T00:00:00Z/9",
+   "depicts": "the same 1846 lithograph: masts and sails",
+   "orig_size": "3625x2729",
+   "downloaded_size": "3625x2729",
+   "crop916": [
+    1400,
+    429,
+    2492,
+    2370
+   ],
+   "frame": "bleed",
+   "upscale916": 0.99,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Extraordinary Express Across the Atlantic – Pilot Boat William J. Romer, Captain McGuire, Leaving for England February 9th, 1846 MET DP853636.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Extraordinary_Express_Across_the_Atlantic_–_Pilot_Boat_William_J._Romer,_Captain_McGuire,_Leaving_for_England_February_9th,_1846_MET_DP853636.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Extraordinary_Express_Across_the_Atlantic_%E2%80%93_Pilot_Boat_William_J._Romer%2C_Captain_McGuire%2C_Leaving_for_England_February_9th%2C_1846_MET_DP853636.jpg",
+   "licence": "CC0",
+   "licence_templates": [
+    "Cc-zero"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Nathaniel Currier",
+   "date": "1846date QS:P571,+1846-00-00T00:00:00Z/9",
+   "depicts": "the same 1846 lithograph: the flag and foresail",
+   "orig_size": "3625x2729",
+   "downloaded_size": "3625x2729",
+   "crop916": [
+    800,
+    450,
+    1700,
+    2050
+   ],
+   "frame": "bleed",
+   "upscale916": 1.2,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Joseph Alston 1778-1816.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Joseph_Alston_1778-1816.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Joseph_Alston_1778-1816.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-70",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "Anonymous, American School, 1801-1850.",
+   "date": "between 1801 and 1850date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1801-00-00T00:00:0",
+   "depicts": "Joseph Alston, her husband, portrait miniature (PD-Art)",
+   "orig_size": "1134x1536",
+   "downloaded_size": "1134x1536",
+   "crop916": [
+    128,
+    0,
+    992,
+    1536
+   ],
+   "frame": "bleed",
+   "upscale916": 1.25,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B11",
+   "commons_file": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cooke's_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cooke%27s_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "licence_url": "",
+   "author": "War Department. Office of the Chief of Engineers. 1818-9/18/1947",
+   "date": "1818-01-01/1947-12-31",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): Albemarle and Pamlico Sounds and the Outer Banks",
+   "orig_size": "15335x10119",
+   "downloaded_size": "1758x3394",
+   "crop916": [
+    0,
+    100,
+    1758,
+    3226
+   ],
+   "frame": "bleed",
+   "upscale916": 0.61,
+   "note": "crop boxes are in a full-resolution crop of the original (15335x10119) taken at [13577,2795,15335,6189]; add x+13577, y+2795 for original pixels. Commons dates the map only as 1818-1947; railroads on it place it mid-19th century."
+  },
+  {
+   "img": "B12",
+   "drawn": "card: 2 Jan 1813, a severe storm off the Carolina coast, from the logbooks of the British blockading fleet",
+   "data": "British blockading fleet logbooks: severe storm beginning off the Carolina coast on the afternoon of 2 Jan 1813 (Wikipedia; Biography.com; Garden & Gun)",
+   "licence": "own work",
+   "depicts": "drawn card: the storm of 2 January 1813"
+  },
+  {
+   "img": "B13",
+   "commons_file": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cooke's_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cooke%27s_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "licence_url": "",
+   "author": "War Department. Office of the Chief of Engineers. 1818-9/18/1947",
+   "date": "1818-01-01/1947-12-31",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): Cape Hatteras",
+   "orig_size": "15335x10119",
+   "downloaded_size": "1758x3394",
+   "crop916": [
+    1083,
+    1700,
+    1758,
+    2900
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in a full-resolution crop of the original (15335x10119) taken at [13577,2795,15335,6189]; add x+13577, y+2795 for original pixels. Commons dates the map only as 1818-1947; railroads on it place it mid-19th century."
+  },
+  {
+   "img": "B14",
+   "commons_file": "File:Joseph Alston 1778-1816.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Joseph_Alston_1778-1816.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Joseph_Alston_1778-1816.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-70",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "Anonymous, American School, 1801-1850.",
+   "date": "between 1801 and 1850date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1801-00-00T00:00:0",
+   "depicts": "Joseph Alston miniature, closer",
+   "orig_size": "1134x1536",
+   "downloaded_size": "1134x1536",
+   "crop916": [
+    230,
+    100,
+    905,
+    1300
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B15",
+   "drawn": "card: 'My boy - my wife - gone, both!' Joseph Alston to Aaron Burr, letter of 25 February 1813",
+   "data": "Memoirs of Aaron Burr, ed. M. L. Davis (1837), vol. 2, pp. 430-431 (archive.org memoirsofaaronbu02burr)",
+   "licence": "own work",
+   "depicts": "drawn card: Alston's words"
+  },
+  {
+   "img": "B16",
+   "commons_file": "File:Newspaper clipping about Theodosia Burr Alston published January 29, 1880 - DPLA - fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Newspaper_clipping_about_Theodosia_Burr_Alston_published_January_29,_1880_-_DPLA_-_fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Newspaper_clipping_about_Theodosia_Burr_Alston_published_January_29%2C_1880_-_DPLA_-_fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "licence_url": "",
+   "author": "",
+   "date": "29 January 1880",
+   "depicts": "Calhoun Times, 29 January 1880: the headline 'The Fate of Aaron Burr's Daughter' with an archivist's handwritten note",
+   "orig_size": "908x602",
+   "downloaded_size": "1818x1206",
+   "crop": [
+    20,
+    40,
+    980,
+    368
+   ],
+   "frame": "framed",
+   "upscale916": 1.04,
+   "note": "the Commons file is a one-page PDF; crop boxes are in its embedded scan, extracted losslessly with pdfimages (1818x1206)."
+  },
+  {
+   "img": "B17",
+   "commons_file": "File:Newspaper clipping about Theodosia Burr Alston published January 29, 1880 - DPLA - fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "url": "https://commons.wikimedia.org/wiki/File:Newspaper_clipping_about_Theodosia_Burr_Alston_published_January_29,_1880_-_DPLA_-_fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Newspaper_clipping_about_Theodosia_Burr_Alston_published_January_29%2C_1880_-_DPLA_-_fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "licence_url": "",
+   "author": "",
+   "date": "29 January 1880",
+   "depicts": "the same 1880 clipping: an old sailor's deathbed claim about a 'piratical crew'",
+   "orig_size": "908x602",
+   "downloaded_size": "1818x1206",
+   "crop": [
+    90,
+    585,
+    815,
+    792
+   ],
+   "frame": "framed",
+   "upscale916": 1.38,
+   "note": "the Commons file is a one-page PDF; crop boxes are in its embedded scan, extracted losslessly with pdfimages (1818x1206)."
+  },
+  {
+   "img": "B18",
+   "commons_file": "File:Image of Aaron Burr around 1834 by J. Vandyke.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Image_of_Aaron_Burr_around_1834_by_J._Vandyke.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Image_of_Aaron_Burr_around_1834_by_J._Vandyke.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-expired",
+    "PD-US-expired-text",
+    "PD-US-expired/en",
+    "PD-US-expired/layout"
+   ],
+   "licence_url": "",
+   "author": "J. Vandyke",
+   "date": "1834",
+   "depicts": "Aaron Burr around 1834, lithograph by J. Vandyke",
+   "orig_size": "3230x3600",
+   "downloaded_size": "3230x3600",
+   "crop916": [
+    905,
+    200,
+    2255,
+    2600
+   ],
+   "frame": "bleed",
+   "upscale916": 0.8,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B19",
+   "commons_file": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cooke's_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cooke%27s_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "licence_url": "",
+   "author": "War Department. Office of the Chief of Engineers. 1818-9/18/1947",
+   "date": "1818-01-01/1947-12-31",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): Nags Head",
+   "orig_size": "15335x10119",
+   "downloaded_size": "1758x3394",
+   "crop916": [
+    1083,
+    200,
+    1758,
+    1400
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in a full-resolution crop of the original (15335x10119) taken at [13577,2795,15335,6189]; add x+13577, y+2795 for original pixels. Commons dates the map only as 1818-1947; railroads on it place it mid-19th century."
+  },
+  {
+   "img": "B20",
+   "commons_file": "File:Nag's Head Portrait of Theodosia Burr Alston.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nag's_Head_Portrait_of_Theodosia_Burr_Alston.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nag%27s_Head_Portrait_of_Theodosia_Burr_Alston.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "Unidentified artist, possibly by John Vanderlyn (1776-1852)",
+   "date": "Unknown date.",
+   "depicts": "the Nag's Head Portrait, a Federal-era portrait of an unidentified woman (Lewis Walpole Library, Yale)",
+   "orig_size": "396x495",
+   "downloaded_size": "396x495",
+   "crop": [
+    0,
+    0,
+    396,
+    495
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B21",
+   "commons_file": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cooke's_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cooke%27s_New_Map_of_the_State_of_North_Carolina_-_DPLA_-_3611162c87b30255a972e97ee7a1d961.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US",
+    "PD-US/en",
+    "PD-US/layout"
+   ],
+   "licence_url": "",
+   "author": "War Department. Office of the Chief of Engineers. 1818-9/18/1947",
+   "date": "1818-01-01/1947-12-31",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): the banks and inlets south of Nags Head (Pamlico Sound to Cape Hatteras)",
+   "orig_size": "15335x10119",
+   "downloaded_size": "1758x3394",
+   "crop916": [
+    600,
+    1001,
+    1758,
+    3059
+   ],
+   "frame": "bleed",
+   "upscale916": 0.93,
+   "note": "crop boxes are in a full-resolution crop of the original (15335x10119) taken at [13577,2795,15335,6189]; add x+13577, y+2795 for original pixels. Commons dates the map only as 1818-1947; railroads on it place it mid-19th century."
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:Nag's Head Portrait of Theodosia Burr Alston.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nag's_Head_Portrait_of_Theodosia_Burr_Alston.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nag%27s_Head_Portrait_of_Theodosia_Burr_Alston.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100",
+    "PD-old-text",
+    "PD-old-warning-text"
+   ],
+   "licence_url": "",
+   "author": "Unidentified artist, possibly by John Vanderlyn (1776-1852)",
+   "date": "Unknown date.",
+   "depicts": "the Nag's Head Portrait, head and shoulders (unidentified sitter)",
+   "orig_size": "396x495",
+   "downloaded_size": "396x495",
+   "crop": [
+    60,
+    0,
+    396,
+    330
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B23",
+   "commons_file": "File:John Vanderlyn - Theodosia Burr (Mrs. Joseph Alston) (1783-1812) - 1947.434 - Yale University Art Gallery.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_Theodosia_Burr_(Mrs._Joseph_Alston)_(1783-1812)_-_1947.434_-_Yale_University_Art_Gallery.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/John_Vanderlyn_-_Theodosia_Burr_%28Mrs._Joseph_Alston%29_%281783-1812%29_-_1947.434_-_Yale_University_Art_Gallery.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Cc-pd-mark-footer",
+    "PD-Art",
+    "PD-Art/en",
+    "PD-Art/layout",
+    "PD-Layout",
+    "PD-US-expired-text",
+    "PD-art-category",
+    "PD-art-category/core",
+    "PD-old-100-expired",
+    "PD-old-X-expired",
+    "PD-old-text"
+   ],
+   "licence_url": "",
+   "author": "John Vanderlyn",
+   "date": "",
+   "depicts": "the Vanderlyn portrait of Theodosia again, closer (loop)",
+   "orig_size": "1434x1920",
+   "downloaded_size": "1434x1920",
+   "crop916": [
+    300,
+    150,
+    975,
+    1350
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real public-domain paintings, engravings, a lithograph, a 19th-century map and an 1880 newspaper clipping from Wikimedia Commons (PD-Art, PD-US, PD-US-expired, CC0); licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-30; no CC-BY/BY-SA. Three beats are code-drawn by us (cstheodosia/drawn/draw.py, own work; map from public-domain Natural Earth outlines). Processing: plain crop + Lanczos only, no AI, no fill, no colourisation, nothing enlarged past 1.6x; small sources are 'framed' on the builder's dark ground. Stand-ins said plainly: no picture of the Patriot exists, so B07-B09 show an 1846 lithograph of another pilot-boat schooner; the Cooke map is mid-19th century; the 1880 clipping (a later retelling) is shown only as its headline and, in B17, the sailor's claim, cropped above its description of how she supposedly died; the Nag's Head Portrait shows an unidentified woman. Stand-in beats carry small on-picture labels (SIMILAR SCHOONER, 1846; MAP · MID-1800s). No pirate or wrecker is named; the confessions are said to be claims never proved."
+}

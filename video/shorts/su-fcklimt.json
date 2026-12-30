@@ -1,0 +1,74 @@
+{
+ "out": "short-su-fcklimt",
+ "concept": "fast",
+ "tail": 0.12,
+ "kicker": "LOST KLIMTS",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fcklimt",
+   "img": "B01",
+   "vo": "Three giant Klimts, lost in war.",
+   "cap": "LOST\nIN WAR",
+   "amber": true
+  },
+  {
+   "src": "fcklimt",
+   "img": "B02",
+   "vo": "Gustav Klimt painted them for Vienna's university.",
+   "cap": "GUSTAV\nKLIMT"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B03",
+   "vo": "For the ceiling of its great hall.",
+   "cap": "THE\nCEILING"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B04",
+   "vo": "Eighty-seven professors protested.",
+   "cap": "87\nPROFESSORS"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B05",
+   "vo": "Klimt gave the money back.",
+   "cap": "MONEY\nBACK"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B06",
+   "vo": "In nineteen forty-three, they went to this castle.",
+   "cap": "IMMENDORF\nIN 1672"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B07",
+   "vo": "Other Klimts were sent there too.",
+   "cap": "MORE\nKLIMTS"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B08",
+   "vo": "May nineteen forty-five: the castle burned.",
+   "cap": "IT\nBURNED"
+  },
+  {
+   "src": "fcklimt",
+   "img": "B09",
+   "vo": "That they burned has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

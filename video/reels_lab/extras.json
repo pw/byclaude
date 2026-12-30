@@ -530,6 +530,114 @@
     "kind": "object",
     "loop": "yes"
    }
+  },
+  "1948101133031015": {
+   "name": "sramber1",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "next-part",
+    "length": "long",
+    "series": "sramber",
+    "part": 1,
+    "wave": "2"
+   }
+  },
+  "1660052088604092": {
+   "name": "sramber2",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "next-part",
+    "length": "long",
+    "series": "sramber",
+    "part": 2,
+    "wave": "2"
+   }
+  },
+  "1862180765110870": {
+   "name": "sramber3",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "series": "sramber",
+    "part": 3,
+    "wave": "2"
+   }
+  },
+  "1170208539353930": {
+   "name": "fcirishcrown",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "short",
+    "wave": "2"
+   }
+  },
+  "1111296058585418": {
+   "name": "fcnativity",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "short",
+    "wave": "2"
+   }
+  },
+  "2192209528082976": {
+   "name": "ftearhart",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "footage",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "wave": "2"
+   }
   }
  },
  "graded": {

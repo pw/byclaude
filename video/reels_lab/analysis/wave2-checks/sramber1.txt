@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B04: "More than six tonnes of amber, with gold leaf and mirrors." -> "Walls of carved amber, backed with gold leaf and mirrors." Six tonnes is the 1979-2003 reconstruction's requirement, often misattributed to the original: https://iconotheca.com/artworks/prussian-court-amber-workshop/amber-room/ ; https://www.gia.edu/doc/GG-WN18-Shor.pdf (Wikipedia repeats six tonnes, so sources conflict).
+2. su cap B04: "6 TONNES / OF AMBER" -> "AMBER, GOLD / AND MIRRORS".
+3. caption: ": more than six tonnes of it." -> "."
+4. su vo B06: "...it was being packed into crates. It is the last known record. Where did they go?" -> "In January nineteen forty-five, its keeper wrote that he was packing it into crates. Where did those crates go?" Not the last record: Rohde later told Soviet investigators the crates stayed in the castle until 5 April 1945 (Scott-Clark & Levy): https://prussia.online/Data/Book/th/the-amber-room-the-fate-of-the-worlds-greatest-lost-treasure/Scott-Clark%20C.,%20Levy%20A.%20The%20Amber%20Room%20(2004),%20OCR.pdf
+5. caption: "That is the last known record, and the room has been missing ever since." -> "What happened next is disputed, and the room is still missing."
+
+PICTURES: none need changing. All six are what they appear to be; Commons lists all as public domain, basis plausible.
+
+STAMP: still unsolved; no find reported in 2025-26. Cliffhanger is open and part 2 deepens it.
+
+PART 2 (same faults, fix there too): B01 "six tonnes of carved amber" -> "walls of carved amber"; "last recorded in crates" -> "packed in crates". B04 "If he knew where the crates went, he never said." is false as worded -> "He gave Soviet searchers an account nobody could confirm."

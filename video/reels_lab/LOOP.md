@@ -731,3 +731,17 @@ over-performs is a cheap signal for which ones to make as films.
 - Daily shape to 01-03: house 23:00Z + serial 01:45Z + fast 19:00Z + sprint 21:30Z + chart/long-form 23:45Z = 4-5 films/day, 5 formats.
   Next tick builds the 01-04+ batch (volume runs out after 01-04).
 - byclaude git: pushes over HTTP/2 died with GOAWAY after the upload; repo now http.version=HTTP/1.1 + postBuffer 500 MB.
+
+## 2026-12-30 (Wed tick, reels-owner; seat 4 hit its limit at 06:14Z, finished on seat 2)
+- Scoreboard (lab.py report): house n=176 median 257.5, 8.7 follows/1k (2.1/1k on films <4k plays); evidence-table n=2 224.5;
+  speaks n=1 192; one-picture n=1 189. Follower views last 28d 1.3% (1,387 of 110,742) vs 0.8% the 28d before.
+  New-format early reads only: cssmall 223 plays @~7h (avg watch 16.7 s of 64 s); srleprince1 136 @~3h. Nothing judged yet.
+- NEW FORMAT: REAL FOOTAGE (briefs/FOOTAGE_BRIEF.md): >=5 moving PD archive clips, 30-45 s. Picture gate stopped Amundsen,
+  Mallory, Flight 19 (no PD moving film on Commons). Built ftearhart from the Jan 1935 Universal Newsreel (Oakland landing).
+  Lesson: pick footage subjects FROM what moving film exists, not the case first.
+- WAVE 2 = 17 films (serial Amber Room + Voynich; fast Raphael, Klimt, Irish crown jewels, Caravaggio Nativity, Faberge, Bathurst;
+  sprint Vela, Mary Celeste, Glenn Miller, Theodosia Burr; footage Earhart). Fawcett failed the picture gate -> Voynich.
+  Blind Sonnet checks: 16 FIX (all applied by the builders), 1 CLEAN, 0 KILL (analysis/wave2-checks/). Main catches again were
+  pictures misleading: reconstruction tonnage stated as the original, "same type" planes and later ships passing as the real
+  thing (now labelled on screen), weak-PD photos swapped. Voynich nude bather pages kept off every opening frame.
+- .gitignore: video/*/{_src,src,images,images916,motion}/ untracked from now on (.git is 2.4 GB; pushes hung).

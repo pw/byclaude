@@ -1,0 +1,281 @@
+{
+ "title": "The Amber Room (part 3 of 3)",
+ "subtitle": "Tsarskoye Selo 2003 · Bremen 1997 · the missing amber · part 3 of 3",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "sramber",
+ "part": 3,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Amber Room is a copy, finished in two thousand three. The original disappeared in nineteen forty-five.",
+   "cap": "A COPY",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, 16 May 2004, by Commons user jeanyfan (released into the public domain): a wall panel of the RECONSTRUCTED Amber Room in the Catherine Palace, amber mosaic in many shades with a carved cartouche. Modern reconstruction (1979-2003); NOT the original room."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The original had four stone mosaics. Three turned up broken in the castle ruins. The fourth surfaced in Bremen, Germany, in nineteen ninety-seven.",
+   "cap": "FOUND\n1997",
+   "img": "B02",
+   "picture": "DETAIL of a HAND-COLOURED LANTERN SLIDE (PHOTOGRAPH), 1931, Branson DeCou (the same slide is shown whole in part 1, B04): the centre wall of the ORIGINAL Amber Room, a carved amber cartouche above a framed Florentine stone mosaic, mirrored pilasters either side, two vases on a table below. Colours hand-painted."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It was Touch and Smell, apparently taken from the room in nineteen forty-one. Germany returned it to Russia in two thousand.",
+   "cap": "RETURNED\n2000",
+   "img": "B03",
+   "picture": "CLOSER DETAIL of the same 1931 slide as B02 (9:16 version enlarged 1.6x, so soft): the framed Florentine stone mosaic in its carved frame on the centre wall of the ORIGINAL room, in place in 1931: tall trees, a group of figures, a ruined arch at right. Its layout matches the published images of 'Touch and Smell' (the 2004 Russian stamp; the blind checker agreed on layout), but the hand tint and resolution stop a firm match: the identification is by layout, not a published caption."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Craftsmen spent twenty-four years remaking the room from old black-and-white photographs, helped by money from a German company.",
+   "cap": "24 YEARS",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 16 May 2004, jeanyfan (public domain): a corner of the RECONSTRUCTED Amber Room, amber panels with gilded figures, mirrors and a painted ceiling. Modern reconstruction, NOT the original."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The copy stands where the original stood until nineteen forty-one. Where the original amber went has never been proved.",
+   "cap": "WHERE IS\nTHE AMBER?",
+   "amber": true,
+   "img": "B05",
+   "picture": "PHOTOGRAPH, 1903: a parade in front of the Catherine Palace at Tsarskoye Selo, officers and soldiers before the Baroque facade, the palace church's domes behind. The palace that held the original Amber Room until 1941; the parade is unrelated."
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "The Amber Room in the Catherine Palace today is a reconstruction, begun 1979 and completed/opened in 2003 (May 2003, St Petersburg's 300th anniversary, Putin and Schröder)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.historyhit.com/facts-about-the-lost-amber-room/",
+    "https://www.npr.org/2003/05/30/1280811/st-petersburgs-amber-room-recreated"
+   ]
+  },
+  {
+   "claim": "The original disappeared in 1945 (being crated in Königsberg in January 1945, Rohde's letter of 12 January; never seen again)",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.history.com/articles/amber-room-mystery",
+    "https://en.wikipedia.org/wiki/Amber_Room"
+   ]
+  },
+  {
+   "claim": "The original room had four Florentine stone mosaics (Giuseppe Zocchi, the senses); the remains of three were found in the ruins of Königsberg Castle",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://skeptoid.com/episodes/4680",
+    "https://www.rferl.org/a/1084757.html"
+   ]
+  },
+  {
+   "claim": "The fourth mosaic, 'Touch and Smell', surfaced in Bremen, Germany, in 1997 when it was offered for sale (to an antiques dealer; police seized it)",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.rferl.org/a/1084757.html",
+    "https://en.wikipedia.org/wiki/Amber_Room"
+   ]
+  },
+  {
+   "claim": "It had apparently been taken from the room in 1941 (GIA: 'apparently stolen by a German officer' during the 1941 removal; Wikipedia: held by the family of a soldier who said he helped pack the room)",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.rferl.org/a/1084757.html"
+   ]
+  },
+  {
+   "claim": "Germany returned the mosaic (with a chest of drawers from the room) to Russia in April 2000",
+   "sources": [
+    "https://reuters.screenocean.com/record/860269",
+    "https://www.themoscowtimes.com/archive/looted-amber-room-rebuilt-from-scratch"
+   ]
+  },
+  {
+   "claim": "The reconstruction took 24 years, worked from old black-and-white photographs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.rferl.org/a/what-happened-to-russias-amber-room/30875488.html",
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room"
+   ]
+  },
+  {
+   "claim": "It was helped by money from the German company Ruhrgas (US$3.5 million; Wikipedia names its later parent E.ON)",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.historynet.com/amber-room-russia/"
+   ]
+  },
+  {
+   "claim": "The Catherine Palace held the original room from 1755 until 1941",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.rferl.org/a/what-happened-to-russias-amber-room/30875488.html",
+    "https://www.smithsonianmag.com/history/a-brief-history-of-the-amber-room-160940121/"
+   ]
+  },
+  {
+   "claim": "Where the original amber went after January 1945 has never been proved (burned in the castle, shipped, or hidden are all unproven)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://unsolvedreport.com/en/famous-lost-treasures-still-missing/",
+    "https://notesfrompoland.com/2025/08/14/polish-researchers-obtain-permission-to-search-potential-site-of-amber-room-missing-since-wwii/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Bernsteinzimmer01.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABernsteinzimmer01.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bernsteinzimmer01.jpg",
+   "licence": "Public domain (PD-self, released by the photographer)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "jeanyfan (Wikimedia Commons user)",
+   "date": "16 May 2004",
+   "depicts": "PHOTOGRAPH, 16 May 2004, by Commons user jeanyfan (released into the public domain): a wall panel of the RECONSTRUCTED Amber Room in the Catherine Palace, amber mosaic in many shades with a carved cartouche. Modern reconstruction (1979-2003); NOT the original room.",
+   "orig_size": [
+    1600,
+    1200
+   ],
+   "crop": [
+    0,
+    0,
+    1600,
+    1200
+   ],
+   "crop916": [
+    862,
+    0,
+    1537,
+    1200
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Catherine Palace interior - Amber Room (2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACatherine_Palace_interior_-_Amber_Room_%282%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Catherine_Palace_interior_-_Amber_Room_%282%29.jpg",
+   "licence": "Public domain (PD-old-auto: Branson DeCou d. 1941; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Branson DeCou",
+   "date": "1931",
+   "depicts": "DETAIL of a HAND-COLOURED LANTERN SLIDE (PHOTOGRAPH), 1931, Branson DeCou (the same slide is shown whole in part 1, B04): the centre wall of the ORIGINAL Amber Room, a carved amber cartouche above a framed Florentine stone mosaic, mirrored pilasters either side, two vases on a table below. Colours hand-painted.",
+   "orig_size": [
+    4096,
+    3864
+   ],
+   "crop": [
+    800,
+    700,
+    3700,
+    3300
+   ],
+   "crop916": [
+    1550,
+    1100,
+    2900,
+    3500
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Catherine Palace interior - Amber Room (2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACatherine_Palace_interior_-_Amber_Room_%282%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Catherine_Palace_interior_-_Amber_Room_%282%29.jpg",
+   "licence": "Public domain (PD-old-auto: Branson DeCou d. 1941; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Branson DeCou",
+   "date": "1931",
+   "depicts": "CLOSER DETAIL of the same 1931 slide as B02 (9:16 version enlarged 1.6x, so soft): the framed Florentine stone mosaic in its carved frame on the centre wall of the ORIGINAL room, in place in 1931: tall trees, a group of figures, a ruined arch at right. Its layout matches the published images of 'Touch and Smell' (the 2004 Russian stamp; the blind checker agreed on layout), but the hand tint and resolution stop a firm match: the identification is by layout, not a published caption.",
+   "orig_size": [
+    4096,
+    3864
+   ],
+   "crop": [
+    1600,
+    1900,
+    2850,
+    2900
+   ],
+   "crop916": [
+    1888,
+    1900,
+    2563,
+    3100
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Bernsteinzimmer11.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ABernsteinzimmer11.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bernsteinzimmer11.jpg",
+   "licence": "Public domain (PD-self, released by the photographer)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "jeanyfan (Wikimedia Commons user)",
+   "date": "16 May 2004",
+   "depicts": "PHOTOGRAPH, 16 May 2004, jeanyfan (public domain): a corner of the RECONSTRUCTED Amber Room, amber panels with gilded figures, mirrors and a painted ceiling. Modern reconstruction, NOT the original.",
+   "orig_size": [
+    1600,
+    1200
+   ],
+   "crop": [
+    0,
+    0,
+    1600,
+    1200
+   ],
+   "crop916": [
+    700,
+    0,
+    1375,
+    1200
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:1903. Парад в Царском селе 021.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3A1903._%D0%9F%D0%B0%D1%80%D0%B0%D0%B4_%D0%B2_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%BC_%D1%81%D0%B5%D0%BB%D0%B5_021.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/1903._%D0%9F%D0%B0%D1%80%D0%B0%D0%B4_%D0%B2_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%BC_%D1%81%D0%B5%D0%BB%D0%B5_021.jpg",
+   "licence": "Public domain (PD-RusEmpire, PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Unknown photographer",
+   "date": "1903",
+   "depicts": "PHOTOGRAPH, 1903: a parade in front of the Catherine Palace at Tsarskoye Selo, officers and soldiers before the Baroque facade, the palace church's domes behind. The palace that held the original Amber Room until 1941; the parade is unrelated.",
+   "orig_size": [
+    1885,
+    1324
+   ],
+   "crop": [
+    0,
+    0,
+    1885,
+    1324
+   ],
+   "crop916": [
+    450,
+    0,
+    1195,
+    1324
+   ]
+  }
+ ],
+ "images_note": "All five pictures are public domain on Wikimedia Commons (licences read from the API 2026-12-30): three 2004 photographs of the reconstruction released PD by their photographer (the many CC BY / CC BY-SA reconstruction photos were skipped), two details of DeCou's 1931 hand-coloured slide, wide then close on the mosaic (same file as part 1 B04: the serial's one cross-part reuse) and a 1903 photograph of the Catherine Palace; plain crop + Lanczos only."
+}

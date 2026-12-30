@@ -1,0 +1,431 @@
+{
+ "title": "Cut From Its Frame",
+ "subtitle": "Caravaggio's Nativity · Palermo · October 1969",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This painting was cut from its frame.",
+   "cap": "CUT\nOUT",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPHIC REPRODUCTION of the OIL PAINTING, Caravaggio, Nativity with Saint Francis and Saint Lawrence (Yorck Project scan, published 2002, of a photograph made before the 1969 theft): 9:16 crop of the upper left, the angel diving with the banner GLORIA IN EXCELSIS DEO, Saint Lawrence bowed below, Mary at the bottom edge. The lost painting itself as photographed before 1969; NOT the 2015 replica, NOT the theft."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "A Caravaggio. Nearly nine feet tall.",
+   "cap": "CARAVAGGIO",
+   "img": "B02",
+   "picture": "CHALK DRAWING, c.1621, Ottavio Leoni (Biblioteca Marucelliana, Florence): portrait of Michelangelo Merisi da Caravaggio, dark curling hair and beard, on blue paper. Drawn around eleven years after his death in 1610 (posthumous per Commons)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "It hung in Palermo, Sicily.",
+   "cap": "PALERMO",
+   "img": "B03",
+   "picture": "HAND-COLOURED ENGRAVING, Georg Braun and Frans Hogenberg, view-plan of Palermo from Civitates Orbis Terrarum vol. 4 (published 1588-97; postcard scan): the walled city by the sea, cartouche 'PALERMO', ships in the bay. A 16th-century city plan; it does not mark the oratory."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Above this altar.",
+   "cap": "SAN\nLORENZO",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (digital), by August 2009, it.wikipedia user Amrita (released to public domain): the white stucco interior of the Oratory of San Lorenzo, Palermo (Serpotta stuccoes, chandelier) with the framed altarpiece space under the arch where the Nativity hung. Taken forty years after the theft and before the 2015 replica; Wikipedia says an enlarged photograph hung there then, so it is never called empty. 640x480 original: 4x upscale, soft."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "October nineteen sixty-nine. Two thieves.",
+   "cap": "OCTOBER\n1969",
+   "img": "B05",
+   "picture": "DETAIL of the same pre-theft photographic reproduction (B01's file): Mary seated, head bowed toward the Child, a shepherd's back and bare leg at right. A detail of the painting; it shows nothing of the theft."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Informants told many stories.",
+   "cap": "MANY\nSTORIES",
+   "img": "B06",
+   "picture": "PHOTOGRAPH, c.1910, Fratelli Alinari: Via Maqueda at the Quattro Canti, Palermo, Baroque corner palaces and a crowded street of men in hats. Palermo sixty years before the theft; the people are NOT informants or anyone in the case."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Burned, they said. Or sold abroad.",
+   "cap": "BURNED?\nSOLD?",
+   "img": "B07",
+   "picture": "PHOTOGRAPH (albumen print), c.1888, Giorgio Sommer, 'Palermo - Panorama' (no. 1381): the city and harbour of Palermo under the mountains, seen from a height. A 19th-century view; it illustrates nothing the informants said."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "No story has led to it.",
+   "cap": "NOTHING\nYET",
+   "img": "B08",
+   "picture": "STEREOGRAPH (one half), c.1860-80, Robert Rive, Naples, 'Palermo dalla Porta Nuova' (Rijksmuseum RP-F-F06701, CC0): rooftops of Palermo and the long straight Cassaro street, the cathedral's towers and dome behind. A 19th-century view, not 1969."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "An FBI top ten art crime.",
+   "cap": "FBI\nTOP TEN",
+   "img": "B09",
+   "picture": "PHOTOGRAPH OF THE PAINTING dated 1964 on Commons (File:Caravaggio-Nativity(1600).jpg), detail: Saint Francis with hands joined and a bearded haloed saint at upper right. The lost painting photographed five years before the theft; NOT an FBI document."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B10",
+   "picture": "The same 1964 PHOTOGRAPH, nearly the whole painting: the angel, Saint Lawrence, the ox, Mary, the Child on straw, the shepherd and the two saints. The painting as it was before October 1969; NOT the replica now in the oratory."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The canvas was cut from its frame by the thieves ('This painting was cut from its frame', cap 'CUT OUT').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.theartnewspaper.com/analysis/it-s-50-years-since-caravaggio-s-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time"
+   ]
+  },
+  {
+   "claim": "It is by Caravaggio and measures about 268 x 197 cm, about 8.8 ft high ('A Caravaggio. Nearly nine feet tall.').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-nativity-the-masterpiece-painted-in-rome-sent-to-palermo-and-stolen-in-1969"
+   ]
+  },
+  {
+   "claim": "It hung above the altar of the Oratory of San Lorenzo in Palermo, Sicily ('It hung in Palermo, Sicily', 'Above this altar', cap 'SAN LORENZO'); B04 shows that altar (Commons it-text: 'La cornice ... sopra l'altare ha ospitato per secoli la preziosa pala del Caravaggio').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://commons.wikimedia.org/wiki/File:Oratorio_di_San_Lorenzo.JPG"
+   ]
+  },
+  {
+   "claim": "It was stolen in October 1969 (night of 17-18 October) by two thieves ('October nineteen sixty-nine. Two thieves.').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://www.finestresullarte.info/en/works-and-artists/caravaggio-s-nativity-the-masterpiece-painted-in-rome-sent-to-palermo-and-stolen-in-1969"
+   ]
+  },
+  {
+   "claim": "Over the years several Mafia informants (pentiti) gave investigators different, conflicting accounts ('Informants told many stories').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.theartnewspaper.com/analysis/it-s-50-years-since-caravaggio-s-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time",
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/"
+   ]
+  },
+  {
+   "claim": "Gaspare Spatuzza (2009) said it had been burned after damage in a barn; Gaetano Grado (2018) said it was sold to a Swiss dealer ('Burned, they said. Or sold abroad.'). Claims only, unproven.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://www.theartnewspaper.com/news/did-stolen-caravaggio-go-to-switzerland",
+    "https://www.smithsonianmag.com/smart-news/former-mobster-offers-clues-search-stolen-caravaggio-180969231/"
+   ]
+  },
+  {
+   "claim": "None of these accounts has led to the painting ('No story has led to it'); Il Post 18 Aug 2026: who took it, where it is or whether it was destroyed is not known.",
+   "sources": [
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  },
+  {
+   "claim": "The FBI put it on its Top Ten Art Crimes list in 2005 ('An FBI top ten art crime').",
+   "sources": [
+    "https://www.fbi.gov/news/stories/2005/november/topten_art111505",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  },
+  {
+   "claim": "A replica by Factum Arte (commissioned by Sky) has hung in its place since December 2015 (caption only).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence",
+    "https://factumfoundation.org/our-projects/digital-restorations/caravaggios-nativity-with-saint-francis-and-saint-lawrence/"
+   ]
+  },
+  {
+   "claim": "It has never been found; status 2024-26: Il Post (18 Aug 2026) 'mai recuperato', Cultura Colectiva (Aug 2026) and La Sicilia (Aug 2026) still missing; no recovery reported ('It has never been found').",
+   "sources": [
+    "https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/",
+    "https://culturacolectiva.com/arte/robo-natividad-caravaggio-mafia-siciliana/",
+    "https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence"
+   ]
+  },
+  {
+   "claim": "B09/B10 file is dated 'photo date=1964' on Commons, i.e. a photograph of the painting from before the theft; B01/B05 file is the 2002 Yorck scan of a pre-theft photograph (original unseen since 1969, replica only from 2015).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Caravaggio-Nativity(1600).jpg",
+    "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Michelangelo Caravaggio 035.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michelangelo_Caravaggio_035.jpg",
+   "licence": "Public domain (PD-Art-YorckProject / PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); reproduction: The Yorck Project (2002)",
+   "date": "painting c.1600 or 1609 (dated differently by scholars); scan 2002",
+   "depicts": "PHOTOGRAPHIC REPRODUCTION of the OIL PAINTING, Caravaggio, Nativity with Saint Francis and Saint Lawrence (Yorck Project scan, published 2002, of a photograph made before the 1969 theft): 9:16 crop of the upper left, the angel diving with the banner GLORIA IN EXCELSIS DEO, Saint Lawrence bowed below, Mary at the bottom edge. The lost painting itself as photographed before 1969; NOT the 2015 replica, NOT the theft.",
+   "orig_size": "2024x2785",
+   "crop": [
+    0,
+    0,
+    2024,
+    1900
+   ],
+   "crop916": [
+    150,
+    0,
+    1275,
+    2000
+   ],
+   "upscale916": 0.96
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Ritratto di Caravaggio (Ottavio Leoni).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ritratto_di_Caravaggio_(Ottavio_Leoni).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ritratto_di_Caravaggio_%28Ottavio_Leoni%29.jpg",
+   "licence": "Public domain (PD-art-old-100-expired)",
+   "licence_url": "",
+   "author": "Ottavio Leoni",
+   "date": "c.1621",
+   "depicts": "CHALK DRAWING, c.1621, Ottavio Leoni (Biblioteca Marucelliana, Florence): portrait of Michelangelo Merisi da Caravaggio, dark curling hair and beard, on blue paper. Drawn around eleven years after his death in 1610 (posthumous per Commons).",
+   "orig_size": "1500x2126",
+   "crop": [
+    150,
+    200,
+    1450,
+    1500
+   ],
+   "crop916": [
+    330,
+    150,
+    1230,
+    1750
+   ],
+   "upscale916": 1.2
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Braun h color108.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Braun_h_color108.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Braun_h_color108.jpg/3840px-Braun_h_color108.jpg",
+   "licence": "Public domain (PD-old)",
+   "licence_url": "",
+   "author": "Georg Braun and Frans Hogenberg (postcard scan, uploaded to it.wikipedia by Aldoplus79)",
+   "date": "published 1588-97 (Commons text says 1581)",
+   "depicts": "HAND-COLOURED ENGRAVING, Georg Braun and Frans Hogenberg, view-plan of Palermo from Civitates Orbis Terrarum vol. 4 (published 1588-97; postcard scan): the walled city by the sea, cartouche 'PALERMO', ships in the bay. A 16th-century city plan; it does not mark the oratory.",
+   "orig_size": "4702x3865 (downloaded 3840x3156; crop px in the downloaded copy)",
+   "crop": [
+    0,
+    0,
+    3840,
+    2600
+   ],
+   "crop916": [
+    2050,
+    0,
+    3825,
+    3156
+   ],
+   "upscale916": 0.61
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Oratorio di San Lorenzo.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Oratorio_di_San_Lorenzo.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Oratorio_di_San_Lorenzo.JPG",
+   "licence": "Public domain (PD-user-w)",
+   "licence_url": "",
+   "author": "Amrita (it.wikipedia user)",
+   "date": "by 20 August 2009 (upload date)",
+   "depicts": "PHOTOGRAPH (digital), by August 2009, it.wikipedia user Amrita (released to public domain): the white stucco interior of the Oratory of San Lorenzo, Palermo (Serpotta stuccoes, chandelier) with the framed altarpiece space under the arch where the Nativity hung. Taken forty years after the theft and before the 2015 replica; Wikipedia says an enlarged photograph hung there then, so it is never called empty. 640x480 original: 4x upscale, soft.",
+   "orig_size": "640x480",
+   "crop": [
+    0,
+    0,
+    640,
+    480
+   ],
+   "crop916": [
+    360,
+    0,
+    630,
+    480
+   ],
+   "upscale916": 4.0
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Michelangelo Caravaggio 035.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_035.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michelangelo_Caravaggio_035.jpg",
+   "licence": "Public domain (PD-Art-YorckProject / PD-old-100-expired)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); reproduction: The Yorck Project (2002)",
+   "date": "painting c.1600 or 1609 (dated differently by scholars); scan 2002",
+   "depicts": "DETAIL of the same pre-theft photographic reproduction (B01's file): Mary seated, head bowed toward the Child, a shepherd's back and bare leg at right. A detail of the painting; it shows nothing of the theft.",
+   "orig_size": "2024x2785",
+   "crop": [
+    600,
+    1300,
+    2024,
+    2600
+   ],
+   "crop916": [
+    850,
+    1300,
+    1685,
+    2785
+   ],
+   "upscale916": 1.29
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Gebrüder Alinari - Die Via Maqueda in Palermo (Zeno Fotografie).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gebrüder_Alinari_-_Die_Via_Maqueda_in_Palermo_(Zeno_Fotografie).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Gebr%C3%BCder_Alinari_-_Die_Via_Maqueda_in_Palermo_%28Zeno_Fotografie%29.jpg",
+   "licence": "Public domain (PD-Art-Zeno / PD-old-100-1923)",
+   "licence_url": "",
+   "author": "Fratelli Alinari",
+   "date": "c.1910",
+   "depicts": "PHOTOGRAPH, c.1910, Fratelli Alinari: Via Maqueda at the Quattro Canti, Palermo, Baroque corner palaces and a crowded street of men in hats. Palermo sixty years before the theft; the people are NOT informants or anyone in the case.",
+   "orig_size": "2024x2873",
+   "crop": [
+    0,
+    600,
+    2024,
+    2000
+   ],
+   "crop916": [
+    204,
+    0,
+    1820,
+    2873
+   ],
+   "upscale916": 0.67
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Giorgio Sommer - Palermo Panorama.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Giorgio_Sommer_-_Palermo_Panorama.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Giorgio_Sommer_-_Palermo_Panorama.jpg",
+   "licence": "CC0",
+   "licence_url": "",
+   "author": "Giorgio Sommer",
+   "date": "c.1888",
+   "depicts": "PHOTOGRAPH (albumen print), c.1888, Giorgio Sommer, 'Palermo - Panorama' (no. 1381): the city and harbour of Palermo under the mountains, seen from a height. A 19th-century view; it illustrates nothing the informants said.",
+   "orig_size": "2295x1850",
+   "crop": [
+    30,
+    85,
+    2265,
+    1785
+   ],
+   "crop916": [
+    700,
+    85,
+    1656,
+    1785
+   ],
+   "upscale916": 1.13
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Gezicht op Palermo vanaf de Porta Nuova Palermo dalla Porta Nuova (titel op object) Vues d'Italie (serietitel op object), RP-F-F06701.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Palermo_vanaf_de_Porta_Nuova_Palermo_dalla_Porta_Nuova_(titel_op_object)_Vues_d'Italie_(serietitel_op_object),_RP-F-F06701.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Gezicht_op_Palermo_vanaf_de_Porta_Nuova_Palermo_dalla_Porta_Nuova_%28titel_op_object%29_Vues_d%27Italie_%28serietitel_op_object%29%2C_RP-F-F06701.jpg/3840px-Gezicht_op_Palermo_vanaf_de_Porta_Nuova_Palermo_dalla_Porta_Nuova_%28titel_op_object%29_Vues_d%27Italie_%28serietitel_op_object%29%2C_RP-F-F06701.jpg",
+   "licence": "CC0 (Rijksmuseum)",
+   "licence_url": "",
+   "author": "Robert Rive (card: 'Robert Rive Naples'); Rijksmuseum",
+   "date": "c.1860-1880",
+   "depicts": "STEREOGRAPH (one half), c.1860-80, Robert Rive, Naples, 'Palermo dalla Porta Nuova' (Rijksmuseum RP-F-F06701, CC0): rooftops of Palermo and the long straight Cassaro street, the cathedral's towers and dome behind. A 19th-century view, not 1969.",
+   "orig_size": "4400x2278 (downloaded 3840x1988; crop px in the downloaded copy)",
+   "crop": [
+    260,
+    300,
+    1800,
+    1360
+   ],
+   "crop916": [
+    650,
+    300,
+    1449,
+    1720
+   ],
+   "upscale916": 1.35
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Caravaggio-Nativity(1600).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Caravaggio-Nativity(1600).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caravaggio-Nativity%281600%29.jpg",
+   "licence": "Public domain (PD-old-100-1923)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); photograph dated 1964 on Commons (upload by Cuppoz)",
+   "date": "painting c.1600 or 1609; photo 1964",
+   "depicts": "PHOTOGRAPH OF THE PAINTING dated 1964 on Commons (File:Caravaggio-Nativity(1600).jpg), detail: Saint Francis with hands joined and a bearded haloed saint at upper right. The lost painting photographed five years before the theft; NOT an FBI document.",
+   "orig_size": "2232x2940",
+   "crop": [
+    1100,
+    450,
+    2232,
+    1450
+   ],
+   "crop916": [
+    1472,
+    500,
+    2232,
+    1851
+   ],
+   "upscale916": 1.42
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Caravaggio-Nativity(1600).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Caravaggio-Nativity(1600).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caravaggio-Nativity%281600%29.jpg",
+   "licence": "Public domain (PD-old-100-1923)",
+   "licence_url": "",
+   "author": "Caravaggio (painting); photograph dated 1964 on Commons (upload by Cuppoz)",
+   "date": "painting c.1600 or 1609; photo 1964",
+   "depicts": "The same 1964 PHOTOGRAPH, nearly the whole painting: the angel, Saint Lawrence, the ox, Mary, the Child on straw, the shepherd and the two saints. The painting as it was before October 1969; NOT the replica now in the oratory.",
+   "orig_size": "2232x2940",
+   "crop": [
+    0,
+    0,
+    2232,
+    2000
+   ],
+   "crop916": [
+    290,
+    0,
+    1944,
+    2940
+   ],
+   "upscale916": 0.65
+  }
+ ],
+ "images_note": "Real archival images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-30; PD/CC0 only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no upscaler model); images916 = hand-chosen 9:16 crops (crop916 in source/downloaded px). B04 (640x480 original) upscaled 4x and soft; all others <=1.42x. B01/B05 = two crops of the Yorck scan, B09/B10 = two crops of the 1964 photograph; 8 distinct source files for 10 pictures. File:Caravaggio 005.jpg deliberately NOT used (de-wiki 'selbst fotografiert': could be the replica)."
+}

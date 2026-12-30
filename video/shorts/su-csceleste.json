@@ -1,0 +1,160 @@
+{
+ "out": "short-su-csceleste",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 08 · MARY CELESTE",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "beats": [
+  {
+   "src": "csceleste",
+   "img": "B01",
+   "vo": "This ship was found at sea with no one aboard.",
+   "cap": "NO ONE\nABOARD",
+   "amber": true
+  },
+  {
+   "src": "csceleste",
+   "img": "B02",
+   "vo": "December eighteen seventy-two, between the Azores and Portugal.",
+   "cap": "DECEMBER\n1872"
+  },
+  {
+   "src": "csceleste",
+   "img": "B03",
+   "vo": "She was the Mary Celeste.",
+   "cap": "MARY\nCELESTE"
+  },
+  {
+   "src": "csceleste",
+   "img": "B04",
+   "vo": "Captain Benjamin Briggs sailed from New York.",
+   "cap": "CAPTAIN\nBRIGGS"
+  },
+  {
+   "src": "csceleste",
+   "img": "B05",
+   "vo": "His wife Sarah came,",
+   "cap": "SARAH"
+  },
+  {
+   "src": "csceleste",
+   "img": "B06",
+   "vo": "and their two-year-old, Sophia.",
+   "cap": "SOPHIA"
+  },
+  {
+   "src": "csceleste",
+   "img": "B07",
+   "vo": "Seven crew. Ten people in all.",
+   "cap": "TEN\nPEOPLE"
+  },
+  {
+   "src": "csceleste",
+   "img": "B08",
+   "vo": "In the hold: seventeen hundred barrels of alcohol.",
+   "cap": "1,700\nBARRELS"
+  },
+  {
+   "src": "csceleste",
+   "img": "B09",
+   "vo": "Weeks later, a ship found her drifting.",
+   "cap": "DRIFTING"
+  },
+  {
+   "src": "csceleste",
+   "img": "B10",
+   "vo": "Nobody on deck. Two men rowed over.",
+   "cap": "ROWED\nOVER"
+  },
+  {
+   "src": "csceleste",
+   "img": "B11",
+   "vo": "But the ship was deserted.",
+   "cap": "DESERTED",
+   "amber": true
+  },
+  {
+   "src": "csceleste",
+   "img": "B12",
+   "vo": "Belongings were left behind,",
+   "cap": "LEFT\nBEHIND"
+  },
+  {
+   "src": "csceleste",
+   "img": "B13",
+   "vo": "even the captain's writing desk.",
+   "cap": "WRITING\nDESK"
+  },
+  {
+   "src": "csceleste",
+   "img": "B14",
+   "vo": "Food and water were plentiful.",
+   "cap": "PLENTIFUL"
+  },
+  {
+   "src": "csceleste",
+   "img": "B15",
+   "vo": "Also gone: the ship's only lifeboat.",
+   "cap": "THE\nLIFEBOAT",
+   "amber": true
+  },
+  {
+   "src": "csceleste",
+   "img": "B16",
+   "vo": "The last log entry was nine days old.",
+   "cap": "NINE\nDAYS"
+  },
+  {
+   "src": "csceleste",
+   "img": "B17",
+   "vo": "It placed her off the Azores,",
+   "cap": "THE AZORES"
+  },
+  {
+   "src": "csceleste",
+   "img": "B18",
+   "vo": "hundreds of miles from where she was found.",
+   "cap": "HUNDREDS\nOF MILES"
+  },
+  {
+   "src": "csceleste",
+   "img": "B19",
+   "vo": "A Gibraltar court looked for foul play.",
+   "cap": "GIBRALTAR"
+  },
+  {
+   "src": "csceleste",
+   "img": "B20",
+   "vo": "It found no convincing proof.",
+   "cap": "NO\nPROOF"
+  },
+  {
+   "src": "csceleste",
+   "img": "B21",
+   "vo": "Newspapers called it a mystery of the sea.",
+   "cap": "MYSTERY\nOF THE SEA"
+  },
+  {
+   "src": "csceleste",
+   "img": "B22",
+   "vo": "Conan Doyle later wrote a story about it.",
+   "cap": "CONAN\nDOYLE"
+  },
+  {
+   "src": "csceleste",
+   "img": "B23",
+   "vo": "The lifeboat and all ten were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn"
+}

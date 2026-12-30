@@ -47,3 +47,12 @@ video/exam/*/*.pid
 video/exam/brand/*.png
 video/exam/*/verify.v1/
 video/exam/fb_batch.log
+
+# 2026-12-30 reels-owner: film picture/footage binaries stay out of git (they made every push 100s of MB).
+# Each film's script.json images_source records the Commons file + crop box (+ clip times), so they re-derive;
+# finished films live on R2 (byclaude-video). Files tracked before this line stay tracked.
+video/*/_src/
+video/*/src/
+video/*/images/
+video/*/images916/
+video/*/motion/

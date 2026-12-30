@@ -1,0 +1,58 @@
+{
+ "out": "short-su-srvoynich2",
+ "concept": "serial",
+ "series": "srvoynich",
+ "part": 2,
+ "badge": "PART 2/3",
+ "kicker": "VOYNICH MANUSCRIPT",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srvoynich2",
+   "img": "B01",
+   "vo": "Emperor Rudolf the Second reportedly paid six hundred ducats for the Voynich manuscript, a book no one can read.",
+   "cap": "600 DUCATS",
+   "amber": true
+  },
+  {
+   "src": "srvoynich2",
+   "img": "B02",
+   "vo": "Its first page bears a faded name, legible under ultraviolet light: Jacobus de Tepenec, a pharmacist at the emperor's court.",
+   "cap": "A FADED\nNAME"
+  },
+  {
+   "src": "srvoynich2",
+   "img": "B03",
+   "vo": "In sixteen sixty-five or six, the scholar Marcus Marci sent it to Rome. His letter is still with it.",
+   "cap": "SENT TO\nROME"
+  },
+  {
+   "src": "srvoynich2",
+   "img": "B04",
+   "vo": "It went to Athanasius Kircher, who claimed to read Egyptian hieroglyphs. No reading from him is on record.",
+   "cap": "NO READING\nON RECORD"
+  },
+  {
+   "src": "srvoynich2",
+   "img": "B05",
+   "vo": "In nineteen twelve it surfaced near Rome. A London book dealer, Wilfrid Voynich, bought it from Jesuits.",
+   "cap": "WILFRID\nVOYNICH"
+  },
+  {
+   "src": "srvoynich2",
+   "img": "B06",
+   "vo": "He died in nineteen thirty without ever learning what it said. Could codebreakers do better?",
+   "cap": "AND THE\nCODEBREAKERS?",
+   "amber": true
+  },
+  {
+   "vo": "Part three, tomorrow. Follow so you see it.",
+   "cap": "PART 3\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

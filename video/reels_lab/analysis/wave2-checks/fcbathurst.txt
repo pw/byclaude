@@ -1,0 +1,13 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B08 "Napoleon said he knew nothing." -> "France denied any part in it."; su cap "NAPOLEON\nDENIED IT" -> "FRANCE\nDENIED IT". A personal audience is contested: Dash, citing Foreign Office papers, says Napoleon's MINISTERS received her. https://www.mikedash.com/extras/forteana/bb/bb-paper (Baring-Gould and Wikipedia do say Napoleon.) France's public denial is solid: https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)
+2. caption "and Napoleon assured his wife he knew nothing of it." -> "and France denied any part in it."
+
+PICTURES:
+1. B02: the lower half is an unrelated 1819 lottery joke (man holding "you drew a blank"); beside this story he reads as Bathurst or an official with a letter. Re-crop to the top Perleberg view only. https://commons.wikimedia.org/wiki/File:Eckarth_1819_03_Perleberg.jpg
+2. B03: Napoleon under "He used a false name / A FALSE NAME" reads as Napoleon using it, or being "he". Replace with a tight crop of File:Benjamin Bathurst.jpg. B08 can keep Napoleon only if the line names France.
+3. B01, B09: white corners from the oval miniature show. Crop inside the oval.
+Minor, no change needed: B04 (1870s Polish arrival scene) and B05 (1857 view, later than 1809) are illustrations, and the caption says so.
+
+CHECKED, HOLDS: 25 November 1809, Perleberg, alias "Koch", coach readied about 9 p.m.; mayor's "absented himself and returned no more" (Dash); trousers found 16 December near Quitzow; letter to his wife (The Times, 20 January 1810, quoted on Wikipedia). "Still unsolved" is fair: Dash and Wikipedia judge murder near certain, but no culprit or remains are established (1852 skeleton unidentified); searches found no 2025-26 solution. Licences: all PD, two-dimensional works; no weak basis found. No wall problems.

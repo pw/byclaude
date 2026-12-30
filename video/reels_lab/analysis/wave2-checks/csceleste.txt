@@ -1,0 +1,17 @@
+VERDICT: FIX
+(W = https://en.wikipedia.org/wiki/Mary_Celeste)
+
+WORDS
+1. su vo B02: "Near the Azores." -> "Between the Azores and Portugal." False: she was found nearly 400 nautical miles from the last Azores position; contradicts B19. W
+2. su vo B16: "One thing was missing: the lifeboat." -> "Also gone: the ship's only lifeboat." False: navigation instruments and most ship's papers were missing too. Cap stands. W
+3. su vo B13: "Belongings were untouched," -> "Belongings were left behind," (cap "UNTOUCHED" -> "LEFT BEHIND"). Personal items were found scattered and interiors wet; no source says the desk was untouched. W
+4. su vo B12: "But the ship was empty." -> "But the ship was deserted." (cap "EMPTY" -> "DESERTED"). She held 1,701 barrels and provisions. W
+Optional, card B16: "STOWED" -> "APPARENTLY STOWED". W
+
+PICTURES
+B15: an envelope addressed to Briggs on an earlier ship, "Bark Arthur", reads as evidence of food and water. Replace with a drawn "PROVISIONS" card or the engraving.
+B13: close-up of a letter signed "Father", read as an untouched belonging. The museum photo's Commons page says some items in the desk are reproductions. Re-crop File:Lap desk of Captain Benjamin Briggs from the Mary Celeste (PEM M6557) 02.jpg to the desk woodwork, without papers.
+B12, B09: the 1861 full-sail painting (as Amazon, before her refit) reads as the derelict; she was found under partial sail, some sails missing. Use engraving crops.
+
+LICENCES: all PD/CC0 on Commons. Portrait and engraving provenance is thin, but their age makes PD plausible.
+STAMP: holds. 2025-26 "solved" coverage (Channel 5 ethanol-explosion experiment) is a hypothesis, not proof: https://bangbizarre.com/index.php/2026/05/22/mary-celeste-ghost-ship-mystery-solved/

@@ -1,0 +1,248 @@
+{
+ "title": "The Book No One Can Read (part 3 of 3)",
+ "subtitle": "The codebreakers · 1921 to 2026 · part 3 of 3",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srvoynich",
+ "part": 3,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "William Friedman, whose team broke Japan's Purple cipher, spent decades on the Voynich manuscript. He admitted defeat.",
+   "cap": "DECADES\nNO ANSWER",
+   "img": "B01",
+   "picture": "PHOTOGRAPH, undated, US Government: portrait of William F. Friedman in a bow tie. A portrait; NOT taken while working on the manuscript.",
+   "amber": true
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Back in nineteen twenty-one, a professor announced that tiny marks inside each letter hid a Greek shorthand.",
+   "cap": "A SECRET\nSHORTHAND?",
+   "img": "B02",
+   "picture": "MANUSCRIPT PAGE (detail), Voynich manuscript (Commons image 144, bathing section): lines of the unknown script. NOT a microscope view."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His method was later taken apart. The marks were only cracks in the ink as it dried.",
+   "cap": "ONLY\nCRACKS",
+   "img": "B03",
+   "picture": "MANUSCRIPT PAGE (detail), Voynich manuscript folio 77r (Commons image 139): lines of the unknown script. NOT a magnified image of the cracks."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "In twenty twenty-five, a playing-card cipher was shown to make text much like this. It still unlocks no page.",
+   "cap": "A CARD\nCIPHER",
+   "img": "B04",
+   "picture": "MANUSCRIPT PAGE, Voynich manuscript recipes section (Commons image 191): a dense page of the unknown script in short paragraphs, each marked by a small star in the margin. The book itself; NOT output of the 2025 cipher."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "The book is at Yale now, its pages perhaps bound out of order. Who wrote it, and what it says, are still unknown.",
+   "cap": "AT YALE",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, the limp vellum front cover of the Voynich manuscript, shown whole on black. The cover is NOT original to the book."
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "William F. Friedman led the US Army team (with Frank Rowlett) that broke Japan's Purple cipher in 1940",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_F._Friedman",
+    "https://www.history.com/articles/voynich-manuscript-mystery",
+    "https://www.mentalfloss.com/article/62439/most-secretive-book-history"
+   ]
+  },
+  {
+   "claim": "Friedman studied the Voynich manuscript for decades and failed to decipher it ('after four decades of study he finally had to admit defeat')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_F._Friedman",
+    "https://www.mentalfloss.com/article/62439/most-secretive-book-history",
+    "https://www.history.com/articles/voynich-manuscript-mystery"
+   ]
+  },
+  {
+   "claim": "In 1921 William Romaine Newbold, a University of Pennsylvania professor, claimed the letters were built from tiny marks forming an ancient Greek shorthand",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://en.wikipedia.org/wiki/William_Romaine_Newbold",
+    "https://www.history.com/articles/voynich-manuscript-mystery"
+   ]
+  },
+  {
+   "claim": "His method was refuted (John Manly, 1931); the marks were artefacts of ink cracking as it dried on the vellum",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://media.defense.gov/2021/Jul/13/2002761428/-1/-1/0/PROCEEDINGS-OF-A-SEMINAR-30-NOVEMBER-1976.PDF"
+   ]
+  },
+  {
+   "claim": "In 2025 Michael Greshko published the Naibbe cipher (Cryptologia), which uses playing cards to encrypt Latin or Italian into Voynich-like text; he says it cannot be exactly how the manuscript was made and it decodes nothing in it",
+   "sources": [
+    "https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript",
+    "https://tandfonline.com/doi/full/10.1080/01611194.2025.2566408",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ]
+  },
+  {
+   "claim": "The manuscript has been at Yale's Beinecke Library since 1969 (given by H. P. Kraus)",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery"
+   ]
+  },
+  {
+   "claim": "Many leaves were reordered during the book's history; a 2026 study (Layfield and Davis, Digital Medievalist) argues it was bound out of its original order ('perhaps bound out of order')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds",
+    "https://www.smithsonianmag.com/smart-news/this-mysterious-medieval-manuscript-has-stumped-scholars-for-well-over-a-century-could-its-pages-have-been-bound-out-of-order-this-whole-time-180989737/"
+   ]
+  },
+  {
+   "claim": "Its author and the meaning of its text are unknown ('still unknown', 'Still unsolved.')",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ]
+  },
+  {
+   "claim": "The manuscript has never been deciphered: no reading of its text has been verified (status checked Dec 2026: 2025-26 claims are self-published or, like the 2025 Naibbe cipher, explicitly not a decipherment)",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:William-Friedman.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:William-Friedman.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/William-Friedman.jpg",
+   "licence": "Public domain (PD-USGov)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+   "author": "US Government photograph",
+   "date": "undated (mid-20th century)",
+   "depicts": "PHOTOGRAPH, undated, US Government: portrait of William F. Friedman in a bow tie. A portrait; NOT taken while working on the manuscript.",
+   "orig_size": "3840x4800",
+   "crop": [
+    0,
+    0,
+    3840,
+    3000
+   ],
+   "crop916": [
+    570,
+    0,
+    3270,
+    4800
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Voynich Manuscript (144).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(144).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Voynich_Manuscript_%28144%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE (detail), Voynich manuscript (Commons image 144, bathing section): lines of the unknown script. NOT a microscope view.",
+   "orig_size": "1214x1536",
+   "crop": [
+    230,
+    60,
+    1214,
+    1044
+   ],
+   "crop916": [
+    360,
+    80,
+    1035,
+    1280
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Voynich Manuscript (139).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(139).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Voynich_Manuscript_%28139%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE (detail), Voynich manuscript folio 77r (Commons image 139): lines of the unknown script. NOT a magnified image of the cracks.",
+   "orig_size": "1156x1536",
+   "crop": [
+    150,
+    120,
+    1156,
+    1126
+   ],
+   "crop916": [
+    340,
+    150,
+    1015,
+    1350
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Voynich Manuscript (191).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(191).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Voynich_Manuscript_%28191%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE, Voynich manuscript recipes section (Commons image 191): a dense page of the unknown script in short paragraphs, each marked by a small star in the margin. The book itself; NOT output of the 2025 cipher.",
+   "orig_size": "1081x1536",
+   "crop": [
+    0,
+    200,
+    1081,
+    1281
+   ],
+   "crop916": [
+    131,
+    0,
+    995,
+    1536
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Voynich Manuscript (1).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(1).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Voynich_Manuscript_%281%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (binding of the Voynich manuscript)",
+   "date": "binding later than the text (not original)",
+   "depicts": "PHOTOGRAPH, the limp vellum front cover of the Voynich manuscript, shown whole on black. The cover is NOT original to the book.",
+   "orig_size": "1108x1536",
+   "crop": [
+    0,
+    200,
+    1108,
+    1308
+   ],
+   "crop916": "letterbox: full cover scaled x0.975 (Lanczos) to 1080x1497, pasted at y=80 on black 1080x1920"
+  }
+ ],
+ "images_note": "Real public-domain pictures from Wikimedia Commons (licences read from the Commons API 2026-12-30; files fetched from upload.wikimedia.org); plain crop + Lanczos resize only, no AI fill, no retouching; images916 = hand-chosen 9:16 crops (scale <= 1.6x)."
+}

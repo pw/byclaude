@@ -1,0 +1,486 @@
+{
+ "title": "Raphael, Last Seen 1945",
+ "subtitle": "Portrait of a Young Man · Kraków · January 1945",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This Raphael vanished in nineteen forty-five.",
+   "cap": "VANISHED\n1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (black and white), date unknown, before 1945, reproduced in the 1950 Polish catalogue of wartime losses: Raphael's Portrait of a Young Man, tight 9:16 crop on the young man's face and beret. A photograph of the lost painting, not the painting itself; not taken in 1945."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Its painter was Raphael, seen here younger.",
+   "cap": "THE PAINTER\nRAPHAEL",
+   "img": "B02",
+   "picture": "PAINTING, Raphael, self-portrait, c. 1504-1506 (Uffizi, Florence), oil on panel: the painter as a young man in a black cap. Shows Raphael himself, NOT the lost portrait; the VO says so ('seen here younger')."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "A Polish prince bought it.",
+   "cap": "A POLISH\nPRINCE",
+   "img": "B03",
+   "picture": "LITHOGRAPH, 1831, portrait of Prince Adam Jerzy Czartoryski (inscribed 'Xiąże Adam Czartoryski ... 30 stycznia 1831'), National Library of Poland. Made some thirty years after he acquired the painting (c. 1798-1801); shows the man, not the purchase."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The family museum, Kraków.",
+   "cap": "KRAKÓW",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (albumen print), c. 1880, anonymous Kraków photographer (National Library of Poland, Polona): Polish and Ottoman saddles, caparisons and weapons displayed in the Czartoryski Museum, Kraków. Shows the family museum's collection, not the Raphael or the room it hung in."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Nineteen thirty-nine: hidden, with this Leonardo.",
+   "cap": "HIDDEN\n1939",
+   "img": "B05",
+   "picture": "PAINTING, Leonardo da Vinci, Lady with an Ermine, c. 1490 (Czartoryski collection, National Museum in Kraków), oil on walnut panel. The Leonardo hidden with the Raphael in 1939; it survived and is in Kraków. Not the lost painting."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "The Gestapo found it. Later, Frank had it.",
+   "cap": "FOUND",
+   "img": "B06",
+   "picture": "PAINTING, Rembrandt, Landscape with the Good Samaritan, 1638 (Czartoryski collection, National Museum in Kraków), oil on panel; 9:16 crop on the great tree. Hidden with the Raphael in 1939, found with it, later with Frank; recovered after the war. Not the lost painting, and not a picture of Frank."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Seized art, number one forty-one.",
+   "cap": "NO. 141",
+   "img": "B07",
+   "picture": "BOOK PAGE, the German wartime catalogue 'Sichergestellte Kunstwerke im Generalgouvernement' (c. 1940), page 40: entry 141, 'Rafael Santi (1483-1520), Bildnis eines jungen Mannes ... Aus dem Czartoryski-Museum, Krakau'. The real document."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Then to Wawel Castle.",
+   "cap": "WAWEL\nCASTLE",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, 1900, Natan Krieger (d. 1903), Kraków (Biblioteka PAN): Wawel Castle above the Vistula, barges in front, printed title 'Zamek Królewski w Krakowie'. The castle forty years before the war; not 1940-45."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "January nineteen forty-five: last seen.",
+   "cap": "LAST SEEN\n1945",
+   "img": "B09",
+   "picture": "PHOTOGRAPH (black and white), before 1945, detail of the lost Raphael (1950 Polish loss catalogue): the young man's hand, white sleeve and fur collar. A pre-war photograph of the painting, not January 1945."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "It has never been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B10",
+   "picture": "PHOTOGRAPH (black and white), before 1945, of the whole lost Raphael Portrait of a Young Man (1950 Polish loss catalogue): the young man in fur-trimmed coat at a window. The only record of how it looks."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The painting has not been seen since 1945 and has never been recovered ('vanished in nineteen forty-five', 'It has never been found', caps VANISHED 1945 / NEVER FOUND; caption). MMWF: 'has not been seen since 1945'; DailyArt (Apr 2026): 'currently missing'; MMWF post 2025: 'remains lost'. No recovery reported 2024-2026 (2012 bank-vault story was a hoax).",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://www.mmwf.org/post/raphael-s-lost-portrait",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  },
+  {
+   "claim": "Raphael painted it, probably 1513-14 ('Raphael painted it around fifteen thirteen', cap C. 1513; caption 'about 1513'). Attribution is the catalogue one; sitter unidentified.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man"
+   ]
+  },
+  {
+   "claim": "Prince Adam Jerzy Czartoryski acquired it in Italy around 1798-1801 (MMWF: 'purchased ... from the Giustiniani collection'; the German catalogue page: 'Erworben von der Familie Giustiniani in Venedig'; Wikipedia: brought from Italy 1798) ('A Polish prince bought it').",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Man_(Czartoryski_Museum)_nazi_list.jpg",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  },
+  {
+   "claim": "It belonged to the Czartoryski family collection and hung in the family's Czartoryski Museum in Kraków until 1939 ('His family's museum, in Kraków'; cap KRAKÓW). B04 is a c.1880 photograph of objects in that museum.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://commons.wikimedia.org/wiki/File:Czartoryski_Museum_Krakow_-_historical_Polish_armor_saddles_and_weapons_display_(ca._1880_24_MP_albumen_print,_Polona_F.26949-IIIA).jpg"
+   ]
+  },
+  {
+   "claim": "In 1939 the family hid it, together with Leonardo's Lady with an Ermine and Rembrandt's Landscape with the Good Samaritan, at Sieniawa ('Nineteen thirty-nine: hidden, with this Leonardo'; cap HIDDEN 1939).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "The Gestapo discovered and seized it, and it later came into the possession of Hans Frank, Governor-General of occupied Poland (Wikipedia: 'discovered by the Gestapo, working for Hans Frank'; MMWF: seized by the Gestapo, later 'deposited with the Governor-General of Poland, Dr. Hans Frank'; MMWF post: last seen 'in his possession') ('The Gestapo found it. Later, Frank had it.'; cap FOUND). B06 is the Rembrandt hidden and found with it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://www.mmwf.org/post/raphael-s-lost-portrait",
+    "https://iconotheca.com/artworks/raphael/raphael-portrait-of-a-young-man/"
+   ]
+  },
+  {
+   "claim": "The German catalogue of 'secured' art in the General Government lists it as number 141 (the B07 page itself; History of Art) ('Seized art, number one forty-one'; cap NO. 141).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Man_(Czartoryski_Museum)_nazi_list.jpg",
+    "https://www.thehistoryofart.org/raphael/portrait-of-a-young-man/",
+    "https://przystanekhistoria.pl/pa2/teksty/125365,Kajetan-Mhlmann-profesjonalista-i-organizator-rabunku-dobr-kultury.pdf"
+   ]
+  },
+  {
+   "claim": "It was taken to Wawel Castle in Kraków, Hans Frank's residence (MMWF post: moved to 'Wawel Castle in Krakow, which had become the residence of Hans Frank'; Wikipedia: the paintings decorated Frank's residence in Kraków and in January 1945 Frank brought them back to Kraków 'for his own use at the royal Wawel Castle') ('Then to Wawel Castle'). B08 is a 1900 photograph of the castle.",
+   "sources": [
+    "https://www.mmwf.org/post/raphael-s-lost-portrait",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://en.wikipedia.org/wiki/Hans_Frank"
+   ]
+  },
+  {
+   "claim": "It was last seen in January 1945 (Wikipedia: last seen at Wawel, January 1945; MMWF: last seen in a palace in Morawa, Lower Silesia, late January 1945; sources differ on the place, so the VO gives only the month) ('January nineteen forty-five: last seen').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man"
+   ]
+  },
+  {
+   "claim": "Caption: Lady with an Ermine and the Rembrandt were recovered after the war and returned to Poland; the Raphael was not.",
+   "sources": [
+    "https://www.mmwf.org/post/raphael-s-lost-portrait",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)"
+   ]
+  },
+  {
+   "claim": "Caption: widely considered the most important painting still missing since the Second World War; its empty frame hangs in Kraków.",
+   "sources": [
+    "https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man",
+    "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_(Raphael)",
+    "https://www.dailyartmagazine.com/the-story-of-the-lost-raphaels-portrait-of-a-young-man/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Raphael-Young man-2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Raphael-Young_man-2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Raphael-Young_man-2.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH (black and white), date unknown, before 1945, reproduced in the 1950 Polish catalogue of wartime losses: Raphael's Portrait of a Young Man, tight 9:16 crop on the young man's face and beret. A photograph of the lost painting, not the painting itself; not taken in 1945.",
+   "orig_size": "2097x2749",
+   "downloaded_size": "2097x2749",
+   "crop": [
+    0,
+    200,
+    2097,
+    2297
+   ],
+   "crop916": [
+    150,
+    0,
+    1696,
+    2749
+   ],
+   "upscale916": 0.698,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Raffaello Sanzio.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Raffaello_Sanzio.jpg/3840px-Raffaello_Sanzio.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-art"
+   ],
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "between 1504 and 1506date QS:P,+1504-00-00T00:00:00Z/8,P1319,+1504-00-00T00:00:0",
+   "depicts": "PAINTING, Raphael, self-portrait, c. 1504-1506 (Uffizi, Florence), oil on panel: the painter as a young man in a black cap. Shows Raphael himself, NOT the lost portrait; the VO says so ('seen here younger').",
+   "orig_size": "3898x5315",
+   "downloaded_size": "3840x5236",
+   "crop": [
+    0,
+    500,
+    3840,
+    4340
+   ],
+   "crop916": [
+    700,
+    300,
+    3200,
+    4744
+   ],
+   "upscale916": 0.432,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Adam Jerzy Czartoryski 1831 (12285758).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Adam_Jerzy_Czartoryski_1831_%2812285758%29.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Adam_Jerzy_Czartoryski_1831_%2812285758%29.jpg/3840px-Adam_Jerzy_Czartoryski_1831_%2812285758%29.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old-auto-expired"
+   ],
+   "licence_url": "",
+   "author": "Joseph Sonntag",
+   "date": "1831",
+   "depicts": "LITHOGRAPH, 1831, portrait of Prince Adam Jerzy Czartoryski (inscribed 'Xiąże Adam Czartoryski ... 30 stycznia 1831'), National Library of Poland. Made some thirty years after he acquired the painting (c. 1798-1801); shows the man, not the purchase.",
+   "orig_size": "4851x6637",
+   "downloaded_size": "3840x5254",
+   "crop": [
+    0,
+    600,
+    3840,
+    4440
+   ],
+   "crop916": [
+    800,
+    500,
+    2800,
+    4056
+   ],
+   "upscale916": 0.54,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Czartoryski Museum Krakow - historical Polish armor saddles and weapons display (ca. 1880 24 MP albumen print, Polona F.26949-IIIA).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Czartoryski_Museum_Krakow_-_historical_Polish_armor_saddles_and_weapons_display_%28ca._1880_24_MP_albumen_print%2C_Polona_F.26949-IIIA%29.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Czartoryski_Museum_Krakow_-_historical_Polish_armor_saddles_and_weapons_display_%28ca._1880_24_MP_albumen_print%2C_Polona_F.26949-IIIA%29.jpg/3840px-Czartoryski_Museum_Krakow_-_historical_Polish_armor_saddles_and_weapons_display_%28ca._1880_24_MP_albumen_print%2C_Polona_F.26949-IIIA%29.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-scan"
+   ],
+   "licence_url": "",
+   "author": "Anonymous (ca. 1880 Kraków photographer)",
+   "date": "ca. 1880",
+   "depicts": "PHOTOGRAPH (albumen print), c. 1880, anonymous Kraków photographer (National Library of Poland, Polona): Polish and Ottoman saddles, caparisons and weapons displayed in the Czartoryski Museum, Kraków. Shows the family museum's collection, not the Raphael or the room it hung in.",
+   "orig_size": "4761x5070",
+   "downloaded_size": "3840x4089",
+   "crop": [
+    0,
+    0,
+    3840,
+    3840
+   ],
+   "crop916": [
+    770,
+    0,
+    3070,
+    4089
+   ],
+   "upscale916": 0.47,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg/3840px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Leonardo da Vinci",
+   "date": "1490",
+   "depicts": "PAINTING, Leonardo da Vinci, Lady with an Ermine, c. 1490 (Czartoryski collection, National Museum in Kraków), oil on walnut panel. The Leonardo hidden with the Raphael in 1939; it survived and is in Kraków. Not the lost painting.",
+   "orig_size": "30894x41545",
+   "downloaded_size": "3840x5164",
+   "crop": [
+    0,
+    300,
+    3840,
+    4140
+   ],
+   "crop916": [
+    467,
+    0,
+    3372,
+    5164
+   ],
+   "upscale916": 0.372,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Rembrandt van Rijn (1606-1669) - Landscape with the Parable of the Good Samaritan - MNK XII-290 - National Museum Kraków.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_%281606-1669%29_-_Landscape_with_the_Parable_of_the_Good_Samaritan_-_MNK_XII-290_-_National_Museum_Krak%C3%B3w.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rembrandt_van_Rijn_%281606-1669%29_-_Landscape_with_the_Parable_of_the_Good_Samaritan_-_MNK_XII-290_-_National_Museum_Krak%C3%B3w.jpg/3840px-Rembrandt_van_Rijn_%281606-1669%29_-_Landscape_with_the_Parable_of_the_Good_Samaritan_-_MNK_XII-290_-_National_Museum_Krak%C3%B3w.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "Licensed-PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Rembrandt",
+   "date": "1638",
+   "depicts": "PAINTING, Rembrandt, Landscape with the Good Samaritan, 1638 (Czartoryski collection, National Museum in Kraków), oil on panel; 9:16 crop on the great tree. Hidden with the Raphael in 1939, found with it, later with Frank; recovered after the war. Not the lost painting, and not a picture of Frank.",
+   "orig_size": "4000x2832",
+   "downloaded_size": "3840x2719",
+   "crop": [
+    40,
+    40,
+    3800,
+    2680
+   ],
+   "crop916": [
+    1480,
+    40,
+    2965,
+    2680
+   ],
+   "upscale916": 0.727,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Portrait of a Young Man (Czartoryski Museum) nazi list.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Man_%28Czartoryski_Museum%29_nazi_list.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Portrait_of_a_Young_Man_%28Czartoryski_Museum%29_nazi_list.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old"
+   ],
+   "licence_url": "",
+   "author": "AnonymousUnknown author",
+   "date": "WW2",
+   "depicts": "BOOK PAGE, the German wartime catalogue 'Sichergestellte Kunstwerke im Generalgouvernement' (c. 1940), page 40: entry 141, 'Rafael Santi (1483-1520), Bildnis eines jungen Mannes ... Aus dem Czartoryski-Museum, Krakau'. The real document.",
+   "orig_size": "1417x1818",
+   "downloaded_size": "1417x1818",
+   "crop": [
+    0,
+    780,
+    1417,
+    1530
+   ],
+   "crop916": [
+    390,
+    540,
+    1110,
+    1818
+   ],
+   "upscale916": 1.502,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:1900 Zakole Wisły i Wawel, Fot. Natan Krieger, Biblioteka PAN.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:1900_Zakole_Wis%C5%82y_i_Wawel%2C_Fot._Natan_Krieger%2C_Biblioteka_PAN.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/1900_Zakole_Wis%C5%82y_i_Wawel%2C_Fot._Natan_Krieger%2C_Biblioteka_PAN.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old-70"
+   ],
+   "licence_url": "",
+   "author": "Natan Krieger",
+   "date": "1900",
+   "depicts": "PHOTOGRAPH, 1900, Natan Krieger (d. 1903), Kraków (Biblioteka PAN): Wawel Castle above the Vistula, barges in front, printed title 'Zamek Królewski w Krakowie'. The castle forty years before the war; not 1940-45.",
+   "orig_size": "1865x1432",
+   "downloaded_size": "1865x1432",
+   "crop": [
+    0,
+    250,
+    1865,
+    1432
+   ],
+   "crop916": [
+    560,
+    0,
+    1366,
+    1432
+   ],
+   "upscale916": 1.341,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Raphael-Young man-3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Raphael-Young_man-3.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Raphael-Young_man-3.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH (black and white), before 1945, detail of the lost Raphael (1950 Polish loss catalogue): the young man's hand, white sleeve and fur collar. A pre-war photograph of the painting, not January 1945.",
+   "orig_size": "2644x2045",
+   "downloaded_size": "2644x2045",
+   "crop": [
+    0,
+    0,
+    2644,
+    2045
+   ],
+   "crop916": [
+    300,
+    0,
+    1450,
+    2045
+   ],
+   "upscale916": 0.939,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Raphael-Young man-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Raphael-Young_man-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Raphael-Young_man-1.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Raphael",
+   "date": "1514 Alternate: c. 1509-11",
+   "depicts": "PHOTOGRAPH (black and white), before 1945, of the whole lost Raphael Portrait of a Young Man (1950 Polish loss catalogue): the young man in fur-trimmed coat at a window. The only record of how it looks.",
+   "orig_size": "1954x2419",
+   "downloaded_size": "1954x2419",
+   "crop": [
+    0,
+    0,
+    1954,
+    1954
+   ],
+   "crop916": [
+    300,
+    0,
+    1661,
+    2419
+   ],
+   "upscale916": 0.794,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-30; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); images916 = hand-chosen 9:16 crops, max upscale 1.5x (B07, the catalogue page). B01, B09, B10 are three different pre-1945 photographs of the lost painting (separate Commons files). The two 1940 NAC photos of Frank at Wawel (PD-Poland, basis unproven) were replaced on 2026-12-30 by the Rembrandt (B06, museum CC0 + PD-Art) and Krieger's 1900 Wawel photo (B08, PD-old-70, photographer d. 1903)."
+}

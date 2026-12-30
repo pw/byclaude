@@ -1,0 +1,443 @@
+{
+ "title": "One Fire, Three Klimts",
+ "subtitle": "Klimt's faculty paintings · Schloss Immendorf · May 1945",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Three giant Klimts, lost in war.",
+   "cap": "LOST\nIN WAR",
+   "amber": true,
+   "img": "B01",
+   "picture": "COLOUR REPRODUCTION of the Hygieia detail (bottom section) of Klimt's lost faculty painting Medicine (1900-1907): the goddess in red and gold with the snake. Old colour reproduction of the painting, the only colour record of any part of the three; source page a Hong Kong university fine-arts site (Commons 'Hku Klimt Hygieia'). Not the fire, not an AI reconstruction."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Gustav Klimt painted them for Vienna's university.",
+   "cap": "GUSTAV\nKLIMT",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, 1914, Anton Josef Trčka: Gustav Klimt in a painter's smock, in profile. Taken years after the faculty paintings (1898-1907)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "For the ceiling of its great hall.",
+   "cap": "THE\nCEILING",
+   "img": "B03",
+   "picture": "PHOTOCHROM PRINT, 1890-1900, Photochrom Print Collection (Library of Congress): the main building of the University of Vienna on the Ringstrasse, Votivkirche spires behind. The outside of the building; the ceiling is not visible and the paintings never hung there."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Eighty-seven professors protested.",
+   "cap": "87\nPROFESSORS",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (art-book reproduction of an old black-and-white photo) of Klimt's Philosophy (1899-1907, lost 1945): a column of floating human figures and a faint face among stars. The painting the professors protested; a photograph, not the painting."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Klimt gave the money back.",
+   "cap": "MONEY\nBACK",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (art-book reproduction of an old black-and-white photo) of Klimt's Jurisprudence (1903-1907, lost 1945): three female figures above a bowed old man and an octopus. A photograph of the lost painting."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "In nineteen forty-three, they went to this castle.",
+   "cap": "IMMENDORF\nIN 1672",
+   "img": "B06",
+   "picture": "ENGRAVING, 1672, Georg Matthäus Vischer (Topographia Austriae inferioris): Schloss Immendorf ('IMMENDORFF') in Lower Austria. The castle as it looked in 1672 (remodelled c.1850, moat filled); the cap says IN 1672. Not 1943 or 1945."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Other Klimts were sent there too.",
+   "cap": "MORE\nKLIMTS",
+   "img": "B07",
+   "picture": "REPRODUCTION of Klimt's Schubert at the Piano (1899), a Lederer-collection painting believed lost in the same Immendorf fire; known from reproductions. Not one of the three faculty paintings."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "May nineteen forty-five: the castle burned.",
+   "cap": "IT\nBURNED",
+   "img": "B08",
+   "picture": "PHOTOGRAPH (art-book reproduction of an old black-and-white photo) of Klimt's Medicine (1900-1907, lost 1945): a stream of bodies, a skeleton among them, Hygieia at the foot. A photograph of the painting, not the fire."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "That they burned has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": true,
+   "img": "B09",
+   "picture": "DETAIL of the same Philosophy photograph as B04: the faint giant face (the 'sphinx') in a cloud of stars. A photograph of the lost painting."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Klimt painted three huge faculty paintings, Philosophy, Medicine and Jurisprudence, each about 4.3 x 3 m, for the ceiling of the Great Hall of the University of Vienna (commission 1894) ('Three giant Klimts', 'Gustav Klimt painted them for Vienna's university', 'For the ceiling of its great hall'; caps THE CEILING).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings",
+    "https://artsandculture.google.com/story/nwWxIZNv_3ZAIA",
+    "https://commons.wikimedia.org/wiki/File:Fakult%C3%A4tsbild_Philosophie.jpg",
+    "https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich"
+   ]
+  },
+  {
+   "claim": "All three were lost when Schloss Immendorf burned on 8 May 1945 ('Three giant Klimts, lost in war', cap LOST IN WAR; 'May nineteen forty-five: the castle burned'; caption 'On 8 May 1945').",
+   "sources": [
+    "https://www.mak.at/en/program/exhibitions/gustav_klimt_the_mak_and_immendorf_castle",
+    "https://en.wikipedia.org/wiki/Schloss_Immendorf",
+    "https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich",
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings"
+   ]
+  },
+  {
+   "claim": "Eighty-seven faculty members of the University protested (1900, against Philosophy) ('Eighty-seven professors protested'; cap 87 PROFESSORS).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings",
+    "https://www.meduniwien.ac.at/web/en/kunst-an-der-meduni-wien/the-medicine-by-gustav-klimt/",
+    "https://digitalcc.coloradocollege.edu/record/2126/files/Gustav%20Klimt%27s%20Faculty%20Paintings%20in%20the%20Intellectual%20Context%20of%20Fin-de-siecle%20Vienna.pdf"
+   ]
+  },
+  {
+   "claim": "In 1905 Klimt withdrew from the commission and repaid the state's advance (30,000 crowns, with help from August Lederer), keeping the paintings ('Klimt gave the money back'; cap MONEY BACK).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings",
+    "https://artsandculture.google.com/story/nwWxIZNv_3ZAIA"
+   ]
+  },
+  {
+   "claim": "In 1943 the three were moved to Schloss Immendorf, a castle in Lower Austria north of Vienna, for safekeeping ('In nineteen forty-three, they went to this castle'; cap IMMENDORF 1943). B06 is Vischer's 1672 engraving of that castle (cap says IN 1672: the castle was remodelled c.1850 and its moat filled, so it must not read as the 1943 building).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings",
+    "https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich",
+    "https://artsandculture.google.com/story/MgUxqbNb4vHqIw",
+    "https://commons.wikimedia.org/wiki/File:Georg_Matth%C3%A4us_Vischer_Immendorf.jpg"
+   ]
+  },
+  {
+   "claim": "Other Klimt works, largely from the Lederer collection, were stored at Immendorf too; Schubert at the Piano is said to have been destroyed there with the faculty paintings. Which works were actually in the castle is not fully documented (Google Arts & Culture) ('Other Klimts were sent there too'; cap MORE KLIMTS).",
+   "sources": [
+    "https://artsandculture.google.com/story/MgUxqbNb4vHqIw",
+    "https://en.wikipedia.org/wiki/Schubert_at_the_Piano",
+    "https://onlinecollection.leopoldmuseum.org/en/object/33817-schubert-at-the-piano-design-for-the-music-room-by-nikolaus-dumba",
+    "https://www.mak.at/en/program/exhibitions/gustav_klimt_the_mak_and_immendorf_castle"
+   ]
+  },
+  {
+   "claim": "The paintings are believed destroyed in the fire, but there is no proof (Wikipedia: 'there is no proof that the paintings were destroyed'; Schloss Immendorf article: 'It has been assumed'; MAK 2025 exhibition 'Burnt, Destroyed, Vanished?') ('That they burned has never been proved'; cap NEVER PROVED).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings",
+    "https://en.wikipedia.org/wiki/Schloss_Immendorf",
+    "https://www.mak.at/en/program/exhibitions/gustav_klimt_the_mak_and_immendorf_castle",
+    "https://artsandculture.google.com/story/MgUxqbNb4vHqIw"
+   ]
+  },
+  {
+   "claim": "Caption: who set the fire has never been firmly established (retreating German forces presumed; SS vs the 'Feldherrnhalle' corps disputed).",
+   "sources": [
+    "https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich",
+    "https://en.wikipedia.org/wiki/Schloss_Immendorf",
+    "https://www.mak.at/en/program/exhibitions/gustav_klimt_the_mak_and_immendorf_castle"
+   ]
+  },
+  {
+   "claim": "Caption: only black-and-white photographs, preparatory sketches and a colour reproduction of the Hygieia detail survive.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings",
+    "https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich",
+    "https://artsandculture.google.com/story/XwUhMS_zkPdZzw"
+   ]
+  },
+  {
+   "claim": "Status 2024-2026: no recovery and no proof of destruction reported; MAK/Klimt Foundation 2025 show re-examined the losses under a question-mark title; Josephinum 2026 show 'Gustav Klimt and Medicine' centred on the lost Medicine.",
+   "sources": [
+    "https://www.mak.at/en/program/exhibitions/gustav_klimt_the_mak_and_immendorf_castle",
+    "https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich",
+    "https://www.klimt-database.com/en/news/5065-9/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Hku Klimt Hygieia.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hku_Klimt_Hygieia.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hku_Klimt_Hygieia.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Gustav Klimt",
+   "date": "2008-07-28 12:47:54",
+   "depicts": "COLOUR REPRODUCTION of the Hygieia detail (bottom section) of Klimt's lost faculty painting Medicine (1900-1907): the goddess in red and gold with the snake. Old colour reproduction of the painting, the only colour record of any part of the three; source page a Hong Kong university fine-arts site (Commons 'Hku Klimt Hygieia'). Not the fire, not an AI reconstruction.",
+   "orig_size": "2453x3543",
+   "downloaded_size": "2453x3543",
+   "crop": [
+    0,
+    0,
+    2453,
+    2453
+   ],
+   "crop916": [
+    130,
+    0,
+    2123,
+    3543
+   ],
+   "upscale916": 0.542,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Gustav Klimt 2012 Pressefoto09.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_2012_Pressefoto09.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Gustav_Klimt_2012_Pressefoto09.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old-auto"
+   ],
+   "licence_url": "",
+   "author": "Josef Anton Trčka",
+   "date": "1914",
+   "depicts": "PHOTOGRAPH, 1914, Anton Josef Trčka: Gustav Klimt in a painter's smock, in profile. Taken years after the faculty paintings (1898-1907).",
+   "orig_size": "2362x1744",
+   "downloaded_size": "2362x1744",
+   "crop": [
+    0,
+    0,
+    2362,
+    1744
+   ],
+   "crop916": [
+    430,
+    0,
+    1411,
+    1744
+   ],
+   "upscale916": 1.101,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:The University, Vienna, Austro-Hungary-LCCN2002708401.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_University%2C_Vienna%2C_Austro-Hungary-LCCN2002708401.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/The_University%2C_Vienna%2C_Austro-Hungary-LCCN2002708401.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-1923"
+   ],
+   "licence_url": "",
+   "author": "Photochrom Print Collection",
+   "date": "between 1890 and 1900date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:0",
+   "depicts": "PHOTOCHROM PRINT, 1890-1900, Photochrom Print Collection (Library of Congress): the main building of the University of Vienna on the Ringstrasse, Votivkirche spires behind. The outside of the building; the ceiling is not visible and the paintings never hung there.",
+   "orig_size": "3624x2700",
+   "downloaded_size": "3624x2700",
+   "crop": [
+    0,
+    0,
+    3624,
+    2700
+   ],
+   "crop916": [
+    1000,
+    300,
+    2237,
+    2500
+   ],
+   "upscale916": 0.873,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Klimt - Philosophie - 1898-1907.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Philosophie_-_1898-1907.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Klimt_-_Philosophie_-_1898-1907.jpeg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old"
+   ],
+   "licence_url": "",
+   "author": "Gustav Klimt",
+   "date": "1897 - 1907",
+   "depicts": "PHOTOGRAPH (art-book reproduction of an old black-and-white photo) of Klimt's Philosophy (1899-1907, lost 1945): a column of floating human figures and a faint face among stars. The painting the professors protested; a photograph, not the painting.",
+   "orig_size": "3258x4962",
+   "downloaded_size": "3258x4962",
+   "crop": [
+    0,
+    800,
+    3258,
+    4058
+   ],
+   "crop916": [
+    234,
+    0,
+    3025,
+    4962
+   ],
+   "upscale916": 0.387,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Klimt - Jurisprudenz 1903-1907.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Jurisprudenz_1903-1907.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Klimt_-_Jurisprudenz_1903-1907.jpeg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old"
+   ],
+   "licence_url": "",
+   "author": "Gustav Klimt",
+   "date": "1903 - 1907",
+   "depicts": "PHOTOGRAPH (art-book reproduction of an old black-and-white photo) of Klimt's Jurisprudence (1903-1907, lost 1945): three female figures above a bowed old man and an octopus. A photograph of the lost painting.",
+   "orig_size": "3324x4968",
+   "downloaded_size": "3324x4968",
+   "crop": [
+    0,
+    1600,
+    3324,
+    4924
+   ],
+   "crop916": [
+    264,
+    0,
+    3060,
+    4968
+   ],
+   "upscale916": 0.386,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Georg Matthäus Vischer Immendorf.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Georg_Matth%C3%A4us_Vischer_Immendorf.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Georg_Matth%C3%A4us_Vischer_Immendorf.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Georg Matthäus Vischer; scan by Feldkurat Katz",
+   "date": "1672",
+   "depicts": "ENGRAVING, 1672, Georg Matthäus Vischer (Topographia Austriae inferioris): Schloss Immendorf ('IMMENDORFF') in Lower Austria. The castle as it looked in 1672 (remodelled c.1850, moat filled); the cap says IN 1672. Not 1943 or 1945.",
+   "orig_size": "2016x1473",
+   "downloaded_size": "2016x1473",
+   "crop": [
+    0,
+    0,
+    2016,
+    1473
+   ],
+   "crop916": [
+    700,
+    0,
+    1529,
+    1473
+   ],
+   "upscale916": 1.303,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Schubert-Klimt.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Schubert-Klimt.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Schubert-Klimt.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Art"
+   ],
+   "licence_url": "",
+   "author": "Gustav Klimt",
+   "date": "1899date QS:P571,+1899-00-00T00:00:00Z/9",
+   "depicts": "REPRODUCTION of Klimt's Schubert at the Piano (1899), a Lederer-collection painting believed lost in the same Immendorf fire; known from reproductions. Not one of the three faculty paintings.",
+   "orig_size": "3200x2191",
+   "downloaded_size": "3200x2191",
+   "crop": [
+    0,
+    0,
+    3200,
+    2191
+   ],
+   "crop916": [
+    730,
+    0,
+    1962,
+    2191
+   ],
+   "upscale916": 0.876,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Klimt - Medizin 1901-1907.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Medizin_1901-1907.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Klimt_-_Medizin_1901-1907.jpeg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old"
+   ],
+   "licence_url": "",
+   "author": "Gustav Klimt",
+   "date": "1901 - 1907",
+   "depicts": "PHOTOGRAPH (art-book reproduction of an old black-and-white photo) of Klimt's Medicine (1900-1907, lost 1945): a stream of bodies, a skeleton among them, Hygieia at the foot. A photograph of the painting, not the fire.",
+   "orig_size": "3306x4962",
+   "downloaded_size": "3306x4962",
+   "crop": [
+    0,
+    1000,
+    3306,
+    4306
+   ],
+   "crop916": [
+    257,
+    0,
+    3048,
+    4962
+   ],
+   "upscale916": 0.387,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Klimt - Philosophie - 1898-1907.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Philosophie_-_1898-1907.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Klimt_-_Philosophie_-_1898-1907.jpeg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-old"
+   ],
+   "licence_url": "",
+   "author": "Gustav Klimt",
+   "date": "1897 - 1907",
+   "depicts": "DETAIL of the same Philosophy photograph as B04: the faint giant face (the 'sphinx') in a cloud of stars. A photograph of the lost painting.",
+   "orig_size": "3258x4962",
+   "downloaded_size": "3258x4962",
+   "crop": [
+    1000,
+    0,
+    3258,
+    2258
+   ],
+   "crop916": [
+    1500,
+    500,
+    2600,
+    2456
+   ],
+   "upscale916": 0.982,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real images from Wikimedia Commons, licence read from the Commons API extmetadata (LicenseShortName) and page templates on 2026-12-30; PD only. Processing: plain crop + Lanczos resize only (no AI, no colourisation, no retouching); images916 = hand-chosen 9:16 crops, max upscale 1.3x (B06, the 1672 engraving). B04 and B09 are two crops of one Philosophy photograph; B01 is an old colour reproduction (not a modern AI colourisation)."
+}

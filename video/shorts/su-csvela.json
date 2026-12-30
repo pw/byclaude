@@ -1,0 +1,155 @@
+{
+ "out": "short-su-csvela",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 07 · VELA FLASH",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "beats": [
+  {
+   "src": "csvela",
+   "img": "B01",
+   "vo": "A satellite like this saw a flash that looked nuclear.",
+   "cap": "LOOKED\nNUCLEAR",
+   "amber": true
+  },
+  {
+   "src": "csvela",
+   "img": "B02",
+   "vo": "September twenty-second, nineteen seventy-nine. Somewhere off southern Africa.",
+   "cap": "SEPTEMBER 22\n1979"
+  },
+  {
+   "src": "csvela",
+   "img": "B03",
+   "vo": "Velas were launched in pairs.",
+   "cap": "IN PAIRS"
+  },
+  {
+   "src": "csvela",
+   "img": "B04",
+   "vo": "They watched for banned nuclear tests.",
+   "cap": "NUCLEAR\nTESTS"
+  },
+  {
+   "src": "csvela",
+   "img": "B05",
+   "vo": "A nuclear blast in the air flashes twice.",
+   "cap": "FLASHES\nTWICE"
+  },
+  {
+   "src": "csvela",
+   "img": "B06",
+   "vo": "One sharp flash, then a slower glow.",
+   "cap": "SLOWER\nGLOW"
+  },
+  {
+   "src": "csvela",
+   "img": "B07",
+   "vo": "That night, the satellite's two sensors recorded this.",
+   "cap": "TWO\nSENSORS"
+  },
+  {
+   "src": "csvela",
+   "img": "B08",
+   "vo": "The Velas had seen forty-one double flashes before.",
+   "cap": "41"
+  },
+  {
+   "src": "csvela",
+   "img": "B09",
+   "vo": "Every one had been a nuclear test.",
+   "cap": "NUCLEAR\nTEST"
+  },
+  {
+   "src": "csvela",
+   "img": "B10",
+   "vo": "But no country announced a test.",
+   "cap": "NO COUNTRY",
+   "amber": true
+  },
+  {
+   "src": "csvela",
+   "img": "B11",
+   "vo": "Hydrophones near Ascension Island picked up signals.",
+   "cap": "ASCENSION\nISLAND"
+  },
+  {
+   "src": "csvela",
+   "img": "B12",
+   "vo": "Navy scientists traced them",
+   "cap": "NAVY\nSCIENTISTS"
+  },
+  {
+   "src": "csvela",
+   "img": "B13",
+   "vo": "to near the Prince Edward Islands.",
+   "cap": "PRINCE EDWARD\nISLANDS"
+  },
+  {
+   "src": "csvela",
+   "img": "B14",
+   "vo": "Then came the doubts.",
+   "cap": "DOUBTS",
+   "amber": true
+  },
+  {
+   "src": "csvela",
+   "img": "B15",
+   "vo": "Carter's science adviser called in a panel.",
+   "cap": "A PANEL"
+  },
+  {
+   "src": "csvela",
+   "img": "B16",
+   "vo": "In nineteen eighty, it reported: probably not nuclear.",
+   "cap": "PROBABLY\nNOT"
+  },
+  {
+   "src": "csvela",
+   "img": "B17",
+   "vo": "Maybe a tiny meteoroid had hit the satellite.",
+   "cap": "METEOROID"
+  },
+  {
+   "src": "csvela",
+   "img": "B18",
+   "vo": "The satellite was ten years old.",
+   "cap": "TEN YEARS\nOLD"
+  },
+  {
+   "src": "csvela",
+   "img": "B19",
+   "vo": "But others in government believed it was nuclear.",
+   "cap": "BELIEVED\nNUCLEAR",
+   "amber": true
+  },
+  {
+   "src": "csvela",
+   "img": "B20",
+   "vo": "Many experts now think it was a test.",
+   "cap": "A TEST"
+  },
+  {
+   "src": "csvela",
+   "img": "B21",
+   "vo": "No country has ever claimed it.",
+   "cap": "NEVER\nCLAIMED"
+  },
+  {
+   "src": "csvela",
+   "img": "B22",
+   "vo": "Officially, what made it was never confirmed.",
+   "cap": "NEVER\nCONFIRMED",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn"
+}

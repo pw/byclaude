@@ -1,0 +1,859 @@
+{
+ "title": "Case 09: Glenn Miller",
+ "subtitle": "The bandleader who took off for Paris and was never seen again",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "America's biggest bandleader boarded a small plane and vanished.",
+   "cap": "VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH: Glenn Miller, studio portrait (cigarette in hand) used in a 1943 advertisement (Commons 'Glenn Miller.jpg', PD-US no notice). Plain 9:16 crop, face in the top third."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "England, December fifteenth, nineteen forty-four.",
+   "cap": "DECEMBER 15\n1944",
+   "amber": false,
+   "img": "B02",
+   "picture": "PHOTOGRAPH (2005): the Corn Exchange in Bedford, England, where his band played its concerts in 1944 (per the plaque); his bust is in the window and a 1994 plaque below. Framed on the dark ground. A modern photo of a real place in the story, not 1944."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "His band topped the charts.",
+   "cap": "TOPPED\nTHE CHARTS",
+   "amber": false,
+   "img": "B03",
+   "picture": "PHOTOGRAPH: Glenn Miller with his trombone, a publicity photo used in a 1942 advertisement. Framed."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Then, at thirty-eight, he joined the Army.",
+   "cap": "THE ARMY",
+   "amber": false,
+   "img": "B04",
+   "picture": "PHOTOGRAPH: Glenn Miller in US Army Air Forces officer's uniform, World War II (PD-USGov-Military-Army). Whole photo, framed at 1.6x."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Paris was free again.",
+   "cap": "PARIS",
+   "amber": false,
+   "img": "B05",
+   "picture": "PHOTOGRAPH (US government, NARA 535757): US soldiers in a jeep look up at the Eiffel Tower, Paris, 25 August 1944, the day the city was liberated. Plain 9:16 crop."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "His band would play there at Christmas.",
+   "cap": "CHRISTMAS",
+   "amber": false,
+   "img": "B06",
+   "picture": "Same 25 August 1944 photo: the Eiffel Tower, tighter crop."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Miller would fly ahead.",
+   "cap": "FLY AHEAD",
+   "amber": false,
+   "img": "B07",
+   "picture": "PHOTOGRAPH (2007): the bronze bust of Major Glenn Miller on the Corn Exchange, Bedford. A memorial, not a photo of him. Framed."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "Bad weather had cancelled his flights twice.",
+   "cap": "CANCELLED\nTWICE",
+   "amber": false,
+   "img": "B08",
+   "picture": "SATELLITE PHOTOGRAPH (NASA, 2014): fog and low cloud filling the English Channel between England and France. Illustrates Channel fog; NOT the weather of December 1944. Plain 9:16 crop. On-picture label: SATELLITE VIEW · 2014."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "So he caught a ride on a Norseman.",
+   "cap": "NORSEMAN",
+   "amber": false,
+   "img": "B09",
+   "picture": "PHOTOGRAPH (US Air Force): a UC-64A Norseman, serial 44-70439, in the Pacific c.1944-45. The SAME TYPE of single-engine plane, NOT Miller's aircraft (his was never found). Framed. On-picture label: SAME TYPE · NOT HIS PLANE."
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "Three men aboard. One engine.",
+   "cap": "THREE MEN",
+   "amber": false,
+   "img": "B10",
+   "picture": "DRAWING: US military 1944 three-view line drawing of the C-64A Norseman, side view: one engine, a small cabin. Framed."
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "It left Twinwood, near Bedford, bound for Paris.",
+   "cap": "TWINWOOD",
+   "amber": false,
+   "img": "B11",
+   "picture": "DRAWN BY US: map from public-domain Natural Earth outlines, Twinwood Farm near Bedford to Paris, a straight dashed line explicitly labelled COURSE UNKNOWN (the route actually flown is not known)."
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "After takeoff, it was never seen again.",
+   "cap": "NEVER SEEN\nAGAIN",
+   "amber": false,
+   "img": "B12",
+   "picture": "Same NASA 2014 satellite photo: fog over the western Channel, closer. Not the 1944 day. On-picture label: SATELLITE VIEW · 2014."
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "Nobody knew Miller was missing for three days.",
+   "cap": "THREE\nDAYS",
+   "amber": true,
+   "img": "B13",
+   "picture": "DRAWN BY US: card, 3 DAYS: Miller gone, nobody knew; took off 15 Dec, the band found him gone 18 Dec 1944."
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "His orders didn't allow a flight like this.",
+   "cap": "HIS ORDERS",
+   "amber": false,
+   "img": "B14",
+   "picture": "Same Army portrait of Miller as B04, closer crop, framed."
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "His band reached Paris. He wasn't there.",
+   "cap": "WASN'T\nTHERE",
+   "amber": false,
+   "img": "B15",
+   "picture": "Same 25 August 1944 Paris photo: the soldiers in the jeep under the tower (not his band)."
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "The Army told the world on Christmas Eve.",
+   "cap": "CHRISTMAS\nEVE",
+   "amber": false,
+   "img": "B16",
+   "picture": "DRAWN BY US: card, 24 December 1944, Christmas Eve, the Army announces Major Glenn Miller is missing."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "Then came a stranger theory.",
+   "cap": "STRANGER\nTHEORY",
+   "amber": true,
+   "img": "B17",
+   "picture": "Same NASA 2014 satellite photo: fog over the eastern Channel and the French coast. On-picture label: SATELLITE VIEW · 2014."
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "That day, RAF bombers dumped bombs at sea.",
+   "cap": "DUMPED\nBOMBS",
+   "amber": false,
+   "img": "B18",
+   "picture": "PHOTOGRAPH (UK government): an RAF Lancaster releasing its load over Duisburg, 14 October 1944. Shows the bomber type only; NOT the 15 December jettison and not the Channel. Framed. On-picture label: ANOTHER RAID · OCTOBER 1944."
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "Decades later, an airman recalled a plane below.",
+   "cap": "A PLANE\nBELOW",
+   "amber": false,
+   "img": "B19",
+   "picture": "Same 1944 Norseman drawing, top view: the plane as it would look from above. A drawing of the type, not the sighting."
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "It has never been proved.",
+   "cap": "NEVER\nPROVED",
+   "amber": false,
+   "img": "B20",
+   "picture": "PHOTOGRAPH (2008): Glenn Miller memorial stone at Grove Street Cemetery, New Haven, Connecticut, with his portrait, 'IN MEMORY Major A. Glenn Miller'. A memorial: there is no grave."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "His memorial stone reads: missing in action.",
+   "cap": "MISSING\nIN ACTION",
+   "amber": false,
+   "img": "B21",
+   "picture": "Same stone, framed close-up of the text: 'Missing in Action - Europe, Dec. 15, 1944'."
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "The plane and three men were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B22",
+   "picture": "The B01 portrait again, recropped wider to show the cigarette and smoke (loop back to the opening)."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Glenn Miller led the best-selling recording band in America from 1939 to 1942 and was among the biggest stars of the era ('America's biggest bandleader'; 'His band topped the charts')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+   ]
+  },
+  {
+   "claim": "Born 1 March 1904, he joined the Army in 1942, at 38 ('Then, at thirty-eight, he joined the Army')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die"
+   ]
+  },
+  {
+   "claim": "Paris was liberated in August 1944; Miller's Army Air Force band, based at Bedford, England, was to move to Paris and play there over Christmas, and Miller was to fly ahead ('Paris was free again'; 'His band would play there at Christmas'; 'Miller would fly ahead')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+   ]
+  },
+  {
+   "claim": "Bad weather had cancelled the flights planned for 13 and 14 December ('Bad weather had cancelled his flights twice')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://aerocorner.com/blog/glenn-miller-disappearance/",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die"
+   ]
+  },
+  {
+   "claim": "On 15 December 1944 Lt Col Norman Baessell offered him a seat on a single-engine UC-64A Norseman flown by Flight Officer John Morgan; three men were aboard; it took off from RAF Twinwood Farm near Bedford at 13:55 for Paris ('England, December fifteenth, nineteen forty-four'; 'So he caught a ride on a Norseman'; 'Three men aboard. One engine.'; 'It left Twinwood, near Bedford, bound for Paris')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die"
+   ]
+  },
+  {
+   "claim": "The aircraft was never seen again after takeoff; it is presumed lost over the English Channel ('After takeoff, it was never seen again')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://aerocorner.com/blog/glenn-miller-disappearance/"
+   ]
+  },
+  {
+   "claim": "A missing-aircraft report on the Norseman was filed on 16 December, but nobody realised Miller was aboard and missing until 18 December, three days after takeoff, when his band arrived in Paris without him ('Nobody knew Miller was missing for three days'; 'His band reached Paris. He wasn't there.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon",
+    "https://www.dennismspragg.com/wp-content/uploads/2025/03/A-Portrait-of-Glenn-Miller.pdf"
+   ]
+  },
+  {
+   "claim": "Miller's travel orders did not authorise the 'casual' flight he took; he was on no official manifest ('His orders didn't allow a flight like this')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://aerocorner.com/blog/glenn-miller-disappearance/",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+   ]
+  },
+  {
+   "claim": "His disappearance was announced on 24 December 1944 ('The Army told the world on Christmas Eve')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+   ]
+  },
+  {
+   "claim": "On 15 December 1944 RAF Lancasters returning from an aborted raid on Siegen jettisoned their bombs in a jettison zone over the Channel; decades later (made public in the 1980s) navigator Fred Shaw said he had seen a small single-engine plane below; the theory has never been proved and is disputed ('That day, RAF bombers dumped bombs at sea'; 'Decades later, an airman recalled a plane below'; 'It has never been proved')",
+   "sources": [
+    "https://aerocorner.com/blog/glenn-miller-disappearance/",
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+   ]
+  },
+  {
+   "claim": "Miller's memorial stone at Grove Street Cemetery, New Haven, reads 'Missing in Action - Europe, Dec. 15, 1944' ('His memorial stone reads: missing in action')",
+   "sources": [
+    "https://www.hmdb.org/m.asp?m=49708",
+    "https://commons.wikimedia.org/wiki/File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG"
+   ]
+  },
+  {
+   "claim": "The plane and the three men aboard have never been found; status checked 2026-12-30, no confirmed identification of the wreck ('The plane and three men were never found')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller",
+    "https://www.npr.org/2024/12/13/nx-s1-5206680/glenn-miller-disappearance-unsolved-80-years-later",
+    "https://www.classical-music.com/features/artists/how-did-glenn-miller-die"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Glenn Miller.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Glenn_Miller.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Glenn_Miller.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-no notice ad",
+    "PD-US-no notice advertisement"
+   ],
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1943",
+   "depicts": "Glenn Miller, studio portrait used in a 1943 advertisement",
+   "orig_size": "1030x1296",
+   "downloaded_size": "1030x1296",
+   "crop916": [
+    0,
+    0,
+    729,
+    1296
+   ],
+   "frame": "bleed",
+   "upscale916": 1.48,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Corn-Exchange-Bedford-20050921-012.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Corn-Exchange-Bedford-20050921-012.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Corn-Exchange-Bedford-20050921-012.jpg",
+   "licence": "CC0",
+   "licence_templates": [
+    "Cc-zero"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Houston",
+   "date": "21 September 2005, 14:57 +01:00",
+   "depicts": "the Corn Exchange, Bedford, England, where his wartime band played; photographed 2005, with his bust in the window and a 1994 plaque",
+   "orig_size": "3031x2006",
+   "downloaded_size": "3031x2006",
+   "crop": [
+    560,
+    300,
+    2500,
+    1950
+   ],
+   "frame": "framed",
+   "upscale916": 0.52,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Glenn Miller Billboard.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Glenn_Miller_Billboard.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Glenn_Miller_Billboard.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-no notice advertisement"
+   ],
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1942",
+   "depicts": "Glenn Miller with his trombone, publicity photo used in a 1942 advertisement",
+   "orig_size": "1592x1144",
+   "downloaded_size": "1592x1144",
+   "crop": [
+    0,
+    0,
+    1400,
+    1144
+   ],
+   "frame": "framed",
+   "upscale916": 0.71,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Glen miller.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Glen_miller.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Glen_miller.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Military-Army",
+    "PD-USGov-Military-Army/en",
+    "PD-USGov-Military-Army/lang",
+    "PD-USGov-Military-Army/layout"
+   ],
+   "licence_url": "",
+   "author": "US Army photographer",
+   "date": "",
+   "depicts": "Glenn Miller in US Army Air Forces uniform, World War II",
+   "orig_size": "588x659",
+   "downloaded_size": "588x659",
+   "crop": [
+    0,
+    0,
+    588,
+    659
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Soldiers of the 4th U.S. Infantry Division look at the Eiffel Tower in Paris, after the French capital had been... - NARA - 535757.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Soldiers_of_the_4th_U.S._Infantry_Division_look_at_the_Eiffel_Tower_in_Paris,_after_the_French_capital_had_been..._-_NARA_-_535757.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Soldiers_of_the_4th_U.S._Infantry_Division_look_at_the_Eiffel_Tower_in_Paris%2C_after_the_French_capital_had_been..._-_NARA_-_535757.tif",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Treasury",
+    "PD-USGov-Treasury/en",
+    "PD-USGov-Treasury/lang",
+    "PD-USGov-Treasury/layout"
+   ],
+   "licence_url": "",
+   "author": "Downey, John, Photographer (NARA record: 4391182)",
+   "date": "Taken on 25 August 1944",
+   "depicts": "US soldiers in a jeep look at the Eiffel Tower, Paris, 25 August 1944, the day the city was freed",
+   "orig_size": "3000x2953",
+   "downloaded_size": "1920x1890",
+   "crop916": [
+    470,
+    0,
+    1533,
+    1890
+   ],
+   "frame": "bleed",
+   "upscale916": 1.02,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Soldiers of the 4th U.S. Infantry Division look at the Eiffel Tower in Paris, after the French capital had been... - NARA - 535757.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Soldiers_of_the_4th_U.S._Infantry_Division_look_at_the_Eiffel_Tower_in_Paris,_after_the_French_capital_had_been..._-_NARA_-_535757.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Soldiers_of_the_4th_U.S._Infantry_Division_look_at_the_Eiffel_Tower_in_Paris%2C_after_the_French_capital_had_been..._-_NARA_-_535757.tif",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Treasury",
+    "PD-USGov-Treasury/en",
+    "PD-USGov-Treasury/lang",
+    "PD-USGov-Treasury/layout"
+   ],
+   "licence_url": "",
+   "author": "Downey, John, Photographer (NARA record: 4391182)",
+   "date": "Taken on 25 August 1944",
+   "depicts": "the same 1944 photo: the Eiffel Tower",
+   "orig_size": "3000x2953",
+   "downloaded_size": "1920x1890",
+   "crop916": [
+    700,
+    0,
+    1375,
+    1200
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:GlennMillerBustBedford.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:GlennMillerBustBedford.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/GlennMillerBustBedford.JPG",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-self"
+   ],
+   "licence_url": "",
+   "author": "Simon Speed (Simonxag)",
+   "date": "2007-05-26",
+   "depicts": "bronze bust of Major Glenn Miller on the Corn Exchange, Bedford (photographed 2007)",
+   "orig_size": "841x905",
+   "downloaded_size": "841x905",
+   "crop": [
+    150,
+    250,
+    700,
+    900
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Low clouds over the English Channel (13266234045).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Low_clouds_over_the_English_Channel_(13266234045).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Low_clouds_over_the_English_Channel_%2813266234045%29.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-NASA",
+    "PD-USGov-NASA/en",
+    "PD-USGov-NASA/layout",
+    "PD NASA"
+   ],
+   "licence_url": "",
+   "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+   "date": "2014-03-19 10:04",
+   "depicts": "NASA satellite photo of fog and low cloud over the English Channel, 2014 (not the 1944 day)",
+   "orig_size": "1800x1400",
+   "downloaded_size": "1800x1400",
+   "crop916": [
+    606,
+    0,
+    1393,
+    1400
+   ],
+   "frame": "bleed",
+   "upscale916": 1.37,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:UC-46A Norseman 3rd ACG c1945.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:UC-46A_Norseman_3rd_ACG_c1945.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/UC-46A_Norseman_3rd_ACG_c1945.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Military-Air Force",
+    "PD-USGov-Military-Air Force/en",
+    "PD-USGov-Military-Air Force/lang",
+    "PD-USGov-Military-Air Force/layout"
+   ],
+   "licence_url": "",
+   "author": "USAF",
+   "date": "circa 1944-1945",
+   "depicts": "a US Army UC-64A Norseman, the same type of plane, photographed in the Pacific c.1944-45 (not Miller's plane)",
+   "orig_size": "1788x1440",
+   "downloaded_size": "1788x1440",
+   "crop": [
+    330,
+    480,
+    1580,
+    1060
+   ],
+   "frame": "framed",
+   "upscale916": 0.8,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:Noorduyn C-64A Norseman 3-view line drawing.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Noorduyn_C-64A_Norseman_3-view_line_drawing.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Noorduyn_C-64A_Norseman_3-view_line_drawing.png",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Military",
+    "PD-USGov-Military/en",
+    "PD-USGov-Military/lang",
+    "PD-USGov-Military/layout"
+   ],
+   "licence_url": "",
+   "author": "U.S. Military",
+   "date": "1944-09-30",
+   "depicts": "US military 3-view drawing of the C-64A Norseman, side view: one engine, a small cabin",
+   "orig_size": "1659x2421",
+   "downloaded_size": "1659x2421",
+   "crop": [
+    200,
+    0,
+    1500,
+    460
+   ],
+   "frame": "framed",
+   "upscale916": 0.77,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B11",
+   "drawn": "map: Twinwood Farm near Bedford to Paris, a straight dashed line labelled course unknown; Natural Earth coastlines",
+   "data": "Natural Earth 1:10m admin-1 + coastline (public domain); Twinwood Farm 52.152N 0.441W; Paris 48.857N 2.352E; takeoff 13:55 on 15 Dec 1944 (Wikipedia; NWWII Museum)",
+   "licence": "own work",
+   "depicts": "drawn map, Twinwood Farm to Paris, course unknown"
+  },
+  {
+   "img": "B12",
+   "commons_file": "File:Low clouds over the English Channel (13266234045).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Low_clouds_over_the_English_Channel_(13266234045).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Low_clouds_over_the_English_Channel_%2813266234045%29.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-NASA",
+    "PD-USGov-NASA/en",
+    "PD-USGov-NASA/layout",
+    "PD NASA"
+   ],
+   "licence_url": "",
+   "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+   "date": "2014-03-19 10:04",
+   "depicts": "the same 2014 satellite photo: fog over the Channel, closer",
+   "orig_size": "1800x1400",
+   "downloaded_size": "1800x1400",
+   "crop916": [
+    300,
+    100,
+    975,
+    1300
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B13",
+   "drawn": "card: 3 DAYS, took off 15 Dec, reported missing 18 Dec 1944",
+   "data": "took off 15 Dec 1944; Missing Air Crew Report / band told on 18 Dec (Wikipedia; NWWII Museum; classical-music.com)",
+   "licence": "own work",
+   "depicts": "drawn card: three days"
+  },
+  {
+   "img": "B14",
+   "commons_file": "File:Glen miller.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Glen_miller.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Glen_miller.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Military-Army",
+    "PD-USGov-Military-Army/en",
+    "PD-USGov-Military-Army/lang",
+    "PD-USGov-Military-Army/layout"
+   ],
+   "licence_url": "",
+   "author": "US Army photographer",
+   "date": "",
+   "depicts": "Glenn Miller in Army uniform, closer",
+   "orig_size": "588x659",
+   "downloaded_size": "588x659",
+   "crop": [
+    100,
+    0,
+    500,
+    440
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B15",
+   "commons_file": "File:Soldiers of the 4th U.S. Infantry Division look at the Eiffel Tower in Paris, after the French capital had been... - NARA - 535757.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:Soldiers_of_the_4th_U.S._Infantry_Division_look_at_the_Eiffel_Tower_in_Paris,_after_the_French_capital_had_been..._-_NARA_-_535757.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Soldiers_of_the_4th_U.S._Infantry_Division_look_at_the_Eiffel_Tower_in_Paris%2C_after_the_French_capital_had_been..._-_NARA_-_535757.tif",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Treasury",
+    "PD-USGov-Treasury/en",
+    "PD-USGov-Treasury/lang",
+    "PD-USGov-Treasury/layout"
+   ],
+   "licence_url": "",
+   "author": "Downey, John, Photographer (NARA record: 4391182)",
+   "date": "Taken on 25 August 1944",
+   "depicts": "the same 1944 Paris photo: soldiers in the jeep",
+   "orig_size": "3000x2953",
+   "downloaded_size": "1920x1890",
+   "crop916": [
+    597,
+    690,
+    1272,
+    1890
+   ],
+   "frame": "bleed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B16",
+   "drawn": "card: 24 December 1944, Christmas Eve, the Army announces Major Glenn Miller is missing",
+   "data": "announcement 24 Dec 1944 (Wikipedia; NWWII Museum)",
+   "licence": "own work",
+   "depicts": "drawn card: Christmas Eve announcement"
+  },
+  {
+   "img": "B17",
+   "commons_file": "File:Low clouds over the English Channel (13266234045).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Low_clouds_over_the_English_Channel_(13266234045).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Low_clouds_over_the_English_Channel_%2813266234045%29.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-NASA",
+    "PD-USGov-NASA/en",
+    "PD-USGov-NASA/layout",
+    "PD NASA"
+   ],
+   "licence_url": "",
+   "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+   "date": "2014-03-19 10:04",
+   "depicts": "the same 2014 satellite photo: fog over the eastern Channel",
+   "orig_size": "1800x1400",
+   "downloaded_size": "1800x1400",
+   "crop916": [
+    1100,
+    0,
+    1800,
+    1245
+   ],
+   "frame": "bleed",
+   "upscale916": 1.54,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B18",
+   "commons_file": "File:Lancaster I NG128 Dropping Blockbuster - Duisburg - Oct 14, 1944.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lancaster_I_NG128_Dropping_Blockbuster_-_Duisburg_-_Oct_14,_1944.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Lancaster_I_NG128_Dropping_Blockbuster_-_Duisburg_-_Oct_14%2C_1944.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-BritishGov",
+    "PD-Layout",
+    "PD-UKGov",
+    "PD-UKGov/en",
+    "PD-UKGov/lang",
+    "PD-UKGov/layout"
+   ],
+   "licence_url": "",
+   "author": "",
+   "date": "3 October 2005 (according to Exif data)",
+   "depicts": "an RAF Lancaster bomber dropping a bomb load, Duisburg, 14 October 1944 (not the 15 December jettison)",
+   "orig_size": "583x548",
+   "downloaded_size": "583x548",
+   "crop": [
+    0,
+    0,
+    583,
+    548
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B19",
+   "commons_file": "File:Noorduyn C-64A Norseman 3-view line drawing.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Noorduyn_C-64A_Norseman_3-view_line_drawing.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Noorduyn_C-64A_Norseman_3-view_line_drawing.png",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-USGov-Military",
+    "PD-USGov-Military/en",
+    "PD-USGov-Military/lang",
+    "PD-USGov-Military/layout"
+   ],
+   "licence_url": "",
+   "author": "U.S. Military",
+   "date": "1944-09-30",
+   "depicts": "the same Norseman drawing, top view: the plane as seen from above",
+   "orig_size": "1659x2421",
+   "downloaded_size": "1659x2421",
+   "crop": [
+    100,
+    580,
+    1659,
+    1650
+   ],
+   "frame": "framed",
+   "upscale916": 0.64,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B20",
+   "commons_file": "File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-user-at-project",
+    "PD-user-en"
+   ],
+   "licence_url": "",
+   "author": "Noroton (talk)",
+   "date": "2008-04-15",
+   "depicts": "Glenn Miller memorial stone, Grove Street Cemetery, New Haven, with his portrait, photographed 2008",
+   "orig_size": "2804x2995",
+   "downloaded_size": "2804x2995",
+   "crop916": [
+    1050,
+    0,
+    2350,
+    2311
+   ],
+   "frame": "bleed",
+   "upscale916": 0.83,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B21",
+   "commons_file": "File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-user-at-project",
+    "PD-user-en"
+   ],
+   "licence_url": "",
+   "author": "Noroton (talk)",
+   "date": "2008-04-15",
+   "depicts": "the same stone: 'Missing in Action - Europe, Dec. 15, 1944'",
+   "orig_size": "2804x2995",
+   "downloaded_size": "2804x2995",
+   "crop": [
+    1000,
+    1100,
+    2450,
+    1880
+   ],
+   "frame": "framed",
+   "upscale916": 0.69,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:Glenn Miller.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Glenn_Miller.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Glenn_Miller.jpg",
+   "licence": "Public domain",
+   "licence_templates": [
+    "PD-Layout",
+    "PD-US-no notice ad",
+    "PD-US-no notice advertisement"
+   ],
+   "licence_url": "",
+   "author": "Unknown authorUnknown author",
+   "date": "1943",
+   "depicts": "the 1943 Glenn Miller portrait again, recropped (loop)",
+   "orig_size": "1030x1296",
+   "downloaded_size": "1030x1296",
+   "crop916": [
+    130,
+    0,
+    859,
+    1296
+   ],
+   "frame": "bleed",
+   "upscale916": 1.48,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real public-domain photographs and drawings from Wikimedia Commons (US Army, US Air Force, NARA, NASA, UK government, 1940s advertisements) plus two photos released by their authors into the public domain / CC0; licence read from the Commons API extmetadata (LicenseShortName + templates) on 2026-12-30; no CC-BY/BY-SA. Three beats are code-drawn by us (csglennmiller/drawn/draw.py, own work; map from public-domain Natural Earth outlines). Processing: plain crop + Lanczos only, no AI, no fill, no colourisation, nothing enlarged past 1.6x; small sources are 'framed' on the builder's dark ground. Stand-ins said plainly: the Norseman photo and drawing show the same type of plane, not his; the satellite photo of Channel fog is NASA 2014; the Lancaster photo is Duisburg, October 1944; the Corn Exchange (2005), the bust (2007) and the New Haven memorial stone (2008) are modern photos. Note for the checker: the NASA fog photo's Commons page also carries a Flickr cc-by-2.0 tag beside PD-USGov-NASA; LicenseShortName reads Public domain (NASA work). B18 Lancaster: API reads PD-UKGov, but the Commons credit is 'own work by the original uploader' on a 1944 RAF photo; untraced to an IWM number, presumed expired Crown copyright. Stand-in beats carry small on-picture labels (SATELLITE VIEW · 2014; SAME TYPE · NOT HIS PLANE; ANOTHER RAID · OCTOBER 1944)."
+}

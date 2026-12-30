@@ -1,0 +1,74 @@
+{
+ "out": "short-su-fcfaberge",
+ "concept": "fast",
+ "tail": 0.12,
+ "kicker": "FABERGÉ EGGS",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fcfaberge",
+   "img": "B01",
+   "vo": "Eggs like this one. Six are missing.",
+   "cap": "SIX\nMISSING",
+   "amber": true
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B02",
+   "vo": "Carl Fabergé made them for Easter.",
+   "cap": "CARL\nFABERGÉ"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B03",
+   "vo": "Fifty, for Russia's empresses.",
+   "cap": "50 EGGS"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B04",
+   "vo": "Each hid a surprise inside.",
+   "cap": "A SURPRISE\nINSIDE"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B05",
+   "vo": "Gold, enamel, diamonds.",
+   "cap": "GOLD &\nDIAMONDS"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B06",
+   "vo": "Then, in nineteen seventeen, revolution.",
+   "cap": "1917"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B07",
+   "vo": "Another egg surfaced in twenty twelve, as scrap.",
+   "cap": "BOUGHT\nAS SCRAP"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B08",
+   "vo": "This one was photographed. Then lost.",
+   "cap": "LOST"
+  },
+  {
+   "src": "fcfaberge",
+   "img": "B09",
+   "vo": "All six were Empress Maria's. Whereabouts unknown.",
+   "cap": "WHEREABOUTS\nUNKNOWN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

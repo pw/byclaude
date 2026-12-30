@@ -1,0 +1,411 @@
+{
+ "title": "Six Eggs, Still Missing",
+ "subtitle": "The lost Imperial Fabergé eggs · 1885-1917",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Eggs like this one. Six are missing.",
+   "cap": "SIX\nMISSING",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH (museum object photo, CC0) of the Gatchina Palace Egg, Fabergé, 1901, given by Nicholas II to his mother Maria Feodorovna; now in the Walters Art Museum. It is a SURVIVING egg shown as an example of the imperial eggs; it must NOT be presented as one of the six missing eggs. The VO says 'Eggs like this one', so it is presented honestly as an example."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Carl Fabergé made them for Easter.",
+   "cap": "CARL\nFABERGÉ",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, around 1910-1920, unknown photographer: portrait of Peter Carl Fabergé in a dark hat and suit. A later portrait; not him at work."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Fifty, for Russia's empresses.",
+   "cap": "50 EGGS",
+   "img": "B03",
+   "picture": "PHOTOGRAPH by Karl Bulla, March 1902, St Petersburg (von Dervis mansion exhibition): the glass vitrine of Empress Alexandra Feodorovna's Fabergé eggs and objects. Her eggs all survive; this is not a picture of the missing eggs."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Each hid a surprise inside.",
+   "cap": "A SURPRISE\nINSIDE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH (CC0) of the surprise from the Gatchina Palace Egg (1901): a tiny gold model of Gatchina Palace, Walters Art Museum. A surviving surprise."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "Gold, enamel, diamonds.",
+   "cap": "GOLD &\nDIAMONDS",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (Walters Art Museum, CC0), top view of the Rose Trellis Egg, Fabergé 1907 (gold, enamel, diamonds), given by Nicholas II to Alexandra. A surviving egg."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Then, in nineteen seventeen, revolution.",
+   "cap": "1917",
+   "img": "B06",
+   "picture": "PHOTOGRAPH, March 1917, Petrograd, published in Stinton Jones, Russia in Revolution (1917): crowds around a street fire where imperial emblems were burned during the February Revolution. Shows the revolution, not the eggs."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Another egg surfaced in twenty twelve, as scrap.",
+   "cap": "BOUGHT\nAS SCRAP",
+   "img": "B07",
+   "picture": "PHOTOGRAPH, March 1902, von Dervis mansion exhibition, St Petersburg: Maria Feodorovna's treasures, her egg vitrine at right; the Third Imperial Egg (found in 2012) stood in that vitrine but is too small to see. It is NOT a picture of the 2012 find or of the scrap dealer."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "This one was photographed. Then lost.",
+   "cap": "LOST",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, before 1917, unknown photographer: the Alexander III Commemorative Egg (1909), one of the six lost imperial eggs; the old photograph is how it is known. Small source, enlarged 3.5x, soft."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "All six were Empress Maria's. Whereabouts unknown.",
+   "cap": "WHEREABOUTS\nUNKNOWN",
+   "amber": true,
+   "img": "B09",
+   "picture": "STUDIO PHOTOGRAPH, circa 1885: Empress Maria Feodorovna, wife of Alexander III and mother of Nicholas II, owner of all six missing eggs. Taken decades before the eggs were lost."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Six of the fifty delivered Imperial Fabergé eggs are missing ('Eggs like this one. Six are missing'; cap SIX MISSING). Wikipedia: 'Of the 50 delivered imperial eggs, 44 have survived'; Boing Boing 15 Jul 2026: 'Six of the tsars' jeweled Fabergé eggs have never been found'. Some older/secondary sources say seven or eight; the VO follows the current standard count of six. No new find reported 2024-2026 (searched 2026-12-30).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fabergé_egg",
+    "https://boingboing.net/2026/07/15/faberge-egg.html",
+    "https://www.historyhit.com/the-mystery-of-the-missing-faberge-imperial-easter-eggs/"
+   ]
+  },
+  {
+   "claim": "The Imperial eggs were made by the House of Fabergé under Peter Carl Fabergé as Easter gifts ('Carl Fabergé made them for Easter')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fabergé_egg",
+    "https://en.wikipedia.org/wiki/Peter_Carl_Fabergé"
+   ]
+  },
+  {
+   "claim": "Fifty Imperial eggs were delivered, 1885-1916, gifts from Alexander III to Empress Maria Feodorovna and from Nicholas II to his mother Maria Feodorovna and his wife Alexandra Feodorovna ('Fifty, for Russia's empresses'; cap 50 EGGS); two more for 1917 were not delivered",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fabergé_egg",
+    "https://www.historyhit.com/the-mystery-of-the-missing-faberge-imperial-easter-eggs/",
+    "https://www.futura-sciences.com/en/a-us-scrap-metal-dealer-nearly-melted-down-a-gold-egg-he-had-bought-for-about-14000-it-was-a-lost-faberge-imperial-egg_902574/"
+   ]
+  },
+  {
+   "claim": "Each Imperial egg held a surprise (Wikipedia: 'Every Fabergé egg embodied a story and a surprise'); the Gatchina Palace Egg's surprise is a gold model of Gatchina Palace (B04)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fabergé_egg",
+    "https://en.wikipedia.org/wiki/Gatchina_Palace_(Fabergé_egg)",
+    "https://art.thewalters.org/object/44.500/"
+   ]
+  },
+  {
+   "claim": "B05 Rose Trellis Egg (1907) is gold, enamel and diamonds ('Gold, enamel, diamonds')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Rose_Trellis_(Fabergé_egg)_-_PS1_44.501_Top_DD_AT18-014228-tms.jpg",
+    "https://art.thewalters.org/object/44.501/",
+    "https://en.wikipedia.org/wiki/Rose_Trellis_(Fabergé_egg)"
+   ]
+  },
+  {
+   "claim": "After the 1917 revolution the palaces' treasures were moved to the Kremlin Armoury on Lenin's order and the eggs were taken by the Bolshevik state; many were sold abroad from 1927 ('Then, in nineteen seventeen, revolution'; caption). B06 is a March 1917 Petrograd photograph of imperial emblems being burned",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fabergé_egg",
+    "https://www.historyhit.com/the-mystery-of-the-missing-faberge-imperial-easter-eggs/",
+    "https://commons.wikimedia.org/wiki/File:QuemaDeSímbolosMonárquicosPetrogrado1917--russiainrevolut00jone-1.jpg"
+   ]
+  },
+  {
+   "claim": "The Third Imperial Egg (1887) was last recorded in a 1922 Soviet transfer, sold at Parke-Bernet in New York in 1964 as a gold watch without mention of Fabergé, bought around 2004 at a bric-a-brac market in the American Midwest by a scrap metal dealer for about $13,302 intending to sell it to be melted down, and identified by Wartski of London in 2012 ('Another egg surfaced in twenty twelve, as scrap'; cap BOUGHT AS SCRAP)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Third_Imperial_Egg",
+    "https://www.themoscowtimes.com/2014/04/07/imperial-faberge-egg-on-display-for-first-time-in-more-than-century-a33721",
+    "https://www.futura-sciences.com/en/a-us-scrap-metal-dealer-nearly-melted-down-a-gold-egg-he-had-bought-for-about-14000-it-was-a-lost-faberge-imperial-egg_902574/"
+   ]
+  },
+  {
+   "claim": "The Third Imperial Egg appears in a March 1902 photograph of the von Dervis mansion exhibition, in situ among Dowager Empress Maria Feodorovna's treasures (B07 is that exhibition's photograph of her egg vitrine)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Third_Imperial_Egg",
+    "https://commons.wikimedia.org/wiki/File:Von_Dervis_Mansion_Exhibition_1902_-_Third_Imperial_Egg_magnified.jpg",
+    "https://commons.wikimedia.org/wiki/File:Von_Dervis_Mansion_Exhibition_1902.jpg"
+   ]
+  },
+  {
+   "claim": "The Alexander III Commemorative Egg (1909, Nicholas II to Maria Feodorovna) is one of the six missing imperial eggs and one of the few lost eggs of which a photograph exists ('This one was photographed. Then lost.'; B08 is that pre-1917 photograph, described on Commons as 'Disappeared after Russian Revolution')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_III_Commemorative_(Fabergé_egg)",
+    "https://commons.wikimedia.org/wiki/File:Alexander_Egg.jpg",
+    "https://en.wikipedia.org/wiki/Fabergé_egg"
+   ]
+  },
+  {
+   "claim": "All six missing Imperial eggs belonged to Maria Feodorovna (Wikipedia: 'All six of the missing Imperial Eggs belonged to Maria Feodorovna'; Boing Boing 2026: the six 'all once owned by the dowager empress Maria Feodorovna') ('All six were Empress Maria's. Whereabouts unknown.'). The six: Hen with Sapphire Pendant (1886), Cherub with Chariot (1888), Nécessaire (1889, seen in London in 1952, then unknown), Mauve (1897, only its surprise found), Royal Danish (1903), Alexander III Commemorative (1909)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fabergé_egg",
+    "https://boingboing.net/2026/07/15/faberge-egg.html",
+    "https://www.historyhit.com/the-mystery-of-the-missing-faberge-imperial-easter-eggs/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Gatchina Palace Fabergé Egg, 1901, closed.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace_Fabergé_Egg,_1901,_closed.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Gatchina_Palace_Faberg%C3%A9_Egg%2C_1901%2C_closed.jpg",
+   "licence": "CC0 (CC-Layout, Cc-zero)",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "museado (Flickr, CC0); object: House of Fabergé, 1901, Walters Art Museum 44.500",
+   "date": "2024-07-25 07:02:08",
+   "depicts": "Gatchina Palace Egg (Fabergé, 1901), closed: white enamel egg with pearl-bordered panels, garlands and bows; Walters Art Museum, Baltimore. A SURVIVING egg, not one of the missing six.",
+   "orig_size": [
+    1463,
+    1800
+   ],
+   "crop": [
+    0,
+    180,
+    1463,
+    1620
+   ],
+   "crop916": [
+    225,
+    0,
+    1237,
+    1800
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Peter Carl Fabergé.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Peter_Carl_Fabergé.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Peter_Carl_Faberg%C3%A9.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Layout, PD-old, PD-old-text)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Peter_Carl_Fabergé.jpg",
+   "author": "Unknown photographer",
+   "date": "around 1910-1920",
+   "depicts": "Peter Carl Fabergé (1846-1920), head-and-shoulders photograph in a dark hat, around 1910-1920",
+   "orig_size": [
+    1080,
+    1080
+   ],
+   "crop": [
+    0,
+    60,
+    1080,
+    1000
+   ],
+   "crop916": [
+    230,
+    0,
+    838,
+    1080
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Baron von Dervis mansion exhibition 1902.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Baron_von_Dervis_mansion_exhibition_1902.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Baron_von_Dervis_mansion_exhibition_1902.jpg",
+   "licence": "Public domain (PD-Layout, PD-RusEmpire, PD-RusEmpire/en, PD-RusEmpire/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Baron_von_Dervis_mansion_exhibition_1902.jpg",
+   "author": "Karl Bulla",
+   "date": "1902-03",
+   "depicts": "Photograph by Karl Bulla, March 1902, von Dervis mansion exhibition, St Petersburg: the tall glass vitrine holding Empress Alexandra Feodorovna's Fabergé eggs and objects",
+   "orig_size": [
+    1252,
+    1746
+   ],
+   "crop": [
+    0,
+    200,
+    1252,
+    1350
+   ],
+   "crop916": [
+    135,
+    0,
+    1117,
+    1746
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Gatchina Palace Fabergé Egg, 1901, surprise.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace_Fabergé_Egg,_1901,_surprise.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Gatchina_Palace_Faberg%C3%A9_Egg%2C_1901%2C_surprise.jpg",
+   "licence": "CC0 (CC-Layout, Cc-zero)",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "museado (Flickr, CC0); object: House of Fabergé, 1901, Walters Art Museum 44.500",
+   "date": "2024-07-25 07:02:46",
+   "depicts": "The surprise of the Gatchina Palace Egg (1901): a gold miniature model of Gatchina Palace; Walters Art Museum",
+   "orig_size": [
+    1800,
+    1350
+   ],
+   "crop": [
+    0,
+    150,
+    1800,
+    1250
+   ],
+   "crop916": [
+    520,
+    0,
+    1279,
+    1350
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Rose Trellis (Fabergé egg) - PS1 44.501 Top DD AT18-014228-tms.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rose_Trellis_(Fabergé_egg)_-_PS1_44.501_Top_DD_AT18-014228-tms.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Rose_Trellis_%28Faberg%C3%A9_egg%29_-_PS1_44.501_Top_DD_AT18-014228-tms.jpg",
+   "licence": "CC0 (CC-Layout, Cc-zero)",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Walters Art Museum photograph (CC0); object: House of Fabergé / Henrik Wigström, 1907, Walters 44.501",
+   "date": "object 1907; photograph uploaded 2025-10-24",
+   "depicts": "Rose Trellis Egg (Fabergé / Henrik Wigström, 1907), top view: green enamel trellis, pink enamel roses, diamonds; Walters Art Museum 44.501. A SURVIVING egg.",
+   "orig_size": [
+    1800,
+    1786
+   ],
+   "crop": [
+    0,
+    100,
+    1800,
+    1686
+   ],
+   "crop916": [
+    398,
+    0,
+    1403,
+    1786
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:QuemaDeSímbolosMonárquicosPetrogrado1917--russiainrevolut00jone-1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:QuemaDeSímbolosMonárquicosPetrogrado1917--russiainrevolut00jone-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/QuemaDeS%C3%ADmbolosMon%C3%A1rquicosPetrogrado1917--russiainrevolut00jone-1.jpg",
+   "licence": "Public domain (PD-Layout, PD-US-expired, PD-US-expired-text, PD-US-expired/en)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:QuemaDeSímbolosMonárquicosPetrogrado1917--russiainrevolut00jone-1.jpg",
+   "author": "Stinton Jones, Russia in Revolution (London, 1917), p.240",
+   "date": "1917-03",
+   "depicts": "Photograph, March 1917, Petrograd: crowds watching imperial/monarchist emblems being burned in the street during the February Revolution (Stinton Jones, Russia in Revolution, 1917)",
+   "orig_size": [
+    2232,
+    1392
+   ],
+   "crop": [
+    0,
+    0,
+    2232,
+    1392
+   ],
+   "crop916": [
+    900,
+    0,
+    1683,
+    1392
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Von Dervis Mansion Exhibition 1902.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Von_Dervis_Mansion_Exhibition_1902.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Von_Dervis_Mansion_Exhibition_1902.jpg",
+   "licence": "Public domain (PD-Layout, PD-RusEmpire, PD-RusEmpire/en, PD-RusEmpire/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Von_Dervis_Mansion_Exhibition_1902.jpg",
+   "author": "Unknown photographer",
+   "date": "1902-03",
+   "depicts": "Photograph, March 1902, von Dervis mansion exhibition, St Petersburg: Dowager Empress Maria Feodorovna's treasures; the tall pyramid vitrine at right holds her Fabergé eggs, among them the Third Imperial Egg (too small to pick out at this size)",
+   "orig_size": [
+    902,
+    665
+   ],
+   "crop": [
+    0,
+    0,
+    902,
+    665
+   ],
+   "crop916": [
+    528,
+    0,
+    902,
+    665
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Alexander Egg.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Alexander_Egg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Alexander_Egg.jpg",
+   "licence": "Public domain (PD-Layout, PD-RusEmpire, PD-RusEmpire/en, PD-RusEmpire/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Alexander_Egg.jpg",
+   "author": "Unknown photographer",
+   "date": "before 1917 (Wikimedia Commons: \"before 1917\")",
+   "depicts": "Photograph, before 1917, unknown photographer: the Alexander III Commemorative Egg (1909) on its stand, a lattice-patterned jewelled egg; one of the six imperial eggs listed as lost",
+   "orig_size": [
+    363,
+    547
+   ],
+   "crop": [
+    0,
+    90,
+    363,
+    457
+   ],
+   "crop916": [
+    27,
+    0,
+    335,
+    547
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Empress Marie Feodorovna of Russia 1885.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Empress_Marie_Feodorovna_of_Russia_1885.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Empress_Marie_Feodorovna_of_Russia_1885.jpg",
+   "licence": "Public domain (PD-Layout, PD-RusEmpire, PD-RusEmpire/en, PD-RusEmpire/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Empress_Marie_Feodorovna_of_Russia_1885.jpg",
+   "author": "Unknown photographer",
+   "date": "circa 1885",
+   "depicts": "Studio photograph, circa 1885: Empress Maria Feodorovna (Dagmar of Denmark), wife of Alexander III, in a pearl tiara, veil and pearl necklaces",
+   "orig_size": [
+    1168,
+    1592
+   ],
+   "crop": [
+    0,
+    150,
+    1168,
+    1050
+   ],
+   "crop916": [
+    80,
+    0,
+    975,
+    1592
+   ]
+  }
+ ],
+ "images_note": "Nine different Commons files, all PD or CC0 read from the API: the two Gatchina Egg photos (Flickr museado, CC0) and the Rose Trellis photo (Walters Art Museum, CC0) are museum-object photographs released CC0, not PD-Art claims on 3-D objects; the rest are photographs PD in their own right (Russian Empire pre-1917, PD-old, PD-US-expired 1917 book). Plain crops + Lanczos only. B08 (363 px source) is enlarged 3.5x and B07 2.9x: soft, over the 1.6x guide, because no larger PD picture of a lost egg or of Maria Feodorovna's 1902 vitrine exists on Commons; B02 1.78x."
+}

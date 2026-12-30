@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B07: "One surfaced in twenty twelve, bought as scrap." -> "Another egg surfaced in twenty twelve, bought as scrap." After "Six missing", "One" sounds like one of the six, leaving five. The Third Egg is not among them. https://en.wikipedia.org/wiki/Third_Imperial_(Faberg%C3%A9_egg)
+2. su vo B09: "All six were hers. Whereabouts unknown." -> "All six were Empress Maria's. Whereabouts unknown." No one has been named, B03 says "empresses" (plural), and the portrait is unlabelled. https://en.wikipedia.org/wiki/Faberg%C3%A9_egg
+
+PICTURES:
+1. B01: "SIX MISSING" sits on the Gatchina Palace egg, which survives at the Walters, so it reads as a missing one. Replace with File:Danish Jubilee Egg.jpg (lost 1903 Royal Danish, Maria's; PD-RusEmpire; only 373x541, so check softness): https://commons.wikimedia.org/wiki/File:Danish_Jubilee_Egg.jpg
+   If used, caption.txt: "a pre-1917 photograph of a lost egg" -> "pre-1917 photographs of two lost eggs".
+
+NOTES (no change needed):
+- Six is the usual count (Hen, Cherub, Necessaire, Mauve, Royal Danish, Alexander III). Some say seven, counting the disputed 1902 Empire Nephrite. No 2025-26 recovery of any of the six found; the stamp holds. https://boingboing.net/2026/07/15/faberge-egg.html
+- B07 is right: the 1902 case is the one in which the Third Egg was later spotted. B03 is Alexandra's case, fine for "empresses".
+- Licences: all PD/CC0 as tagged. Weaker bases: B02 (unknown photographer, PD-old); B01/B04 (third-party Flickr CC0 upload carrying Walters description text; the Walters releases CC0, but I did not confirm these exact files on its site).
+- No wall problems.

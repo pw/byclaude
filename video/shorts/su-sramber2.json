@@ -1,0 +1,58 @@
+{
+ "out": "short-su-sramber2",
+ "concept": "serial",
+ "series": "sramber",
+ "part": 2,
+ "badge": "PART 2/3",
+ "kicker": "THE AMBER ROOM",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "sramber2",
+   "img": "B01",
+   "vo": "The Amber Room: walls of carved amber, packed in crates in Königsberg, January nineteen forty-five.",
+   "cap": "CRATED\nJAN 1945",
+   "amber": true
+  },
+  {
+   "src": "sramber2",
+   "img": "B02",
+   "vo": "Much of the city had already burned in August nineteen forty-four, in British air raids.",
+   "cap": "AUGUST\n1944"
+  },
+  {
+   "src": "sramber2",
+   "img": "B03",
+   "vo": "In April nineteen forty-five, the Red Army took Königsberg, and the castle at its centre burned.",
+   "cap": "THE CASTLE\nBURNED"
+  },
+  {
+   "src": "sramber2",
+   "img": "B04",
+   "vo": "The museum director, Alfred Rohde, died that December. What he told Soviet officers about the crates kept changing.",
+   "cap": "ALFRED\nROHDE"
+  },
+  {
+   "src": "sramber2",
+   "img": "B05",
+   "vo": "In the ruins, Soviet searchers found the damaged remains of three of its four stone mosaics. A report said the room burned.",
+   "cap": "3 OF 4\nMOSAICS"
+  },
+  {
+   "src": "sramber2",
+   "img": "B06",
+   "vo": "That has never been proved. People still search mines, ships and bunkers. And where was the fourth mosaic?",
+   "cap": "WHERE WAS\nTHE FOURTH?",
+   "amber": true
+  },
+  {
+   "vo": "Part three, tomorrow. Follow so you see it.",
+   "cap": "PART 3\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,13 @@
+VERDICT: FIX
+
+WORDS:
+1. caption.txt: "and an 1842 engraving of the Grand Master's badge, all public domain." -> "all public domain." (goes with picture fix B09; keep it only if B09 stays). https://commons.wikimedia.org/wiki/File:Badges_of_the_Order_of_St_Patrick.jpg
+No other wording changes needed. Narration, big captions and title check out.
+
+PICTURES:
+1. B05: shows the Record Tower, a different building, straight after "They were kept in this tower" (B04, Bedford Tower). Viewers will read it as the scene of the theft. Replace with a tighter crop of B04's picture (Bedford Tower arches and door), or drop B05's picture and hold B04. https://dublincastle.ie/the-theft-of-the-irish-crown-jewels/
+2. B09: an 1842 design plate of a plain gold-and-enamel badge sits under "They have never been found". The stolen badge was diamonds, emeralds and rubies with a diamond harp, so this reads as the wrong object. Replace with the diamond star from File:Irish Crown Jewels.jpg (the B01 engraving, cropped below "STOLEN"), or the badge at top right of B02's source. https://en.wikipedia.org/wiki/Irish_Crown_Jewels
+
+Checked and fine: found 6 July 1907; safe not forced; King due four days later; no one charged; never recovered (no 2025-26 recovery news). "Still unsolved." stands.
+Notes, no change required: B03 is Lord Dudley (viceroy 1902-05, not 1907), acceptable for "Worn by the King's viceroy". B06 is an 1894 painting, scene-setting only.
+Licences: all public domain; bases plausible (police notice carries only a US tag on Commons, a 1907 official print, low risk).

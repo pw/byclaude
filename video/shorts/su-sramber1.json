@@ -1,0 +1,58 @@
+{
+ "out": "short-su-sramber1",
+ "concept": "serial",
+ "series": "sramber",
+ "part": 1,
+ "badge": "PART 1/3",
+ "kicker": "THE AMBER ROOM",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "sramber1",
+   "img": "B01",
+   "vo": "This room was made of amber, and it has been missing since nineteen forty-five. This colour photograph is from nineteen seventeen.",
+   "cap": "MISSING\nSINCE 1945",
+   "amber": true
+  },
+  {
+   "src": "sramber1",
+   "img": "B02",
+   "vo": "The king of Prussia gave its panels to Peter the Great in seventeen sixteen, to seal an alliance.",
+   "cap": "A GIFT\nIN 1716"
+  },
+  {
+   "src": "sramber1",
+   "img": "B03",
+   "vo": "In seventeen fifty-five it was moved into the Catherine Palace, near Saint Petersburg.",
+   "cap": "CATHERINE\nPALACE"
+  },
+  {
+   "src": "sramber1",
+   "img": "B04",
+   "vo": "Walls of carved amber, backed with gold leaf and mirrors. People called it the eighth wonder of the world.",
+   "cap": "AMBER, GOLD\nAND MIRRORS"
+  },
+  {
+   "src": "sramber1",
+   "img": "B05",
+   "vo": "In nineteen forty-one, German troops took it apart in thirty-six hours and shipped it to Königsberg Castle.",
+   "cap": "36 HOURS"
+  },
+  {
+   "src": "sramber1",
+   "img": "B06",
+   "vo": "In January nineteen forty-five, its keeper wrote that he was packing it into crates. Where did those crates go?",
+   "cap": "WHERE DID\nIT GO?",
+   "amber": true
+  },
+  {
+   "vo": "Part two, tomorrow. Follow so you see it.",
+   "cap": "PART 2\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,51 @@
+{
+ "out": "short-su-srvoynich3",
+ "concept": "serial",
+ "series": "srvoynich",
+ "part": 3,
+ "badge": "PART 3/3",
+ "kicker": "VOYNICH MANUSCRIPT",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srvoynich3",
+   "img": "B01",
+   "vo": "William Friedman, whose team broke Japan's Purple cipher, spent decades on the Voynich manuscript. He admitted defeat.",
+   "cap": "DECADES\nNO ANSWER",
+   "amber": true
+  },
+  {
+   "src": "srvoynich3",
+   "img": "B02",
+   "vo": "Back in nineteen twenty-one, a professor announced that tiny marks inside each letter hid a Greek shorthand.",
+   "cap": "A SECRET\nSHORTHAND?"
+  },
+  {
+   "src": "srvoynich3",
+   "img": "B03",
+   "vo": "His method was later taken apart. The marks were only cracks in the ink as it dried.",
+   "cap": "ONLY\nCRACKS"
+  },
+  {
+   "src": "srvoynich3",
+   "img": "B04",
+   "vo": "In twenty twenty-five, a playing-card cipher was shown to make text much like this. It still unlocks no page.",
+   "cap": "A CARD\nCIPHER"
+  },
+  {
+   "src": "srvoynich3",
+   "img": "B05",
+   "vo": "The book is at Yale now, its pages perhaps bound out of order. Who wrote it, and what it says, are still unknown.",
+   "cap": "AT YALE"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

@@ -1,0 +1,280 @@
+{
+ "beats": [
+  {
+   "img": "B01",
+   "src": "_src/g01.jpg",
+   "title": "File:Glenn Miller.jpg",
+   "box": [
+    0,
+    0,
+    729,
+    1296
+   ],
+   "mode": "bleed",
+   "depicts": "Glenn Miller, studio portrait used in a 1943 advertisement"
+  },
+  {
+   "img": "B02",
+   "src": "_src/g06.jpg",
+   "title": "File:Corn-Exchange-Bedford-20050921-012.jpg",
+   "box": [
+    560,
+    300,
+    2500,
+    1950
+   ],
+   "mode": "framed",
+   "depicts": "the Corn Exchange, Bedford, England, where his wartime band played; photographed 2005, with his bust in the window and a 1994 plaque"
+  },
+  {
+   "img": "B03",
+   "src": "_src/g02.jpg",
+   "title": "File:Glenn Miller Billboard.jpg",
+   "box": [
+    0,
+    0,
+    1400,
+    1144
+   ],
+   "mode": "framed",
+   "depicts": "Glenn Miller with his trombone, publicity photo used in a 1942 advertisement"
+  },
+  {
+   "img": "B04",
+   "src": "_src/g03.jpg",
+   "title": "File:Glen miller.jpg",
+   "box": [
+    0,
+    0,
+    588,
+    659
+   ],
+   "mode": "framed",
+   "depicts": "Glenn Miller in US Army Air Forces uniform, World War II"
+  },
+  {
+   "img": "B05",
+   "src": "_src/g07.jpg",
+   "title": "File:Soldiers of the 4th U.S. Infantry Division look at the Eiffel Tower in Paris, after the French capital had been... - NARA - 535757.tif",
+   "box": [
+    470,
+    0,
+    1533,
+    1890
+   ],
+   "mode": "bleed",
+   "depicts": "US soldiers in a jeep look at the Eiffel Tower, Paris, 25 August 1944, the day the city was freed"
+  },
+  {
+   "img": "B06",
+   "src": "_src/g07.jpg",
+   "title": "File:Soldiers of the 4th U.S. Infantry Division look at the Eiffel Tower in Paris, after the French capital had been... - NARA - 535757.tif",
+   "box": [
+    700,
+    0,
+    1375,
+    1200
+   ],
+   "mode": "bleed",
+   "depicts": "the same 1944 photo: the Eiffel Tower"
+  },
+  {
+   "img": "B07",
+   "src": "_src/g15.jpg",
+   "title": "File:GlennMillerBustBedford.JPG",
+   "box": [
+    150,
+    250,
+    700,
+    900
+   ],
+   "mode": "framed",
+   "depicts": "bronze bust of Major Glenn Miller on the Corn Exchange, Bedford (photographed 2007)"
+  },
+  {
+   "img": "B08",
+   "src": "_src/g08.jpg",
+   "title": "File:Low clouds over the English Channel (13266234045).jpg",
+   "box": [
+    606,
+    0,
+    1393,
+    1400
+   ],
+   "mode": "bleed",
+   "depicts": "NASA satellite photo of fog and low cloud over the English Channel, 2014 (not the 1944 day)",
+   "label": "SATELLITE VIEW · 2014"
+  },
+  {
+   "img": "B09",
+   "src": "_src/g09.jpg",
+   "title": "File:UC-46A Norseman 3rd ACG c1945.jpg",
+   "box": [
+    330,
+    480,
+    1580,
+    1060
+   ],
+   "mode": "framed",
+   "depicts": "a US Army UC-64A Norseman, the same type of plane, photographed in the Pacific c.1944-45 (not Miller's plane)",
+   "label": "SAME TYPE · NOT HIS PLANE"
+  },
+  {
+   "img": "B10",
+   "src": "_src/g10.png",
+   "title": "File:Noorduyn C-64A Norseman 3-view line drawing.png",
+   "box": [
+    200,
+    0,
+    1500,
+    460
+   ],
+   "mode": "framed",
+   "depicts": "US military 3-view drawing of the C-64A Norseman, side view: one engine, a small cabin"
+  },
+  {
+   "img": "B11",
+   "src": "drawn/route.png",
+   "mode": "drawn",
+   "drawn": "map: Twinwood Farm near Bedford to Paris, a straight dashed line labelled course unknown; Natural Earth coastlines",
+   "data": "Natural Earth 1:10m admin-1 + coastline (public domain); Twinwood Farm 52.152N 0.441W; Paris 48.857N 2.352E; takeoff 13:55 on 15 Dec 1944 (Wikipedia; NWWII Museum)",
+   "depicts": "drawn map, Twinwood Farm to Paris, course unknown"
+  },
+  {
+   "img": "B12",
+   "src": "_src/g08.jpg",
+   "title": "File:Low clouds over the English Channel (13266234045).jpg",
+   "box": [
+    300,
+    100,
+    975,
+    1300
+   ],
+   "mode": "bleed",
+   "depicts": "the same 2014 satellite photo: fog over the Channel, closer",
+   "label": "SATELLITE VIEW · 2014"
+  },
+  {
+   "img": "B13",
+   "src": "drawn/days.png",
+   "mode": "drawn",
+   "drawn": "card: 3 DAYS, took off 15 Dec, reported missing 18 Dec 1944",
+   "data": "took off 15 Dec 1944; Missing Air Crew Report / band told on 18 Dec (Wikipedia; NWWII Museum; classical-music.com)",
+   "depicts": "drawn card: three days"
+  },
+  {
+   "img": "B14",
+   "src": "_src/g03.jpg",
+   "title": "File:Glen miller.jpg",
+   "box": [
+    100,
+    0,
+    500,
+    440
+   ],
+   "mode": "framed",
+   "depicts": "Glenn Miller in Army uniform, closer"
+  },
+  {
+   "img": "B15",
+   "src": "_src/g07.jpg",
+   "title": "File:Soldiers of the 4th U.S. Infantry Division look at the Eiffel Tower in Paris, after the French capital had been... - NARA - 535757.tif",
+   "box": [
+    597,
+    690,
+    1272,
+    1890
+   ],
+   "mode": "bleed",
+   "depicts": "the same 1944 Paris photo: soldiers in the jeep"
+  },
+  {
+   "img": "B16",
+   "src": "drawn/xmas.png",
+   "mode": "drawn",
+   "drawn": "card: 24 December 1944, Christmas Eve, the Army announces Major Glenn Miller is missing",
+   "data": "announcement 24 Dec 1944 (Wikipedia; NWWII Museum)",
+   "depicts": "drawn card: Christmas Eve announcement"
+  },
+  {
+   "img": "B17",
+   "src": "_src/g08.jpg",
+   "title": "File:Low clouds over the English Channel (13266234045).jpg",
+   "box": [
+    1100,
+    0,
+    1800,
+    1245
+   ],
+   "mode": "bleed",
+   "depicts": "the same 2014 satellite photo: fog over the eastern Channel",
+   "label": "SATELLITE VIEW · 2014"
+  },
+  {
+   "img": "B18",
+   "src": "_src/g12.jpg",
+   "title": "File:Lancaster I NG128 Dropping Blockbuster - Duisburg - Oct 14, 1944.jpg",
+   "box": [
+    0,
+    0,
+    583,
+    548
+   ],
+   "mode": "framed",
+   "depicts": "an RAF Lancaster bomber dropping a bomb load, Duisburg, 14 October 1944 (not the 15 December jettison)",
+   "label": "ANOTHER RAID · OCTOBER 1944"
+  },
+  {
+   "img": "B19",
+   "src": "_src/g10.png",
+   "title": "File:Noorduyn C-64A Norseman 3-view line drawing.png",
+   "box": [
+    100,
+    580,
+    1659,
+    1650
+   ],
+   "mode": "framed",
+   "depicts": "the same Norseman drawing, top view: the plane as seen from above"
+  },
+  {
+   "img": "B20",
+   "src": "_src/g13.jpg",
+   "title": "File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "box": [
+    1050,
+    0,
+    2350,
+    2311
+   ],
+   "mode": "bleed",
+   "depicts": "Glenn Miller memorial stone, Grove Street Cemetery, New Haven, with his portrait, photographed 2008"
+  },
+  {
+   "img": "B21",
+   "src": "_src/g13.jpg",
+   "title": "File:GlennMillerMonumentGroveStCemeteryNewHavenCT04152008.JPG",
+   "box": [
+    1000,
+    1100,
+    2450,
+    1880
+   ],
+   "mode": "framed",
+   "depicts": "the same stone: 'Missing in Action - Europe, Dec. 15, 1944'"
+  },
+  {
+   "img": "B22",
+   "src": "_src/g01.jpg",
+   "title": "File:Glenn Miller.jpg",
+   "box": [
+    130,
+    0,
+    859,
+    1296
+   ],
+   "mode": "bleed",
+   "depicts": "the 1943 Glenn Miller portrait again, recropped (loop)"
+  }
+ ]
+}

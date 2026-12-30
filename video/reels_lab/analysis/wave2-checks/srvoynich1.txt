@@ -1,0 +1,14 @@
+VERDICT: FIX
+
+WORDS:
+1. su B06 vo: "Who made it is unknown. But its first page hides a faded name, and the trail leads to an emperor." -> "Who made it is unknown. But a faded name, added long after, sits on page one, and leads toward an emperor." (As written it reads as a clue to the maker; Tepenec, born 1575, is a supposed later owner.) caption.txt: "But a faded name on its first page" -> "But a faded name added long after to its first page". https://en.wikipedia.org/wiki/Voynich_manuscript
+2. su B03 cap: "PLANTS NO ONE\nCAN NAME" -> "PLANTS FEW\nCAN NAME" (a few, e.g. wild pansy, are reasonably identified; same source). The vo is right.
+3. caption.txt (with picture 1): "and a photograph of its fore-edge, all public domain" -> "all public domain".
+
+PICTURES:
+1. B05: Commons tags this photo of a 3-D book edge "PD-Art", which the brief rules invalid. Replace with File:Voynich Manuscript (16).jpg (flat plant page, PD). Actual risk is low: it is a Yale Library image and Yale's open access policy covers public domain material (https://guides.library.yale.edu/openaccess), so keeping it is defensible.
+B01-B04, B06: genuine manuscript pages matching their lines. Note only: B01 opens on nude bathers; drawings are normally allowed, but it could limit reach.
+
+Checked, holds: 2009 Arizona date 1404-1438, calfskin, about 240 pages, no accepted decipherment as of Dec 2026 (2025-26 cipher studies do not read it). Cliffhanger is delivered by part 2. No wall issues.
+
+FYI part 2: the faded name does not match a known Tepenec signature and may have been added later, even fraudulently (same Wikipedia page); "bears a faded name" should not be read as proven ownership.

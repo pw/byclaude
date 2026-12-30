@@ -1,0 +1,18 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B13: "Nobody knew it was missing for three days." -> "Nobody knew Miller was missing for three days." A missing-aircraft report was filed for the plane on 16 December; it was Miller nobody knew about until the 18th. https://www.dennismspragg.com/wp-content/uploads/2025/03/A-Portrait-of-Glenn-Miller.pdf
+2. B13 drawn card: "MISSING · BUT NOBODY KNEW" -> "MILLER GONE · NOBODY KNEW"; "REPORTED MISSING 18 DEC 1944" -> "BAND FOUND HIM GONE 18 DEC". Same source.
+3. caption.txt: "nobody realised it was missing until the band reached Paris three days later" -> "nobody realised Miller was missing until the band reached Paris three days later". Same source.
+
+PICTURES:
+- B18: a Lancaster on the 14 October 1944 Duisburg raid reads as the 15 December jettison. Add an on-picture label: "ANOTHER RAID · OCTOBER 1944".
+- B09: a different Norseman (44-70439, another unit) reads as Miller's. Label: "SAME TYPE · NOT HIS PLANE".
+- B08, B12, B17: a 2014 satellite photo reads as the weather that day. Label each: "SATELLITE VIEW · 2014".
+
+LICENCE: all PD/CC0. B18's Commons basis is weak ("own work by uploader" on a 1944 photo); it looks like an official wartime RAF picture, likely expired Crown copyright, but I did not trace it.
+
+STAMP: holds. No 2025-26 find; the plane and men remain unfound. https://www.military.com/swing-fog-and-a-missing-norseman-glenn-miller-vanished-in-1944
+The bomb theory is disputed (the WWII Museum calls it debunked; others say timing fits), so "never been proved" is fair. https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon https://skeptoid.com/episodes/406
+
+Checked hardest: two cancelled flights, orders, Christmas Eve announcement (all hold). Walls: clear.

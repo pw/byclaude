@@ -1,0 +1,15 @@
+VERDICT: FIX (two small edits)
+
+WORDS:
+1. su vo beat 1: "Three giant Klimts. One fire." -> "Three giant Klimts, lost in war." (cap "ONE\nFIRE" -> "LOST\nIN WAR"). The hook states as fact that fire took all three; beat 9 and the title say that was never proved. https://en.wikipedia.org/wiki/Klimt_University_of_Vienna_Ceiling_Paintings
+2. su cap beat 6: "IMMENDORF\n1943" -> "IMMENDORF\nIN 1672". See B06.
+
+PICTURES:
+B06: a 1672 engraving (moat, older form) under a "1943" caption with "this castle" reads as the wartime building. The castle was remodelled in 1850 and the moat filled in. Keep the picture, use edit 2. https://de.wikipedia.org/wiki/Schloss_Immendorf
+Others are fine. B04 is Philosophy, the first target of the professors' protest; B07 Schubert at the Piano was reported lost at Immendorf; B01 is a period colour reproduction of the Hygieia detail. Note: B04, B05 and B08 show painted nudity (fine art, small reach risk at most).
+
+LICENCE: Commons wikitext read for all 8 files: PD-Art / PD-old on 2-D works, LOC photochrom, Trcka portrait (photographer d. 1940). No weak base that matters.
+
+STAMP: holds. No 2025-26 report of a find or proof; MAK's 2025 Immendorf show and ORF still treat the evidence as inconclusive. https://www.initiative-denkmalschutz.at/berichte/verlorenes-erbe-noe-gustav-klimt-fakultaetsbilder-und-schloss-immendorf/
+
+Checked hardest: 87 protesters and fee repaid; move to Immendorf after the 1943 Secession show (https://www.falter.at/zeitung/20250722/zu-einem-der-groessten-kulturgutverluste-oesterreich); fire 8 May 1945, never proved that they burned. Caption and title are accurate. No wall problems.

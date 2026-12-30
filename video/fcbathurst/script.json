@@ -1,0 +1,402 @@
+{
+ "title": "Returned No More",
+ "subtitle": "Benjamin Bathurst · Perleberg, Prussia · 25 November 1809",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "fast",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A British diplomat vanished from an inn yard.",
+   "cap": "VANISHED",
+   "amber": true,
+   "img": "B01",
+   "picture": "PORTRAIT (watercolour/miniature-style oval), early 19th century, unknown artist: Benjamin Bathurst. A portrait from life before 1809; not the night he vanished. Cropped inside the oval. Cropped inside the oval."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Perleberg, eighteen-oh-nine.",
+   "cap": "PERLEBERG\n1809",
+   "img": "B02",
+   "picture": "ENGRAVING, 1819 (Eckarthisches Tagebuch), probably after a 17th-century view: the town of Perleberg, cropped to the town view only (the title, coat of arms and lower emblem are cut away)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Benjamin Bathurst, under a false name.",
+   "cap": "A FALSE\nNAME",
+   "img": "B03",
+   "picture": "CLOSER CROP of the same early-19th-century portrait of Benjamin Bathurst (same file as B01), cropped inside the oval."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Around nine, his coach was readied.",
+   "cap": "9 P.M.",
+   "img": "B04",
+   "picture": "PAINTING, Alfred Wierusz-Kowalski, 1873-74: a post chaise loaded at a country inn at dusk (a Polish scene). NOT Perleberg, NOT Bathurst's coach; an illustration of a coach being readied at an inn."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "He stepped away, and returned no more.",
+   "cap": "RETURNED\nNO MORE",
+   "img": "B05",
+   "picture": "PICTURE, Eduard Gaertner, 1857: Perleberg's market square with the town hall and St Jacobi church. The real town, painted 48 years later; not the inn and not the night."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Weeks later, his trousers, in a wood.",
+   "cap": "HIS\nTROUSERS",
+   "img": "B06",
+   "picture": "ENGRAVING, Merian workshop, 1652: Perleberg seen from outside, behind trees. The real town long before 1809; NOT the wood near Quitzow where the trousers were found."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "A letter to his wife inside.",
+   "cap": "LETTER TO\nHIS WIFE",
+   "img": "B07",
+   "picture": "PAINTING, Caspar David Friedrich, Winter Landscape, 1811: a fallen tree in snow under a dark sky. A mood picture by a contemporary German painter; NOT the place, NOT the letter."
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "France denied any part.",
+   "cap": "FRANCE\nDENIED IT",
+   "img": "B08",
+   "picture": "DETAIL of Jacques-Louis David's 1812 portrait of Napoleon in his study: the ruler of France, whose government denied any part in the disappearance (Le Moniteur, January 1810)."
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "He was never seen again.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true,
+   "img": "B09",
+   "picture": "TIGHTEST CROP of the same early-19th-century portrait of Benjamin Bathurst (same file as B01), inside the oval."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Benjamin Bathurst (born 18 March 1784), British diplomat (envoy to the Austrian court at Vienna in 1809), disappeared at Perleberg, Prussia, on 25 November 1809, at about 9 pm, while his coach was being prepared in the courtyard of the inn (the White Swan) ('A British diplomat vanished from an inn yard'; 'Perleberg, eighteen-oh-nine')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)",
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://www.gutenberg.org/ebooks/44245"
+   ]
+  },
+  {
+   "claim": "Travelling home from Vienna through Prussia (then a nominal ally of France) towards Hamburg, he used a false identity, the merchant 'Koch', his secretary posing as a courier, fearing French agents ('Benjamin Bathurst, under a false name.')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)",
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://www.gutenberg.org/ebooks/44245"
+   ]
+  },
+  {
+   "claim": "He ordered the horses for about nine that night and went out to oversee the loading/preparation of his carriage ('Around nine, his coach was readied'). Baring-Gould: 'ordered the horses to be ready by nine'; Dash: Mayor's report 'overseeing the preparation of their coach at about 9pm'",
+   "sources": [
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://www.gutenberg.org/ebooks/44245",
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)"
+   ]
+  },
+  {
+   "claim": "The Mayor of Perleberg's report: 'one of the travellers absented himself and returned no more' ('He stepped away, and returned no more'; cap RETURNED NO MORE). The often-told detail that he 'stepped round to the heads of the horses' is Baring-Gould's (1889) and Dash shows it was dramatised, so it is NOT used; Baring-Gould himself adds that no one particularly observed his movements",
+   "sources": [
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://www.gutenberg.org/ebooks/44245"
+   ]
+  },
+  {
+   "claim": "On 16 December 1809 (three weeks later) two women gathering wood in a small (fir) wood near Quitzow, about three miles north of Perleberg, found his trousers ('Weeks later, his trousers, in a wood')",
+   "sources": [
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://www.gutenberg.org/ebooks/44245",
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)"
+   ]
+  },
+  {
+   "claim": "A letter from Bathurst to his wife (a half-finished pencil letter, per Baring-Gould; The Times of 1810: 'a letter in them to his wife') was found in a pocket of the trousers ('A letter to his wife inside')",
+   "sources": [
+    "https://www.gutenberg.org/ebooks/44245",
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)",
+    "https://de.wikisource.org/wiki/Das_Verschwinden_des_Lord_Bathurst_in_Perleberg_im_Jahre_1809"
+   ]
+  },
+  {
+   "claim": "The French government denied any part in the disappearance: Le Moniteur (29 January 1810) rejected the British charge, and when Bathurst's wife went to Paris in 1810 she was assured the French knew nothing of it (Baring-Gould says Napoleon himself; Dash says she was received by Napoleon's ministers) ('France denied any part.'; cap FRANCE DENIED IT)",
+   "sources": [
+    "https://www.gutenberg.org/ebooks/44245",
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)"
+   ]
+  },
+  {
+   "claim": "He was never seen again; no remains have ever been identified as his (a skeleton found in Perleberg in 1852 could not be identified by his sister); Dash (1990): 'I seriously doubt ... that a definitive solution to this famous mystery will now ever be found'; de.wikipedia lists it under unsolved crimes. No 2024-2026 development found (searched 2026-12-30) ('He was never seen again'; 'Still unsolved')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)",
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://de.wikipedia.org/wiki/Benjamin_Bathurst"
+   ]
+  },
+  {
+   "claim": "(caption) His valuable fur coat was found hidden in an outhouse of the Schmidt family, whose son worked as ostler at the inn, on 27 November 1809; the trousers had two bullet holes but no blood (not used in the VO); theories range from robbery by locals to seizure by French agents",
+   "sources": [
+    "https://web.archive.org/web/20160327213218/https://www.mikedash.com/extras/forteana/bb/bb-paper",
+    "https://www.gutenberg.org/ebooks/44245",
+    "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Benjamin Bathurst.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Bathurst.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Benjamin_Bathurst.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Layout, PD-old, PD-old-text)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Bathurst.jpg",
+   "author": "Unknown artist",
+   "date": "early 19th century (Commons: contemporary portrait, artist unknown)",
+   "depicts": "Benjamin Bathurst (1784-1809?), British diplomat: contemporary oval portrait, early 19th century, unknown artist; head and shoulders, dark coat, high white collar and cravat",
+   "orig_size": [
+    1061,
+    1412
+   ],
+   "crop": [
+    180,
+    300,
+    880,
+    960
+   ],
+   "crop916": [
+    210,
+    170,
+    810,
+    1237
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Eckarth 1819 03 Perleberg.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Eckarth_1819_03_Perleberg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eckarth_1819_03_Perleberg.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Layout, PD-US-expired-text, PD-art-category)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Eckarth_1819_03_Perleberg.jpg",
+   "author": "Unknown engraver (Eckarthisches Tagebuch, Zittau, 1819)",
+   "date": "1819",
+   "depicts": "Perleberg, engraved town view titled PERLEBERG, frontispiece of the Eckarthisches Tagebuch for 1819 (probably after a 17th-century model), with an unrelated coat of arms and an emblem of a man with a losing lottery ticket in the lower part",
+   "orig_size": [
+    1525,
+    2261
+   ],
+   "crop": [
+    0,
+    0,
+    1525,
+    820
+   ],
+   "crop916": [
+    430,
+    140,
+    900,
+    976
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Benjamin Bathurst.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Bathurst.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Benjamin_Bathurst.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Layout, PD-old, PD-old-text)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Bathurst.jpg",
+   "author": "Unknown artist",
+   "date": "early 19th century (Commons: contemporary portrait, artist unknown)",
+   "depicts": "Benjamin Bathurst (1784-1809?), British diplomat: contemporary oval portrait, early 19th century, unknown artist; head and shoulders, dark coat, high white collar and cravat",
+   "orig_size": [
+    1061,
+    1412
+   ],
+   "crop": [
+    200,
+    420,
+    860,
+    1040
+   ],
+   "crop916": [
+    250,
+    150,
+    770,
+    1074
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Alfred Kowalski Wierusz - Arrival of a post chaise in a country town - 35507 MNW - National Museum in Warsaw.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Alfred_Kowalski_Wierusz_-_Arrival_of_a_post_chaise_in_a_country_town_-_35507_MNW_-_National_Museum_in_Warsaw.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Alfred_Kowalski_Wierusz_-_Arrival_of_a_post_chaise_in_a_country_town_-_35507_MNW_-_National_Museum_in_Warsaw.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Art, PD-Art/en, PD-Art/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Alfred_Kowalski_Wierusz_-_Arrival_of_a_post_chaise_in_a_country_town_-_35507_MNW_-_National_Museum_in_Warsaw.jpg",
+   "author": "Alfred Wierusz-Kowalski",
+   "date": "1873-1874",
+   "depicts": "Alfred Wierusz-Kowalski, Arrival of a post chaise in a country town, 1873-74, oil painting (National Museum in Warsaw): a coach being loaded at a half-timbered inn at dusk, a crowd around it",
+   "orig_size": [
+    2500,
+    1376
+   ],
+   "crop": [
+    40,
+    30,
+    2460,
+    1330
+   ],
+   "crop916": [
+    680,
+    20,
+    1394,
+    1290
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Rathaus und Pfarrkirche in Perleberg.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rathaus_und_Pfarrkirche_in_Perleberg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Rathaus_und_Pfarrkirche_in_Perleberg.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Art, PD-Art/en, PD-Art/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Rathaus_und_Pfarrkirche_in_Perleberg.jpg",
+   "author": "Eduard Gaertner",
+   "date": "1857",
+   "depicts": "Eduard Gaertner, Town hall and parish church (St Jacobi) in Perleberg, 1857, coloured lithograph/painting: the red-brick town hall, the church spire and the Roland statue on the market square",
+   "orig_size": [
+    2453,
+    3000
+   ],
+   "crop": [
+    0,
+    300,
+    2453,
+    2100
+   ],
+   "crop916": [
+    380,
+    0,
+    2068,
+    3000
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Perleberg-1652-Merian.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Perleberg-1652-Merian.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Perleberg-1652-Merian.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Layout, PD-US-expired-text, PD-old-100-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Perleberg-1652-Merian.jpg",
+   "author": "Matthäus Merian (workshop), Topographia Electoratus Brandenburgici",
+   "date": "1652",
+   "depicts": "Matthäus Merian (workshop), view of Perleberg from outside the town, engraving, 1652: church spire and walls behind a band of trees",
+   "orig_size": [
+    3200,
+    1201
+   ],
+   "crop": [
+    1000,
+    0,
+    3200,
+    1201
+   ],
+   "crop916": [
+    1700,
+    30,
+    2359,
+    1201
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Caspar_David_Friedrich_-_Winterlandschaft_(1811).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Winterlandschaft_(1811).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Caspar_David_Friedrich_-_Winterlandschaft_%281811%29.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Art, PD-Art-two-auto, PD-Art/en)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Winterlandschaft_(1811).jpg",
+   "author": "Caspar David Friedrich",
+   "date": "1811",
+   "depicts": "Caspar David Friedrich, Winter Landscape, 1811, oil painting (Staatliches Museum Schwerin): a fallen, snow-covered tree and stumps under a dark sky (crop leaves out the painting's small walking figure)",
+   "orig_size": [
+    1280,
+    940
+   ],
+   "crop": [
+    0,
+    0,
+    1280,
+    940
+   ],
+   "crop916": [
+    640,
+    0,
+    1169,
+    940
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Art, PD-Art/en, PD-Art/layout)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "author": "Jacques-Louis David",
+   "date": "1812",
+   "depicts": "Detail of the same David portrait (1812): Napoleon's face and uniform",
+   "orig_size": [
+    3079,
+    5135
+   ],
+   "crop": [
+    400,
+    300,
+    2600,
+    1700
+   ],
+   "crop916": [
+    900,
+    350,
+    1800,
+    1950
+   ]
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Benjamin Bathurst.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Bathurst.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Benjamin_Bathurst.jpg",
+   "licence": "Public domain (Cc-pd-mark-footer, PD-Layout, PD-old, PD-old-text)",
+   "licence_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Bathurst.jpg",
+   "author": "Unknown artist",
+   "date": "early 19th century (Commons: contemporary portrait, artist unknown)",
+   "depicts": "Benjamin Bathurst (1784-1809?), British diplomat: contemporary oval portrait, early 19th century, unknown artist; head and shoulders, dark coat, high white collar and cravat",
+   "orig_size": [
+    1061,
+    1412
+   ],
+   "crop": [
+    230,
+    200,
+    830,
+    760
+   ],
+   "crop916": [
+    330,
+    150,
+    780,
+    950
+   ]
+  }
+ ],
+ "images_note": "Six different Commons files, all public domain (PD-old, PD-Art, PD-scan), plain crops + Lanczos only. The Bathurst portrait is used three times (B01, B03, B09: progressively closer crops, all inside the oval, no white corners), David's Napoleon once (B08). No picture of the night exists: the coach (B04) is a Polish 1870s painting and the winter wood (B07) a Friedrich painting, both described as illustrations, not the place. Upscales over the 1.6x guide: B09 2.40x, B02 2.30x, B03 2.08x, B07 2.04x, B01 1.80x, B06 1.64x."
+}

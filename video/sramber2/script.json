@@ -1,0 +1,324 @@
+{
+ "title": "The Amber Room (part 2 of 3)",
+ "subtitle": "Königsberg 1944-45 · the castle ruins · the searches · part 2 of 3",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "sramber",
+ "part": 2,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "The Amber Room: walls of carved amber, packed in crates in Königsberg, January nineteen forty-five.",
+   "cap": "CRATED\nJAN 1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "HAND-COLOURED LANTERN SLIDE (PHOTOGRAPH), 1931, Branson DeCou (UC Santa Cruz Special Collections): the ORIGINAL Amber Room in the Catherine Palace: a corner of amber-panelled walls with mirrored pilasters, gilded cherubs and candelabra along the cornice, a framed stone mosaic on the left wall, a clock on a console table, white-covered chairs. Colours painted on by hand. Taken in the Catherine Palace in 1931, NOT in Königsberg and NOT in crates."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Much of the city had already burned in August nineteen forty-four, in British air raids.",
+   "cap": "AUGUST\n1944",
+   "img": "B02",
+   "picture": "PHOTOGRAPH, August 1944, Fritz Krauskopf: Königsberg after the two Royal Air Force raids at the end of August 1944: burned-out buildings and smoke over the city, the river at centre. No people visible. The Commons file is small (792 px wide): the 9:16 version is the photograph at 1.6x on a plain black canvas, nothing added."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In April nineteen forty-five, the Red Army took Königsberg, and the castle at its centre burned.",
+   "cap": "THE CASTLE\nBURNED",
+   "img": "B03",
+   "picture": "AERIAL PHOTOGRAPH, 1925: central Königsberg from the air; the castle is the large block around a rectangular inner courtyard, the castle tower at one corner, the river Pregel beyond. Taken in 1925, twenty years BEFORE the castle burned; it shows the castle intact."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "The museum director, Alfred Rohde, died that December. What he told Soviet officers about the crates kept changing.",
+   "cap": "ALFRED\nROHDE",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, circa 1910: the west wing of Königsberg Castle with its round north-west tower, seen from the post office; the castle tower's spire behind. NOT a picture of Alfred Rohde (no public-domain photograph of him was found) and taken decades before 1945."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In the ruins, Soviet searchers found the damaged remains of three of its four stone mosaics. A report said the room burned.",
+   "cap": "3 OF 4\nMOSAICS",
+   "img": "B05",
+   "picture": "DETAIL of the same 1931 hand-coloured lantern slide as B01 (9:16 version enlarged 1.6x, so soft): one of the room's four Florentine stone mosaics in its carved amber frame on the right-hand wall, a purple vase below. Which of the four it is has not been established; NOT presented as one of the three found in the ruins, nor as the missing fourth."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "That has never been proved. People still search mines, ships and bunkers. And where was the fourth mosaic?",
+   "cap": "WHERE WAS\nTHE FOURTH?",
+   "amber": true,
+   "img": "B06",
+   "picture": "PHOTOCHROM PRINT, 1890-1900, Library of Congress: the east side of Königsberg Castle, the gatehouse on a square with pedestrians. Decades before the war; NOT a search site. The print's title line at the bottom is cropped out."
+  }
+ ],
+ "end_beat": {
+  "vo": "Part three, tomorrow. Follow so you see it.",
+  "cap": "PART 3\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "The Amber Room's carved-amber walls were being packed into crates in Königsberg in January 1945 (Rohde's letter of 12 January 1945)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.history.com/articles/amber-room-mystery"
+   ]
+  },
+  {
+   "claim": "Königsberg was heavily fire-bombed by the Royal Air Force in late August 1944 (the B02 photograph is Krauskopf's record of the city after those two raids)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://en.wikipedia.org/wiki/Bombing_of_K%C3%B6nigsberg_in_World_War_II",
+    "https://www.historynet.com/amber-room-russia/",
+    "https://commons.wikimedia.org/wiki/File%3AZerst%C3%B6rung_K%C3%B6nigsbergs.jpg"
+   ]
+  },
+  {
+   "claim": "The Red Army took Königsberg in April 1945 (garrison surrendered 9 April 1945)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6nigsberg"
+   ]
+  },
+  {
+   "claim": "Königsberg Castle burned in April 1945 (Soviet burning of the castle; 'engulfed in flames'; Soviet troops levelled what was left)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://skeptoid.com/episodes/4680",
+    "https://www.historicmysteries.com/amber-room-history/",
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room"
+   ]
+  },
+  {
+   "claim": "Alfred Rohde, director of the Königsberg museum / art collections who had charge of the room, stayed in the city and died in December 1945",
+   "sources": [
+    "https://www.historynet.com/amber-room-russia/",
+    "https://historycollection.com/amber-room-lost-treasure-nazi-looting-mystery/"
+   ]
+  },
+  {
+   "claim": "What Rohde told Soviet officers about the crates kept changing: first that they were in the castle's south wing, then the north wing, where he agreed the room had burned",
+   "sources": [
+    "https://www.theartnewspaper.com/1992/01/01/forty-five-years-later-and-theyre-still-hunting-for-the-legendary-amber-room",
+    "https://www.berliner-zeitung.de/article/tagebuecher-des-historikers-brjussow-das-bernsteinzimmer-ist-im-koenigsberger-schloss-verbrannt-die-schatzsucher-jagen-ein-phantom-27291"
+   ]
+  },
+  {
+   "claim": "The room had four Florentine stone mosaics (by Giuseppe Zocchi); Soviet investigators found the remains (ruins) of three of them in the burned Königsberg Castle",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://skeptoid.com/episodes/4680"
+   ]
+  },
+  {
+   "claim": "A Soviet report (Alexander Brusov) concluded the room was destroyed/burned in the castle (9-11 April 1945); this has never been proved and Russian officials have disputed it",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://skeptoid.com/episodes/4680"
+   ]
+  },
+  {
+   "claim": "Searches since have targeted mines (1998 silver-mine claim), ships (Wilhelm Gustloff rumours; 2020 Karlsruhe wreck) and bunkers (Mamerki; 2025 permit to drill at a former SS training ground at Dziemiany, Poland), none successful",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://notesfrompoland.com/2025/08/14/polish-researchers-obtain-permission-to-search-potential-site-of-amber-room-missing-since-wwii/",
+    "https://tvpworld.com/88333597/breakthrough-in-search-for-legendary-amber-room-polish-treasure-hunters-find-underground-anomaly-",
+    "https://www.historynet.com/amber-room-russia/"
+   ]
+  },
+  {
+   "claim": "The fourth mosaic was not among those found in the ruins; it was considered lost until 1997",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://en.wikipedia.org/wiki/Amber_Room"
+   ]
+  },
+  {
+   "claim": "The original Amber Room has never been found; still missing as of late 2026 (a 2025 Polish dig permit at Dziemiany produced no confirmed find; a Nov 2026 survey still lists it as lost)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://unsolvedreport.com/en/famous-lost-treasures-still-missing/",
+    "https://notesfrompoland.com/2025/08/14/polish-researchers-obtain-permission-to-search-potential-site-of-amber-room-missing-since-wwii/",
+    "https://tvpworld.com/88333597/breakthrough-in-search-for-legendary-amber-room-polish-treasure-hunters-find-underground-anomaly-"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Catherine Palace interior - Amber Room (1).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACatherine_Palace_interior_-_Amber_Room_%281%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Catherine_Palace_interior_-_Amber_Room_%281%29.jpg",
+   "licence": "Public domain (PD-old-auto: Branson DeCou d. 1941; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Branson DeCou",
+   "date": "1931",
+   "depicts": "HAND-COLOURED LANTERN SLIDE (PHOTOGRAPH), 1931, Branson DeCou (UC Santa Cruz Special Collections): the ORIGINAL Amber Room in the Catherine Palace: a corner of amber-panelled walls with mirrored pilasters, gilded cherubs and candelabra along the cornice, a framed stone mosaic on the left wall, a clock on a console table, white-covered chairs. Colours painted on by hand. Taken in the Catherine Palace in 1931, NOT in Königsberg and NOT in crates.",
+   "orig_size": [
+    4096,
+    3856
+   ],
+   "crop": [
+    150,
+    150,
+    3950,
+    3700
+   ],
+   "crop916": [
+    250,
+    0,
+    2419,
+    3856
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Zerstörung Königsbergs.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AZerst%C3%B6rung_K%C3%B6nigsbergs.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Zerst%C3%B6rung_K%C3%B6nigsbergs.jpg",
+   "licence": "Public domain (PD-old: Fritz Krauskopf, 1882-1945; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Fritz Krauskopf",
+   "date": "August 1944",
+   "depicts": "PHOTOGRAPH, August 1944, Fritz Krauskopf: Königsberg after the two Royal Air Force raids at the end of August 1944: burned-out buildings and smoke over the city, the river at centre. No people visible. The Commons file is small (792 px wide): the 9:16 version is the photograph at 1.6x on a plain black canvas, nothing added.",
+   "orig_size": [
+    792,
+    547
+   ],
+   "crop": [
+    0,
+    0,
+    792,
+    547
+   ],
+   "crop916": [
+    58,
+    0,
+    733,
+    547
+   ],
+   "note": "images916 = this crop scaled 1.6x (Lanczos) and placed on a plain black 1080x1920 canvas; nothing added to the picture"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Königsberg (Luftaufnahme).JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AK%C3%B6nigsberg_%28Luftaufnahme%29.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG",
+   "licence": "Public domain (PD-old; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Unknown photographer",
+   "date": "1925",
+   "depicts": "AERIAL PHOTOGRAPH, 1925: central Königsberg from the air; the castle is the large block around a rectangular inner courtyard, the castle tower at one corner, the river Pregel beyond. Taken in 1925, twenty years BEFORE the castle burned; it shows the castle intact.",
+   "orig_size": [
+    1770,
+    2111
+   ],
+   "crop": [
+    0,
+    500,
+    1770,
+    1800
+   ],
+   "crop916": [
+    330,
+    300,
+    1349,
+    2111
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Westflügel Königsberger Schloss.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File%3AWestfl%C3%BCgel_K%C3%B6nigsberger_Schloss.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Westfl%C3%BCgel_K%C3%B6nigsberger_Schloss.JPG",
+   "licence": "Public domain (PD-old; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Unknown photographer",
+   "date": "circa 1910",
+   "depicts": "PHOTOGRAPH, circa 1910: the west wing of Königsberg Castle with its round north-west tower, seen from the post office; the castle tower's spire behind. NOT a picture of Alfred Rohde (no public-domain photograph of him was found) and taken decades before 1945.",
+   "orig_size": [
+    2318,
+    1662
+   ],
+   "crop": [
+    0,
+    0,
+    2318,
+    1662
+   ],
+   "crop916": [
+    543,
+    0,
+    1479,
+    1662
+   ],
+   "note": "processed from the 1920-px Commons thumbnail; crops given in original pixels"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Catherine Palace interior - Amber Room (1).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACatherine_Palace_interior_-_Amber_Room_%281%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Catherine_Palace_interior_-_Amber_Room_%281%29.jpg",
+   "licence": "Public domain (PD-old-auto: Branson DeCou d. 1941; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Branson DeCou",
+   "date": "1931",
+   "depicts": "DETAIL of the same 1931 hand-coloured lantern slide as B01 (9:16 version enlarged 1.6x, so soft): one of the room's four Florentine stone mosaics in its carved amber frame on the right-hand wall, a purple vase below. Which of the four it is has not been established; NOT presented as one of the three found in the ruins, nor as the missing fourth.",
+   "orig_size": [
+    4096,
+    3856
+   ],
+   "crop": [
+    1900,
+    1700,
+    3600,
+    3000
+   ],
+   "crop916": [
+    2369,
+    1912,
+    3044,
+    3112
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Koenigsberg Schloss Ostseite 1900.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AKoenigsberg_Schloss_Ostseite_1900.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Koenigsberg_Schloss_Ostseite_1900.jpg",
+   "licence": "Public domain (PD-US-expired, PD-Switzerland-old-unknown, PD-Detroit)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Unknown (Photochrom print, Library of Congress)",
+   "date": "between 1890 and 1900",
+   "depicts": "PHOTOCHROM PRINT, 1890-1900, Library of Congress: the east side of Königsberg Castle, the gatehouse on a square with pedestrians. Decades before the war; NOT a search site. The print's title line at the bottom is cropped out.",
+   "orig_size": [
+    3512,
+    2592
+   ],
+   "crop": [
+    0,
+    0,
+    3512,
+    2488
+   ],
+   "crop916": [
+    1738,
+    0,
+    3110,
+    2438
+   ],
+   "note": "processed from the 1920-px Commons thumbnail; crops given in original pixels"
+  }
+ ],
+ "images_note": "All six pictures are public domain on Wikimedia Commons (licences read from the API 2026-12-30): a 1931 hand-coloured lantern slide of the original room (used twice: wide, then a mosaic detail), Krauskopf's August 1944 photograph of Königsberg, a 1925 aerial view, a c.1910 photograph and an 1890s photochrom of Königsberg Castle; plain crop + Lanczos only; B02's 9:16 is the small original at 1.6x on black."
+}

@@ -1,0 +1,312 @@
+{
+ "title": "The Amber Room (part 1 of 3)",
+ "subtitle": "Berlin 1716 · Tsarskoye Selo 1755 · Königsberg 1941-45 · part 1 of 3",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "sramber",
+ "part": 1,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "This room was made of amber, and it has been missing since nineteen forty-five. This colour photograph is from nineteen seventeen.",
+   "cap": "MISSING\nSINCE 1945",
+   "amber": true,
+   "img": "B01",
+   "picture": "AUTOCHROME (EARLY COLOUR PHOTOGRAPH), June-August 1917, Andrei Zeest, made for the Provisional Government commission recording the Tsarskoye Selo palace interiors: the ORIGINAL Amber Room in the Catherine Palace, a corner of carved amber panels with mirrored pilasters and candle sconces, gilded figures along the cornice, an equestrian statuette on a tall white pedestal at left, a framed stone mosaic on the right wall. The Commons file is a reproduction of the autochrome, so its colours may have shifted. The original room before its loss; never present it as the reconstruction."
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The king of Prussia gave its panels to Peter the Great in seventeen sixteen, to seal an alliance.",
+   "cap": "A GIFT\nIN 1716",
+   "img": "B02",
+   "picture": "OIL PAINTING, 1838, Paul Delaroche: portrait of Peter the Great (1672-1725) in green uniform with the blue sash of the Order of St Andrew, painted more than a century after his death. A later painting of the tsar, NOT a likeness from life and NOT a picture of the 1716 gift."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In seventeen fifty-five it was moved into the Catherine Palace, near Saint Petersburg.",
+   "cap": "CATHERINE\nPALACE",
+   "img": "B03",
+   "picture": "PHOTOGRAPH, 1905 (Spaarnestad collection, Nationaal Archief): the long Baroque facade of the Catherine Palace at Tsarskoye Selo, with Tsar Nicholas II and officers on horseback reviewing troops in front of it. The palace that held the Amber Room from 1755 to 1941; the review is unrelated to the room. NOT a picture of the 1755 move."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Walls of carved amber, backed with gold leaf and mirrors. People called it the eighth wonder of the world.",
+   "cap": "AMBER, GOLD\nAND MIRRORS",
+   "img": "B04",
+   "picture": "HAND-COLOURED LANTERN SLIDE (PHOTOGRAPH), 1931, Branson DeCou (UC Santa Cruz Special Collections): the ORIGINAL Amber Room in the Catherine Palace, then a Soviet museum: amber-panelled walls with mirrored pilasters, gilded carving above, a framed stone mosaic in the centre wall, white-covered chairs. The colours were painted onto the slide by hand and are approximate; the photograph underneath is real. The original room, not the reconstruction."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In nineteen forty-one, German troops took it apart in thirty-six hours and shipped it to Königsberg Castle.",
+   "cap": "36 HOURS",
+   "img": "B05",
+   "picture": "PHOTOCHROM PRINT (colour print made from a black-and-white negative), 1890-1900, Library of Congress: Königsberg Castle, East Prussia: the tall brick castle tower, a round corner tower, the Emperor William I monument in front and a horse tram in the street. The castle where the Amber Room was put on show from 1941; photographed some forty years earlier, NOT in 1941. The print's own title line at the bottom is cropped out."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "In January nineteen forty-five, its keeper wrote that he was packing it into crates. Where did those crates go?",
+   "cap": "WHERE DID\nIT GO?",
+   "amber": true,
+   "img": "B06",
+   "picture": "PHOTOCHROM PRINT, 1890-1900, Library of Congress: the inner courtyard of Königsberg Castle, the castle tower and the castle-church wing around a round lawn. The castle where the room was crated; photographed decades earlier, NOT in 1945, and no crates are in it. The print's title line at the bottom is cropped out."
+  }
+ ],
+ "end_beat": {
+  "vo": "Part two, tomorrow. Follow so you see it.",
+  "cap": "PART 2\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "The Amber Room was a room panelled in carved amber, backed with gold leaf and mirrors (B01 'made of amber'; B04 'with gold leaf and mirrors')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.historyhit.com/facts-about-the-lost-amber-room/",
+    "https://www.historicmysteries.com/amber-room-history/"
+   ]
+  },
+  {
+   "claim": "Zeest's autochromes of the Catherine Palace interiors, including the Amber Room, were made in June-August 1917 ('This colour photograph is from nineteen seventeen')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File%3AAndrey_Zeest_-_Amber_Room_%28autochrome%29.jpg",
+    "https://en.wikipedia.org/wiki/Amber_Room"
+   ]
+  },
+  {
+   "claim": "In January 1945 (12 January) museum director Alfred Rohde wrote that the room was being crated; it has been missing since 1945 ('missing since nineteen forty-five')",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.history.com/articles/amber-room-mystery",
+    "https://en.wikipedia.org/wiki/Amber_Room"
+   ]
+  },
+  {
+   "claim": "In 1716 King Frederick William I of Prussia gave the room (its panels) to Peter the Great, forging a Russo-Prussian alliance against Sweden",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.history.com/articles/amber-room-mystery",
+    "https://www.historyhit.com/facts-about-the-lost-amber-room/",
+    "https://www.rferl.org/a/what-happened-to-russias-amber-room/30875488.html"
+   ]
+  },
+  {
+   "claim": "In 1755 Empress Elizabeth had the room moved to and enlarged in the Catherine Palace (the Great Palace) at Tsarskoye Selo, near St Petersburg",
+   "sources": [
+    "https://www.smithsonianmag.com/history/a-brief-history-of-the-amber-room-160940121/",
+    "https://mymodernmet.com/the-amber-room/",
+    "https://news.artnet.com/art-world/the-hunt-amber-room-2556378",
+    "https://www.rferl.org/a/1084757.html"
+   ]
+  },
+  {
+   "claim": "It was called the 'Eighth Wonder of the World'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.historyhit.com/facts-about-the-lost-amber-room/",
+    "https://www.historicmysteries.com/amber-room-history/",
+    "https://www.history.com/articles/amber-room-mystery"
+   ]
+  },
+  {
+   "claim": "In 1941 German troops (Army Group North) dismantled it within 36 hours and shipped it to Königsberg, where it was reassembled and shown in the castle (arrived 14 October 1941)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.history.com/articles/amber-room-mystery",
+    "https://www.historyhit.com/facts-about-the-lost-amber-room/"
+   ]
+  },
+  {
+   "claim": "In January 1945 its keeper, Königsberg museum director Alfred Rohde, wrote that he was packing the room into crates (12 January 1945 letter). NOT claimed as the last record: Rohde later told Soviet investigators the crates stayed in the castle until about 5 April 1945 (Scott-Clark & Levy); Wikipedia says documentation ends August 1944",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room",
+    "https://www.history.com/articles/amber-room-mystery",
+    "https://prussia.online/Data/Book/th/the-amber-room-the-fate-of-the-worlds-greatest-lost-treasure/Scott-Clark%20C.,%20Levy%20A.%20The%20Amber%20Room%20(2004),%20OCR.pdf"
+   ]
+  },
+  {
+   "claim": "The original Amber Room has never been found; still missing as of late 2026 (a 2025 Polish dig permit at Dziemiany produced no confirmed find; a Nov 2026 survey still lists it as lost)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amber_Room",
+    "https://unsolvedreport.com/en/famous-lost-treasures-still-missing/",
+    "https://notesfrompoland.com/2025/08/14/polish-researchers-obtain-permission-to-search-potential-site-of-amber-room-missing-since-wwii/",
+    "https://tvpworld.com/88333597/breakthrough-in-search-for-legendary-amber-room-polish-treasure-hunters-find-underground-anomaly-"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Andrey Zeest - Amber Room (autochrome).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAndrey_Zeest_-_Amber_Room_%28autochrome%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Andrey_Zeest_-_Amber_Room_%28autochrome%29.jpg",
+   "licence": "Public domain (PD-RusEmpire, PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Andrei Andreyevich Zeest",
+   "date": "June-August 1917",
+   "depicts": "AUTOCHROME (EARLY COLOUR PHOTOGRAPH), June-August 1917, Andrei Zeest, made for the Provisional Government commission recording the Tsarskoye Selo palace interiors: the ORIGINAL Amber Room in the Catherine Palace, a corner of carved amber panels with mirrored pilasters and candle sconces, gilded figures along the cornice, an equestrian statuette on a tall white pedestal at left, a framed stone mosaic on the right wall. The Commons file is a reproduction of the autochrome, so its colours may have shifted. The original room before its loss; never present it as the reconstruction.",
+   "orig_size": [
+    1244,
+    1600
+   ],
+   "crop": [
+    0,
+    150,
+    1244,
+    1150
+   ],
+   "crop916": [
+    172,
+    0,
+    1072,
+    1600
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Peter der-Grosse 1838.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3APeter_der-Grosse_1838.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Peter_der-Grosse_1838.jpg",
+   "licence": "Public domain (PD-Art, PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Paul Delaroche",
+   "date": "1838",
+   "depicts": "OIL PAINTING, 1838, Paul Delaroche: portrait of Peter the Great (1672-1725) in green uniform with the blue sash of the Order of St Andrew, painted more than a century after his death. A later painting of the tsar, NOT a likeness from life and NOT a picture of the 1716 gift.",
+   "orig_size": [
+    894,
+    1200
+   ],
+   "crop": [
+    0,
+    0,
+    894,
+    700
+   ],
+   "crop916": [
+    118,
+    0,
+    793,
+    1200
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Vorstenhuizen, Rusland, SFA003018904.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AVorstenhuizen%2C_Rusland%2C_SFA003018904.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Vorstenhuizen%2C_Rusland%2C_SFA003018904.jpg",
+   "licence": "Public domain (PD-anon-70-EU, PD-US)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Unknown photographer (Spaarnestad collection, Nationaal Archief)",
+   "date": "1905",
+   "depicts": "PHOTOGRAPH, 1905 (Spaarnestad collection, Nationaal Archief): the long Baroque facade of the Catherine Palace at Tsarskoye Selo, with Tsar Nicholas II and officers on horseback reviewing troops in front of it. The palace that held the Amber Room from 1755 to 1941; the review is unrelated to the room. NOT a picture of the 1755 move.",
+   "orig_size": [
+    3955,
+    2629
+   ],
+   "crop": [
+    0,
+    0,
+    3955,
+    2629
+   ],
+   "crop916": [
+    0,
+    0,
+    1479,
+    2629
+   ],
+   "note": "processed from the 3840-px Commons thumbnail; crops given in original pixels"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Catherine Palace interior - Amber Room (2).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACatherine_Palace_interior_-_Amber_Room_%282%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Catherine_Palace_interior_-_Amber_Room_%282%29.jpg",
+   "licence": "Public domain (PD-old-auto: Branson DeCou d. 1941; CC-PD-Mark)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Branson DeCou",
+   "date": "1931",
+   "depicts": "HAND-COLOURED LANTERN SLIDE (PHOTOGRAPH), 1931, Branson DeCou (UC Santa Cruz Special Collections): the ORIGINAL Amber Room in the Catherine Palace, then a Soviet museum: amber-panelled walls with mirrored pilasters, gilded carving above, a framed stone mosaic in the centre wall, white-covered chairs. The colours were painted onto the slide by hand and are approximate; the photograph underneath is real. The original room, not the reconstruction.",
+   "orig_size": [
+    4096,
+    3864
+   ],
+   "crop": [
+    150,
+    150,
+    3950,
+    3650
+   ],
+   "crop916": [
+    1000,
+    0,
+    3173,
+    3864
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Castle tower and Emperor William's Monument, Konigsberg, East Prussia, Germany (i.e., Kaliningrad, Kaliningradskai︠a︡ oblastʹ, Russia)-LCCN2002714011.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3ACastle_tower_and_Emperor_William%27s_Monument%2C_Konigsberg%2C_East_Prussia%2C_Germany_%28i.e.%2C_Kaliningrad%2C_Kaliningradskai%EF%B8%A0a%EF%B8%A1_oblast%CA%B9%2C_Russia%29-LCCN2002714011.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Castle_tower_and_Emperor_William%27s_Monument%2C_Konigsberg%2C_East_Prussia%2C_Germany_%28i.e.%2C_Kaliningrad%2C_Kaliningradskai%EF%B8%A0a%EF%B8%A1_oblast%CA%B9%2C_Russia%29-LCCN2002714011.jpg",
+   "licence": "Public domain (PD-US-expired, PD-1923; Library of Congress Photochrom)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Detroit Publishing Co. / Photoglob (Photochrom print)",
+   "date": "between 1890 and 1900",
+   "depicts": "PHOTOCHROM PRINT (colour print made from a black-and-white negative), 1890-1900, Library of Congress: Königsberg Castle, East Prussia: the tall brick castle tower, a round corner tower, the Emperor William I monument in front and a horse tram in the street. The castle where the Amber Room was put on show from 1941; photographed some forty years earlier, NOT in 1941. The print's own title line at the bottom is cropped out.",
+   "orig_size": [
+    2716,
+    3623
+   ],
+   "crop": [
+    0,
+    700,
+    2716,
+    2600
+   ],
+   "crop916": [
+    330,
+    0,
+    2299,
+    3500
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Königsberg Castle courtyard.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File%3AK%C3%B6nigsberg_Castle_courtyard.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/K%C3%B6nigsberg_Castle_courtyard.jpg",
+   "licence": "Public domain (PD-US-expired, PD-Switzerland-old-unknown, PD-Detroit)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+   "author": "Unknown (Photochrom print, Library of Congress)",
+   "date": "between 1890 and 1900",
+   "depicts": "PHOTOCHROM PRINT, 1890-1900, Library of Congress: the inner courtyard of Königsberg Castle, the castle tower and the castle-church wing around a round lawn. The castle where the room was crated; photographed decades earlier, NOT in 1945, and no crates are in it. The print's title line at the bottom is cropped out.",
+   "orig_size": [
+    3482,
+    2572
+   ],
+   "crop": [
+    0,
+    0,
+    3482,
+    2474
+   ],
+   "crop916": [
+    272,
+    0,
+    1663,
+    2474
+   ],
+   "note": "processed from the 1920-px Commons thumbnail; crops given in original pixels"
+  }
+ ],
+ "images_note": "All six pictures are public domain on Wikimedia Commons (licences read from the API 2026-12-30): a 1917 autochrome and a 1931 hand-coloured lantern slide of the original room, an 1838 Delaroche painting, a 1905 photograph of the Catherine Palace and two 1890s Library of Congress photochroms of Königsberg Castle; plain crop + Lanczos only."
+}

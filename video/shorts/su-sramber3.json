@@ -1,0 +1,52 @@
+{
+ "out": "short-su-sramber3",
+ "concept": "serial",
+ "series": "sramber",
+ "part": 3,
+ "badge": "PART 3/3",
+ "kicker": "THE AMBER ROOM",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "sramber3",
+   "img": "B01",
+   "vo": "This Amber Room is a copy, finished in two thousand three. The original disappeared in nineteen forty-five.",
+   "cap": "A COPY",
+   "amber": true
+  },
+  {
+   "src": "sramber3",
+   "img": "B02",
+   "vo": "The original had four stone mosaics. Three turned up broken in the castle ruins. The fourth surfaced in Bremen, Germany, in nineteen ninety-seven.",
+   "cap": "FOUND\n1997"
+  },
+  {
+   "src": "sramber3",
+   "img": "B03",
+   "vo": "It was Touch and Smell, apparently taken from the room in nineteen forty-one. Germany returned it to Russia in two thousand.",
+   "cap": "RETURNED\n2000"
+  },
+  {
+   "src": "sramber3",
+   "img": "B04",
+   "vo": "Craftsmen spent twenty-four years remaking the room from old black-and-white photographs, helped by money from a German company.",
+   "cap": "24 YEARS"
+  },
+  {
+   "src": "sramber3",
+   "img": "B05",
+   "vo": "The copy stands where the original stood until nineteen forty-one. Where the original amber went has never been proved.",
+   "cap": "WHERE IS\nTHE AMBER?",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

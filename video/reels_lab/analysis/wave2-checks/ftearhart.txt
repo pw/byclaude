@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B05: "she set out around the world in this plane." -> "she set out around the world in a Lockheed Electra." B05 shows her face and riveted metal; no viewer can see a plane.
+2. caption.txt: "an expedition to Nikumaroro found that a long-suspected object there was not the Electra." -> "an expedition to Nikumaroro concluded that a long-suspected object there was likely a mass of trees, not her plane." Purdue said "no conclusive evidence" and "likely a collection of large trees": https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis
+
+PICTURES: none need replacing once line 1 is fixed. (A 9:16 re-crop of B05 cannot show a recognisable plane; even the original shows only engine and fuselage skin.)
+
+FOOTAGE: watched all five clips and sampled the full newsreel (title card "Earhart Hops Foggy Pacific in 18 Hours, Oakland"). Vega landing, her atop it with flowers, crowd, her speaking: all read as 1935 beside their lines. B01 opens on the 1937 sentence, but B02 dates the film at once. B08 (B01's shot again) under "never found" does not read as search footage.
+
+LICENCE: all four Commons files are tagged public domain. Newsreel: the tag says "no notice" on a YouTube copy; the firmer basis is MCA's deed of Universal Newsreel to the US government (https://unwritten-record.blogs.archives.gov/2013/12/30/universal-newsreels-national-archives/). B05 is the weakest: an Underwood & Underwood agency photo resting on a "no notice" tag; plausible, not proven. B06, B07 are US government.
+
+STAMP: still unsolved. No accepted find in searches to 30 December; the October 2026 expedition found no wreckage.
+
+Checked and holding: 1935 first Hawaii-mainland solo; the "cannot see you" log line (7:42 entry); Lae-Howland 2,556 miles; search to July 19.

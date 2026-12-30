@@ -1,0 +1,772 @@
+{
+ "title": "The Vela Flash",
+ "subtitle": "South Atlantic / southern Indian Ocean · 22 September 1979",
+ "voice": "onyx",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "sprint",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "A satellite like this saw a flash that looked nuclear.",
+   "cap": "LOOKED\nNUCLEAR",
+   "amber": true,
+   "img": "B01",
+   "picture": "PHOTOGRAPH, c. 1967, U.S. Department of Energy (historical collection): an Advanced Vela nuclear detection satellite built by TRW, one of the pair launched in 1967, on its stand in a hangar with two TRW technicians and the launch fairing beside it. The same Advanced Vela design as satellite 6911 (launched 1969) that recorded the 1979 flash, but NOT that satellite and NOT 1979. [crop: the whole satellite, top to stand, a technician's arm at left]"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "September twenty-second, nineteen seventy-nine. Somewhere off southern Africa.",
+   "cap": "SEPTEMBER 22\n1979",
+   "img": "B02",
+   "picture": "CODE-DRAWN MAP (our own graphic): the South Atlantic and southern Indian Ocean between Africa and Antarctica, an amber marker at about 47°S 40°E labelled POSSIBLE SITE / NEAR 47°S 40°E (dot in a dashed ring), a small marker for Ascension Island, header 22 SEPTEMBER 1979 · 00:53 UTC. An inferred, unconfirmed position: the satellite optics could only place the flash within an area thousands of km across."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Velas were launched in pairs.",
+   "cap": "IN PAIRS",
+   "img": "B03",
+   "picture": "DRAWING (artist's conception), c. 1964, U.S. Department of Energy collection: two early Vela satellites separating from each other in space, Earth and the Sun's disc behind, drawn in high-contrast negative style. An illustration of an earlier generation, not a photograph and not the 1979 satellite. [crop: the two drawn satellites drifting apart]"
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "They watched for banned nuclear tests.",
+   "cap": "NUCLEAR\nTESTS",
+   "img": "B04",
+   "picture": "PHOTOGRAPH, 1963, U.S. Department of Energy collection: the first pair of Vela nuclear burst detection satellites stacked one on top of the other on a test stand before their October 1963 launch. First generation, not the 1979 satellite. [crop: the upper satellite of the stacked pair]"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "A nuclear blast in the air flashes twice.",
+   "cap": "FLASHES\nTWICE",
+   "img": "B05",
+   "picture": "PHOTOGRAPH (Rapatronic camera), 1952, U.S. Air Force: the fireball of a U.S. 'Tumbler-Snapper' tower test in Nevada less than a millisecond after detonation, with 'rope trick' spikes below. An example of a nuclear fireball's first instants, NOT the 1979 event. [whole photograph, framed on the dark ground at 1.17x; label burned in at top: '1952 TEST · NOT 1979']"
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "One sharp flash, then a slower glow.",
+   "cap": "SLOWER\nGLOW",
+   "img": "B06",
+   "picture": "PHOTOGRAPH (Rapatronic camera), 1952, U.S. Air Force: the fireball of a U.S. 'Tumbler-Snapper' tower test in Nevada less than a millisecond after detonation, with 'rope trick' spikes below. An example of a nuclear fireball's first instants, NOT the 1979 event. [tighter: the fireball alone, framed at 1.6x; label burned in at top: '1952 TEST · NOT 1979']"
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "That night, the satellite's two sensors recorded this.",
+   "cap": "TWO\nSENSORS",
+   "img": "B07",
+   "picture": "DOCUMENT (instrument plot), U.S. Government: the light patterns recorded by the pair of bhangmeter sensors on Vela satellite 6911 on 22 September 1979, two curves of amplitude against time in milliseconds, each with two humps, marked '22 SEP 79' and '6911'. The actual 1979 record, a photocopy-quality scan. [whole plot, both sensors' curves, framed at 1.6x]"
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "The Velas had seen forty-one double flashes before.",
+   "cap": "41",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, 1960s, U.S. Department of Energy collection: two technicians testing a stacked pair of Vela satellites (stress and strain test with a duplicate vehicle on top). An early Vela pair, not the 1979 satellite. [crop: the stacked satellites under test]"
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "Every one had been a nuclear test.",
+   "cap": "NUCLEAR\nTEST",
+   "img": "B09",
+   "picture": "PHOTOGRAPH, 1960s, U.S. Department of Energy collection: a technician leaning in over the open frame and solar panels of a Vela satellite during assembly (AEC/DOD nuclear detection programme). Not the 1979 satellite. [crop: solar panels and the open frame, the technician at right]"
+  },
+  {
+   "id": "B10",
+   "vtype": "still",
+   "vo": "But no country announced a test.",
+   "cap": "NO COUNTRY",
+   "amber": true,
+   "img": "B10",
+   "picture": "PHOTOGRAPH, 4 May 2021, U.S. Space Force (Van Ha): a full-scale MODEL of a Vela satellite being unveiled at Los Angeles Air Force Base; the crop shows only the model's solar-cell panels and fittings, no people. A modern model, not a flown satellite. [crop: the model's panels and a fitting only, no people]"
+  },
+  {
+   "id": "B11",
+   "vtype": "still",
+   "vo": "Hydrophones near Ascension Island picked up signals.",
+   "cap": "ASCENSION\nISLAND",
+   "img": "B11",
+   "picture": "PHOTOGRAPH, 2002-03, NASA astronaut photo from the International Space Station: Ascension Island in the South Atlantic, seen from orbit. A modern view of the island, not 1979. [crop: the island's western half and its coast]"
+  },
+  {
+   "id": "B12",
+   "vtype": "still",
+   "vo": "Navy scientists traced them",
+   "cap": "NAVY\nSCIENTISTS",
+   "img": "B12",
+   "picture": "SATELLITE IMAGE, 5 May 2009, NASA EO-1: the Prince Edward Islands in the southern Indian Ocean, small Prince Edward Island at the top and larger Marion Island below, under streaks of cloud. A 2009 view of the islands, not 1979. [whole image, framed: both islands]"
+  },
+  {
+   "id": "B13",
+   "vtype": "still",
+   "vo": "to near the Prince Edward Islands.",
+   "cap": "PRINCE EDWARD\nISLANDS",
+   "img": "B13",
+   "picture": "SATELLITE IMAGE, 5 May 2009, NASA EO-1: the Prince Edward Islands in the southern Indian Ocean, small Prince Edward Island at the top and larger Marion Island below, under streaks of cloud. A 2009 view of the islands, not 1979. [crop: Marion Island, the larger of the two]"
+  },
+  {
+   "id": "B14",
+   "vtype": "still",
+   "vo": "Then came the doubts.",
+   "cap": "DOUBTS",
+   "amber": true,
+   "img": "B14",
+   "picture": "PHOTOGRAPH, 1977, official presidential portrait of Jimmy Carter, President of the United States 1977-81, before a flag. A portrait, not taken during the Vela events. [crop: head and shoulders]"
+  },
+  {
+   "id": "B15",
+   "vtype": "still",
+   "vo": "Carter's science adviser called in a panel.",
+   "cap": "A PANEL",
+   "img": "B15",
+   "picture": "PHOTOGRAPH, 1977, official presidential portrait of Jimmy Carter, President of the United States 1977-81, before a flag. A portrait, not taken during the Vela events. [crop: the face]"
+  },
+  {
+   "id": "B16",
+   "vtype": "still",
+   "vo": "In nineteen eighty, it reported: probably not nuclear.",
+   "cap": "PROBABLY\nNOT",
+   "img": "B16",
+   "picture": "CODE-DRAWN CARD (our own graphic): header PANEL FOR THE PRESIDENT'S SCIENCE OFFICE · 1980, big amber PROBABLY NOT, below \"...FROM A NUCLEAR EXPLOSION\" (the report's words). A card, not a document facsimile."
+  },
+  {
+   "id": "B17",
+   "vtype": "still",
+   "vo": "Maybe a tiny meteoroid had hit the satellite.",
+   "cap": "METEOROID",
+   "img": "B17",
+   "picture": "PHOTOGRAPH, 1960s, U.S. Department of Energy collection: two technicians working on the open frame of a Vela satellite, its instruments visible inside (Sandia logic systems, Los Alamos detectors). Not the 1979 satellite. [crop: the open satellite frame and instruments]"
+  },
+  {
+   "id": "B18",
+   "vtype": "still",
+   "vo": "The satellite was ten years old.",
+   "cap": "TEN YEARS\nOLD",
+   "img": "B18",
+   "picture": "PHOTOGRAPH, c. 1967, U.S. Department of Energy (historical collection): an Advanced Vela nuclear detection satellite built by TRW, one of the pair launched in 1967, on its stand in a hangar with two TRW technicians and the launch fairing beside it. The same Advanced Vela design as satellite 6911 (launched 1969) that recorded the 1979 flash, but NOT that satellite and NOT 1979. [crop: the satellite's body with the TRW label (same design as 6911, photographed 1967)]"
+  },
+  {
+   "id": "B19",
+   "vtype": "still",
+   "vo": "But others in government believed it was nuclear.",
+   "cap": "BELIEVED\nNUCLEAR",
+   "amber": true,
+   "img": "B19",
+   "picture": "DOCUMENT (instrument plot), U.S. Government: the light patterns recorded by the pair of bhangmeter sensors on Vela satellite 6911 on 22 September 1979, two curves of amplitude against time in milliseconds, each with two humps, marked '22 SEP 79' and '6911'. The actual 1979 record, a photocopy-quality scan. [crop: the second sensor's curve, framed at 1.6x]"
+  },
+  {
+   "id": "B20",
+   "vtype": "still",
+   "vo": "Many experts now think it was a test.",
+   "cap": "A TEST",
+   "img": "B20",
+   "picture": "CODE-DRAWN MAP (our own graphic), closer view: the southern tip of Africa, the Prince Edward Islands marked, an amber dot in a dashed ring labelled POSSIBLE SITE / NEAR 47°S 40°E. An inferred, unconfirmed position, not a confirmed test site."
+  },
+  {
+   "id": "B21",
+   "vtype": "still",
+   "vo": "No country has ever claimed it.",
+   "cap": "NEVER\nCLAIMED",
+   "img": "B21",
+   "picture": "PHOTOGRAPH, 1963, U.S. Department of Energy collection: the first pair of Vela nuclear burst detection satellites stacked one on top of the other on a test stand before their October 1963 launch. First generation, not the 1979 satellite. [crop: the lower satellite of the stacked pair and its stand legs]"
+  },
+  {
+   "id": "B22",
+   "vtype": "still",
+   "vo": "Officially, what made it was never confirmed.",
+   "cap": "NEVER\nCONFIRMED",
+   "amber": true,
+   "img": "B22",
+   "picture": "DOCUMENT (instrument plot), U.S. Government: the light patterns recorded by the pair of bhangmeter sensors on Vela satellite 6911 on 22 September 1979, two curves of amplitude against time in milliseconds, each with two humps, marked '22 SEP 79' and '6911'. The actual 1979 record, a photocopy-quality scan. [crop: the first sensor's curve, framed at 1.6x]"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 22 September 1979 (00:53 UTC) the U.S. Vela satellite 6911 (Vela 5B) recorded a double flash of light; such a double flash is the signature of an atmospheric nuclear explosion ('A satellite like this saw a flash that looked nuclear', 'September twenty-second, nineteen seventy-nine', 'That night')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test",
+    "https://scienceandglobalsecurity.org/archive/2017/11/the_22_september_1979_vela_inc.html",
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/"
+   ]
+  },
+  {
+   "claim": "B01/B18 picture: the satellite shown is an Advanced Vela photographed c. 1967; Vela 5B/6911 (launched 23 May 1969) was of the same Advanced Vela design ('A satellite like this')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_(satellite)",
+    "https://commons.wikimedia.org/wiki/File:HD.6D.927_(10405785575).jpg"
+   ]
+  },
+  {
+   "claim": "The flash was located in the far southern Indian Ocean / South Atlantic, roughly midway between Africa and Antarctica, at about 47°S 40°E ('Somewhere off southern Africa'; the optics could only place it within an area thousands of km across)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/",
+    "https://scienceandglobalsecurity.org/archive/sgs25wright.pdf"
+   ]
+  },
+  {
+   "claim": "Vela satellites were launched in pairs ('Velas were launched in pairs')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_(satellite)",
+    "https://commons.wikimedia.org/wiki/File:HD.6D.931_(10405827416).jpg"
+   ]
+  },
+  {
+   "claim": "The Velas were built to detect nuclear explosions banned by the 1963 Partial Test Ban Treaty ('They watched for banned nuclear tests')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_(satellite)",
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/",
+    "https://en.wikipedia.org/wiki/Vela_incident"
+   ]
+  },
+  {
+   "claim": "An atmospheric nuclear explosion produces a double flash: a short, intense first flash (about a millisecond) followed by a longer, slower second emission ('A nuclear blast in the air flashes twice', 'One sharp flash, then a slower glow')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bhangmeter",
+    "https://en.wikipedia.org/wiki/Vela_(satellite)"
+   ]
+  },
+  {
+   "claim": "Vela 6911 carried two bhangmeter (optical) sensors, and both recorded the double flash; the B07/B19/B22 picture is that record ('the satellite's two sensors recorded this')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://scienceandglobalsecurity.org/archive/2017/11/the_22_september_1979_vela_inc.html",
+    "https://commons.wikimedia.org/wiki/File:Vela_Double_Flash_22_Sep_1979.png"
+   ]
+  },
+  {
+   "claim": "The Vela satellites had detected 41 earlier double flashes, all caused by (confirmed) nuclear tests ('The Velas had seen forty-one double flashes before', 'Every one had been a nuclear test')",
+   "sources": [
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/",
+    "https://en.wikipedia.org/wiki/Vela_incident"
+   ]
+  },
+  {
+   "claim": "No country announced or claimed a test ('But no country announced a test', 'No country has ever claimed it')",
+   "sources": [
+    "https://explorersweb.com/exploration-mysteries-the-vela-incident/",
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/"
+   ]
+  },
+  {
+   "claim": "Three MILS hydrophones at Ascension Island recorded acoustic signals matching the time and estimated place of the flash ('Hydrophones near Ascension Island picked up signals')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://digitalarchive.wilsoncenter.org/document/116758"
+   ]
+  },
+  {
+   "claim": "The Naval Research Laboratory analysed the hydroacoustic data and placed the source near the Prince Edward Islands ('Navy scientists traced them to near the Prince Edward Islands'; a source area, not the islands themselves)",
+   "sources": [
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test",
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://digitalarchive.wilsoncenter.org/document/116758"
+   ]
+  },
+  {
+   "claim": "The panel was commissioned by Frank Press, President Carter's science adviser and head of the Office of Science and Technology Policy, and chaired by Jack Ruina ('Carter's science adviser called in a panel')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test"
+   ]
+  },
+  {
+   "claim": "Reporting in 1980 (May-July), the panel judged the signal 'probably not from a nuclear explosion' ('In nineteen eighty, it reported: probably not nuclear')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/",
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test"
+   ]
+  },
+  {
+   "claim": "The panel's leading alternative was a small meteoroid striking the satellite (NSA summary also gives sunlight reflected from a meteoroid or debris) ('Maybe a tiny meteoroid had hit the satellite')",
+   "sources": [
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/",
+    "https://scienceandglobalsecurity.org/archive/2017/11/the_22_september_1979_vela_inc.html",
+    "https://en.wikipedia.org/wiki/Vela_incident"
+   ]
+  },
+  {
+   "claim": "Vela 6911 was about ten years old (launched May 1969), past its design life ('The satellite was ten years old')",
+   "sources": [
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test",
+    "https://en.wikipedia.org/wiki/Vela_(satellite)"
+   ]
+  },
+  {
+   "claim": "Others inside the U.S. government believed it was nuclear: the Naval Research Laboratory, a DIA vice director (Jack Varona: 'the weight of the evidence pointed towards a nuclear event'), Los Alamos scientists, and an October 1979 CIA-sponsored panel ('But others in government believed it was nuclear')",
+   "sources": [
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test",
+    "https://en.wikipedia.org/wiki/Vela_incident"
+   ]
+  },
+  {
+   "claim": "Many experts now think it was a nuclear test: 2017 Science & Global Security study (meteoroid much less likely; consistent with a nuclear explosion), 2018 study, and historians' view of a consensus ('Many experts now think it was a test')",
+   "sources": [
+    "https://scienceandglobalsecurity.org/archive/2017/11/the_22_september_1979_vela_inc.html",
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://thebulletin.org/2019/09/double-flash-vela-incident/"
+   ]
+  },
+  {
+   "claim": "The U.S. government has never officially confirmed what caused the flash; the debate remains open; no 2024-26 official confirmation found in a search on 2026-12-30 ('Officially, what made it was never confirmed', 'Still unsolved.')",
+   "sources": [
+    "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test",
+    "https://en.wikipedia.org/wiki/Vela_incident",
+    "https://explorersweb.com/exploration-mysteries-the-vela-incident/"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:HD.6D.927 (10405785575).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.927_(10405785575).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/HD.6D.927_%2810405785575%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical photo)",
+   "date": "c. 1967",
+   "depicts": "PHOTOGRAPH, c. 1967, U.S. Department of Energy (historical collection): an Advanced Vela nuclear detection satellite built by TRW, one of the pair launched in 1967, on its stand in a hangar with two TRW technicians and the launch fairing beside it. The same Advanced Vela design as satellite 6911 (launched 1969) that recorded the 1979 flash, but NOT that satellite and NOT 1979.",
+   "orig_size": "2502x3200",
+   "downloaded_size": "2502x3200",
+   "crop916": [
+    486,
+    450,
+    1666,
+    2548
+   ],
+   "frame": "bleed",
+   "upscale916": 0.92,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B02",
+   "drawn": "csvela/make.py map_card()",
+   "data": "Natural Earth 10m coastline (public domain, naturalearthdata.com); flash location about 47°S 40°E and time 00:53 UTC from https://en.wikipedia.org/wiki/Vela_incident (the satellite could only place it within about 3,000 miles: https://en.wikipedia.org/wiki/Vela_(satellite))",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN MAP (our own graphic): the South Atlantic and southern Indian Ocean between Africa and Antarctica, an amber marker at about 47°S 40°E labelled POSSIBLE SITE / NEAR 47°S 40°E (dot in a dashed ring), a small marker for Ascension Island, header 22 SEPTEMBER 1979 · 00:53 UTC. An inferred, unconfirmed position: the satellite optics could only place the flash within an area thousands of km across."
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:HD.6D.929 (10405786955).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.929_(10405786955).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/HD.6D.929_%2810405786955%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical collection)",
+   "date": "c. 1964",
+   "depicts": "DRAWING (artist's conception), c. 1964, U.S. Department of Energy collection: two early Vela satellites separating from each other in space, Earth and the Sun's disc behind, drawn in high-contrast negative style. An illustration of an earlier generation, not a photograph and not the 1979 satellite.",
+   "orig_size": "3200x2527",
+   "downloaded_size": "3200x2527",
+   "crop916": [
+    650,
+    0,
+    2071,
+    2527
+   ],
+   "frame": "bleed",
+   "upscale916": 0.76,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:HD.6D.931 (10405827416).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.931_(10405827416).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/HD.6D.931_%2810405827416%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical collection)",
+   "date": "1963",
+   "depicts": "PHOTOGRAPH, 1963, U.S. Department of Energy collection: the first pair of Vela nuclear burst detection satellites stacked one on top of the other on a test stand before their October 1963 launch. First generation, not the 1979 satellite.",
+   "orig_size": "1979x3200",
+   "downloaded_size": "1979x3200",
+   "crop916": [
+    290,
+    50,
+    1690,
+    2539
+   ],
+   "frame": "bleed",
+   "upscale916": 0.77,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Tumbler Snapper rope tricks.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tumbler_Snapper_rope_tricks.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tumbler_Snapper_rope_tricks.jpg",
+   "licence": "Public domain (PD-USGov-Military-Air Force)",
+   "licence_url": "",
+   "author": "U.S. Air Force 1352nd Photographic Group, Lookout Mountain Station",
+   "date": "1952",
+   "depicts": "PHOTOGRAPH (Rapatronic camera), 1952, U.S. Air Force: the fireball of a U.S. 'Tumbler-Snapper' tower test in Nevada less than a millisecond after detonation, with 'rope trick' spikes below. An example of a nuclear fireball's first instants, NOT the 1979 event.",
+   "orig_size": "922x852",
+   "downloaded_size": "922x852",
+   "crop": [
+    0,
+    0,
+    922,
+    852
+   ],
+   "frame": "framed",
+   "upscale916": 1.08,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Tumbler Snapper rope tricks.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tumbler_Snapper_rope_tricks.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tumbler_Snapper_rope_tricks.jpg",
+   "licence": "Public domain (PD-USGov-Military-Air Force)",
+   "licence_url": "",
+   "author": "U.S. Air Force 1352nd Photographic Group, Lookout Mountain Station",
+   "date": "1952",
+   "depicts": "PHOTOGRAPH (Rapatronic camera), 1952, U.S. Air Force: the fireball of a U.S. 'Tumbler-Snapper' tower test in Nevada less than a millisecond after detonation, with 'rope trick' spikes below. An example of a nuclear fireball's first instants, NOT the 1979 event.",
+   "orig_size": "922x852",
+   "downloaded_size": "922x852",
+   "crop": [
+    140,
+    20,
+    740,
+    700
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Vela Double Flash 22 Sep 1979.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Vela_Double_Flash_22_Sep_1979.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Vela_Double_Flash_22_Sep_1979.png",
+   "licence": "Public domain (PD-USGov; U.S. Government record)",
+   "licence_url": "",
+   "author": "United States Government",
+   "date": "1979-09-22 (record of that date)",
+   "depicts": "DOCUMENT (instrument plot), U.S. Government: the light patterns recorded by the pair of bhangmeter sensors on Vela satellite 6911 on 22 September 1979, two curves of amplitude against time in milliseconds, each with two humps, marked '22 SEP 79' and '6911'. The actual 1979 record, a photocopy-quality scan.",
+   "orig_size": "576x562",
+   "downloaded_size": "576x562",
+   "crop": [
+    0,
+    0,
+    576,
+    562
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:HD.6D.265 (10824400184).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.265_(10824400184).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/HD.6D.265_%2810824400184%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical collection)",
+   "date": "1960s",
+   "depicts": "PHOTOGRAPH, 1960s, U.S. Department of Energy collection: two technicians testing a stacked pair of Vela satellites (stress and strain test with a duplicate vehicle on top). An early Vela pair, not the 1979 satellite.",
+   "orig_size": "2547x3200",
+   "downloaded_size": "2547x3200",
+   "crop916": [
+    900,
+    0,
+    2547,
+    2928
+   ],
+   "frame": "bleed",
+   "upscale916": 0.66,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:HD.6D.268 (10824625493).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.268_(10824625493).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/HD.6D.268_%2810824625493%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical collection)",
+   "date": "1960s",
+   "depicts": "PHOTOGRAPH, 1960s, U.S. Department of Energy collection: a technician leaning in over the open frame and solar panels of a Vela satellite during assembly (AEC/DOD nuclear detection programme). Not the 1979 satellite.",
+   "orig_size": "2547x3200",
+   "downloaded_size": "2547x3200",
+   "crop916": [
+    0,
+    0,
+    1700,
+    3022
+   ],
+   "frame": "bleed",
+   "upscale916": 0.64,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B10",
+   "commons_file": "File:SMC Receives Northrop Grumman Vela Satellite Model (6639910).jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:SMC_Receives_Northrop_Grumman_Vela_Satellite_Model_(6639910).jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/SMC_Receives_Northrop_Grumman_Vela_Satellite_Model_%286639910%29.jpeg",
+   "licence": "Public domain (PD-USGov-Military-Space Force; U.S. Space Force photo)",
+   "licence_url": "",
+   "author": "U.S. Space Force photo by Van Ha",
+   "date": "2021-05-04",
+   "depicts": "PHOTOGRAPH, 4 May 2021, U.S. Space Force (Van Ha): a full-scale MODEL of a Vela satellite being unveiled at Los Angeles Air Force Base; the crop shows only the model's solar-cell panels and fittings, no people. A modern model, not a flown satellite.",
+   "orig_size": "5317x3889",
+   "downloaded_size": "3840x2809",
+   "crop916": [
+    1100,
+    1250,
+    1890,
+    2654
+   ],
+   "frame": "bleed",
+   "upscale916": 1.37,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B11",
+   "commons_file": "File:Ascension ISS006.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ascension_ISS006.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ascension_ISS006.jpg",
+   "licence": "Public domain (PD-NASA)",
+   "licence_url": "",
+   "author": "NASA (ISS Expedition 6 crew)",
+   "date": "2003",
+   "depicts": "PHOTOGRAPH, 2002-03, NASA astronaut photo from the International Space Station: Ascension Island in the South Atlantic, seen from orbit. A modern view of the island, not 1979.",
+   "orig_size": "2000x1500",
+   "downloaded_size": "1920x1440",
+   "crop916": [
+    400,
+    0,
+    1210,
+    1440
+   ],
+   "frame": "bleed",
+   "upscale916": 1.33,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B12",
+   "commons_file": "File:Prince Edward Islands, EO-1 ALI satellite image, 5 May 2009.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Prince_Edward_Islands,_EO-1_ALI_satellite_image,_5_May_2009.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Prince_Edward_Islands%2C_EO-1_ALI_satellite_image%2C_5_May_2009.jpg",
+   "licence": "Public domain (PD-NASA; NASA Earth Observatory)",
+   "licence_url": "",
+   "author": "NASA Earth Observatory image by Jesse Allen, EO-1 ALI data",
+   "date": "2009-05-05",
+   "depicts": "SATELLITE IMAGE, 5 May 2009, NASA EO-1: the Prince Edward Islands in the southern Indian Ocean, small Prince Edward Island at the top and larger Marion Island below, under streaks of cloud. A 2009 view of the islands, not 1979.",
+   "orig_size": "5000x5000",
+   "downloaded_size": "3840x3840",
+   "crop": [
+    0,
+    0,
+    3840,
+    3840
+   ],
+   "frame": "framed",
+   "upscale916": 0.26,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B13",
+   "commons_file": "File:Prince Edward Islands, EO-1 ALI satellite image, 5 May 2009.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Prince_Edward_Islands,_EO-1_ALI_satellite_image,_5_May_2009.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Prince_Edward_Islands%2C_EO-1_ALI_satellite_image%2C_5_May_2009.jpg",
+   "licence": "Public domain (PD-NASA; NASA Earth Observatory)",
+   "licence_url": "",
+   "author": "NASA Earth Observatory image by Jesse Allen, EO-1 ALI data",
+   "date": "2009-05-05",
+   "depicts": "SATELLITE IMAGE, 5 May 2009, NASA EO-1: the Prince Edward Islands in the southern Indian Ocean, small Prince Edward Island at the top and larger Marion Island below, under streaks of cloud. A 2009 view of the islands, not 1979.",
+   "orig_size": "5000x5000",
+   "downloaded_size": "3840x3840",
+   "crop916": [
+    600,
+    1703,
+    1800,
+    3837
+   ],
+   "frame": "bleed",
+   "upscale916": 0.9,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B14",
+   "commons_file": "File:JimmyCarterPortrait2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/JimmyCarterPortrait2.jpg",
+   "licence": "Public domain (PD-USGov; U.S. Navy Naval Photographic Center)",
+   "licence_url": "",
+   "author": "U.S. Department of Defense, Department of the Navy, Naval Photographic Center",
+   "date": "1977",
+   "depicts": "PHOTOGRAPH, 1977, official presidential portrait of Jimmy Carter, President of the United States 1977-81, before a flag. A portrait, not taken during the Vela events.",
+   "orig_size": "1650x2027",
+   "downloaded_size": "1650x2027",
+   "crop916": [
+    260,
+    0,
+    1400,
+    2027
+   ],
+   "frame": "bleed",
+   "upscale916": 0.95,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B15",
+   "commons_file": "File:JimmyCarterPortrait2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/JimmyCarterPortrait2.jpg",
+   "licence": "Public domain (PD-USGov; U.S. Navy Naval Photographic Center)",
+   "licence_url": "",
+   "author": "U.S. Department of Defense, Department of the Navy, Naval Photographic Center",
+   "date": "1977",
+   "depicts": "PHOTOGRAPH, 1977, official presidential portrait of Jimmy Carter, President of the United States 1977-81, before a flag. A portrait, not taken during the Vela events.",
+   "orig_size": "1650x2027",
+   "downloaded_size": "1650x2027",
+   "crop916": [
+    450,
+    100,
+    1200,
+    1433
+   ],
+   "frame": "bleed",
+   "upscale916": 1.44,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B16",
+   "drawn": "csvela/make.py DRAWN['quote'] (sprintlib.card)",
+   "data": "1980 Ad Hoc Panel (Ruina panel) report, convened by the Office of Science and Technology Policy: 'the September 22 signal was probably not from a nuclear explosion' — https://en.wikipedia.org/wiki/Vela_incident ; https://thebulletin.org/2019/09/double-flash-vela-incident/",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN CARD (our own graphic): header PANEL FOR THE PRESIDENT'S SCIENCE OFFICE · 1980, big amber PROBABLY NOT, below \"...FROM A NUCLEAR EXPLOSION\" (the report's words). A card, not a document facsimile."
+  },
+  {
+   "img": "B17",
+   "commons_file": "File:HD.6D.267 (10824623453).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.267_(10824623453).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/HD.6D.267_%2810824623453%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical collection)",
+   "date": "1960s",
+   "depicts": "PHOTOGRAPH, 1960s, U.S. Department of Energy collection: two technicians working on the open frame of a Vela satellite, its instruments visible inside (Sandia logic systems, Los Alamos detectors). Not the 1979 satellite.",
+   "orig_size": "3200x2564",
+   "downloaded_size": "3200x2564",
+   "crop916": [
+    1050,
+    0,
+    2492,
+    2564
+   ],
+   "frame": "bleed",
+   "upscale916": 0.75,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B18",
+   "commons_file": "File:HD.6D.927 (10405785575).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.927_(10405785575).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/HD.6D.927_%2810405785575%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical photo)",
+   "date": "c. 1967",
+   "depicts": "PHOTOGRAPH, c. 1967, U.S. Department of Energy (historical collection): an Advanced Vela nuclear detection satellite built by TRW, one of the pair launched in 1967, on its stand in a hangar with two TRW technicians and the launch fairing beside it. The same Advanced Vela design as satellite 6911 (launched 1969) that recorded the 1979 flash, but NOT that satellite and NOT 1979.",
+   "orig_size": "2502x3200",
+   "downloaded_size": "2502x3200",
+   "crop916": [
+    870,
+    1250,
+    1720,
+    2761
+   ],
+   "frame": "bleed",
+   "upscale916": 1.27,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B19",
+   "commons_file": "File:Vela Double Flash 22 Sep 1979.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Vela_Double_Flash_22_Sep_1979.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Vela_Double_Flash_22_Sep_1979.png",
+   "licence": "Public domain (PD-USGov; U.S. Government record)",
+   "licence_url": "",
+   "author": "United States Government",
+   "date": "1979-09-22 (record of that date)",
+   "depicts": "DOCUMENT (instrument plot), U.S. Government: the light patterns recorded by the pair of bhangmeter sensors on Vela satellite 6911 on 22 September 1979, two curves of amplitude against time in milliseconds, each with two humps, marked '22 SEP 79' and '6911'. The actual 1979 record, a photocopy-quality scan.",
+   "orig_size": "576x562",
+   "downloaded_size": "576x562",
+   "crop": [
+    40,
+    225,
+    576,
+    562
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B20",
+   "drawn": "csvela/make.py map_card(zoom=True)",
+   "data": "Natural Earth 10m coastline (public domain, naturalearthdata.com); flash location about 47°S 40°E and time 00:53 UTC from https://en.wikipedia.org/wiki/Vela_incident (the satellite could only place it within about 3,000 miles: https://en.wikipedia.org/wiki/Vela_(satellite)) ; Prince Edward Islands 46.9°S 37.7°E ; https://scienceandglobalsecurity.org/archive/sgs25wright.pdf",
+   "licence": "own work",
+   "depicts": "CODE-DRAWN MAP (our own graphic), closer view: the southern tip of Africa, the Prince Edward Islands marked, an amber dot in a dashed ring labelled POSSIBLE SITE / NEAR 47°S 40°E. An inferred, unconfirmed position, not a confirmed test site."
+  },
+  {
+   "img": "B21",
+   "commons_file": "File:HD.6D.931 (10405827416).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HD.6D.931_(10405827416).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/HD.6D.931_%2810405827416%29.jpg",
+   "licence": "Public domain (PD-USGov-DOE; U.S. Department of Energy Flickr, Commons category PD US DOE)",
+   "licence_url": "",
+   "author": "U.S. Department of Energy (historical collection)",
+   "date": "1963",
+   "depicts": "PHOTOGRAPH, 1963, U.S. Department of Energy collection: the first pair of Vela nuclear burst detection satellites stacked one on top of the other on a test stand before their October 1963 launch. First generation, not the 1979 satellite.",
+   "orig_size": "1979x3200",
+   "downloaded_size": "1979x3200",
+   "crop916": [
+    400,
+    1300,
+    1469,
+    3200
+   ],
+   "frame": "bleed",
+   "upscale916": 1.01,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  },
+  {
+   "img": "B22",
+   "commons_file": "File:Vela Double Flash 22 Sep 1979.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Vela_Double_Flash_22_Sep_1979.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Vela_Double_Flash_22_Sep_1979.png",
+   "licence": "Public domain (PD-USGov; U.S. Government record)",
+   "licence_url": "",
+   "author": "United States Government",
+   "date": "1979-09-22 (record of that date)",
+   "depicts": "DOCUMENT (instrument plot), U.S. Government: the light patterns recorded by the pair of bhangmeter sensors on Vela satellite 6911 on 22 September 1979, two curves of amplitude against time in milliseconds, each with two humps, marked '22 SEP 79' and '6911'. The actual 1979 record, a photocopy-quality scan.",
+   "orig_size": "576x562",
+   "downloaded_size": "576x562",
+   "crop": [
+    40,
+    0,
+    576,
+    200
+   ],
+   "frame": "framed",
+   "upscale916": 1.6,
+   "note": "crop boxes are in the downloaded copy's pixels (downloaded_size)"
+  }
+ ],
+ "images_note": "Real public-domain images from Wikimedia Commons (licences read from the Commons API 2026-12-30): U.S. Department of Energy historical photos of Vela satellites (1963-67; none is satellite 6911 itself), the actual 22 Sep 1979 Vela 6911 sensor record, a 1952 U.S. Air Force Rapatronic photo of a test fireball (an example, not the 1979 event), a 2021 U.S. Space Force photo of a Vela model, NASA images of Ascension Island (2003) and the Prince Edward Islands (2009), and Carter's 1977 official portrait. 12 source files cropped (plain crop + Lanczos) into 19 beats; 6 beats are framed on the dark ground (small sources, <=1.6x); 3 code-drawn beats (two Natural Earth maps marking a POSSIBLE SITE, and a quote card). The two 1952 fireball beats carry a burned-in '1952 TEST · NOT 1979' label. No image is upscaled past 1.6x."
+}

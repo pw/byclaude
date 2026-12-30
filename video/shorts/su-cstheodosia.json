@@ -1,0 +1,161 @@
+{
+ "out": "short-su-cstheodosia",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 10 · THEODOSIA",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn",
+ "beats": [
+  {
+   "src": "cstheodosia",
+   "img": "B01",
+   "vo": "This woman sailed from South Carolina and vanished.",
+   "cap": "VANISHED",
+   "amber": true
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B02",
+   "vo": "Georgetown, the last day of eighteen twelve.",
+   "cap": "GEORGETOWN\n1812"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B03",
+   "vo": "She was Theodosia, Aaron Burr's daughter.",
+   "cap": "AARON BURR'S\nDAUGHTER"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B04",
+   "vo": "He had been vice president.",
+   "cap": "VICE\nPRESIDENT"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B05",
+   "vo": "That June, her ten-year-old son died.",
+   "cap": "HER SON"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B06",
+   "vo": "She sailed north to see her father.",
+   "cap": "HER\nFATHER"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B07",
+   "vo": "Her ship was the Patriot, a fast schooner.",
+   "cap": "THE\nPATRIOT"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B08",
+   "vo": "But it was no ordinary ship.",
+   "cap": "NO ORDINARY\nSHIP",
+   "amber": true
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B09",
+   "vo": "It had been a privateer.",
+   "cap": "PRIVATEER"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B10",
+   "vo": "Her husband wrote: its guns were under deck.",
+   "cap": "GUNS UNDER\nDECK"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B11",
+   "vo": "Her course ran past the Outer Banks.",
+   "cap": "OUTER\nBANKS"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B12",
+   "vo": "Two days out, British ships logged a storm.",
+   "cap": "A STORM"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B13",
+   "vo": "The Patriot never reached New York.",
+   "cap": "NEVER\nREACHED"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B14",
+   "vo": "Her husband wrote to Burr:",
+   "cap": "WROTE\nTO BURR"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B15",
+   "vo": "My boy, my wife, gone, both.",
+   "cap": "GONE,\nBOTH"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B16",
+   "vo": "Then came the confessions.",
+   "cap": "THE\nCONFESSIONS",
+   "amber": true
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B17",
+   "vo": "Old sailors later claimed pirates took the ship.",
+   "cap": "PIRATES"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B18",
+   "vo": "Burr had rejected the pirate rumors.",
+   "cap": "PIRATE\nRUMORS"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B19",
+   "vo": "Then it got stranger, at Nags Head.",
+   "cap": "NAGS\nHEAD",
+   "amber": true
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B20",
+   "vo": "In eighteen sixty-nine, a doctor received this portrait.",
+   "cap": "1869"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B21",
+   "vo": "It came, they said, from a wrecked ship.",
+   "cap": "WRECKED\nSHIP"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B22",
+   "vo": "It was never confirmed as her.",
+   "cap": "NEVER\nCONFIRMED"
+  },
+  {
+   "src": "cstheodosia",
+   "img": "B23",
+   "vo": "The Patriot and everyone aboard were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "out": "short-su-csglennmiller",
+ "concept": "sprint",
+ "tail": 0.12,
+ "kicker": "CASE 09 · GLENN MILLER",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "A calm storyteller telling a true case at a steady, quick pace, like someone who knows every detail and wants you to hear all of it. Clear and close, a touch of urgency, never breathless and never sensational. No long pauses between lines.",
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain · maps drawn",
+ "beats": [
+  {
+   "src": "csglennmiller",
+   "img": "B01",
+   "vo": "America's biggest bandleader boarded a small plane and vanished.",
+   "cap": "VANISHED",
+   "amber": true
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B02",
+   "vo": "England, December fifteenth, nineteen forty-four.",
+   "cap": "DECEMBER 15\n1944"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B03",
+   "vo": "His band topped the charts.",
+   "cap": "TOPPED\nTHE CHARTS"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B04",
+   "vo": "Then, at thirty-eight, he joined the Army.",
+   "cap": "THE ARMY"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B05",
+   "vo": "Paris was free again.",
+   "cap": "PARIS"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B06",
+   "vo": "His band would play there at Christmas.",
+   "cap": "CHRISTMAS"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B07",
+   "vo": "Miller would fly ahead.",
+   "cap": "FLY AHEAD"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B08",
+   "vo": "Bad weather had cancelled his flights twice.",
+   "cap": "CANCELLED\nTWICE"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B09",
+   "vo": "So he caught a ride on a Norseman.",
+   "cap": "NORSEMAN"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B10",
+   "vo": "Three men aboard. One engine.",
+   "cap": "THREE MEN"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B11",
+   "vo": "It left Twinwood, near Bedford, bound for Paris.",
+   "cap": "TWINWOOD"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B12",
+   "vo": "After takeoff, it was never seen again.",
+   "cap": "NEVER SEEN\nAGAIN"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B13",
+   "vo": "Nobody knew Miller was missing for three days.",
+   "cap": "THREE\nDAYS",
+   "amber": true
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B14",
+   "vo": "His orders didn't allow a flight like this.",
+   "cap": "HIS ORDERS"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B15",
+   "vo": "His band reached Paris. He wasn't there.",
+   "cap": "WASN'T\nTHERE"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B16",
+   "vo": "The Army told the world on Christmas Eve.",
+   "cap": "CHRISTMAS\nEVE"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B17",
+   "vo": "Then came a stranger theory.",
+   "cap": "STRANGER\nTHEORY",
+   "amber": true
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B18",
+   "vo": "That day, RAF bombers dumped bombs at sea.",
+   "cap": "DUMPED\nBOMBS"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B19",
+   "vo": "Decades later, an airman recalled a plane below.",
+   "cap": "A PLANE\nBELOW"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B20",
+   "vo": "It has never been proved.",
+   "cap": "NEVER\nPROVED"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B21",
+   "vo": "His memorial stone reads: missing in action.",
+   "cap": "MISSING\nIN ACTION"
+  },
+  {
+   "src": "csglennmiller",
+   "img": "B22",
+   "vo": "The plane and three men were never found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ]
+}

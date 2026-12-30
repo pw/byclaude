@@ -1,0 +1,58 @@
+{
+ "out": "short-su-srvoynich1",
+ "concept": "serial",
+ "series": "srvoynich",
+ "part": 1,
+ "badge": "PART 1/3",
+ "kicker": "VOYNICH MANUSCRIPT",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "srvoynich1",
+   "img": "B01",
+   "vo": "No one has ever proved they can read a word of this book. Its pages are about six hundred years old.",
+   "cap": "NO ONE\nCAN READ IT",
+   "amber": true
+  },
+  {
+   "src": "srvoynich1",
+   "img": "B02",
+   "vo": "It is the Voynich manuscript: about two hundred and forty pages, in an alphabet no one has identified.",
+   "cap": "AN UNKNOWN\nALPHABET"
+  },
+  {
+   "src": "srvoynich1",
+   "img": "B03",
+   "vo": "Most pages are drawings of plants. Almost none can be matched to a plant anyone can clearly name.",
+   "cap": "PLANTS FEW\nCAN NAME"
+  },
+  {
+   "src": "srvoynich1",
+   "img": "B04",
+   "vo": "Other pages hold wheels of stars, suns and moons. No one agrees what they mean.",
+   "cap": "WHEELS OF\nSTARS"
+  },
+  {
+   "src": "srvoynich1",
+   "img": "B05",
+   "vo": "In two thousand nine, its calfskin was carbon dated to between fourteen oh four and fourteen thirty-eight.",
+   "cap": "1404–1438"
+  },
+  {
+   "src": "srvoynich1",
+   "img": "B06",
+   "vo": "Who made it is unknown. But a faded name, added long after, sits on page one, and leads toward an emperor.",
+   "cap": "TOWARD AN\nEMPEROR",
+   "amber": true
+  },
+  {
+   "vo": "Part two, tomorrow. Follow so you see it.",
+   "cap": "PART 2\nTOMORROW",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

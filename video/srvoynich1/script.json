@@ -1,0 +1,284 @@
+{
+ "title": "The Book No One Can Read (part 1 of 3)",
+ "subtitle": "Voynich manuscript · early 1400s · part 1 of 3",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srvoynich",
+ "part": 1,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "No one has ever proved they can read a word of this book. Its pages are about six hundred years old.",
+   "cap": "NO ONE\nCAN READ IT",
+   "img": "B01",
+   "picture": "MANUSCRIPT FOLD-OUT, Voynich manuscript (Commons image 158, the large 'rosettes' fold-out), early 15th century, unknown maker (Beinecke MS 408): several leaves opened out to show linked circular diagrams, blue and red petal shapes, tiny script in the rings. The book itself; no figures.",
+   "amber": true
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "It is the Voynich manuscript: about two hundred and forty pages, in an alphabet no one has identified.",
+   "cap": "AN UNKNOWN\nALPHABET",
+   "img": "B02",
+   "picture": "MANUSCRIPT PAGE, Voynich manuscript folio 66r (Commons image 119), early 15th century: a full page of the unknown script with marginal words. The book itself."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "Most pages are drawings of plants. Almost none can be matched to a plant anyone can clearly name.",
+   "cap": "PLANTS FEW\nCAN NAME",
+   "img": "B03",
+   "picture": "MANUSCRIPT PAGE, Voynich manuscript herbal section (page numbered 29 on the leaf; Commons image 32): a plant with one blue and four red star-shaped flowers beside lines of script. The book itself."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "Other pages hold wheels of stars, suns and moons. No one agrees what they mean.",
+   "cap": "WHEELS OF\nSTARS",
+   "img": "B04",
+   "picture": "MANUSCRIPT PAGES, Voynich manuscript astronomical section (page numbered 67 on the leaf; Commons image 121), early 15th century: a circular diagram with a face in a sun at its centre, blue and red rays, stars and rings of script; a wheel of moon phases on the facing page. The book itself."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In two thousand nine, its calfskin was carbon dated to between fourteen oh four and fourteen thirty-eight.",
+   "cap": "1404–1438",
+   "img": "B05",
+   "picture": "MANUSCRIPT PAGE, Voynich manuscript herbal section (Commons image 16), early 15th century: a plant with green leaves and two red leaves below lines of script. A calfskin page of the book itself; NOT the dating laboratory and NOT a sample being taken."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "Who made it is unknown. But a faded name, added long after, sits on page one, and leads toward an emperor.",
+   "cap": "TOWARD AN\nEMPEROR",
+   "img": "B06",
+   "picture": "MANUSCRIPT PAGE, Voynich manuscript folio 1r, early 15th century: faded leaves drawn in green, red marks and lines of script. The name of Jacobus de Tepenec is NOT visible here (it shows only under ultraviolet light).",
+   "amber": true
+  }
+ ],
+ "end_beat": {
+  "vo": "Part two, tomorrow. Follow so you see it.",
+  "cap": "PART 2\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "No verified reading of the text exists ('No one has ever proved they can read a single word')",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery"
+   ]
+  },
+  {
+   "claim": "The vellum (calfskin) was radiocarbon dated by the University of Arizona in 2009 to 1404-1438, from four samples ('about six hundred years old', 'In 2009 ... carbon dated to between 1404 and 1438'); the dating is of the parchment, not the ink",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2011/02/110210153016.htm",
+    "https://www.eurekalert.org/news-releases/624074",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ]
+  },
+  {
+   "claim": "It is known as the Voynich manuscript (Beinecke MS 408); around 240 pages survive",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+   ]
+  },
+  {
+   "claim": "Its script is unidentified ('an alphabet no one has ever identified')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+   ]
+  },
+  {
+   "claim": "The largest section is herbal drawings; most plants have not been convincingly identified ('almost none can be matched to a plant anyone can clearly name')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery"
+   ]
+  },
+  {
+   "claim": "Some pages fold out to show large composite circular diagrams (the rosettes fold-out, picture 1), and an astronomical section holds circular diagrams of suns, moons and stars, whose meaning is debated ('wheels of stars, suns and moons')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery"
+   ]
+  },
+  {
+   "claim": "Its maker is unknown",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ]
+  },
+  {
+   "claim": "The name of Jacobus Horcicky de Tepenec (born 1575, so written long after the vellum was made, and possibly added later still) is on folio 1r, now faded and legible under ultraviolet light; it is a supposed later owner, not a clue to the maker ('added long after ... leads toward an emperor'); Rudolf II is the emperor named in the book's history",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+   ]
+  },
+  {
+   "claim": "The manuscript has never been deciphered: no reading of its text has been verified (status checked Dec 2026: 2025-26 claims are self-published or, like the 2025 Naibbe cipher, explicitly not a decipherment)",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Voynich Manuscript (158).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(158).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Voynich_Manuscript_%28158%29.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT FOLD-OUT, Voynich manuscript (Commons image 158, the large 'rosettes' fold-out), early 15th century, unknown maker (Beinecke MS 408): several leaves opened out to show linked circular diagrams, blue and red petal shapes, tiny script in the rings. The book itself; no figures.",
+   "orig_size": "1536x1494",
+   "crop": [
+    0,
+    0,
+    1536,
+    1494
+   ],
+   "crop916": [
+    430,
+    0,
+    1270,
+    1494
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Voynich Manuscript (119).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(119).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Voynich_Manuscript_%28119%29.jpg",
+   "licence": "Public domain (PD-Art; PD-old-100)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE, Voynich manuscript folio 66r (Commons image 119), early 15th century: a full page of the unknown script with marginal words. The book itself.",
+   "orig_size": "1171x1536",
+   "crop": [
+    0,
+    0,
+    1100,
+    1100
+   ],
+   "crop916": [
+    60,
+    0,
+    924,
+    1536
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Voynich Manuscript (32).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Voynich_Manuscript_%2832%29.jpg",
+   "licence": "Public domain (PD-Art; PD-Art-100 / PD-old-100)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE, Voynich manuscript herbal section (page numbered 29 on the leaf; Commons image 32): a plant with one blue and four red star-shaped flowers beside lines of script. The book itself.",
+   "orig_size": "1143x1536",
+   "crop": [
+    150,
+    40,
+    1143,
+    1033
+   ],
+   "crop916": [
+    250,
+    0,
+    1114,
+    1536
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Voynich Manuscript (121).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(121).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Voynich_Manuscript_%28121%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGES, Voynich manuscript astronomical section (page numbered 67 on the leaf; Commons image 121), early 15th century: a circular diagram with a face in a sun at its centre, blue and red rays, stars and rings of script; a wheel of moon phases on the facing page. The book itself.",
+   "orig_size": "1536x1217",
+   "crop": [
+    0,
+    100,
+    1536,
+    1000
+   ],
+   "crop916": [
+    0,
+    0,
+    684,
+    1216
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Voynich Manuscript (16).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(16).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Voynich_Manuscript_%2816%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE, Voynich manuscript herbal section (Commons image 16), early 15th century: a plant with green leaves and two red leaves below lines of script. A calfskin page of the book itself; NOT the dating laboratory and NOT a sample being taken.",
+   "orig_size": "1100x1536",
+   "crop": [
+    0,
+    350,
+    1100,
+    1450
+   ],
+   "crop916": [
+    100,
+    250,
+    775,
+    1450
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Voynich Manuscript (3).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(3).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Voynich_Manuscript_%283%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE, Voynich manuscript folio 1r, early 15th century: faded leaves drawn in green, red marks and lines of script. The name of Jacobus de Tepenec is NOT visible here (it shows only under ultraviolet light).",
+   "orig_size": "1116x1536",
+   "crop": [
+    0,
+    0,
+    1116,
+    1100
+   ],
+   "crop916": [
+    60,
+    0,
+    924,
+    1536
+   ]
+  }
+ ],
+ "images_note": "Real public-domain pictures from Wikimedia Commons (licences read from the Commons API 2026-12-30; files fetched from upload.wikimedia.org); plain crop + Lanczos resize only, no AI fill, no retouching; images916 = hand-chosen 9:16 crops (scale <= 1.6x)."
+}

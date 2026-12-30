@@ -1,0 +1,283 @@
+{
+ "title": "The Book No One Can Read (part 2 of 3)",
+ "subtitle": "Prague · Rome · London · part 2 of 3",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archival images (see images_source)",
+ "concept": "serial",
+ "series": "srvoynich",
+ "part": 2,
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "still",
+   "vo": "Emperor Rudolf the Second reportedly paid six hundred ducats for the Voynich manuscript, a book no one can read.",
+   "cap": "600 DUCATS",
+   "img": "B01",
+   "picture": "PAINTING, 1606-08, Hans von Aachen: portrait of Emperor Rudolf II. A portrait of the emperor; not a picture of any purchase.",
+   "amber": true
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "Its first page bears a faded name, legible under ultraviolet light: Jacobus de Tepenec, a pharmacist at the emperor's court.",
+   "cap": "A FADED\nNAME",
+   "img": "B02",
+   "picture": "MANUSCRIPT PAGE (lower part), Voynich manuscript folio 1r, normal light: faded script and red marks. The Tepenec name is NOT legible in this photograph (it shows only under ultraviolet light). Same page as part 1's last picture (the serial's one cross-part reuse)."
+  },
+  {
+   "id": "B03",
+   "vtype": "still",
+   "vo": "In sixteen sixty-five or six, the scholar Marcus Marci sent it to Rome. His letter is still with it.",
+   "cap": "SENT TO\nROME",
+   "img": "B03",
+   "picture": "ENGRAVING, 1772, Johann Balzer: portrait of Johannes Marcus Marci in an oval, his name on the plinth. Made a century after his death; NOT his letter."
+  },
+  {
+   "id": "B04",
+   "vtype": "still",
+   "vo": "It went to Athanasius Kircher, who claimed to read Egyptian hieroglyphs. No reading from him is on record.",
+   "cap": "NO READING\nON RECORD",
+   "img": "B04",
+   "picture": "ENGRAVING, 1655, Cornelis Bloemaert: portrait of Athanasius Kircher, Jesuit, with Latin caption. A portrait; NOT showing the manuscript."
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In nineteen twelve it surfaced near Rome. A London book dealer, Wilfrid Voynich, bought it from Jesuits.",
+   "cap": "WILFRID\nVOYNICH",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, circa 1899 (credited Campbell & Gray, from a printed page): Wilfrid Voynich at his desk among books in his Soho Square shop, London. Taken about 13 years BEFORE he bought the manuscript; the large book on his desk is NOT the Voynich manuscript."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "He died in nineteen thirty without ever learning what it said. Could codebreakers do better?",
+   "cap": "AND THE\nCODEBREAKERS?",
+   "img": "B06",
+   "picture": "MANUSCRIPT PAGE, Voynich manuscript folio 93r (Commons image 167): a tall plant with green leaves and a dotted round flower head beside lines of script. The book itself.",
+   "amber": true
+  }
+ ],
+ "end_beat": {
+  "vo": "Part three, tomorrow. Follow so you see it.",
+  "cap": "PART 3\nTOMORROW",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "Marci's letter (1665 or 1666) reports that Emperor Rudolf II was said to have paid 600 ducats for the book; Marci suspended judgement ('An emperor was said to have paid six hundred ducats')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://www.nybooks.com/articles/2017/04/20/voynich-manuscript-secret-knowledge-or-hoax/",
+    "https://ceur-ws.org/Vol-3313/paper16.pdf"
+   ]
+  },
+  {
+   "claim": "The name of Jacobus Horcicky de Tepenec on folio 1r has faded and is legible under ultraviolet light; he was a pharmacist/chemist connected with Rudolf II's court; the name does not match his known signature and may have been added later ('bears a faded name' is not proof he owned it)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://www.voynich.nu/history.html"
+   ]
+  },
+  {
+   "claim": "Johannes Marcus Marci of Prague sent the manuscript to Athanasius Kircher in Rome in 1665 or 1666, with a letter that is still kept with the manuscript",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://www.nybooks.com/articles/2017/04/20/voynich-manuscript-secret-knowledge-or-hoax/"
+   ]
+  },
+  {
+   "claim": "Kircher, a Jesuit scholar at the Collegio Romano, claimed to have deciphered Egyptian hieroglyphs; no reading of the manuscript by him is recorded",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery",
+    "https://en.wikipedia.org/wiki/Athanasius_Kircher",
+    "https://www.nybooks.com/articles/2017/04/20/voynich-manuscript-secret-knowledge-or-hoax/"
+   ]
+  },
+  {
+   "claim": "In 1912 Wilfrid Voynich, an antiquarian book dealer with a shop in London's Soho Square, bought the manuscript from the Jesuits near Rome (long assumed to be the college at Villa Mondragone, Frascati; current research places the book at Villa Torlonia, Castel Gandolfo)",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.history.com/articles/voynich-manuscript-mystery",
+    "https://en.wikipedia.org/wiki/Wilfrid_Voynich",
+    "https://www.voynich.nu/history.html"
+   ]
+  },
+  {
+   "claim": "Voynich died in New York on 19 March 1930; the manuscript had not been deciphered",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wilfrid_Voynich",
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   ]
+  },
+  {
+   "claim": "Codebreakers kept at it ('Could codebreakers do better?'): Newbold's 1921 claim came while Voynich lived; William Friedman's study group began work in 1944",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://ic.unicamp.br/~stolfi/EXPORT/projects/voynich/mirror/reeds/docs/FSGminutes.txt"
+   ]
+  },
+  {
+   "claim": "The manuscript has never been deciphered: no reading of its text has been verified (status checked Dec 2026: 2025-26 claims are self-published or, like the 2025 Naibbe cipher, explicitly not a decipherment)",
+   "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:AACHEN, Hans von - Portrait of Emperor Rudolf II - WGA.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:AACHEN,_Hans_von_-_Portrait_of_Emperor_Rudolf_II_-_WGA.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/AACHEN%2C_Hans_von_-_Portrait_of_Emperor_Rudolf_II_-_WGA.jpg",
+   "licence": "Public domain (PD-Art; PD-old-auto-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Hans von Aachen",
+   "date": "1606-08 (dated by the Web Gallery of Art)",
+   "depicts": "PAINTING, 1606-08, Hans von Aachen: portrait of Emperor Rudolf II. A portrait of the emperor; not a picture of any purchase.",
+   "orig_size": "1283x1625",
+   "crop": [
+    100,
+    100,
+    1283,
+    1250
+   ],
+   "crop916": [
+    240,
+    0,
+    1154,
+    1625
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Voynich Manuscript (3).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(3).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Voynich_Manuscript_%283%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE (lower part), Voynich manuscript folio 1r, normal light: faded script and red marks. The Tepenec name is NOT legible in this photograph (it shows only under ultraviolet light). Same page as part 1's last picture (the serial's one cross-part reuse).",
+   "orig_size": "1116x1536",
+   "crop": [
+    0,
+    700,
+    1116,
+    1536
+   ],
+   "crop916": [
+    100,
+    336,
+    775,
+    1536
+   ]
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Jan Marcus Marci 00.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_Marcus_Marci_00.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jan_Marcus_Marci_00.jpg",
+   "licence": "Public domain (PD-old-100)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100",
+   "author": "Johann Balzer (engraver)",
+   "date": "1772",
+   "depicts": "ENGRAVING, 1772, Johann Balzer: portrait of Johannes Marcus Marci in an oval, his name on the plinth. Made a century after his death; NOT his letter.",
+   "orig_size": "1045x1600",
+   "crop": [
+    0,
+    0,
+    1045,
+    1045
+   ],
+   "crop916": [
+    72,
+    0,
+    972,
+    1600
+   ]
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Athanasius Kircher.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Athanasius_Kircher.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Athanasius_Kircher.jpg",
+   "licence": "Public domain (PD-Art; PD-old-100-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100-expired",
+   "author": "Cornelis Bloemaert (engraver)",
+   "date": "2 May 1655 (signed 'Romae 2 Maij A. 1655'; Commons metadata says 1665)",
+   "depicts": "ENGRAVING, 1655, Cornelis Bloemaert: portrait of Athanasius Kircher, Jesuit, with Latin caption. A portrait; NOT showing the manuscript.",
+   "orig_size": "1920x2995",
+   "crop": [
+    0,
+    100,
+    1920,
+    1900
+   ],
+   "crop916": [
+    118,
+    0,
+    1802,
+    2995
+   ]
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Michał Wojnicz wśród książek w swoim antykwariacie na Soho Square.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Michał_Wojnicz_wśród_książek_w_swoim_antykwariacie_na_Soho_Square.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Micha%C5%82_Wojnicz_w%C5%9Br%C3%B3d_ksi%C4%85%C5%BCek_w_swoim_antykwariacie_na_Soho_Square.jpg",
+   "licence": "Public domain (PD-old-70-expired; PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+   "author": "Unknown (credited on the print 'Campbell & Gray')",
+   "date": "circa 1899",
+   "depicts": "PHOTOGRAPH, circa 1899 (credited Campbell & Gray, from a printed page): Wilfrid Voynich at his desk among books in his Soho Square shop, London. Taken about 13 years BEFORE he bought the manuscript; the large book on his desk is NOT the Voynich manuscript.",
+   "orig_size": "3812x2760",
+   "crop": [
+    300,
+    100,
+    3600,
+    2540
+   ],
+   "crop916": [
+    1450,
+    0,
+    2879,
+    2540
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Voynich Manuscript (167).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(167).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Voynich_Manuscript_%28167%29.jpg",
+   "licence": "Public domain (PD-Art; PD-US-expired / PD-old-auto-1923)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-Art",
+   "author": "Unknown (Voynich manuscript, Beinecke MS 408)",
+   "date": "early 15th century (vellum radiocarbon-dated 1404-1438)",
+   "depicts": "MANUSCRIPT PAGE, Voynich manuscript folio 93r (Commons image 167): a tall plant with green leaves and a dotted round flower head beside lines of script. The book itself.",
+   "orig_size": "1110x1536",
+   "crop": [
+    150,
+    150,
+    1110,
+    1110
+   ],
+   "crop916": [
+    200,
+    0,
+    1064,
+    1536
+   ]
+  }
+ ],
+ "images_note": "Real public-domain pictures from Wikimedia Commons (licences read from the Commons API 2026-12-30; files fetched from upload.wikimedia.org); plain crop + Lanczos resize only, no AI fill, no retouching; images916 = hand-chosen 9:16 crops (scale <= 1.6x)."
+}

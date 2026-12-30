@@ -1,0 +1,74 @@
+{
+ "out": "short-su-fcbathurst",
+ "concept": "fast",
+ "tail": 0.12,
+ "kicker": "BENJAMIN BATHURST",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "fcbathurst",
+   "img": "B01",
+   "vo": "A British diplomat vanished from an inn yard.",
+   "cap": "VANISHED",
+   "amber": true
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B02",
+   "vo": "Perleberg, eighteen-oh-nine.",
+   "cap": "PERLEBERG\n1809"
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B03",
+   "vo": "Benjamin Bathurst, under a false name.",
+   "cap": "A FALSE\nNAME"
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B04",
+   "vo": "Around nine, his coach was readied.",
+   "cap": "9 P.M."
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B05",
+   "vo": "He stepped away, and returned no more.",
+   "cap": "RETURNED\nNO MORE"
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B06",
+   "vo": "Weeks later, his trousers, in a wood.",
+   "cap": "HIS\nTROUSERS"
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B07",
+   "vo": "A letter to his wife inside.",
+   "cap": "LETTER TO\nHIS WIFE"
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B08",
+   "vo": "France denied any part.",
+   "cap": "FRANCE\nDENIED IT"
+  },
+  {
+   "src": "fcbathurst",
+   "img": "B09",
+   "vo": "He was never seen again.",
+   "cap": "NEVER\nSEEN AGAIN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive images · public domain"
+}

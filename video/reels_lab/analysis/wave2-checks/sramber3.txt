@@ -1,0 +1,13 @@
+VERDICT: FIX
+
+WORDS
+1. title.txt: "The original amber has never been found." -> "The original amber panels have never been found." (panels are what sources say is unfound; other pieces of the room have surfaced) https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room
+2. Optional, su vo B05: "its six tonnes of amber" -> "the original amber". Six tonnes is Wikipedia's figure, but the same article also says 450 kg of amber panels. https://en.wikipedia.org/wiki/Amber_Room (if changed, also caption.txt and part 2).
+
+PICTURES
+1. B03: "It was Touch and Smell" plays over gilt carvings with no mosaic, so a viewer can take the gilded figure for the recovered piece. Replace with a tight crop of the mosaic from "Catherine Palace interior - Amber Room (2).jpg" (about x2040-2410, y2185-2485 of 4096x3864) and give B02 a wider crop of that panel. The crop is small and soft: check it on screen. Do not use shakko's colour photo of the original without checking its licence (I did not).
+B02: its layout (tall tree, arch at right) fits Touch and Smell; the tint and resolution stop a firm match.
+
+CHECKED
+Bremen 1997, returned April 2000, "apparently" 1941 (GIA); three others found ruined; 1979-2003 = 24 years, Ruhrgas money. Still unsolved: no find located for 2025-26 (Polish search reported unconfirmed, secondary sources). Part 2's question is answered. First beat orients a newcomer. No wall problems.
+Licences: B01/B03/B04 photographer's PD release; B02 DeCou d.1941, fine; B05 PD-RusEmpire, author "not specified", source a Yandex album: weakish, acceptable for a 1903 photo.

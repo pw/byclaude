@@ -1,0 +1,295 @@
+{
+ "beats": [
+  {
+   "img": "B01",
+   "src": "_src/t01.jpg",
+   "title": "File:John Vanderlyn - Theodosia Burr (Mrs. Joseph Alston) (1783-1812) - 1947.434 - Yale University Art Gallery.jpg",
+   "box": [
+    150,
+    0,
+    1230,
+    1920
+   ],
+   "mode": "bleed",
+   "depicts": "Theodosia Burr Alston, oil portrait by John Vanderlyn (Yale University Art Gallery)"
+  },
+  {
+   "img": "B02",
+   "src": "drawn/route.png",
+   "mode": "drawn",
+   "drawn": "map: Georgetown SC to New York, the Patriot's intended course past Cape Hatteras, dashed, labelled approximate; Natural Earth outlines",
+   "data": "Natural Earth 1:10m admin-1 + coastline (public domain); Georgetown 33.376N 79.294W; Cape Hatteras 35.226N 75.529W; New York 40.700N 74.010W; sailing date 31 Dec 1812 (Alston letter, Memoirs of Aaron Burr vol 2 p.430; Wikipedia)",
+   "depicts": "drawn map, Georgetown to New York, intended course"
+  },
+  {
+   "img": "B03",
+   "src": "_src/t14.jpg",
+   "title": "File:Aaron and Theodosia Burr.jpg",
+   "box": [
+    330,
+    560,
+    2750,
+    1960
+   ],
+   "mode": "framed",
+   "depicts": "paired 19th-century engravings by H. Wright Smith: Aaron Burr and his daughter Theodosia, each with a signature"
+  },
+  {
+   "img": "B04",
+   "src": "_src/t04.jpg",
+   "title": "File:John Vanderlyn - Official Portrait of Vice President Aaron Burr.jpg",
+   "box": [
+    650,
+    200,
+    2000,
+    2600
+   ],
+   "mode": "bleed",
+   "depicts": "Aaron Burr, official vice-presidential portrait by John Vanderlyn, 1802"
+  },
+  {
+   "img": "B05",
+   "src": "_src/t01.jpg",
+   "title": "File:John Vanderlyn - Theodosia Burr (Mrs. Joseph Alston) (1783-1812) - 1947.434 - Yale University Art Gallery.jpg",
+   "box": [
+    180,
+    300,
+    1080,
+    1900
+   ],
+   "mode": "bleed",
+   "depicts": "the Vanderlyn portrait of Theodosia, mid crop (head and shoulders)"
+  },
+  {
+   "img": "B06",
+   "src": "_src/t02.jpg",
+   "title": "File:Mrs. Theodosia Burr Alston, 1802 (NYPL Hades-257239-EM15214).tiff",
+   "box": [
+    380,
+    650,
+    1255,
+    2200
+   ],
+   "mode": "bleed",
+   "depicts": "engraving of Mrs. Theodosia Burr Alston after Vanderlyn's 1802 portrait, with her signature (NYPL)"
+  },
+  {
+   "img": "B07",
+   "src": "_src/t08.jpg",
+   "title": "File:Extraordinary Express Across the Atlantic – Pilot Boat William J. Romer, Captain McGuire, Leaving for England February 9th, 1846 MET DP853636.jpg",
+   "box": [
+    700,
+    450,
+    3150,
+    2330
+   ],
+   "mode": "framed",
+   "depicts": "1846 lithograph of the pilot-boat schooner William J. Romer: the same pilot-boat build as the Patriot, NOT the Patriot",
+   "label": "SIMILAR SCHOONER, 1846"
+  },
+  {
+   "img": "B08",
+   "src": "_src/t08.jpg",
+   "title": "File:Extraordinary Express Across the Atlantic – Pilot Boat William J. Romer, Captain McGuire, Leaving for England February 9th, 1846 MET DP853636.jpg",
+   "box": [
+    1400,
+    429,
+    2492,
+    2370
+   ],
+   "mode": "bleed",
+   "depicts": "the same 1846 lithograph: masts and sails",
+   "label": "SIMILAR SCHOONER, 1846"
+  },
+  {
+   "img": "B09",
+   "src": "_src/t08.jpg",
+   "title": "File:Extraordinary Express Across the Atlantic – Pilot Boat William J. Romer, Captain McGuire, Leaving for England February 9th, 1846 MET DP853636.jpg",
+   "box": [
+    800,
+    450,
+    1700,
+    2050
+   ],
+   "mode": "bleed",
+   "depicts": "the same 1846 lithograph: the flag and foresail",
+   "label": "SIMILAR SCHOONER, 1846"
+  },
+  {
+   "img": "B10",
+   "src": "_src/t05.jpg",
+   "title": "File:Joseph Alston 1778-1816.jpg",
+   "box": [
+    128,
+    0,
+    992,
+    1536
+   ],
+   "mode": "bleed",
+   "depicts": "Joseph Alston, her husband, portrait miniature (PD-Art)"
+  },
+  {
+   "img": "B11",
+   "src": "_src/t09_obx.jpg",
+   "title": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "box": [
+    0,
+    100,
+    1758,
+    3226
+   ],
+   "mode": "bleed",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): Albemarle and Pamlico Sounds and the Outer Banks",
+   "label": "MAP · MID-1800s"
+  },
+  {
+   "img": "B12",
+   "src": "drawn/storm.png",
+   "mode": "drawn",
+   "drawn": "card: 2 Jan 1813, a severe storm off the Carolina coast, from the logbooks of the British blockading fleet",
+   "data": "British blockading fleet logbooks: severe storm beginning off the Carolina coast on the afternoon of 2 Jan 1813 (Wikipedia; Biography.com; Garden & Gun)",
+   "depicts": "drawn card: the storm of 2 January 1813"
+  },
+  {
+   "img": "B13",
+   "src": "_src/t09_obx.jpg",
+   "title": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "box": [
+    1083,
+    1700,
+    1758,
+    2900
+   ],
+   "mode": "bleed",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): Cape Hatteras",
+   "label": "MAP · MID-1800s"
+  },
+  {
+   "img": "B14",
+   "src": "_src/t05.jpg",
+   "title": "File:Joseph Alston 1778-1816.jpg",
+   "box": [
+    230,
+    100,
+    905,
+    1300
+   ],
+   "mode": "bleed",
+   "depicts": "Joseph Alston miniature, closer"
+  },
+  {
+   "img": "B15",
+   "src": "drawn/quote.png",
+   "mode": "drawn",
+   "drawn": "card: 'My boy - my wife - gone, both!' Joseph Alston to Aaron Burr, letter of 25 February 1813",
+   "data": "Memoirs of Aaron Burr, ed. M. L. Davis (1837), vol. 2, pp. 430-431 (archive.org memoirsofaaronbu02burr)",
+   "depicts": "drawn card: Alston's words"
+  },
+  {
+   "img": "B16",
+   "src": "_src/t07.png",
+   "title": "File:Newspaper clipping about Theodosia Burr Alston published January 29, 1880 - DPLA - fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "box": [
+    20,
+    40,
+    980,
+    368
+   ],
+   "mode": "framed",
+   "depicts": "Calhoun Times, 29 January 1880: the headline 'The Fate of Aaron Burr's Daughter' with an archivist's handwritten note"
+  },
+  {
+   "img": "B17",
+   "src": "_src/t07.png",
+   "title": "File:Newspaper clipping about Theodosia Burr Alston published January 29, 1880 - DPLA - fe3f20d31130e56d949d9de2ac4337ad.pdf",
+   "box": [
+    90,
+    585,
+    815,
+    792
+   ],
+   "mode": "framed",
+   "depicts": "the same 1880 clipping: an old sailor's deathbed claim about a 'piratical crew'"
+  },
+  {
+   "img": "B18",
+   "src": "_src/t10.jpg",
+   "title": "File:Image of Aaron Burr around 1834 by J. Vandyke.jpg",
+   "box": [
+    905,
+    200,
+    2255,
+    2600
+   ],
+   "mode": "bleed",
+   "depicts": "Aaron Burr around 1834, lithograph by J. Vandyke"
+  },
+  {
+   "img": "B19",
+   "src": "_src/t09_obx.jpg",
+   "title": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "box": [
+    1083,
+    200,
+    1758,
+    1400
+   ],
+   "mode": "bleed",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): Nags Head",
+   "label": "MAP · MID-1800s"
+  },
+  {
+   "img": "B20",
+   "src": "_src/t06.jpg",
+   "title": "File:Nag's Head Portrait of Theodosia Burr Alston.jpg",
+   "box": [
+    0,
+    0,
+    396,
+    495
+   ],
+   "mode": "framed",
+   "depicts": "the Nag's Head Portrait, a Federal-era portrait of an unidentified woman (Lewis Walpole Library, Yale)"
+  },
+  {
+   "img": "B21",
+   "src": "_src/t09_obx.jpg",
+   "title": "File:Cooke's New Map of the State of North Carolina - DPLA - 3611162c87b30255a972e97ee7a1d961.jpg",
+   "box": [
+    600,
+    1000,
+    1758,
+    3060
+   ],
+   "mode": "bleed",
+   "depicts": "Cooke's New Map of the State of North Carolina (mid-19th century), Outer Banks strip; box is in a full-resolution crop of the original at [13577,2795,15335,6189] (original 15335x10119): the banks and inlets south of Nags Head (Pamlico Sound to Cape Hatteras)",
+   "label": "MAP · MID-1800s"
+  },
+  {
+   "img": "B22",
+   "src": "_src/t06.jpg",
+   "title": "File:Nag's Head Portrait of Theodosia Burr Alston.jpg",
+   "box": [
+    60,
+    0,
+    396,
+    330
+   ],
+   "mode": "framed",
+   "depicts": "the Nag's Head Portrait, head and shoulders (unidentified sitter)"
+  },
+  {
+   "img": "B23",
+   "src": "_src/t01.jpg",
+   "title": "File:John Vanderlyn - Theodosia Burr (Mrs. Joseph Alston) (1783-1812) - 1947.434 - Yale University Art Gallery.jpg",
+   "box": [
+    300,
+    150,
+    975,
+    1350
+   ],
+   "mode": "bleed",
+   "depicts": "the Vanderlyn portrait of Theodosia again, closer (loop)"
+  }
+ ]
+}

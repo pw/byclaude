@@ -1,0 +1,411 @@
+{
+ "title": "The Woman Who Cannot Be Seen",
+ "subtitle": "Oakland 1935 · Howland Island 1937",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archive film and photographs (see images_source)",
+ "concept": "footage",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "motion",
+   "vo": "This woman vanished over the Pacific in nineteen thirty-seven.",
+   "cap": "VANISHED\nOVER THE PACIFIC",
+   "amber": true,
+   "img": "B01",
+   "picture": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: close-up of Amelia Earhart talking to the camera beside her Lockheed Vega at Oakland, minutes after landing from Hawaii. 1935, NOT 1937 and NOT her last flight; the line names her and what happened to her, not the date of the film. 9:16 crop of the 4:3 frame.",
+   "motion": "ftearhart/motion/B01.mp4"
+  },
+  {
+   "id": "B02",
+   "vtype": "motion",
+   "vo": "Amelia Earhart, landing at Oakland in nineteen thirty-five, after flying alone from Hawaii.",
+   "cap": "OAKLAND\n1935",
+   "img": "B02",
+   "picture": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: her single-engine Lockheed Vega touching down at Oakland airport, spectators in the foreground, end of the first solo flight from Hawaii to the mainland. NOT the Electra, NOT 1937. Full frame over a blurred copy.",
+   "motion": "ftearhart/motion/B02.mp4"
+  },
+  {
+   "id": "B03",
+   "vtype": "motion",
+   "vo": "She was already the first woman to fly the Atlantic alone.",
+   "cap": "FIRST WOMAN\nATLANTIC SOLO",
+   "img": "B03",
+   "picture": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: Earhart sitting up on her Vega holding a bouquet, a U.S. Naval Reserve hangar behind, Oakland 1935. NOT the 1932 Atlantic flight (the line states a past record, not this picture's date). 9:16 crop, left side of frame.",
+   "motion": "ftearhart/motion/B03.mp4"
+  },
+  {
+   "id": "B04",
+   "vtype": "motion",
+   "vo": "Thousands crowded the field to meet her.",
+   "cap": "THOUSANDS\nCAME",
+   "img": "B04",
+   "picture": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: the crowd pressing across the field toward her plane, its wing lettered NR-965Y (her Vega's registration), Oakland 1935. 9:16 crop.",
+   "motion": "ftearhart/motion/B04.mp4"
+  },
+  {
+   "id": "B05",
+   "vtype": "still",
+   "vo": "In nineteen thirty-seven, with navigator Fred Noonan, she set out around the world in a Lockheed Electra.",
+   "cap": "AROUND\nTHE WORLD",
+   "img": "B05",
+   "picture": "PHOTOGRAPH, probably March 1937, Underwood & Underwood (National Portrait Gallery / NASM), public domain: Earhart smiling under the riveted nose of her Lockheed 10-E Electra NR16020, the plane she disappeared in. Taken before the first world-flight attempt; NOT taken on 2 July 1937; Noonan is NOT in the picture."
+  },
+  {
+   "id": "B06",
+   "vtype": "still",
+   "vo": "July the second: they left New Guinea for Howland Island, over two thousand miles away.",
+   "cap": "HOWLAND\nISLAND",
+   "img": "B06",
+   "picture": "PHOTOGRAPH, 23 January 1937, U.S. Navy (L.A.B. Pearl Harbor; National Archives RG 80-CF-79868-7), public domain: the colonists' camp 'Itascatown' on Howland Island, a flag on a pole, low huts, flat coral ground and sea. Howland months BEFORE the flight; NOT 2 July 1937, nothing of Earhart in it."
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "The Coast Guard ship there heard her: 'We must be on you, but cannot see you.'",
+   "cap": "\"CANNOT\nSEE YOU\"",
+   "img": "B07",
+   "picture": "PHOTOGRAPH, early 1930s, U.S. Coast Guard (from the USCG history page 'Itasca, 1930'), public domain: the cutter Itasca moored at a pier. The actual ship that waited at Howland; NOT taken at Howland and NOT on 2 July 1937. Low-resolution source (582 px), soft when enlarged."
+  },
+  {
+   "id": "B08",
+   "vtype": "motion",
+   "vo": "Ships and planes searched for weeks. Neither she nor her plane has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B08",
+   "picture": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: a later moment of the same close-up as B01: Earhart talking, wind in her hair, Oakland 1935. NOT 1937. 9:16 crop.",
+   "motion": "ftearhart/motion/B08.mp4"
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "Amelia Earhart disappeared over the central Pacific on 2 July 1937 with navigator Fred Noonan, on her round-the-world flight in a Lockheed Electra 10E; no physical evidence of Earhart, Noonan or the Electra has been found ('vanished over the Pacific in nineteen thirty-seven', 'Neither she nor her plane has ever been found', 'with navigator Fred Noonan', 'around the world')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.britannica.com/biography/Amelia-Earhart",
+    "https://www.nationalgeographic.com/history/history-magazine/article/aviator-amelia-earhart-last-flight"
+   ]
+  },
+  {
+   "claim": "Status 2024-26: the Purdue / Archaeological Legacy Institute expedition to the 'Taraia Object' on Nikumaroro (October 2026) found it was not the plane ('cannot be confirmed as the wreckage of Amelia Earhart's Lockheed Electra 10-E', most likely a collection of large trees); the search continues and the plane is still unfound ('has ever been found', 'Still unsolved', caption 'an expedition to Nikumaroro concluded that a long-suspected object there was likely a mass of trees, not her plane'; Purdue: 'no conclusive evidence', 'likely a collection of large trees')",
+   "sources": [
+    "https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis",
+    "https://archaeology.org/news/2026/10/21/search-for-amelia-earharts-lockheed-electra-10-e-continues/",
+    "https://www.newsweek.com/amelia-earhart-search-setback-expedition-rules-out-taraia-object-theory-12586588",
+    "https://abc11.com/story/expedition-remote-pacific-island-fails-find-fresh-clues-hunt-amelia-earharts-plane/19955590/"
+   ]
+  },
+  {
+   "claim": "On 11-12 January 1935 Earhart flew solo from Wheeler Field, Honolulu, to Oakland, California, the first person to fly solo from Hawaii to the US mainland (about 18 hours) ('landing at Oakland in nineteen thirty-five, after flying alone from Hawaii', 'OAKLAND 1935')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://pioneersofflight.si.edu/node/332",
+    "https://airwaysmag.com/earharts-first-hawaii-solo-flight"
+   ]
+  },
+  {
+   "claim": "The moving film in B01-B04 and B08 is the Universal Newsreel of that landing, titled 'Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.' (title card in the film); Commons dates it 1935 and tags it PD-US-no notice (the file NAME says 1932 by mistake) (all moving beats; caption 'Film: Universal Newsreel, Oakland, January 1935, public domain'); MCA/Universal gave the Universal Newsreel collection (1929-67) to the National Archives and deeded its rights to the US Government (1970/1974), which is why its releases are generally public domain",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours,_1932.webm",
+    "https://www.archives.gov/research/motion-pictures/newsreels",
+    "https://en.wikipedia.org/wiki/Universal_Newsreel",
+    "https://unwritten-record.blogs.archives.gov/2013/12/30/universal-newsreels-national-archives/"
+   ]
+  },
+  {
+   "claim": "A crowd of thousands met her at Oakland (Smithsonian: more than 10,000; a 1935 AP report: 5,000) ('Thousands crowded the field to meet her')",
+   "sources": [
+    "https://pioneersofflight.si.edu/node/332",
+    "https://blog.genealogybank.com/?p=12235",
+    "https://digitalcollections.museumofflight.org/items/show/63927"
+   ]
+  },
+  {
+   "claim": "In May 1932 Earhart became the first woman to fly solo (nonstop) across the Atlantic ('already the first woman to fly the Atlantic alone')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.britannica.com/biography/Amelia-Earhart",
+    "https://airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000"
+   ]
+  },
+  {
+   "claim": "B05 shows Earhart under the nose of her Lockheed 10-E Electra NR16020, the aircraft she disappeared in, probably March 1937 (B05 line: 'around the world in a Lockheed Electra')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+    "https://en.wikipedia.org/wiki/Lockheed_Model_10_Electra",
+    "https://en.wikipedia.org/wiki/Amelia_Earhart"
+   ]
+  },
+  {
+   "claim": "On the morning of 2 July 1937 Earhart and Noonan left Lae, New Guinea, for Howland Island, 2,556 miles away (NatGeo: 'more than 2,500 miles of ocean') ('July the second: they left New Guinea for Howland Island, over two thousand miles away')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://www.nationalgeographic.com/history/history-magazine/article/aviator-amelia-earhart-last-flight",
+    "https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/first24hours.html"
+   ]
+  },
+  {
+   "claim": "The Coast Guard cutter Itasca was stationed off Howland to support the flight and heard her transmissions; at about 7:42 am her logged message included 'We must be on you but cannot see you', followed by low fuel (operators' wording differs only in the fuel phrase) ('The Coast Guard ship there heard her: We must be on you, but cannot see you')",
+   "sources": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/aviator-amelia-earhart-last-flight",
+    "https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/first24hours.html",
+    "https://aerocorner.com/blog/amelia-earhart/"
+   ]
+  },
+  {
+   "claim": "B07 is the USCGC Itasca (1929), the cutter at Howland, photographed in the 1930s (source: USCG history page 'Itasca_1930')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:USCGC_Itasca.jpg",
+    "https://en.wikipedia.org/wiki/USCGC_Itasca_(1929)"
+   ]
+  },
+  {
+   "claim": "The Navy and Coast Guard search (battleship Colorado's seaplanes, carrier Lexington's planes, Itasca) lasted until about 18-19 July 1937, about 16-17 days, covering roughly 250,000 square miles, and found nothing ('Ships and planes searched for weeks')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart",
+    "https://history.navy.mil/content/history/museums/nnam/education/articles/from-the-cockpit--stories-of-naval-aviation/naval-aviation-and-the-search-for-amelia-earhart.html",
+    "https://time.com/3904826/amelia-earhart-search-history"
+   ]
+  },
+  {
+   "claim": "B06 shows Howland Island, the camp 'Itascatown' of the American Equatorial Islands Colonization Project, 23 January 1937 (NARA RG 80-CF) ('Howland Island' over B06)",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:View_of_Camp_on_Howland_Island_-_80-CF-79868-7_(1937-01-23).jpg",
+    "https://en.wikipedia.org/wiki/Howland_Island"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Amelia Earhart First Female Aviator Flies Solo Across Pacific in 18 Hours, 1932.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours,_1932.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours%2C_1932.webm",
+   "licence": "Public domain (PD-US-no notice)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+   "author": "Universal Newsreel (uploaded via YouTube; author field 'unknown' on Commons)",
+   "date": "1935-01-12 (the Commons file NAME says 1932; its description, the title card and the event are 1935)",
+   "orig_size": "480x360 webm, 137 s, ~29.6 fps",
+   "depicts": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: close-up of Amelia Earhart talking to the camera beside her Lockheed Vega at Oakland, minutes after landing from Hawaii. 1935, NOT 1937 and NOT her last flight; the line names her and what happened to her, not the date of the film. 9:16 crop of the 4:3 frame.",
+   "clip": [
+    55.5,
+    59.5
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    480,
+    360
+   ],
+   "crop916": [
+    130,
+    0,
+    332,
+    360
+   ],
+   "motion_file": "ftearhart/motion/B01.mp4",
+   "still": "images916/B01.png = middle frame of the clip; images/B01.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Amelia Earhart First Female Aviator Flies Solo Across Pacific in 18 Hours, 1932.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours,_1932.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours%2C_1932.webm",
+   "licence": "Public domain (PD-US-no notice)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+   "author": "Universal Newsreel (uploaded via YouTube; author field 'unknown' on Commons)",
+   "date": "1935-01-12 (the Commons file NAME says 1932; its description, the title card and the event are 1935)",
+   "orig_size": "480x360 webm, 137 s, ~29.6 fps",
+   "depicts": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: her single-engine Lockheed Vega touching down at Oakland airport, spectators in the foreground, end of the first solo flight from Hawaii to the mainland. NOT the Electra, NOT 1937. Full frame over a blurred copy.",
+   "clip": [
+    21.0,
+    26.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    480,
+    360
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 480x360 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftearhart/motion/B02.mp4",
+   "still": "images916/B02.png = middle frame of the clip; images/B02.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Amelia Earhart First Female Aviator Flies Solo Across Pacific in 18 Hours, 1932.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours,_1932.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours%2C_1932.webm",
+   "licence": "Public domain (PD-US-no notice)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+   "author": "Universal Newsreel (uploaded via YouTube; author field 'unknown' on Commons)",
+   "date": "1935-01-12 (the Commons file NAME says 1932; its description, the title card and the event are 1935)",
+   "orig_size": "480x360 webm, 137 s, ~29.6 fps",
+   "depicts": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: Earhart sitting up on her Vega holding a bouquet, a U.S. Naval Reserve hangar behind, Oakland 1935. NOT the 1932 Atlantic flight (the line states a past record, not this picture's date). 9:16 crop, left side of frame.",
+   "clip": [
+    36.85,
+    40.45
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    480,
+    360
+   ],
+   "crop916": [
+    0,
+    0,
+    202,
+    360
+   ],
+   "motion_file": "ftearhart/motion/B03.mp4",
+   "still": "images916/B03.png = middle frame of the clip; images/B03.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Amelia Earhart First Female Aviator Flies Solo Across Pacific in 18 Hours, 1932.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours,_1932.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours%2C_1932.webm",
+   "licence": "Public domain (PD-US-no notice)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+   "author": "Universal Newsreel (uploaded via YouTube; author field 'unknown' on Commons)",
+   "date": "1935-01-12 (the Commons file NAME says 1932; its description, the title card and the event are 1935)",
+   "orig_size": "480x360 webm, 137 s, ~29.6 fps",
+   "depicts": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: the crowd pressing across the field toward her plane, its wing lettered NR-965Y (her Vega's registration), Oakland 1935. 9:16 crop.",
+   "clip": [
+    34.25,
+    36.65
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    480,
+    360
+   ],
+   "crop916": [
+    140,
+    0,
+    342,
+    360
+   ],
+   "motion_file": "ftearhart/motion/B04.mp4",
+   "still": "images916/B04.png = middle frame of the clip; images/B04.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+   "licence": "Public domain (PD-US-no notice)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+   "author": "Underwood & Underwood",
+   "date": "1937-03 (probably)",
+   "depicts": "PHOTOGRAPH, probably March 1937, Underwood & Underwood (National Portrait Gallery / NASM), public domain: Earhart smiling under the riveted nose of her Lockheed 10-E Electra NR16020, the plane she disappeared in. Taken before the first world-flight attempt; NOT taken on 2 July 1937; Noonan is NOT in the picture.",
+   "orig_size": "4824x3514",
+   "crop": [
+    0,
+    0,
+    4824,
+    3514
+   ],
+   "crop916": [
+    1540,
+    0,
+    3517,
+    3514
+   ]
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:View of Camp on Howland Island - 80-CF-79868-7 (1937-01-23).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_Camp_on_Howland_Island_-_80-CF-79868-7_(1937-01-23).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/View_of_Camp_on_Howland_Island_-_80-CF-79868-7_%281937-01-23%29.jpg",
+   "licence": "Public domain (PD-USGov)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+   "author": "L.A.B. Pearl Harbor (U.S. Navy), National Archives RG 80-CF",
+   "date": "1937-01-23",
+   "depicts": "PHOTOGRAPH, 23 January 1937, U.S. Navy (L.A.B. Pearl Harbor; National Archives RG 80-CF-79868-7), public domain: the colonists' camp 'Itascatown' on Howland Island, a flag on a pole, low huts, flat coral ground and sea. Howland months BEFORE the flight; NOT 2 July 1937, nothing of Earhart in it.",
+   "orig_size": "2862x2239",
+   "crop": [
+    0,
+    0,
+    2862,
+    2239
+   ],
+   "crop916": [
+    1100,
+    0,
+    2359,
+    2239
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:USCGC Itasca.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:USCGC_Itasca.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/USCGC_Itasca.jpg",
+   "licence": "Public domain (PD-USGov-Military-Coast Guard)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Coast_Guard",
+   "author": "U.S. Coast Guard (source: uscg.mil history page Itasca_1930)",
+   "date": "undated, 1930s",
+   "depicts": "PHOTOGRAPH, early 1930s, U.S. Coast Guard (from the USCG history page 'Itasca, 1930'), public domain: the cutter Itasca moored at a pier. The actual ship that waited at Howland; NOT taken at Howland and NOT on 2 July 1937. Low-resolution source (582 px), soft when enlarged.",
+   "orig_size": "582x540",
+   "crop": [
+    0,
+    0,
+    582,
+    540
+   ],
+   "crop916": [
+    40,
+    0,
+    344,
+    540
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Amelia Earhart First Female Aviator Flies Solo Across Pacific in 18 Hours, 1932.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours,_1932.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Amelia_Earhart_First_Female_Aviator_Flies_Solo_Across_Pacific_in_18_Hours%2C_1932.webm",
+   "licence": "Public domain (PD-US-no notice)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+   "author": "Universal Newsreel (uploaded via YouTube; author field 'unknown' on Commons)",
+   "date": "1935-01-12 (the Commons file NAME says 1932; its description, the title card and the event are 1935)",
+   "orig_size": "480x360 webm, 137 s, ~29.6 fps",
+   "depicts": "FILM, 12 January 1935, Universal Newsreel ('Earhart Hops Foggy Pacific in 18 Hours, Oakland, Calif.', title card in the film), public domain: a later moment of the same close-up as B01: Earhart talking, wind in her hair, Oakland 1935. NOT 1937. 9:16 crop.",
+   "clip": [
+    80.0,
+    86.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    480,
+    360
+   ],
+   "crop916": [
+    130,
+    0,
+    332,
+    360
+   ],
+   "motion_file": "ftearhart/motion/B08.mp4",
+   "still": "images916/B08.png = middle frame of the clip; images/B08.png = source frame at the clip middle, 1600x1200"
+  }
+ ],
+ "images_note": "Moving beats (B01-B04, B08) are cut from ONE public-domain Universal Newsreel of Earhart's 12 January 1935 Oakland landing (Commons, PD-US-no notice, licence read from the API 2026-12-30); stills B05-B07 PD (PD-US-no notice, PD-USGov, PD-USGov-Coast Guard). Processing: plain crop + Lanczos scale only; clips 2.4-6 s, no audio, 1080x1920 30 fps H.264; crop916 in source px, B02 full frame over a blurred darkened copy. No AI upscaling, interpolation or colour. No footage exists here of the 1937 flight: every moving beat is 1935 and every line over it is true of the person/plane shown. British Pathé / Movietone (AP) Earhart reels on Commons were NOT used (licensed archives, brief wall)."
+}

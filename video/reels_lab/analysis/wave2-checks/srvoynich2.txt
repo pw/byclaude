@@ -1,0 +1,13 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B06: "He died in nineteen thirty without ever learning what it said. Then the codebreakers came." -> "He died in nineteen thirty without ever learning what it said. Could codebreakers do better?" su cap B06: "THEN THE\nCODEBREAKERS" -> "AND THE\nCODEBREAKERS?". False order: Newbold's solution came in 1921, before Voynich died (part 3 says so). https://en.wikipedia.org/wiki/Voynich_manuscript
+2. caption.txt: "portraits from the 1590s, 1665 and 1772" -> "portraits from the 1600s, 1655 and 1772". The Kircher print is signed "Romae 2 Maij A. 1655" (Commons metadata wrongly says 1665); the Rudolf portrait is dated 1606-08. https://commons.wikimedia.org/wiki/File:Athanasius_Kircher.jpg https://www.wga.hu/html_m/a/aachen/rudolf2.html
+3. caption.txt: "from a Jesuit college near Rome" -> "from the Jesuits near Rome". Current research puts the book at the Villa Torlonia, Castel Gandolfo, not the college long assumed. https://www.voynich.nu/history.html
+4. title.txt: "An emperor was said to pay" -> "An emperor was said to have paid".
+5. su vo B01 (clarity for a newcomer; the emperor is never identified aloud): "An emperor was said to have paid" -> "Emperor Rudolf the Second reportedly paid".
+6. su cap B04: "NO ANSWER" -> "NO READING\nON RECORD". Whether he replied is unknown.
+
+PICTURES: none need changing. B02 is the true first page (f1r); B04's crop cuts the year, harmless. Licences: all marked PD. B05 is the weakest basis (unknown photographer, c.1899, printed halftone, sourced via a Guardian image; first publication not documented), acceptable at this age.
+
+Checked and holding: 600 ducats as hearsay, Tepenec as court pharmacist and UV-legible name, Marci letter 1665/6 still with the book, 1912 purchase. No accepted decipherment found in 2025-26 searches. Cliffhanger is delivered by part 3.

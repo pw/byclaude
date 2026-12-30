@@ -1,0 +1,14 @@
+VERDICT: FIX (one caption word; everything else holds)
+
+WORDS:
+- su cap, beat 8: "NO\nLEAD" -> "NOTHING\nYET". The narration ("No story has led to it") is true, but the big text reads as "there are no leads". There have been reported leads, including an informant's 2018 Swiss-dealer account that reopened inquiries. https://www.theartnewspaper.com/2018/02/27/did-stolen-caravaggio-go-to-switzerland
+
+PICTURES: none need changing. B04 really is the Palermo oratory (2009, blank frame, before the 2015 replica). The city photos read as setting, not as the event. B09/B10 is not provably from the Commons page alone (uploaded 2018, "1964" unsourced there), but Artribune reports a sharp 1964 Scala Archives colour photo, so the caption's "dated 1964" is plausible. That this file is that photo is my inference. https://www.artribune.com/?p=516303
+
+LICENCE: all eight files read PD or CC0 on Commons. B09/B10 may be the Scala photo; it rests on PD-Art for a faithful 2D reproduction, which is acceptable.
+
+STAMP: still unsolved. No credible 2025-2026 recovery; Il Post (Aug 2026) calls it still a mystery. One blogspot post claiming it was found names no source and does not count. https://www.ilpost.it/2026/08/18/furto-nativita-caravaggio/
+
+CHECKED HARDEST: cut from its frame by two thieves, October 1969; 268 cm tall (8 ft 9.5 in); informants' burned / sold-abroad accounts; FBI Top Ten Art Crimes; replica since December 2015. https://en.wikipedia.org/wiki/Nativity_with_Saint_Francis_and_Saint_Lawrence https://www.fbi.gov/news/stories/2005/november/topten_art111505
+
+No walls hit: no living private person, violence detail, or speculation stated as fact.

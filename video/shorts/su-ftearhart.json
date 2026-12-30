@@ -1,0 +1,73 @@
+{
+ "out": "short-su-ftearhart",
+ "concept": "footage",
+ "tail": 0.12,
+ "kicker": "AMELIA EARHART",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "ftearhart",
+   "img": "B01",
+   "vo": "This woman vanished over the Pacific in nineteen thirty-seven.",
+   "cap": "VANISHED\nOVER THE PACIFIC",
+   "amber": true,
+   "motion": "ftearhart/motion/B01.mp4"
+  },
+  {
+   "src": "ftearhart",
+   "img": "B02",
+   "vo": "Amelia Earhart, landing at Oakland in nineteen thirty-five, after flying alone from Hawaii.",
+   "cap": "OAKLAND\n1935",
+   "motion": "ftearhart/motion/B02.mp4"
+  },
+  {
+   "src": "ftearhart",
+   "img": "B03",
+   "vo": "She was already the first woman to fly the Atlantic alone.",
+   "cap": "FIRST WOMAN\nATLANTIC SOLO",
+   "motion": "ftearhart/motion/B03.mp4"
+  },
+  {
+   "src": "ftearhart",
+   "img": "B04",
+   "vo": "Thousands crowded the field to meet her.",
+   "cap": "THOUSANDS\nCAME",
+   "motion": "ftearhart/motion/B04.mp4"
+  },
+  {
+   "src": "ftearhart",
+   "img": "B05",
+   "vo": "In nineteen thirty-seven, with navigator Fred Noonan, she set out around the world in a Lockheed Electra.",
+   "cap": "AROUND\nTHE WORLD"
+  },
+  {
+   "src": "ftearhart",
+   "img": "B06",
+   "vo": "July the second: they left New Guinea for Howland Island, over two thousand miles away.",
+   "cap": "HOWLAND\nISLAND"
+  },
+  {
+   "src": "ftearhart",
+   "img": "B07",
+   "vo": "The Coast Guard ship there heard her: 'We must be on you, but cannot see you.'",
+   "cap": "\"CANNOT\nSEE YOU\""
+  },
+  {
+   "src": "ftearhart",
+   "img": "B08",
+   "vo": "Ships and planes searched for weeks. Neither she nor her plane has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "motion": "ftearhart/motion/B08.mp4"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive film · public domain"
+}

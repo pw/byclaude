@@ -1,0 +1,16 @@
+VERDICT: FIX
+
+Stamp holds for the claim made: cause never officially confirmed, never claimed; found no 2025-26 resolution. Experts who call it a test can argue, but the film says so.
+
+WORDS:
+1. su vo B02: "Far south of Africa." -> "Somewhere off southern Africa." The optics could not pin a location (area thousands of km across). https://scienceandglobalsecurity.org/archive/sgs25wright.pdf
+2. caption.txt: "far south of Africa" -> "somewhere off southern Africa". Same source.
+3. su vo B13: "to the Prince Edward Islands." -> "to near the Prince Edward Islands." (cap may stay). caption.txt: "traced to the" -> "traced to near the". Source area, not the islands themselves. Same source; https://en.wikipedia.org/wiki/Vela_incident
+4. su vo B14: "Then it got stranger." -> "Then came the doubts."; cap "STRANGER" -> "DOUBTS". What follows (a panel saying probably not nuclear) is doubt, not a stranger fact. https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test
+
+PICTURES:
+1. B02 (map): "THE FLASH / ABOUT 47°S 40°E" with a bullseye presents an inferred, unconfirmed site as measured. -> "POSSIBLE SITE / NEAR 47°S 40°E" (same Wright source).
+2. B20: an island under "A TEST" reads as the confirmed test site. -> use the sensor record or the corrected map.
+Optional: B05/B06 are a 1952 tower shot; a small "1952 TEST" label would stop it reading as the 1979 flash.
+
+Checked and correct: 41 earlier double flashes all tests; panel wording "probably not from a nuclear explosion"; Ascension hydrophones/Navy lab; satellite ten years old; 00:53 UTC. Licences: all Commons files public domain (US government); no weak basis that blocks. No wall problems.
