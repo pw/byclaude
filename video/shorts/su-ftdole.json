@@ -1,0 +1,83 @@
+{
+ "out": "short-su-ftdole",
+ "concept": "footage",
+ "tail": 0.12,
+ "kicker": "THE DOLE AIR RACE",
+ "frame": "bleed",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "ftdole",
+   "img": "B01",
+   "vo": "This young woman flew out over the Pacific, and was never found.",
+   "cap": "LOST OVER\nTHE PACIFIC",
+   "amber": true,
+   "motion": "ftdole/motion/B01.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B02",
+   "vo": "Oakland, August nineteen twenty-seven. Thousands came to watch the Dole Air Race.",
+   "cap": "OAKLAND\n1927",
+   "motion": "ftdole/motion/B02.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B03",
+   "vo": "Pineapple magnate James Dole offered twenty-five thousand dollars to the winner.",
+   "cap": "$25,000\nPRIZE",
+   "motion": "ftdole/motion/B03.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B04",
+   "vo": "Mildred Doran, twenty-two, a teacher, flew with these two men.",
+   "cap": "MILDRED\nDORAN",
+   "motion": "ftdole/motion/B04.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B05",
+   "vo": "One by one, the planes set off for Hawaii, two thousand four hundred miles away.",
+   "cap": "2,400 MILES\nOF OCEAN",
+   "motion": "ftdole/motion/B05.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B06",
+   "vo": "Two planes made it, after more than a day in the air.",
+   "cap": "TWO\nARRIVED",
+   "motion": "ftdole/motion/B06.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B07",
+   "vo": "Doran's plane never arrived. Nor did these two, in the Golden Eagle.",
+   "cap": "NEVER\nARRIVED",
+   "motion": "ftdole/motion/B07.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B08",
+   "vo": "Three days later, two fliers set out to search for them, and vanished too.",
+   "cap": "SEARCHERS\nLOST TOO",
+   "motion": "ftdole/motion/B08.mp4"
+  },
+  {
+   "src": "ftdole",
+   "img": "B09",
+   "vo": "Seven people were lost at sea. None has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "motion": "ftdole/motion/B09.mp4"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive film · public domain"
+}

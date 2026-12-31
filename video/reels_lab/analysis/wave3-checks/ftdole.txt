@@ -1,0 +1,14 @@
+VERDICT: CLEAN
+WORDS: none required.
+PICTURES: none required. All nine clips viewed (start/middle/end) and checked against the source newsreel's intertitles (6:15 on; each title card precedes its footage). No intertitle flashes or footage from the June/July 1927 flights.
+
+(1) Never found: true. No person from Miss Doran, Golden Eagle or Dallas Spirit has been found; no 2025-26 discovery turned up. Debris washed ashore in 1927 and 1929 (an aileron possibly from Dallas Spirit; a piece said to match Miss Doran's paint) was not confirmed as far as I found, so the caption's "no trace of any of the three planes has ever been confirmed" is right. Keep "confirmed".
+https://en.wikipedia.org/wiki/Dole_Air_Race
+(2) Clips match lines. B01 Doran. B04 Knope (left) and Pedlar (right, plaid), matching San Diego Air and Space Museum photos on Commons ("Knope, Doran, Pedler"), not the earlier navigator Lawing. B06 follows the Goebel/Davis (winners) card. B07 follows "Gordon Scott and Jack Frost were also lost". B08 follows the Erwin/Eichwaldt card; only one man is shown and no line says which. B05 follows "One by one they spread their wings".
+(3) B09 reuses B01's footage, but full 4:3 frame against B01's close crop. It reads as a deliberate bookend, about 3 s; not padding. Keep.
+(4) Licence: sound. Kinograms newsreel released 1927, US, PD by expiry (pre-1931); Commons tag PD-US-expired, source archive.org/details/DoleAirR1927. No living photographer or foreign-source doubt seen.
+https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv
+(5) Tone: plain and respectful; "lost", "vanished", "never arrived". No violence, injury, living people or speculation. Stamp honest.
+
+Checked hardest: B04 identities; "never found"; Doran's age (born 10 May 1905, so 22), Dallas Spirit leaving 19 August, seven lost, $25,000, 2,400 miles.
+https://en.wikipedia.org/wiki/Mildred_Doran

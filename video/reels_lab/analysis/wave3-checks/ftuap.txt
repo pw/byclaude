@@ -1,0 +1,13 @@
+VERDICT: FIX (two small edits; the stamp is true and no wall is broken)
+
+WORDS:
+1. su vo, B04: "Pilot David Fravor told Congress what he saw there: 'a white Tic Tac object.'" -> "Before this was filmed, pilot David Fravor saw, he told Congress, 'a white Tic Tac object.'" The quote is verbatim from his oral testimony, but over this footage "what he saw there" reads as Fravor's own view. A different crew recorded it after he landed (his statement: https://oversight.house.gov/wp-content/uploads/2023/07/David-Fravor-Statement-for-House-Oversight-Committee.pdf). The white glow is also infrared, not a colour. Also add to caption.txt: "Another crew recorded the video later that day."
+2. su cap, B06: "ONE\nEXPLAINED" -> "SPEED\nEXPLAINED". AARO: it "cannot definitively identify the object"; only the speed was explained (https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf, 6 Feb 2025). The vo is accurate.
+Optional: B07 vo "spoke of 'credible observers..." -> "said some saucer reports came from 'credible observers of relatively incredible things.'" (says what he was talking about).
+
+PICTURES: none. All 8 clips watched (3+ frames each) and match their lines; in B05 the object does leave frame left. Licences: all four Commons files are public domain; NARA 25738 reads Access and Use "Unrestricted" (checked with Chromium).
+
+CHECKED HARDEST:
+- AARO imagery page, archived 9 Dec 2026 (live site returns 403): "Unresolved Case: FLIR Video" and "Unresolved Case: GIMBAL Video"; "Go Fast" has a Case Resolution. https://web.archive.org/web/20261209090055/https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/ Search found no later resolution.
+- Own transcription of the tapes: "There's a whole fleet of them" at 4-8 s and "it's rotating" at about 31 s of Gimbal; Samford says "credible observers of relatively incredible things" at about 118-125 s, inside the clip used.
+- Glare: the film only quotes the crew; caption.txt gives the glare argument. Acceptable. No "defies / impossible / not ours" claim anywhere.

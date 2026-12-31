@@ -1,0 +1,412 @@
+{
+ "title": "The Lander That Never Came Home",
+ "subtitle": "Apollo 10 \u00b7 May 1969",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed \u2014 calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archive film (see images_source)",
+ "concept": "footage",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "motion",
+   "vo": "This spacecraft is still out there, circling the Sun. No one has confirmed where.",
+   "cap": "STILL\nOUT THERE",
+   "amber": true,
+   "img": "B01",
+   "picture": "FILM, 22-23 May 1969, NASA Apollo 10 mission film (16 mm from inside the command module 'Charlie Brown'): the ascent stage of the lunar module 'Snoopy', its upper half with no landing legs, drifting in over the cratered lunar surface as it comes back to dock (film narration over this shot: 'the highly successful docking of the ascent stage with the command module'). This ascent stage IS the object later sent into solar orbit. Filmed over the Moon, not in solar orbit; NOT a picture of where it is now. Region x596-1136 of the frame scaled to 1080 wide at the top of the screen over a blurred darkened copy.",
+   "motion": "ftsnoopy/motion/B01.mp4"
+  },
+  {
+   "id": "B02",
+   "vtype": "motion",
+   "vo": "It is Snoopy, Apollo Ten's lunar module, named for the cartoon dog.",
+   "cap": "SNOOPY",
+   "img": "B02",
+   "picture": "FILM, 1969 (before the flight), NASA Apollo 10 mission film: commander Tom Stafford in his spacesuit, posed before a painted lunar backdrop, holding a plush Snoopy toy in a flying cap and scarf (narration: 'his friend Snoopy was the call sign for the lunar module'). A publicity shot with a TOY; NOT the spacecraft and NOT on the Moon. The line does not name him.",
+   "motion": "ftsnoopy/motion/B02.mp4"
+  },
+  {
+   "id": "B03",
+   "vtype": "motion",
+   "vo": "May nineteen sixty-nine: the dress rehearsal for the first Moon landing.",
+   "cap": "DRESS\nREHEARSAL",
+   "img": "B03",
+   "picture": "FILM, 18 May 1969, NASA 16 mm of the Apollo 10 lift-off from Launch Complex 39B, Kennedy Space Center: the Saturn V clears the tower beside the umbilical tower. Apollo 10's own launch per the Commons description and the NASA KSC source. 9:16 crop.",
+   "motion": "ftsnoopy/motion/B03.mp4"
+  },
+  {
+   "id": "B04",
+   "vtype": "motion",
+   "vo": "Stafford and Cernan flew it away from the command ship, to nine miles above the Moon.",
+   "cap": "9 MILES\nABOVE THE MOON",
+   "img": "B04",
+   "picture": "FILM, 22 May 1969, NASA Apollo 10 mission film: the command and service module 'Charlie Brown' over the lunar surface, seen from outside, i.e. from Snoopy (the only other spacecraft there; NASA's still captions describe the same view as 'Charlie Brown ... seen from the lunar module Snoopy'). Exact moment in the 8-hour flight not given by the film. Does NOT show the nine-mile low point; the line says Snoopy flew AWAY from this ship, which is what the shot shows. 9:16 crop.",
+   "motion": "ftsnoopy/motion/B04.mp4"
+  },
+  {
+   "id": "B05",
+   "vtype": "motion",
+   "vo": "Only its top half came back, and the two climbed home.",
+   "cap": "TOP HALF\nCAME BACK",
+   "img": "B05",
+   "picture": "FILM, 23 May 1969, NASA Apollo 10 mission film, same continuous shot as B01 a few seconds later, full frame: Snoopy's ascent stage (the top half; the descent stage had been left in lunar orbit) approaching the command module to dock, seen through the command module window. Full frame over a blurred darkened copy.",
+   "motion": "ftsnoopy/motion/B05.mp4"
+  },
+  {
+   "id": "B06",
+   "vtype": "motion",
+   "vo": "Then they cut it loose, into orbit around the Sun.",
+   "cap": "INTO ORBIT\nAROUND THE SUN",
+   "img": "B06",
+   "picture": "FILM, May 1969, NASA Apollo 10 mission film: two crew members in their spacecraft cabin after the docking (narration just before: 'Stafford and Cernan then returned through the connecting tunnel to the command module'). Which two men, and the exact minute, are not stated; the line names no one. Does NOT show the jettison or the burn. Full frame over blur.",
+   "motion": "ftsnoopy/motion/B06.mp4"
+  },
+  {
+   "id": "B07",
+   "vtype": "motion",
+   "vo": "Its orbit was not tracked after nineteen sixty-nine.",
+   "cap": "NOT\nTRACKED",
+   "img": "B07",
+   "picture": "FILM, May 1969, NASA Apollo 10 mission film: flight controllers at their consoles in Mission Control during Apollo 10 (shot follows the narration on ground contact with the jettisoned ascent stage). Shows 1969 controllers; NOT anyone searching later. Full frame over blur.",
+   "motion": "ftsnoopy/motion/B07.mp4"
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "In twenty nineteen, astronomers pointed to a small object as a possible match.",
+   "cap": "A POSSIBLE\nMATCH",
+   "img": "B08",
+   "picture": "PHOTOGRAPH, 23 May 1969, NASA (Hasselblad, from the command module 'Charlie Brown'): Snoopy's ascent stage approaching for docking over the lunar surface (Commons description: 'The Apollo 10 Lunar Module \"Snoopy\" rendezvous with the Command Module \"Charlie Brown\"'). The real object later sent into solar orbit, photographed over the Moon in 1969; NOT a picture of asteroid 2018 AV2 and NOT a recent observation. Square crop, scaled; 9:16 version = the square over a blurred darkened copy."
+  },
+  {
+   "id": "B09",
+   "vtype": "motion",
+   "vo": "That match has never been confirmed. Snoopy's place in the sky is still unknown.",
+   "cap": "NEVER\nCONFIRMED",
+   "amber": true,
+   "img": "B09",
+   "picture": "FILM, May 1969, NASA Apollo 10 mission film: the Earth above the lunar horizon, filmed in lunar orbit (in the film's lunar-orbit section; the shot is almost static). NOT a view from Snoopy and NOT the asteroid. Region x330-930, y250-718 scaled to 1080 wide over a blurred darkened copy.",
+   "motion": "ftsnoopy/motion/B09.mp4"
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "unsolved_claim": "where Snoopy's ascent stage is now: it was sent into orbit around the Sun in May 1969, not tracked after 1969, and the 2019 candidate 2018 AV2 has never been confirmed",
+ "facts": [
+  {
+   "claim": "Apollo 10 (launched 18 May 1969, Launch Complex 39B) was NASA's 'dress rehearsal' for the first crewed Moon landing ('May nineteen sixty-nine: the dress rehearsal for the first Moon landing')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.nasa.gov/mission/apollo-10/",
+    "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm"
+   ]
+  },
+  {
+   "claim": "The lunar module was called Snoopy and the command module Charlie Brown, after the Peanuts characters ('It is Snoopy, Apollo Ten's lunar module, named for the cartoon dog')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.nasa.gov/mission/apollo-10/",
+    "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm"
+   ]
+  },
+  {
+   "claim": "Crew: commander Thomas P. Stafford, command module pilot John W. Young, lunar module pilot Eugene A. Cernan; Stafford and Cernan flew Snoopy while Young stayed in Charlie Brown (all three have since died: Cernan 2017, Young 2018, Stafford 2024; public figures, named only for the flight)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.nasa.gov/mission/apollo-10/"
+   ]
+  },
+  {
+   "claim": "Snoopy undocked and descended to about nine miles (14.4 km, 7.8 nmi; NASA: 47,400 ft) above the lunar surface ('to nine miles above the Moon')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.nasa.gov/mission/apollo-10/",
+    "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm"
+   ]
+  },
+  {
+   "claim": "The descent stage was jettisoned in lunar orbit; only the ascent stage (the top half) rendezvoused and redocked with Charlie Brown, and Stafford and Cernan returned to the command module ('Only its top half came back, and the two climbed home')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm"
+   ]
+  },
+  {
+   "claim": "The ascent stage was then separated (jettisoned) and its engine burned the rest of its fuel, sending it into a heliocentric orbit; the only Apollo lunar module to go into orbit around the Sun ('Then they cut it loose, into orbit around the Sun'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+    "https://www.sciencetimes.com/articles/32383/20210721/is-apollo-10-lunar-module-snoopy-still-orbiting-the-moon-maybe-experts-claim.htm"
+   ]
+  },
+  {
+   "claim": "Snoopy's orbit was not tracked after 1969 and its whereabouts were unknown ('Its orbit was not tracked after nineteen sixty-nine'); Science Times: 'That was the last time humanity saw Snoopy'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.sciencetimes.com/articles/32383/20210721/is-apollo-10-lunar-module-snoopy-still-orbiting-the-moon-maybe-experts-claim.htm",
+    "https://www.universetoday.com/articles/apollo-10s-snoopy-lunar-lander-may-have-been-found-in-space"
+   ]
+  },
+  {
+   "claim": "In June 2019 a search led by amateur astronomer Nick Howes (search begun 2011, announced via the Royal Astronomical Society) named the small Earth-crossing asteroid 2018 AV2 (found in Mt Lemmon survey observations) as a likely match, '98%' certain ('astronomers named a small asteroid as a possible match')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.sciencetimes.com/articles/32383/20210721/is-apollo-10-lunar-module-snoopy-still-orbiting-the-moon-maybe-experts-claim.htm",
+    "https://www.universetoday.com/articles/apollo-10s-snoopy-lunar-lander-may-have-been-found-in-space",
+    "https://hackaday.com/2019/06/24/snoopy-come-home-the-search-for-apollo-10"
+   ]
+  },
+  {
+   "claim": "The identification has never been confirmed (needs more observations); next close pass to Earth July 2037, about 4 million miles ('It has never been confirmed, and won't pass near Earth until twenty thirty-seven'). STATUS GATE 2026-12-31: searches of 2024-2026 news found no confirmation or re-observation; Wikipedia still says 'possible rediscovery' / 'likely'; JPL SBDB and MPC do not list 2018 AV2 as a numbered/orbit-bearing asteroid (artificial objects are not listed there)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_10",
+    "https://www.sciencetimes.com/articles/32383/20210721/is-apollo-10-lunar-module-snoopy-still-orbiting-the-moon-maybe-experts-claim.htm",
+    "https://hackaday.com/2019/06/24/snoopy-come-home-the-search-for-apollo-10",
+    "https://www.universetoday.com/articles/apollo-10s-snoopy-lunar-lander-may-have-been-found-in-space"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, 22-23 May 1969, NASA Apollo 10 mission film (16 mm from inside the command module 'Charlie Brown'): the ascent stage of the lunar module 'Snoopy', its upper half with no landing legs, drifting in over the cratered lunar surface as it comes back to dock (film narration over this shot: 'the highly successful docking of the ascent stage with the command module'). This ascent stage IS the object later sent into solar orbit. Filmed over the Moon, not in solar orbit; NOT a picture of where it is now. Region x596-1136 of the frame scaled to 1080 wide at the top of the screen over a blurred darkened copy.",
+   "clip": [
+    903.4,
+    908.0
+   ],
+   "motion": true,
+   "crop": [
+    596,
+    0,
+    1136,
+    718
+   ],
+   "fit": "blur",
+   "motion_file": "ftsnoopy/motion/B01.mp4",
+   "still": "images916/B01.png = middle frame of the clip; images/B01.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, 1969 (before the flight), NASA Apollo 10 mission film: commander Tom Stafford in his spacesuit, posed before a painted lunar backdrop, holding a plush Snoopy toy in a flying cap and scarf (narration: 'his friend Snoopy was the call sign for the lunar module'). A publicity shot with a TOY; NOT the spacecraft and NOT on the Moon. The line does not name him.",
+   "clip": [
+    80.2,
+    85.4
+   ],
+   "motion": true,
+   "crop": [
+    200,
+    0,
+    1100,
+    718
+   ],
+   "fit": "blur",
+   "motion_file": "ftsnoopy/motion/B02.mp4",
+   "still": "images916/B02.png = middle frame of the clip; images/B02.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:Apollo 10.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Apollo_10.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Commons description: 'NASA Pre-launch preparation and lift-off of Apollo 10, in 16mm film')",
+   "date": "1969-05-18",
+   "orig_size": "678x442 VP9, 362.4 s, 30 fps",
+   "depicts": "FILM, 18 May 1969, NASA 16 mm of the Apollo 10 lift-off from Launch Complex 39B, Kennedy Space Center: the Saturn V clears the tower beside the umbilical tower. Apollo 10's own launch per the Commons description and the NASA KSC source. 9:16 crop.",
+   "clip": [
+    218.5,
+    223.5
+   ],
+   "motion": true,
+   "crop": [
+    262,
+    0,
+    510,
+    442
+   ],
+   "crop916": [
+    262,
+    0,
+    510,
+    442
+   ],
+   "motion_file": "ftsnoopy/motion/B03.mp4",
+   "still": "images916/B03.png = middle frame of the clip; images/B03.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, 22 May 1969, NASA Apollo 10 mission film: the command and service module 'Charlie Brown' over the lunar surface, seen from outside, i.e. from Snoopy (the only other spacecraft there; NASA's still captions describe the same view as 'Charlie Brown ... seen from the lunar module Snoopy'). Exact moment in the 8-hour flight not given by the film. Does NOT show the nine-mile low point; the line says Snoopy flew AWAY from this ship, which is what the shot shows. 9:16 crop.",
+   "clip": [
+    819.5,
+    825.5
+   ],
+   "motion": true,
+   "crop": [
+    520,
+    0,
+    924,
+    718
+   ],
+   "crop916": [
+    520,
+    0,
+    924,
+    718
+   ],
+   "motion_file": "ftsnoopy/motion/B04.mp4",
+   "still": "images916/B04.png = middle frame of the clip; images/B04.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, 23 May 1969, NASA Apollo 10 mission film, same continuous shot as B01 a few seconds later, full frame: Snoopy's ascent stage (the top half; the descent stage had been left in lunar orbit) approaching the command module to dock, seen through the command module window. Full frame over a blurred darkened copy.",
+   "clip": [
+    909.0,
+    914.0
+   ],
+   "motion": true,
+   "crop": [
+    112,
+    0,
+    1174,
+    718
+   ],
+   "fit": "blur",
+   "motion_file": "ftsnoopy/motion/B05.mp4",
+   "still": "images916/B05.png = middle frame of the clip; images/B05.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, May 1969, NASA Apollo 10 mission film: two crew members in their spacecraft cabin after the docking (narration just before: 'Stafford and Cernan then returned through the connecting tunnel to the command module'). Which two men, and the exact minute, are not stated; the line names no one. Does NOT show the jettison or the burn. Full frame over blur.",
+   "clip": [
+    929.2,
+    932.3
+   ],
+   "motion": true,
+   "crop": [
+    112,
+    0,
+    1174,
+    718
+   ],
+   "fit": "blur",
+   "motion_file": "ftsnoopy/motion/B06.mp4",
+   "still": "images916/B06.png = middle frame of the clip; images/B06.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, May 1969, NASA Apollo 10 mission film: flight controllers at their consoles in Mission Control during Apollo 10 (shot follows the narration on ground contact with the jettisoned ascent stage). Shows 1969 controllers; NOT anyone searching later. Full frame over blur.",
+   "clip": [
+    944.3,
+    947.2
+   ],
+   "motion": true,
+   "crop": [
+    112,
+    0,
+    1174,
+    718
+   ],
+   "fit": "blur",
+   "motion_file": "ftsnoopy/motion/B07.mp4",
+   "still": "images916/B07.png = middle frame of the clip; images/B07.png = source frame at the clip middle (region scaled to 1600 wide)"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Apollo 10 Lunar Module Rendezvous.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Lunar_Module_Rendezvous.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Apollo_10_Lunar_Module_Rendezvous.jpg",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA",
+   "date": "1969-05-23",
+   "orig_size": "2457x2457 JPEG",
+   "depicts": "PHOTOGRAPH, 23 May 1969, NASA (Hasselblad, from the command module 'Charlie Brown'): Snoopy's ascent stage approaching for docking over the lunar surface (Commons description: 'The Apollo 10 Lunar Module \"Snoopy\" rendezvous with the Command Module \"Charlie Brown\"'). The real object later sent into solar orbit, photographed over the Moon in 1969; NOT a picture of asteroid 2018 AV2 and NOT a recent observation. Square crop, scaled; 9:16 version = the square over a blurred darkened copy.",
+   "crop": [
+    0,
+    200,
+    2160,
+    2360
+   ],
+   "still": "images/B08.png 1800x1800; images916/B08.png = square scaled to 1080 at y=180 over blurred darkened copy"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Apollo 10 Mission Report (KSC-19690518-MH-NAS01-0001-Apollo 10 Launch Mission Report-HM 135).webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Apollo_10_Mission_Report_(KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Apollo_10_Mission_Report_%28KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135%29.webm",
+   "licence": "Public domain (PD-USGov-NASA)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "author": "NASA (Kennedy Space Center film library, id KSC-19690518-MH-NAS01-0001-Apollo_10_Launch_Mission_Report-HM_135; title card 'Office of Manned Spaceflight presents')",
+   "date": "1969 (mission 18-26 May 1969; film made after splashdown)",
+   "orig_size": "1280x720 VP9 (picture 1062x718 at x=112, pillarboxed), 1154.2 s, 29.97 fps; the same NASA film as Commons 'To Sort Out The Unknowns 1969 Apollo 10 NASA.webm', which was NOT used because Commons tags that copy {{AI upscaled}} (from YouTube)",
+   "depicts": "FILM, May 1969, NASA Apollo 10 mission film: the Earth above the lunar horizon, filmed in lunar orbit (in the film's lunar-orbit section; the shot is almost static). NOT a view from Snoopy and NOT the asteroid. Region x330-930, y250-718 scaled to 1080 wide over a blurred darkened copy.",
+   "clip": [
+    960.8,
+    965.8
+   ],
+   "motion": true,
+   "crop": [
+    330,
+    250,
+    930,
+    718
+   ],
+   "fit": "blur",
+   "motion_file": "ftsnoopy/motion/B09.mp4",
+   "still": "images916/B09.png = middle frame of the clip; images/B09.png = source frame at the clip middle (region scaled to 1600 wide)"
+  }
+ ],
+ "images_note": "Eight moving beats from two NASA films on Commons, both PD-USGov-NASA, licences read from the API 2026-12-31: seven from the KSC copy of NASA's 1969 Apollo 10 mission film (File:Apollo 10 Mission Report (KSC-...-HM 135).webm; shots identified from the film's own narration, transcribed locally), one (lift-off) from File:Apollo 10.webm. B08 is a NASA still (File:Apollo 10 Lunar Module Rendezvous.jpg, PD-USGov-NASA). File:To Sort Out The Unknowns 1969 Apollo 10 NASA.webm (the file named in the brief) is the same film but Commons tags it {{AI upscaled}} (YouTube source), so the non-upscaled KSC copy was used instead. Processing: plain crop + Lanczos scale only; clips 2.9-6.0 s, no audio, 1080x1920 30 fps H.264; crop916 in source px, others the region over a blurred darkened copy. No AI upscaling, interpolation or colour. Not used: the Apollo 10 S-IVB third stage drifting away (also in solar orbit; could be mistaken for Snoopy), the lunar-surface window footage (cannot tell whether it was filmed from Snoopy at nine miles or from Charlie Brown at sixty), the jettison seconds (black frames with specks)."
+}

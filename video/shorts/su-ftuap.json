@@ -1,0 +1,76 @@
+{
+ "out": "short-su-ftuap",
+ "concept": "footage",
+ "tail": 0.12,
+ "kicker": "THE NAVY UFO VIDEOS",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed \u2014 calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "ftuap",
+   "img": "B01",
+   "vo": "'It's rotating,' says the Navy crew filming this. The Pentagon has never identified it.",
+   "cap": "IT'S\nROTATING",
+   "amber": true,
+   "motion": "ftuap/motion/B01.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B02",
+   "vo": "January twenty fifteen, off the East Coast. A crewman: 'There's a whole fleet of them.'",
+   "cap": "\"A WHOLE\nFLEET\"",
+   "motion": "ftuap/motion/B02.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B03",
+   "vo": "Ten years earlier, off San Diego, a jet from the carrier Nimitz filmed this.",
+   "cap": "NIMITZ\n2004",
+   "motion": "ftuap/motion/B03.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B04",
+   "vo": "Earlier that day, pilot David Fravor saw 'a white Tic Tac object,' he told Congress.",
+   "cap": "\"WHITE\nTIC TAC\"",
+   "motion": "ftuap/motion/B04.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B05",
+   "vo": "At the end of the tape, it leaves the frame.",
+   "cap": "GONE",
+   "motion": "ftuap/motion/B05.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B06",
+   "vo": "The Pentagon has resolved this third Navy video: its speed was an illusion.",
+   "cap": "SPEED\nEXPLAINED",
+   "motion": "ftuap/motion/B06.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B07",
+   "vo": "In nineteen fifty-two, an Air Force general said some saucer reports came from 'credible observers of relatively incredible things.'",
+   "cap": "\"RELATIVELY\nINCREDIBLE\"",
+   "motion": "ftuap/motion/B07.mp4"
+  },
+  {
+   "src": "ftuap",
+   "img": "B08",
+   "vo": "Today, the Pentagon still lists this one, and the Nimitz film, as unresolved.",
+   "cap": "UNRESOLVED",
+   "amber": true,
+   "motion": "ftuap/motion/B08.mp4"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive film \u00b7 public domain"
+}

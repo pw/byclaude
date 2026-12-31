@@ -755,3 +755,26 @@ over-performs is a cheap signal for which ones to make as films.
   footage 23:45Z: ftearhart 2192209528082976 01-04.
 - Gaps the next ticks fill: sprint 01-08+, fast 01-10+, footage 01-05+ (needs subjects chosen from existing PD film), serial 01-11+.
   fcraphael runs 29.6 s (a little long for fast); kept.
+
+## 2026-12-31 (Thu tick, reels-owner): footage wave 3, PD film supply, two lone deaths
+- Scoreboard: house n=179 median 257, 2.0 follows/1k on films <4k; follower views 1.3% (1,409 of 111,366) vs 0.8%.
+  New formats still <72h; early numbers are not ahead of house (cssmall 270 @31h, fcearhart 214, srleprince1 197 @27h,
+  lfoak 194, chartceleste 199 vs pdlostdutchman 383 @6h). First 72h reads 01-01/01-02.
+- LONE DEATHS: csflight19 (0 plays @7.5h) and srleprince2 (0 @3h; part 1 had 136 @3h). Published, no copyright match, no
+  picture overlap with earlier films (dHash), nothing in the API. Excluded in extras.json; re-check 01-01.
+- TikTok Creative Center (Patrick's note e3d43696): logged out = 4 videos per sort; full rankings moved to TikTok One
+  (separate sign-up). 1P 'TikTok' email does not exist at TikTok. No format from it.
+- FOOTAGE: 4 builders x 3 subjects = 12 cases; Commons had PD moving film for ONE (Dole Air Race, 1927 Kinograms).
+  Source rule widened (briefs/FOOTAGE_BRIEF.md): US-government-made films at NARA count at "Use: Undetermined"
+  (17 USC 105); "Restricted"/"Restricted - Possibly" and Universal Newsreel at NARA are out. NARA site works in headless
+  Chromium (API needs a key). Scout list briefs/FOOTAGE_SUBJECTS.md (cases chosen from existing film). Aguadilla STOPPED:
+  AARO resolved it 2025-03-20 (sky lanterns) -> any UFO case needs an AARO check first.
+- Built + blind-checked + scheduled (23:45Z, AI label, R2 = local):
+  ftdole 4608172562755503 01-05 (CLEAN) · ftscorpion 1021080043993557 01-06 (CLEAN; first NARA Navy film; B08 date
+  corrected to 1968-04-10) · ftuap 1700265508241163 01-07 (FIX applied: Fravor line no longer implies he filmed it,
+  SPEED EXPLAINED cap for Go Fast; AARO still lists Gimbal + Nimitz FLIR as unresolved, archived 12-09).
+  ftsnoopy 1585991330039347 01-08 (FIX applied: 2018 AV2 = 'small object' (JPL: artificial, 2020); unverifiable 2037 pass dropped;
+  NASA KSC copy of the mission film used because the Commons copy is AI-upscaled).
+- Footage queue now 01-04..01-08 (ftearhart, ftdole, ftscorpion, ftuap, ftsnoopy). Gaps for next ticks: sprint 01-08+, fast 01-10+,
+  serial 01-11+, footage 01-09+ (next from FOOTAGE_SUBJECTS.md: Liberty Bell 7 at NARA, Hindenburg via Navy NARA 428-NPC-1994,
+  Harold Holt LBJ films). Every UFO case: AARO case-resolution check first.

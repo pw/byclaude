@@ -260,7 +260,8 @@
     "end": "next-part",
     "length": "long",
     "series": "srleprince",
-    "part": 2
+    "part": 2,
+    "excluded": "single-video non-distribution: 0 plays at 3.2h (posted 12-31 01:45Z) where part 1 had 136 at ~3h. Published, no copyright match, nothing in the API, no violence. Cause unverified. Re-check 01-01; if it wakes, remove this."
    }
   },
   "1872702163646250": {
@@ -456,7 +457,8 @@
     "end": "stamp",
     "length": "xlong",
     "kind": "event",
-    "loop": "yes"
+    "loop": "yes",
+    "excluded": "single-video non-distribution: 0 plays at 7.5h (posted 12-30 21:30Z) while house pdlostdutchman (23:00Z same night) had 383 at 6h. Published, no copyright match, nothing in the API. Same subject as flight19 (died in the 10-23 throttle) + the 12-29 remake (223). Cause unverified. Re-check 01-01."
    }
   },
   "1170939558911296": {
@@ -830,6 +832,80 @@
     "end": "stamp",
     "length": "short",
     "wave": "2"
+   }
+  },
+  "4608172562755503": {
+   "name": "ftdole",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "footage",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "long",
+    "wave": "3",
+    "kind": "event"
+   }
+  },
+  "1021080043993557": {
+   "name": "ftscorpion",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "footage",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "wave": "3",
+    "kind": "event",
+    "source": "nara"
+   }
+  },
+  "1700265508241163": {
+   "name": "ftuap",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "footage",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "wave": "3",
+    "kind": "anomaly",
+    "subject": "uap"
+   }
+  },
+  "1585991330039347": {
+   "name": "ftsnoopy",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "footage",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "wave": "3",
+    "kind": "object"
    }
   }
  },

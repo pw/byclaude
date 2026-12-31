@@ -1,0 +1,9 @@
+VERDICT: CLEAN
+CHECKED HARDEST: (1) "Still unsolved" holds: the court of inquiry (made public Jan 1969) said "The certain cause of the loss of the Scorpion cannot be ascertained from evidence now available"; no official finding since, and no 2025-26 solve found. The court did rank a blast outside the hull as most likely, without proof (declassified 1993), so "could not determine" and "none proven" are fair. The wreck found late October 1968 is stated. https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589) https://www.history.navy.mil/browse-by-topic/ships/submarines/scorpion-ssn-589.html
+(2) All 5 clips watched, 3 frames each, and NARA records 86372/87822/86412/86405/86406 read: Naval Photographic Center, Access Unrestricted, Use Undetermined, none Restricted. B06 is June footage, but the ship is Mizar (the record's shot list) and nothing shows a sinking or the find itself. No implosion/explosion wording; no sounding-bomb film.
+(3) News conference record is dated 27 May 1968 (Capts Nicholson, Searle, Bond); a Monday-night Navy briefing that day is also reported.
+WORDS: none required.
+PICTURES: none required. Stills are PD on Commons.
+NOTES (no film change):
+- B08 is really NH 70305: Scorpion off Naples, 10 April 1968. Commons' "1965, entering Norfolk" is wrong; correct the date in script.json. NHHC credits it "courtesy Lt John R. Holland", engineering officer of USS Tallahatchie County: a slightly weaker PD basis (officer's donated photo), low risk. https://www.navsource.net/archives/08/08589.htm
+- B04's Deep Diver was rated to only 1,350 ft, so it could not reach the wreck. "was readied to help" claims no more than that; do not strengthen it. https://en.wikipedia.org/wiki/Deep_Diver

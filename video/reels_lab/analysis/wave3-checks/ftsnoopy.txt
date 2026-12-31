@@ -1,0 +1,21 @@
+ftsnoopy blind check, 2026-12-31
+VERDICT: FIX (one outdated fact; stamp is true)
+
+WORDS
+JPL determined 2018 AV2 to be ARTIFICIAL on 2020-02-06, so "asteroid" is out of date. It is still not confirmed as Snoopy. https://cneos.jpl.nasa.gov/sentry/notes.html
+- su vo B08: "In twenty nineteen, astronomers named a small asteroid as a possible match." -> "In twenty nineteen, astronomers pointed to a small object as a possible match."
+- caption.txt: "named a small asteroid, 2018 AV2, as a likely match, but it has never been confirmed, and the object will not pass near Earth again until 2037." -> "pointed to a small object, 2018 AV2, as a likely match. It was later judged artificial, but it has never been confirmed as Snoopy, and it will not pass near Earth again until 2037."
+- Optional, su vo B09: "It has never been confirmed, and won't pass near Earth until twenty thirty-seven." -> "The match is unconfirmed, and that object won't be near Earth until twenty thirty-seven." (now "It"/"match" reads as the thing passing Earth)
+cap, title: no change.
+
+PICTURES
+No changes. 8 clips watched, 3 frames each, plus B08.
+- B09 Earthrise is Apollo 10's: same cloud pattern as Commons File:Apollo_10_Earthrise.ogv, not Apollo 8.
+- B01/B05: ascent stage (no legs) seen from the command module in the Apollo 10 film; its narration at 15:09 calls this the docking. B04: command module over the Moon. B08: Snoopy ascent stage.
+- B03: the source reel shows the Apollo 10 patch on the crew van, then this launch. The pad shot alone cannot be told from another Saturn V; no mismatch found.
+- No AI-upscaling signs. Commons licences for all three files read public domain; "Apollo 10.webm" has a thin source (streamable link), but it is NASA 16 mm.
+
+CHECKED HARDEST
+- Unsolved: no confirmation of Snoopy's position found through Dec 2026. No line confuses it with the descent stage. https://en.wikipedia.org/wiki/Apollo_10
+- Stafford/Cernan/Young, May 1969, about 9 miles, only LM ascent stage sent to solar orbit: consistent.
+- 2037 (July) rests on 2019 reporting (Sky & Telescope, Hackaday, seen as search summaries; S&T page refused fetch). I could not recompute it: JPL lookup no longer lists the object. https://hackaday.com/2019/06/24/snoopy-come-home-the-search-for-apollo-10/

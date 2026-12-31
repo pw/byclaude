@@ -1,0 +1,10 @@
+# exact cuts (final beat names); run from tools/cut.sh, src/*.webm = the Commons originals
+tools/cut.sh B01 gimbal 24.0 30.5 crop 218 96 200 356
+tools/cut.sh B02 gimbal 1.0 6.5 fit 104 26 428 428 200
+tools/cut.sh B03 flir1 20.0 26.5 fit 52 16 244 236 220
+tools/cut.sh B04 flir1 2.0 8.5 fit 52 16 244 236 220
+tools/cut.sh B05 flir1 71.2 75.4 fit 52 16 244 236 220
+tools/cut.sh B06 gofast 2.0 7.2 fit 104 28 426 426 200
+tools/cut.sh B07 samford 119.4 124.9 crop 228 0 270 480
+tools/cut.sh B08 gimbal 28.9 34.0 crop 218 96 200 356
+# then for crop beats images/B0N.png was redone as the full picture area (Gimbal 428x428 -> 1600x1600; Samford 640x480 -> 1600x1200)

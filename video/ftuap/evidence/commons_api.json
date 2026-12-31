@@ -1,0 +1,2019 @@
+{
+ "File:Gimbal The First Official UAP Footage from the USG for Public Release.webm": {
+  "continue": {
+   "iistart": "2019-06-12T12:18:34Z",
+   "continue": "||templates|categories"
+  },
+  "query": {
+   "pages": {
+    "79502016": {
+     "pageid": 79502016,
+     "ns": 6,
+     "title": "File:Gimbal The First Official UAP Footage from the USG for Public Release.webm",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "size": 17292762,
+       "width": 640,
+       "height": 480,
+       "duration": 34.474000000000004,
+       "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+       "descriptionurl": "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+       "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/79502016",
+       "extmetadata": {
+        "DateTime": {
+         "value": "2020-04-27 22:28:52",
+         "source": "mediawiki-metadata",
+         "hidden": ""
+        },
+        "ObjectName": {
+         "value": "Gimbal The First Official UAP Footage from the USG for Public Release",
+         "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+         "value": 1.2,
+         "source": "extension",
+         "hidden": ""
+        },
+        "Categories": {
+         "value": "UFO sightings in the United States|Gimbals|Files with closed captioning in Czech|PD US Navy|Media of the day|Files with closed captioning in English|CC-PD-Mark|2015 in aviation in the United States|Pentagon UFO videos|Files with closed captioning in German|Files with closed captioning in Spanish|Files with closed captioning in Hebrew|Files with closed captioning in Italian|Files with closed captioning in Chinese|Files with closed captioning in Dutch|Files with closed captioning in Turkish|Files with closed captioning in Romanian|Files with closed captioning in Russian|Files with closed captioning in Polish|Files with closed captioning in Vietnamese|Files with closed captioning in French|Files with closed captioning in Hungarian|Files with closed captioning in Japanese|Files with closed captioning in Korean|Files with closed captioning in Indonesian|Files with closed captioning in Arabic|Files with closed captioning in Bulgarian|Files with closed captioning in Hindi|Files with closed captioning in Croatian|Files with closed captioning in Thai|Files with closed captioning in Sanskrit|Files with closed captioning in Okinawan|Files with closed captioning in Fiji Hindi",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "Assessments": {
+         "value": "",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "ImageDescription": {
+         "value": "Gimbal is one of three US military videos of <a href=\"https://en.wikipedia.org/wiki/unidentified_aerial_phenomenon\" class=\"extiw\" title=\"en:unidentified aerial phenomenon\">unidentified aerial phenomenon</a> (UAP) that has been through the official declassification review process of the United States government and has been approved for public release.<br><a rel=\"nofollow\" class=\"external free\" href=\"https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/\">https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/</a>",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "2015-01-21",
+         "source": "commons-desc-page"
+        },
+        "Credit": {
+         "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/2%20-%20GIMBAL.wmv\">https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/2%20-%20GIMBAL.wmv</a><br>",
+         "source": "commons-desc-page"
+        },
+        "Artist": {
+         "value": "<a href=\"https://en.wikipedia.org/wiki/en:United_States_Navy\" class=\"extiw\" title=\"w:en:United States Navy\"><span title=\"maritime branch of the United States military\">United States Navy</span></a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "Public domain",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "UsageTerms": {
+         "value": "Public domain",
+         "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+         "value": "false",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Copyrighted": {
+         "value": "False",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Restrictions": {
+         "value": "",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "License": {
+         "value": "pd",
+         "source": "commons-templates",
+         "hidden": ""
+        }
+       },
+       "mime": "video/webm"
+      }
+     ],
+     "templates": [
+      {
+       "ns": 8,
+       "title": "MediaWiki:December/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Anchor"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Assessment"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Button"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Category handler"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cc-pd-mark-footer"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/I"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Column-width"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Columns"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cs"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Date"
+      },
+      {
+       "ns": 10,
+       "title": "Template:De"
+      },
+      {
+       "ns": 10,
+       "title": "Template:En"
+      },
+      {
+       "ns": 10,
+       "title": "Template:File extension"
+      },
+      {
+       "ns": 10,
+       "title": "Template:File type en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Fr"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Full stop"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Hidden"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Hidden/styles.css"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/Click here for more information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/click here"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/click here for more information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/file"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/media"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/media of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/namespace"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/x of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n month"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n month/form"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Iffile"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Ill"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Infobox template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Interlanguage link"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Interlanguage link multi"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Label"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Lang"
+      },
+      {
+       "ns": 10,
+       "title": "Template:LangSwitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Langswitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:License template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (cs)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (en)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (fr)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (myv)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (sl)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (uk)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2022-12-21 (zh-hant)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd description"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Myv"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-Layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USNavy"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC-PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC statement exist"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Separated entries"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Sl"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Top icon"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Top icon hover i18n"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Uk"
+      },
+      {
+       "ns": 10,
+       "title": "Template:W"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Wu"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Zh-hant"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Anchor"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Arguments"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Autotranslate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/blacklist"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/config"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/data"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/shared"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Core"
+      },
+      {
+       "ns": 828,
+       "title": "Module:DateI18n"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Description"
+      },
+      {
+       "ns": 828,
+       "title": "Module:ISOdate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Information"
+      },
+      {
+       "ns": 828,
+       "title": "Module:LangSwitch"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Namespace detect/config"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Namespace detect/data"
+      },
+      {
+       "ns": 828,
+       "title": "Module:SDC tracking"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Separated entries"
+      },
+      {
+       "ns": 828,
+       "title": "Module:String"
+      },
+      {
+       "ns": 828,
+       "title": "Module:TableTools"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Wikidata label"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Yesno"
+      }
+     ],
+     "categories": [
+      {
+       "ns": 14,
+       "title": "Category:2015 in aviation in the United States"
+      },
+      {
+       "ns": 14,
+       "title": "Category:CC-PD-Mark"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Arabic"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Bulgarian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Chinese"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Croatian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Czech"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Dutch"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in English"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Fiji Hindi"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in French"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in German"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Hebrew"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Hindi"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Hungarian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Indonesian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Italian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Japanese"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Korean"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Okinawan"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Polish"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Romanian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Russian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Sanskrit"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Spanish"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Thai"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Turkish"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Vietnamese"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Gimbals"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Media of the day"
+      },
+      {
+       "ns": 14,
+       "title": "Category:PD US Navy"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Pentagon UFO videos"
+      },
+      {
+       "ns": 14,
+       "title": "Category:UFO sightings in the United States"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "File:FLIR1 Official UAP Footage from the USG for Public Release.webm": {
+  "continue": {
+   "iistart": "2019-06-12T06:09:42Z",
+   "continue": "||templates|categories"
+  },
+  "query": {
+   "pages": {
+    "79502020": {
+     "pageid": 79502020,
+     "ns": 6,
+     "title": "File:FLIR1 Official UAP Footage from the USG for Public Release.webm",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "size": 5005966,
+       "width": 352,
+       "height": 264,
+       "duration": 76.308,
+       "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+       "descriptionurl": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+       "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/79502020",
+       "extmetadata": {
+        "DateTime": {
+         "value": "2020-04-27 22:24:48",
+         "source": "mediawiki-metadata",
+         "hidden": ""
+        },
+        "ObjectName": {
+         "value": "FLIR1 Official UAP Footage from the USG for Public Release",
+         "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+         "value": 1.2,
+         "source": "extension",
+         "hidden": ""
+        },
+        "Categories": {
+         "value": "FLIR|USS Nimitz 2004 tic tac UFO|PD US Navy|Media of the day|CC-PD-Mark|Pentagon UFO videos|Capsule-shaped UFOs",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "Assessments": {
+         "value": "",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "ImageDescription": {
+         "value": "FLIR1 is one of three US military videos of unidentified aerial phenomenon (UAP) that has been through the official declassification review process of the United States government and approved for public release. It is the only official footage captured by a US Navy F/A-18 Super Hornet present at the 2004 Nimitz incident off the coast of San Diego. <br><a rel=\"nofollow\" class=\"external free\" href=\"https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/\">https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/</a>",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "2004",
+         "source": "commons-desc-page"
+        },
+        "Credit": {
+         "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/1%20-%20FLIR.mp4\">https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/1%20-%20FLIR.mp4</a>",
+         "source": "commons-desc-page"
+        },
+        "Artist": {
+         "value": "<a href=\"https://en.wikipedia.org/wiki/en:United_States_Navy\" class=\"extiw\" title=\"w:en:United States Navy\"><span title=\"maritime branch of the United States military\">United States Navy</span></a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "Public domain",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "UsageTerms": {
+         "value": "Public domain",
+         "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+         "value": "false",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Copyrighted": {
+         "value": "False",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Restrictions": {
+         "value": "",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "License": {
+         "value": "pd",
+         "source": "commons-templates",
+         "hidden": ""
+        }
+       },
+       "mime": "video/webm"
+      }
+     ],
+     "templates": [
+      {
+       "ns": 8,
+       "title": "MediaWiki:February/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Anchor"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Assessment"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Category handler"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cc-pd-mark-footer"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cs"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Date"
+      },
+      {
+       "ns": 10,
+       "title": "Template:En"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Fr"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Full stop"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Hidden"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Hidden/styles.css"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/Click here for more information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/click here"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/click here for more information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/file"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/media"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/media of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/namespace"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/x of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n month"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n month/form"
+      },
+      {
+       "ns": 10,
+       "title": "Template:ISOdate"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Iffile"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Ill"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Infobox template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Interlanguage link"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Interlanguage link multi"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Label"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Lang"
+      },
+      {
+       "ns": 10,
+       "title": "Template:LangSwitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Langswitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:License template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2023-02-03 (cs)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2023-02-03 (en)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2023-02-03 (fr)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2023-02-03 (myv)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2023-02-03 (sl)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2023-02-03 (uk)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd description"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Myv"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-Layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC-PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC statement exist"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Separated entries"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Sl"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Top icon"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Top icon hover i18n"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Uk"
+      },
+      {
+       "ns": 10,
+       "title": "Template:W"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Wu"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Anchor"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Arguments"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Autotranslate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/blacklist"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/config"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/data"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/shared"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Core"
+      },
+      {
+       "ns": 828,
+       "title": "Module:DateI18n"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Description"
+      },
+      {
+       "ns": 828,
+       "title": "Module:ISOdate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Information"
+      },
+      {
+       "ns": 828,
+       "title": "Module:LangSwitch"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Namespace detect/config"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Namespace detect/data"
+      },
+      {
+       "ns": 828,
+       "title": "Module:SDC tracking"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Separated entries"
+      },
+      {
+       "ns": 828,
+       "title": "Module:TableTools"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Wikidata label"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Yesno"
+      }
+     ],
+     "categories": [
+      {
+       "ns": 14,
+       "title": "Category:CC-PD-Mark"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Capsule-shaped UFOs"
+      },
+      {
+       "ns": 14,
+       "title": "Category:FLIR"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Media of the day"
+      },
+      {
+       "ns": 14,
+       "title": "Category:PD US Navy"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Pentagon UFO videos"
+      },
+      {
+       "ns": 14,
+       "title": "Category:USS Nimitz 2004 tic tac UFO"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "File:Go Fast Official USG Footage of UAP for Public Release.webm": {
+  "continue": {
+   "iistart": "2019-06-12T12:18:52Z",
+   "continue": "||templates|categories"
+  },
+  "query": {
+   "pages": {
+    "79502018": {
+     "pageid": 79502018,
+     "ns": 6,
+     "title": "File:Go Fast Official USG Footage of UAP for Public Release.webm",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "size": 19874662,
+       "width": 640,
+       "height": 480,
+       "duration": 34.474000000000004,
+       "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Go_Fast_Official_USG_Footage_of_UAP_for_Public_Release.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+       "descriptionurl": "https://commons.wikimedia.org/wiki/File:Go_Fast_Official_USG_Footage_of_UAP_for_Public_Release.webm",
+       "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/79502018",
+       "extmetadata": {
+        "DateTime": {
+         "value": "2020-04-27 22:30:31",
+         "source": "mediawiki-metadata",
+         "hidden": ""
+        },
+        "ObjectName": {
+         "value": "Go Fast Official USG Footage of UAP for Public Release",
+         "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+         "value": 1.2,
+         "source": "extension",
+         "hidden": ""
+        },
+        "Categories": {
+         "value": "UFO sightings in the United States|AN/ASQ-228 ATFLIR|PD US Navy|Files with closed captioning in English|CC-PD-Mark|Pentagon UFO videos|Files with closed captioning in German|Files with closed captioning in Spanish|Files with closed captioning in Hebrew|Files with closed captioning in Italian|Files with closed captioning in Turkish|Files with closed captioning in Romanian|Gun camera videos|Files with closed captioning in Russian|Files with closed captioning in Vietnamese|Files with closed captioning in French|Files with closed captioning in Japanese|Files with closed captioning in Korean|Files with closed captioning in Arabic|Files with closed captioning in Croatian",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "Assessments": {
+         "value": "",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "ImageDescription": {
+         "value": "GO FAST is one of three official USG videos selected for release after official review by multiple government organizations. While To The Stars Academy of Arts &amp; Science was the first to obtain a copy, it should be available to any member of the press or public via the Freedom of Information Act. This footage was captured by a U.S. Navy F/A-18 Super Hornet using the Raytheon ATFLIR Pod that was being operated by a highly trained aerial observer and weapons system operator whom the government has spent millions of dollars to train. Go Fast reveals a Navy encounter that occurred off the East Coast of the United States in 2015 and the object in view remains unidentified.",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "2015-01-21",
+         "source": "commons-desc-page"
+        },
+        "Credit": {
+         "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/3%20-%20GOFAST.wmv\">https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/3%20-%20GOFAST.wmv</a>",
+         "source": "commons-desc-page"
+        },
+        "Artist": {
+         "value": "<a href=\"https://en.wikipedia.org/wiki/en:United_States_Navy\" class=\"extiw\" title=\"w:en:United States Navy\"><span title=\"maritime branch of the United States military\">United States Navy</span></a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "Public domain",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "UsageTerms": {
+         "value": "Public domain",
+         "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+         "value": "false",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Copyrighted": {
+         "value": "False",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Restrictions": {
+         "value": "",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "License": {
+         "value": "pd",
+         "source": "commons-templates",
+         "hidden": ""
+        }
+       },
+       "mime": "video/webm"
+      }
+     ],
+     "templates": [
+      {
+       "ns": 10,
+       "title": "Template:Button"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cc-pd-mark-footer"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/I"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Column-width"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Columns"
+      },
+      {
+       "ns": 10,
+       "title": "Template:En"
+      },
+      {
+       "ns": 10,
+       "title": "Template:File extension"
+      },
+      {
+       "ns": 10,
+       "title": "Template:File type en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Infobox template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Label"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Lang"
+      },
+      {
+       "ns": 10,
+       "title": "Template:LangSwitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:License template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-Layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov-Military-Navy/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USNavy"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC-PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC statement exist"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Autotranslate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Core"
+      },
+      {
+       "ns": 828,
+       "title": "Module:DateI18n"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Description"
+      },
+      {
+       "ns": 828,
+       "title": "Module:ISOdate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Information"
+      },
+      {
+       "ns": 828,
+       "title": "Module:LangSwitch"
+      },
+      {
+       "ns": 828,
+       "title": "Module:SDC tracking"
+      },
+      {
+       "ns": 828,
+       "title": "Module:String"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Wikidata label"
+      }
+     ],
+     "categories": [
+      {
+       "ns": 14,
+       "title": "Category:AN/ASQ-228 ATFLIR"
+      },
+      {
+       "ns": 14,
+       "title": "Category:CC-PD-Mark"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Arabic"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Croatian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in English"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in French"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in German"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Hebrew"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Italian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Japanese"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Korean"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Romanian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Russian"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Spanish"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Turkish"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in Vietnamese"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Gun camera videos"
+      },
+      {
+       "ns": 14,
+       "title": "Category:PD US Navy"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Pentagon UFO videos"
+      },
+      {
+       "ns": 14,
+       "title": "Category:UFO sightings in the United States"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "File:Samford statement on Flying Saucers July 1952.webm": {
+  "batchcomplete": "",
+  "query": {
+   "pages": {
+    "160231627": {
+     "pageid": 160231627,
+     "ns": 6,
+     "title": "File:Samford statement on Flying Saucers July 1952.webm",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "size": 16033054,
+       "width": 640,
+       "height": 480,
+       "duration": 299.968,
+       "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Samford_statement_on_Flying_Saucers_July_1952.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+       "descriptionurl": "https://commons.wikimedia.org/wiki/File:Samford_statement_on_Flying_Saucers_July_1952.webm",
+       "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/160231627",
+       "extmetadata": {
+        "DateTime": {
+         "value": "2025-02-22 02:35:34",
+         "source": "mediawiki-metadata",
+         "hidden": ""
+        },
+        "ObjectName": {
+         "value": "Samford statement on Flying Saucers July 1952",
+         "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+         "value": 1.2,
+         "source": "extension",
+         "hidden": ""
+        },
+        "Categories": {
+         "value": "PD US Government|CC-PD-Mark|Uploaded with video2commons",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "Assessments": {
+         "value": "",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "ImageDescription": {
+         "value": "Press conference held in 1952 on flying saucers",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "July 1952",
+         "source": "commons-desc-page"
+        },
+        "Credit": {
+         "value": "US archives <a rel=\"nofollow\" class=\"external free\" href=\"https://www.youtube.com/watch?v=4-MbGYAv7Cg\">https://www.youtube.com/watch?v=4-MbGYAv7Cg</a>",
+         "source": "commons-desc-page"
+        },
+        "Artist": {
+         "value": "US Gov",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "Public domain",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "UsageTerms": {
+         "value": "Public domain",
+         "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+         "value": "false",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Copyrighted": {
+         "value": "False",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Restrictions": {
+         "value": "",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "License": {
+         "value": "pd",
+         "source": "commons-templates",
+         "hidden": ""
+        }
+       },
+       "mime": "video/webm"
+      }
+     ],
+     "templates": [
+      {
+       "ns": 10,
+       "title": "Template:Cc-pd-mark-footer"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Infobox template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Lang"
+      },
+      {
+       "ns": 10,
+       "title": "Template:License template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-Layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Pd-usgov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC-PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC statement exist"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Autotranslate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Core"
+      },
+      {
+       "ns": 828,
+       "title": "Module:DateI18n"
+      },
+      {
+       "ns": 828,
+       "title": "Module:ISOdate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Information"
+      },
+      {
+       "ns": 828,
+       "title": "Module:SDC tracking"
+      }
+     ],
+     "categories": [
+      {
+       "ns": 14,
+       "title": "Category:CC-PD-Mark"
+      },
+      {
+       "ns": 14,
+       "title": "Category:PD US Government"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Uploaded with video2commons"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "File:Maj. Gen. John A. Samford's Statement on Flying Saucers.webm": {
+  "batchcomplete": "",
+  "query": {
+   "pages": {
+    "65461193": {
+     "pageid": 65461193,
+     "ns": 6,
+     "title": "File:Maj. Gen. John A. Samford's Statement on Flying Saucers.webm",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "size": 12122579,
+       "width": 640,
+       "height": 480,
+       "duration": 300.004,
+       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Maj._Gen._John_A._Samford%27s_Statement_on_Flying_Saucers.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+       "descriptionurl": "https://commons.wikimedia.org/wiki/File:Maj._Gen._John_A._Samford%27s_Statement_on_Flying_Saucers.webm",
+       "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65461193",
+       "extmetadata": {
+        "DateTime": {
+         "value": "2018-01-12 20:52:54",
+         "source": "mediawiki-metadata",
+         "hidden": ""
+        },
+        "ObjectName": {
+         "value": "Maj. Gen. John A. Samford's Statement on Flying Saucers",
+         "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+         "value": 1.2,
+         "source": "extension",
+         "hidden": ""
+        },
+        "Categories": {
+         "value": "PD US Government|John A. Samford|Media of the day|Files with closed captioning in English|CC-PD-Mark|Uploaded with video2commons|Black and white videos|Videos of 1952 from the United States|Videos related to UFOs|Videos uploaded by Racconish|Videos of the United States Air Force",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "Assessments": {
+         "value": "",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "ImageDescription": {
+         "value": "\"MS, doughnut shaped piece of cloth suspended by a wire. MSs, CU, Gen Samford, USAF Intelligence Chief, discusses the \"flying saucer\" because he says it is an obligation of the Air Force to investigate anything in the air that might prove a threat to the nation. His findings are that the bulk of the 12,000 reports received are hoaxes. He credits others as being the result of aircraft or meteorological and astronomical phenomena. He reveals that there is a certain percentage of credible observations but there is not pattern or measurement for analysis. His conclusions are that they represent no threat to us. He adds that flying saucers are not the result of a secret development by any US agency. A civilian seated at the desk is addressed by off-screen interrogator as Maj Kehoe (?) and queried on the origin of his book, \"Flying Saucers Are Real\". Kehoe states his belief that \"flying saucers are of inter-planetary origin and cites a report of pilots who encountered the objects.\"\nNational Archives Identifier: 25738, Local Identifier: 111-LC-30875.",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "1952-07-31",
+         "source": "commons-desc-page"
+        },
+        "Credit": {
+         "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://catalog.archives.gov/id/25738\">NARA</a>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://unwritten-record.blogs.archives.gov/2013/09/30/project-blue-book-looking-to-the-film-record/\">https://unwritten-record.blogs.archives.gov/2013/09/30/project-blue-book-looking-to-the-film-record/</a>\n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://www.youtube.com/watch?v=4-MbGYAv7Cg\">https://www.youtube.com/watch?v=4-MbGYAv7Cg</a>",
+         "source": "commons-desc-page"
+        },
+        "Artist": {
+         "value": "Department of Defense",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "Public domain",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "UsageTerms": {
+         "value": "Public domain",
+         "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+         "value": "false",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Copyrighted": {
+         "value": "False",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Restrictions": {
+         "value": "",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "License": {
+         "value": "pd",
+         "source": "commons-templates",
+         "hidden": ""
+        }
+       },
+       "mime": "video/webm"
+      }
+     ],
+     "templates": [
+      {
+       "ns": 8,
+       "title": "MediaWiki:January/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Anchor"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Assessment"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Button"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Category handler"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cc-pd-mark-footer"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/I"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Closed captions/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Column-width"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Columns"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Cs"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Date"
+      },
+      {
+       "ns": 10,
+       "title": "Template:En"
+      },
+      {
+       "ns": 10,
+       "title": "Template:File extension"
+      },
+      {
+       "ns": 10,
+       "title": "Template:File type en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Fr"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Full stop"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Hidden"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Hidden/styles.css"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/Click here for more information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/click here"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/click here for more information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/file"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/media"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/media of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/namespace"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n/x of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n month"
+      },
+      {
+       "ns": 10,
+       "title": "Template:I18n month/form"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Iffile"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Infobox template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Information"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Label"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Lang"
+      },
+      {
+       "ns": 10,
+       "title": "Template:LangSwitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Langswitch"
+      },
+      {
+       "ns": 10,
+       "title": "Template:License template tag"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Media of the day/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Mk"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2018-01-14 (cs)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2018-01-14 (en)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2018-01-14 (fr)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2018-01-14 (mk)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd/2018-01-14 (pl)"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Motd description"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-Layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov/en"
+      },
+      {
+       "ns": 10,
+       "title": "Template:PD-USGov/layout"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Pl"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC-PD-USGov"
+      },
+      {
+       "ns": 10,
+       "title": "Template:SDC statement exist"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Top icon"
+      },
+      {
+       "ns": 10,
+       "title": "Template:Top icon hover i18n"
+      },
+      {
+       "ns": 10,
+       "title": "Template:W"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Anchor"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Arguments"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Autotranslate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/blacklist"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/config"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/data"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Category handler/shared"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Core"
+      },
+      {
+       "ns": 828,
+       "title": "Module:DateI18n"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Description"
+      },
+      {
+       "ns": 828,
+       "title": "Module:ISOdate"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Information"
+      },
+      {
+       "ns": 828,
+       "title": "Module:LangSwitch"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Namespace detect/config"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Namespace detect/data"
+      },
+      {
+       "ns": 828,
+       "title": "Module:SDC tracking"
+      },
+      {
+       "ns": 828,
+       "title": "Module:String"
+      },
+      {
+       "ns": 828,
+       "title": "Module:TableTools"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Wikidata label"
+      },
+      {
+       "ns": 828,
+       "title": "Module:Yesno"
+      }
+     ],
+     "categories": [
+      {
+       "ns": 14,
+       "title": "Category:Black and white videos"
+      },
+      {
+       "ns": 14,
+       "title": "Category:CC-PD-Mark"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Files with closed captioning in English"
+      },
+      {
+       "ns": 14,
+       "title": "Category:John A. Samford"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Media of the day"
+      },
+      {
+       "ns": 14,
+       "title": "Category:PD US Government"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Uploaded with video2commons"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Videos of 1952 from the United States"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Videos of the United States Air Force"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Videos related to UFOs"
+      },
+      {
+       "ns": 14,
+       "title": "Category:Videos uploaded by Racconish"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

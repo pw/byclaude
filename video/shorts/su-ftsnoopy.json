@@ -1,0 +1,82 @@
+{
+ "out": "short-su-ftsnoopy",
+ "concept": "footage",
+ "tail": 0.12,
+ "kicker": "APOLLO 10'S SNOOPY",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed \u2014 calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "ftsnoopy",
+   "img": "B01",
+   "vo": "This spacecraft is still out there, circling the Sun. No one has confirmed where.",
+   "cap": "STILL\nOUT THERE",
+   "amber": true,
+   "motion": "ftsnoopy/motion/B01.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B02",
+   "vo": "It is Snoopy, Apollo Ten's lunar module, named for the cartoon dog.",
+   "cap": "SNOOPY",
+   "motion": "ftsnoopy/motion/B02.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B03",
+   "vo": "May nineteen sixty-nine: the dress rehearsal for the first Moon landing.",
+   "cap": "DRESS\nREHEARSAL",
+   "motion": "ftsnoopy/motion/B03.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B04",
+   "vo": "Stafford and Cernan flew it away from the command ship, to nine miles above the Moon.",
+   "cap": "9 MILES\nABOVE THE MOON",
+   "motion": "ftsnoopy/motion/B04.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B05",
+   "vo": "Only its top half came back, and the two climbed home.",
+   "cap": "TOP HALF\nCAME BACK",
+   "motion": "ftsnoopy/motion/B05.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B06",
+   "vo": "Then they cut it loose, into orbit around the Sun.",
+   "cap": "INTO ORBIT\nAROUND THE SUN",
+   "motion": "ftsnoopy/motion/B06.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B07",
+   "vo": "Its orbit was not tracked after nineteen sixty-nine.",
+   "cap": "NOT\nTRACKED",
+   "motion": "ftsnoopy/motion/B07.mp4"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B08",
+   "vo": "In twenty nineteen, astronomers pointed to a small object as a possible match.",
+   "cap": "A POSSIBLE\nMATCH"
+  },
+  {
+   "src": "ftsnoopy",
+   "img": "B09",
+   "vo": "That match has never been confirmed. Snoopy's place in the sky is still unknown.",
+   "cap": "NEVER\nCONFIRMED",
+   "amber": true,
+   "motion": "ftsnoopy/motion/B09.mp4"
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive film \u00b7 public domain"
+}

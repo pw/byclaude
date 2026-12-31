@@ -1,0 +1,417 @@
+{
+ "title": "The Search for Scorpion",
+ "subtitle": "Atlantic 1968 \u00b7 cause never determined",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed \u2014 calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archive film and photographs (see images_source)",
+ "concept": "footage",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "motion",
+   "vo": "This is the search for a lost submarine and her ninety-nine men.",
+   "cap": "SEARCHING\nFOR 99 MEN",
+   "amber": true,
+   "picture": "FILM, U.S. Navy Photographic Center, dated 3 June 1968 (National Archives 428-NPC-40089, 'SEARCH FOR USS SCORPION (SSN-589)'; shot list: 'this is in the Azores'), colour, night: the small yellow civilian research submersible DEEP DIVER (Ocean Systems) alongside the salvage ship USS Preserver, its lights glowing in black water. A SEARCH craft, NOT Scorpion, NOT the sinking; the line calls it the search. 9:16 crop.",
+   "img": "B01",
+   "motion": "ftscorpion/motion/B01.mp4"
+  },
+  {
+   "id": "B02",
+   "vtype": "still",
+   "vo": "The nuclear submarine Scorpion was due home in Norfolk on May twenty-seventh, nineteen sixty-eight.",
+   "cap": "USS SCORPION",
+   "picture": "PHOTOGRAPH, 22 August 1960, U.S. Navy (NH 97214): USS Scorpion (SSN-589) on the surface off New London, Connecticut, '589' on her sail. Scorpion herself, eight years BEFORE her loss; NOT May 1968, NOT Norfolk.",
+   "img": "B02"
+  },
+  {
+   "id": "B03",
+   "vtype": "motion",
+   "vo": "She never arrived. That day, Navy officers faced the press at the Pentagon.",
+   "cap": "NEVER\nARRIVED",
+   "picture": "FILM, U.S. Navy Photographic Center, dated 27 May 1968 (National Archives 428-NPC-44804, 'USS SCORPION (SSN-589) NEWS CONFERENCE. Studio, Pentagon'), colour: Capts. William M. Nicholson (Deep Submergence Project), Willard F. Searle Jr. (Supervisor of Salvage) and George F. Bond (Medical Corps) at a table answering reporters. Navy officials, public record; NOT the court of inquiry. Full frame over a blurred darkened copy.",
+   "img": "B03",
+   "motion": "ftscorpion/motion/B03.mp4"
+  },
+  {
+   "id": "B04",
+   "vtype": "motion",
+   "vo": "For months the Navy searched. A small diving sub was readied to help.",
+   "cap": "MONTHS\nOF SEARCHING",
+   "picture": "FILM, U.S. Navy Photographic Center, dated 30 August 1968 (National Archives 428-NPC-40134, 'SEARCH FOR USS SCORPION (SSN-589)'), colour, daylight: the yellow research submersible DEEP DIVER moving off the stern of USS Preserver in harbour, tow line in the foreground. A SEARCH craft, NOT Scorpion. 9:16 crop.",
+   "img": "B04",
+   "motion": "ftscorpion/motion/B04.mp4"
+  },
+  {
+   "id": "B05",
+   "vtype": "motion",
+   "vo": "Aboard the research ship Mizar, men watched camera screens.",
+   "cap": "USNS MIZAR",
+   "picture": "FILM, U.S. Navy Photographic Center, dated June 1968 (National Archives 428-NPC-40127, 'SEARCH FOR USS SCORPION TAKEN ABOARD THE USNS MIZAR (AGOR-11)'), colour: a civilian technician (back of head, not named here) at a control panel watching a TV monitor aboard Mizar during the search. June, months BEFORE the wreck was found; the screen does NOT show Scorpion. 9:16 crop.",
+   "img": "B05",
+   "motion": "ftscorpion/motion/B05.mp4"
+  },
+  {
+   "id": "B06",
+   "vtype": "motion",
+   "vo": "In late October, Mizar found her, almost two miles down.",
+   "cap": "FOUND\n2 MILES DOWN",
+   "picture": "FILM, U.S. Navy Photographic Center, dated June 1968 (National Archives 428-NPC-40128, 'SEARCH FOR USS SCORPION USS COMPASS ISLAND (AG-153)'; shot list: 'USNS MIZAR moving in on the COMPASS ISLAND'), colour: the research ship USNS Mizar under way on a hazy sea, seen from Compass Island. The ship that found the wreck, filmed in JUNE, NOT on the day of the find. 9:16 crop.",
+   "img": "B06",
+   "motion": "ftscorpion/motion/B06.mp4"
+  },
+  {
+   "id": "B07",
+   "vtype": "still",
+   "vo": "Her wreck lay on the sea floor. All ninety-nine men aboard died.",
+   "cap": "ALL 99\nLOST",
+   "picture": "PHOTOGRAPH, U.S. Navy (USN 1136656), probably October 1968 when Mizar located the wreck (print dated 30 January 1969): Scorpion's sail lying on the Atlantic floor about 10,000 ft down, debris and sediment around it. The real wreck; no people, no remains.",
+   "img": "B07"
+  },
+  {
+   "id": "B08",
+   "vtype": "still",
+   "vo": "A Navy court of inquiry could not determine why she sank.",
+   "cap": "CAUSE\nUNKNOWN",
+   "picture": "PHOTOGRAPH, U.S. Navy (Commons date 1965, uploader says entering Norfolk; unverified, so neither stated): Scorpion under way on the surface with crewmen standing on deck. Mid-1960s; NOT her last voyage, and the men are NOT identified as her 1968 crew; NOT the court.",
+   "img": "B08"
+  },
+  {
+   "id": "B09",
+   "vtype": "still",
+   "vo": "A torpedo, a battery fault, flooding: all argued, none proven.",
+   "cap": "NONE\nPROVEN",
+   "amber": true,
+   "picture": "PHOTOGRAPH, 19 December 1959, U.S. Navy: Scorpion sliding down the ways at her launch, Groton, Connecticut, her bow wrapped in bunting lettered 'SCORPION'. Her launch day, nine years before; NOT evidence for any theory.",
+   "img": "B09"
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "USS Scorpion (SSN-589) was a US nuclear-powered submarine; in May 1968 she was returning across the Atlantic to her home port, Norfolk, Virginia, and was due there on 27 May 1968 ('The nuclear submarine Scorpion was due home in Norfolk on May twenty-seventh, nineteen sixty-eight'; caption)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+    "https://webharvest.gov/peth04/20041017005029/http:/www.history.navy.mil/danfs/s/scorpion.htm",
+    "https://www.warhistoryonline.com/war-articles/uss-scorpion-disappearance-mystery.html"
+   ]
+  },
+  {
+   "claim": "She never arrived; 99 men were aboard and all were lost/died ('her ninety-nine men', 'She never arrived', 'All ninety-nine men aboard died', 'SEARCHING FOR 99 MEN', 'ALL 99 LOST')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+    "https://navylog.navymemorial.org/uss-scorpion",
+    "https://nationalsecurityjournal.org/nuclear-attack-submarine-uss-scorpion-sank-in-1968-with-99-men-aboard-and-the-u-s-navy-still-does-not-know-why/"
+   ]
+  },
+  {
+   "claim": "On 27 May 1968 Navy officers held a filmed news conference about Scorpion in a Pentagon studio, with press present: Capts. W. M. Nicholson, W. F. Searle Jr. and G. F. Bond (NARA records dated 1968-05-27) ('That day, Navy officers faced the press at the Pentagon')",
+   "sources": [
+    "https://catalog.archives.gov/id/87822",
+    "https://catalog.archives.gov/id/87816",
+    "https://catalog.archives.gov/id/87819"
+   ]
+  },
+  {
+   "claim": "The search lasted months (late May until the wreck was found in late October 1968) ('For months the Navy searched', 'MONTHS OF SEARCHING')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+    "https://webharvest.gov/peth04/20041017005029/http:/www.history.navy.mil/danfs/s/scorpion.htm",
+    "https://www.usni.org/magazines/proceedings/1998-07/why-they-called-scorpion-scrapiron"
+   ]
+  },
+  {
+   "claim": "The research submersible DEEP DIVER (Ocean Systems, a division of Union Carbide) was readied aboard/with USS Preserver to aid the search, Azores, June-August 1968 (NARA 428-NPC-40089 shot list 'this is in the Azores', 428-NPC-40134; Commons 428-GX-K-50608 'deep-diving equipment ... prepared to aid in the search for USS Scorpion', Azores, July 1968) ('A small diving sub was readied to help'; caption 'a small diving submarine readied in the Azores')",
+   "sources": [
+    "https://catalog.archives.gov/id/86372",
+    "https://catalog.archives.gov/id/86412",
+    "https://commons.wikimedia.org/wiki/File:428-GX-K-50608_(26907876976).jpg"
+   ]
+  },
+  {
+   "claim": "USNS Mizar (T-AGOR-11) took part in the search with camera/TV equipment (NARA 428-NPC-40127: TV monitor, TV camera, winch panel aboard Mizar, June 1968) and in late October 1968 located the wreck about 400 nautical miles southwest of the Azores at roughly 9,800-10,000+ ft, i.e. almost two miles ('Aboard the research ship Mizar, men watched camera screens'; 'In late October, Mizar found her, almost two miles down')",
+   "sources": [
+    "https://catalog.archives.gov/id/86405",
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+    "https://webharvest.gov/peth04/20041017005029/http:/www.history.navy.mil/danfs/s/scorpion.htm",
+    "https://navylog.navymemorial.org/uss-scorpion"
+   ]
+  },
+  {
+   "claim": "The court of inquiry's finding (released 31 January 1969): 'the certain cause of the loss of Scorpion cannot be ascertained from any evidence now available' ('could not determine why she sank', 'CAUSE UNKNOWN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+    "https://www.usni.org/magazines/proceedings/1998-07/why-they-called-scorpion-scrapiron",
+    "https://www.19fortyfive.com/2026/10/an-investigation-found-the-most-likely-cause-of-the-loss-of-navy-nuclear-attack-submarine-uss-scorpion-was-an-explosion-outside-the-hull-from-one-of-her-own-torpedoes-it-stayed-classified-until-1993/"
+   ]
+  },
+  {
+   "claim": "Proposed causes include a torpedo (hot run / an explosion from one of her own torpedoes, the court's classified 'most probable' finding, declassified 1993), a battery fault (hydrogen explosion during charging) and flooding (seawater piping / trash disposal unit); none has been proven ('A torpedo, a battery fault, flooding: all argued, none proven')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)",
+    "https://www.19fortyfive.com/2026/10/an-investigation-found-the-most-likely-cause-of-the-loss-of-navy-nuclear-attack-submarine-uss-scorpion-was-an-explosion-outside-the-hull-from-one-of-her-own-torpedoes-it-stayed-classified-until-1993/",
+    "https://www.19fortyfive.com/?p=178476",
+    "https://www.iusscaa.org/articles/brucerule/pdfs/why_the_scorpion_was_lost_updated_august_2018.pdf"
+   ]
+  },
+  {
+   "claim": "Status 2025-26: no official closure; the Navy rejected calls (2012) to reopen; National Security Journal (25 May 2026): the Navy 'still does not know why'; 19fortyfive (Oct 2026) restates the classified most-probable finding as unproven ('Still unsolved.' = the cause only; the wreck was found)",
+   "sources": [
+    "https://nationalsecurityjournal.org/nuclear-attack-submarine-uss-scorpion-sank-in-1968-with-99-men-aboard-and-the-u-s-navy-still-does-not-know-why/",
+    "https://www.19fortyfive.com/2026/10/an-investigation-found-the-most-likely-cause-of-the-loss-of-navy-nuclear-attack-submarine-uss-scorpion-was-an-explosion-outside-the-hull-from-one-of-her-own-torpedoes-it-stayed-classified-until-1993/",
+    "https://en.wikipedia.org/wiki/USS_Scorpion_(SSN-589)"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "nara_id": "428-NPC-40089",
+   "nara_naid": 86372,
+   "nara_title": "SEARCH FOR USS SCORPION (SSN-589)",
+   "nara_use": "Undetermined",
+   "nara_access": "Unrestricted",
+   "licence": "PD-USGov (17 USC 105)",
+   "url": "https://catalog.archives.gov/id/86372",
+   "file_url": "https://catalog.archives.gov/medialz/mopix/428/NPC/428-npc-40089.mp4",
+   "author": "U.S. Navy, Naval Photographic Center (RG 428, General Records of the Department of the Navy)",
+   "date": "1968-06-03",
+   "depicts": "FILM, U.S. Navy Photographic Center, dated 3 June 1968 (National Archives 428-NPC-40089, 'SEARCH FOR USS SCORPION (SSN-589)'; shot list: 'this is in the Azores'), colour, night: the small yellow civilian research submersible DEEP DIVER (Ocean Systems) alongside the salvage ship USS Preserver, its lights glowing in black water. A SEARCH craft, NOT Scorpion, NOT the sinking; the line calls it the search. 9:16 crop.",
+   "orig_size": "720x480 (SAR 10:11, display 655x480) MP4, 60 fps transfer, silent",
+   "clip": [
+    126.0,
+    132.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    720,
+    480
+   ],
+   "crop916": [
+    190,
+    0,
+    487,
+    480
+   ]
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:NH 97214 USS Scorpion (SSN-589) (cropped).tif",
+   "url": "https://commons.wikimedia.org/wiki/File:NH_97214_USS_Scorpion_(SSN-589)_(cropped).tif",
+   "licence": "Public domain (PD-USGov-Military-Navy; read from the Commons API 2026-12-31)",
+   "author": "United States Navy",
+   "date": "1960-08-22",
+   "depicts": "PHOTOGRAPH, 22 August 1960, U.S. Navy (NH 97214): USS Scorpion (SSN-589) on the surface off New London, Connecticut, '589' on her sail. Scorpion herself, eight years BEFORE her loss; NOT May 1968, NOT Norfolk.",
+   "orig_size": "5673x4514 (3840 px thumb used)",
+   "crop": [
+    0,
+    895,
+    3840,
+    3055
+   ],
+   "crop916": [
+    750,
+    0,
+    2468,
+    3055
+   ]
+  },
+  {
+   "img": "B03",
+   "nara_id": "428-NPC-44804",
+   "nara_naid": 87822,
+   "nara_title": "USS SCORPION (SSN-589) NEWS CONFERENCE. Studio, Pentagon, Wash., D.C",
+   "nara_use": "Undetermined",
+   "nara_access": "Unrestricted",
+   "licence": "PD-USGov (17 USC 105)",
+   "url": "https://catalog.archives.gov/id/87822",
+   "file_url": "https://catalog.archives.gov/medialz/mopix/428/NPC/428-npc-44804.mp4",
+   "author": "U.S. Navy, Naval Photographic Center (RG 428, General Records of the Department of the Navy)",
+   "date": "1968-05-27",
+   "depicts": "FILM, U.S. Navy Photographic Center, dated 27 May 1968 (National Archives 428-NPC-44804, 'USS SCORPION (SSN-589) NEWS CONFERENCE. Studio, Pentagon'), colour: Capts. William M. Nicholson (Deep Submergence Project), Willard F. Searle Jr. (Supervisor of Salvage) and George F. Bond (Medical Corps) at a table answering reporters. Navy officials, public record; NOT the court of inquiry. Full frame over a blurred darkened copy.",
+   "orig_size": "720x480 (SAR 10:11, display 655x480) MP4, 60 fps transfer, silent",
+   "clip": [
+    20.0,
+    25.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    720,
+    480
+   ],
+   "fit": "blur"
+  },
+  {
+   "img": "B04",
+   "nara_id": "428-NPC-40134",
+   "nara_naid": 86412,
+   "nara_title": "SEARCH FOR USS SCORPION (SSN-589)",
+   "nara_use": "Undetermined",
+   "nara_access": "Unrestricted",
+   "licence": "PD-USGov (17 USC 105)",
+   "url": "https://catalog.archives.gov/id/86412",
+   "file_url": "https://catalog.archives.gov/medialz/mopix/428/NPC/428-npc-40134.mp4",
+   "author": "U.S. Navy, Naval Photographic Center (RG 428, General Records of the Department of the Navy)",
+   "date": "1968-08-30",
+   "depicts": "FILM, U.S. Navy Photographic Center, dated 30 August 1968 (National Archives 428-NPC-40134, 'SEARCH FOR USS SCORPION (SSN-589)'), colour, daylight: the yellow research submersible DEEP DIVER moving off the stern of USS Preserver in harbour, tow line in the foreground. A SEARCH craft, NOT Scorpion. 9:16 crop.",
+   "orig_size": "720x480 (SAR 10:11, display 655x480) MP4, 60 fps transfer, silent",
+   "clip": [
+    119.0,
+    124.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    720,
+    480
+   ],
+   "crop916": [
+    260,
+    0,
+    557,
+    480
+   ]
+  },
+  {
+   "img": "B05",
+   "nara_id": "428-NPC-40127",
+   "nara_naid": 86405,
+   "nara_title": "SEARCH FOR USS SCORPION TAKEN ABOARD THE USNS MIZAR (AGOR- 11)",
+   "nara_use": "Undetermined",
+   "nara_access": "Unrestricted",
+   "licence": "PD-USGov (17 USC 105)",
+   "url": "https://catalog.archives.gov/id/86405",
+   "file_url": "https://catalog.archives.gov/medialz/mopix/428/NPC/428-npc-40127.mp4",
+   "author": "U.S. Navy, Naval Photographic Center (RG 428, General Records of the Department of the Navy)",
+   "date": "1968-06-01",
+   "depicts": "FILM, U.S. Navy Photographic Center, dated June 1968 (National Archives 428-NPC-40127, 'SEARCH FOR USS SCORPION TAKEN ABOARD THE USNS MIZAR (AGOR-11)'), colour: a civilian technician (back of head, not named here) at a control panel watching a TV monitor aboard Mizar during the search. June, months BEFORE the wreck was found; the screen does NOT show Scorpion. 9:16 crop.",
+   "orig_size": "720x480 (SAR 10:11, display 655x480) MP4, 60 fps transfer, silent",
+   "clip": [
+    103.0,
+    108.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    720,
+    480
+   ],
+   "crop916": [
+    150,
+    0,
+    447,
+    480
+   ]
+  },
+  {
+   "img": "B06",
+   "nara_id": "428-NPC-40128",
+   "nara_naid": 86406,
+   "nara_title": "SEARCH FOR USS SCORPION USS COMPASS ISLAND (AG-153)",
+   "nara_use": "Undetermined",
+   "nara_access": "Unrestricted",
+   "licence": "PD-USGov (17 USC 105)",
+   "url": "https://catalog.archives.gov/id/86406",
+   "file_url": "https://catalog.archives.gov/medialz/mopix/428/NPC/428-npc-40128.mp4",
+   "author": "U.S. Navy, Naval Photographic Center (RG 428, General Records of the Department of the Navy)",
+   "date": "1968-06-01",
+   "depicts": "FILM, U.S. Navy Photographic Center, dated June 1968 (National Archives 428-NPC-40128, 'SEARCH FOR USS SCORPION USS COMPASS ISLAND (AG-153)'; shot list: 'USNS MIZAR moving in on the COMPASS ISLAND'), colour: the research ship USNS Mizar under way on a hazy sea, seen from Compass Island. The ship that found the wreck, filmed in JUNE, NOT on the day of the find. 9:16 crop.",
+   "orig_size": "720x480 (SAR 10:11, display 655x480) MP4, 60 fps transfer, silent",
+   "clip": [
+    88.0,
+    93.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    720,
+    480
+   ],
+   "crop916": [
+    212,
+    0,
+    509,
+    480
+   ]
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Sail Scorpion.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Sail_Scorpion.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy / PD-USN; read from the Commons API 2026-12-31)",
+   "author": "U.S. Navy",
+   "date": "October 1968 (print January 1969)",
+   "depicts": "PHOTOGRAPH, U.S. Navy (USN 1136656), probably October 1968 when Mizar located the wreck (print dated 30 January 1969): Scorpion's sail lying on the Atlantic floor about 10,000 ft down, debris and sediment around it. The real wreck; no people, no remains.",
+   "orig_size": "740x591",
+   "crop": [
+    0,
+    0,
+    740,
+    591
+   ],
+   "crop916": [
+    120,
+    0,
+    452,
+    591
+   ]
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Scorpion1967.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Scorpion1967.jpg",
+   "licence": "Public domain (PD-USGov; read from the Commons API 2026-12-31)",
+   "author": "U.S. Navy",
+   "date": "1968-04-10 (NH 70305, Scorpion off Naples; Commons says 1965/Norfolk, wrong per NHHC/NavSource; checked 12-31)",
+   "depicts": "PHOTOGRAPH, U.S. Navy (Commons date 1965, uploader says entering Norfolk; unverified, so neither stated): Scorpion under way on the surface with crewmen standing on deck. Mid-1960s; NOT her last voyage, and the men are NOT identified as her 1968 crew; NOT the court.",
+   "orig_size": "767x408",
+   "crop": [
+    0,
+    0,
+    767,
+    408
+   ],
+   "crop916": [
+    330,
+    0,
+    560,
+    408
+   ],
+   "note": "NHHC credits \"courtesy Lt John R. Holland\" (engineering officer, USS Tallahatchie County); serving officer on a Navy ship, Commons PD-USGov; slightly weaker PD basis, accepted by reels-owner 12-31."
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:Scorpion Launch.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Scorpion_Launch.jpg",
+   "licence": "Public domain (PD-USGov-Military-Navy; read from the Commons API 2026-12-31)",
+   "author": "U.S. Navy",
+   "date": "1959-12-19",
+   "depicts": "PHOTOGRAPH, 19 December 1959, U.S. Navy: Scorpion sliding down the ways at her launch, Groton, Connecticut, her bow wrapped in bunting lettered 'SCORPION'. Her launch day, nine years before; NOT evidence for any theory.",
+   "orig_size": "1000x800",
+   "crop": [
+    0,
+    0,
+    1000,
+    800
+   ],
+   "crop916": [
+    20,
+    0,
+    470,
+    800
+   ]
+  }
+ ],
+ "images_note": "Moving beats B01, B03-B06 are U.S. Navy Photographic Center films of the 1968 SEARCH for Scorpion and the 27 May 1968 Pentagon news conference, from the National Archives catalog (RG 428-NPC; Access Unrestricted, Use Undetermined = NARA default; US government work, public domain by 17 USC 105, per the coordinator's 12-31 ruling; nothing marked 'Restricted - Possibly' used, so NOT the 'USS Scorpion at Sea' news film 102048107). Stills B02, B07-B09 are U.S. Navy photographs on Commons, PD-USGov, licence read from the API 2026-12-31. Processing: plain crop + Lanczos scale only; clips 5-6 s, no audio, 1080x1920 30 fps H.264; crop916 in source storage px (720x480, SAR 10:11); B03 full frame over a blurred darkened copy. No AI upscaling, interpolation or colour. No film shows Scorpion herself or her loss: every moving beat is labelled as the search."
+}

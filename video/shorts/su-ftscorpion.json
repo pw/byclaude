@@ -1,0 +1,79 @@
+{
+ "out": "short-su-ftscorpion",
+ "concept": "footage",
+ "tail": 0.12,
+ "kicker": "USS SCORPION",
+ "frame": "bleed",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "beats": [
+  {
+   "src": "ftscorpion",
+   "img": "B01",
+   "vo": "This is the search for a lost submarine and her ninety-nine men.",
+   "cap": "SEARCHING\nFOR 99 MEN",
+   "amber": true,
+   "motion": "ftscorpion/motion/B01.mp4"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B02",
+   "vo": "The nuclear submarine Scorpion was due home in Norfolk on May twenty-seventh, nineteen sixty-eight.",
+   "cap": "USS SCORPION"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B03",
+   "vo": "She never arrived. That day, Navy officers faced the press at the Pentagon.",
+   "cap": "NEVER\nARRIVED",
+   "motion": "ftscorpion/motion/B03.mp4"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B04",
+   "vo": "For months the Navy searched. A small diving sub was readied to help.",
+   "cap": "MONTHS\nOF SEARCHING",
+   "motion": "ftscorpion/motion/B04.mp4"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B05",
+   "vo": "Aboard the research ship Mizar, men watched camera screens.",
+   "cap": "USNS MIZAR",
+   "motion": "ftscorpion/motion/B05.mp4"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B06",
+   "vo": "In late October, Mizar found her, almost two miles down.",
+   "cap": "FOUND\n2 MILES DOWN",
+   "motion": "ftscorpion/motion/B06.mp4"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B07",
+   "vo": "Her wreck lay on the sea floor. All ninety-nine men aboard died.",
+   "cap": "ALL 99\nLOST"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B08",
+   "vo": "A Navy court of inquiry could not determine why she sank.",
+   "cap": "CAUSE\nUNKNOWN"
+  },
+  {
+   "src": "ftscorpion",
+   "img": "B09",
+   "vo": "A torpedo, a battery fault, flooding: all argued, none proven.",
+   "cap": "NONE\nPROVEN",
+   "amber": true
+  },
+  {
+   "vo": "Still unsolved.",
+   "cap": "STILL\nUNSOLVED",
+   "amber": true
+  }
+ ],
+ "brand": "STILL UNSOLVED",
+ "footer": "archive film · public domain"
+}

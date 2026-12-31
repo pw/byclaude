@@ -1,0 +1,212 @@
+(node:3258378) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+=== https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/
+ An official website of the United States government Here's how you know 
+
+Official websites use .mil
+
+A .mil website belongs to an official U.S. Department of Defense organization in the United States.
+
+Secure .mil websites use HTTPS
+
+A lock () or https:// means you’ve safely connected to the .mil website. Share sensitive information only on official, secure websites.
+Skip to main content (Press Enter).
+All-domain Anomaly Resolution Office (AARO)
+Search All-domain Anomaly Resolution Office:
+ 
+Search
+HOME
+ABOUT
+UAP CASES
+UAP RECORDS
+CONGRESSIONAL/PRESS PRODUCTS
+RESOURCES
+EFOIA READING ROOM
+SUBMIT A REPORT
+FAQ
+
+UAP Imagery
+  Click here for more information on the use of DoW Visual Imagery
+New Videos
+Title
+Date Added
+PR-013, Unresolved UAP Report, Europe 2022
+January 6, 2026
+PR-011, UAP Report Undergoing Analysis, Europe 2021
+January 6, 2026
+PR-015, Unresolved UAP Report, Europe 2022
+December 9, 2025
+PR-014, Unresolved UAP Report, Europe 2022
+December 9, 2025
+PR-012, Unresolved UAP Report, Europe 2022
+December 9, 2025
+PR-018, Unresolved UAP Report, Europe 2024
+December 4, 2025
+PR-017, Unresolved UAP Report, Europe 2024
+December 4, 2025
+PR-016, Resolved as Birds, Europe 2023
+December 4, 2025
+Show 
+10
+25
+50
+100
+ entries
+Search:
+UAP Imagery
+Videos	Title	DVIDS Page	Description
++
+Expand row details for PR-018, Unresolved UAP Report, Europe 2024
+	PR-018, Unresolved UAP Report, Europe 2024	PR-018, Unresolved UAP Report, Europe 2024	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of ten minutes and thirty seconds of video footage from an infrared sensor aboard a U.S. military platform in 2024. AARO assesses, with high confidence, that the footage depicts the presence of a physical object. The object’s morphological features, performance characteristics, and behaviors are unremarkable and do not warrant further analysis. AARO will continue to investigate this case should further information become available to enable a more conclusive attribution. This unresolved report contributes to AARO’s historical and locational trend analyses.
++
+Expand row details for PR-017, Unresolved UAP Report, Europe 2024
+	PR-017, Unresolved UAP Report, Europe 2024	PR-017, Unresolved UAP Report, Europe 2024	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of thirty seconds of video footage from a commercially available cellular device’s rear-facing digital camera in 2024. The video footage associated with this report is insufficient for AARO to render a determination on its subject matter. This unresolved report contributes to AARO’s historical and locational trend analyses.
++
+Expand row details for PR-016, Resolved as Birds, Europe 2023
+	PR-016, Resolved as Birds, Europe 2023	PR-016, Resolved as Birds, Europe 2023	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of twenty-five seconds of video footage from an infrared sensor aboard a U.S. military platform in 2023. AARO assesses, with high confidence, that the objects depicted in the video are almost certainly (>95% likelihood) birds. AARO bases its assessment on the objects’ strong morphological consistency with other resolved imagery featuring birds and the objects’ behavioral characteristics strongly aligning with those of birds, e.g. maintaining relative positioning for energy conservation during flight, pulsating infrared return at a frequency consistent with wing beats.
++
+Expand row details for PR-015, Unresolved UAP Report, Europe 2022
+	PR-015, Unresolved UAP Report, Europe 2022	PR-015, Unresolved UAP Report, Europe 2022	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of thirteen seconds of video footage from an infrared sensor aboard a U.S. military platform in 2022.
+
+AARO assesses, with high confidence, that the footage depicts the presence of a physical object. The object’s morphological features, performance characteristics, and behaviors are unremarkable and do not warrant further analysis. AARO will continue to investigate this case should further information become available to enable a more conclusive attribution. This unresolved report contributes to AARO’s historical and locational trend analyses.
++
+Expand row details for PR-014, Unresolved UAP Report, Europe 2022
+	PR-014, Unresolved UAP Report, Europe 2022	PR-014, Unresolved UAP Report, Europe 2022	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of forty-three seconds of video footage from an infrared sensor aboard a U.S. military platform in 2022.
+
+AARO assesses, with high confidence, that the footage depicts the presence of a physical object. The object’s morphological features, performance characteristics, and behaviors are unremarkable and do not warrant further analysis. AARO will continue to investigate this case should further information become available to enable a more conclusive attribution. This unresolved report contributes to AARO’s historical and locational trend analyses.
++
+Expand row details for PR-013, Unresolved UAP Report, Europe 2022
+	PR-013, Unresolved UAP Report, Europe 2022	PR-013, Unresolved UAP Report, Europe 2022	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of twenty seconds of video footage from an infrared sensor aboard a U.S. military platform in 2022. AARO assesses, with high confidence, that the footage depicts the presence of a physical object. The object’s morphological features, performance characteristics, and behaviors are unremarkable and do not warrant further analysis. AARO will continue to investigate this case should further information become available to enable a more conclusive attribution. This unresolved report contributes to AARO’s historical and locational trend analyses.
++
+Expand row details for PR-012, Unresolved UAP Report, Europe 2022
+	PR-012, Unresolved UAP Report, Europe 2022	PR-012, Unresolved UAP Report, Europe 2022	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of fifty-five seconds of video footage from an infrared sensor aboard a U.S. military platform in 2022.
+
+AARO assesses, with high confidence, that the footage depicts the presence of a physical object. The object’s morphological features, performance characteristics, and behaviors are unremarkable and do not warrant further analysis. AARO will continue to investigate this case should further information become available to enable a more conclusive attribution. This unresolved report contributes to AARO’s historical and locational trend analyses.
++
+Expand row details for PR-011, UAP Report Undergoing Analysis, Europe 2021
+	PR-011, UAP Report Undergoing Analysis, Europe 2021	PR-011, UAP Report Undergoing Analysis, Europe 2021	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of two minutes and eight seconds of video footage from an infrared sensor aboard a U.S. military platform in 2021. The footage depicts an area of contrast in the infrared sensor display, suggesting the presence of a physical object. Analysis of the object’s physical attributes and performance characteristics is ongoing.
++
+Expand row details for PR-010, UAP Report Resolved as a Balloon, Europe 2022
+	PR-010, UAP Report Resolved as a Balloon, Europe 2022	PR-010, UAP Report Resolved as a Balloon, Europe 2022	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of seven minutes and fifty-six seconds of video footage from an infrared sensor aboard a U.S. military platform in 2022.
+
+AARO assesses, with high confidence, that the object depicted in the video is almost certainly (≥95% likelihood) a balloon. AARO bases its assessment on the object’s strong morphological consistency with other resolved imagery featuring balloons and the object’s performance characteristics strongly aligning with those of lighter-than-air objects, e.g., drifting at wind speed and direction.
++
+Expand row details
+	PR-009, UAP Report Resolved as a Balloon, Europe 2022	PR-009, UAP Report Resolved as a Balloon, Europe 2022	The United States European Command submitted a report of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of twenty seconds of video footage from an infrared sensor aboard a U.S. military platform in 2022.
+
+AARO assesses, with high confidence, that the object depicted in the video is almost certainly (≥95% likelihood) a balloon. AARO bases its assessment on the object’s strong morphological consistency with other resolved imagery featuring balloons and the object’s performance characteristics strongly aligning with those of lighter-than-air objects, e.g., drifting at wind speed and direction.
+Showing 1 to 10 of 32 entries
+Previous1234Next
+Stay Connected
+FOIA
+Imagery Use
+Open Government
+USA.gov
+No Fear Act
+508 Compliance
+Plain Writing
+Information Quality
+Privacy Program
+Privacy Policy
+Privacy Impact Assessment (PIA)
+System of Record Notice (SORN)
+ 
+Hosted by WEB.mil 
+=== https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/
+ An official website of the United States government Here's how you know 
+
+Official websites use .mil
+
+A .mil website belongs to an official U.S. Department of Defense organization in the United States.
+
+Secure .mil websites use HTTPS
+
+A lock () or https:// means you’ve safely connected to the .mil website. Share sensitive information only on official, secure websites.
+Skip to main content (Press Enter).
+All-domain Anomaly Resolution Office (AARO)
+Search All-domain Anomaly Resolution Office:
+ 
+Search
+HOME
+ABOUT
+UAP CASES
+UAP RECORDS
+CONGRESSIONAL/PRESS PRODUCTS
+RESOURCES
+EFOIA READING ROOM
+SUBMIT A REPORT
+FAQ
+
+UAP Case Resolution Reports
+Show 
+10
+25
+50
+100
+ entries
+Search:
+UAP Case Resolution Reports
+Name	Description	Links
+Al Taqaddam Case Resolution	
+On October 23, 2017, an infrared (IR) sensor aboard an aerostat force protection dirigible (blimp) operating at 2,700 feet above Al Taqaddum Air Base, Iraq, recorded 17 minutes and 30 seconds of footage featuring an unidentified object that appears to be floating above the ground.
+
+ 
+
+AARO assesses with high confidence that the Al Taqaddum object did not exhibit anomalous behavior or capabilities. AARO assesses with high confidence that the object was consistent with a cluster of fully and partially inflated balloons.
+	Al Taqaddum Case Resolution
+
+Al Taqaddum Object Video
+Mt. Etna Case Resolution	
+In December 2018, a shortwave infrared (SWIR) camera onboard a U.S. military uncrewed aerial system (UAS) operating near U.S. Naval Air Station Sigonella over the Mediterranean Sea south of Sicily, Italy, captured 12 minutes of infrared video of an eruption of Mt. Etna. For approximately four and a half minutes, a round object appears on the video and seems to exhibit anomalous performance characteristics by moving at high speeds and transiting a superheated gas and ash plume produced by the eruption.
+	Mt. Etna Object Case Resolution
+
+Mt. Etna Object Video
+Puerto Rico Case Resolution	
+On April 26, 2013, an infrared sensor onboard a U.S. Customs and Border Protection aircraft captured footage of a UAP event over the Rafael Hernandez Airport near Aguadilla, Puerto Rico. The footage appears to depict a UAP moving at high speed, splitting into two objects, and entering and exiting the water before disappearing into the ocean off Puerto Rico's northwestern coast. AARO assesses with high confidence that the objects did not demonstrate anomalous speeds or flight behaviors. An Intelligence Community partner's reconstruction of the flight path and look angle from the infrared sensor indicates that the video instead depicts two objects traveling near each other rather than a single object splitting into two. This reconstruction also demonstrates that the objects traveled in a straight line at wind speed and did not enter the water at any point.
+	Puerto Rico Case Resolution
+
+Puerto Rico Object Video
+
+Puerto Rico Object Digital Systems Toolkit Reconstruction
+GoFast Case Resolution	
+In January 2015, a U.S. Navy F/A-18F pilot recorded an object using a Forward Looking Infrared (FLIR) sensor about 13,000 feet above the Atlantic Ocean off the coast of Florida.
+	GoFast Case Resolution
+
+GOFAST - UAP Video
+Eglin Case Resolution	
+A military pilot reported the object due to its potential as a flight safety hazard and an incursion into a sensitive training range.
+	Eglin Case Resolution Report
+Atmospheric Wake Case Resolution	
+These reports were submitted after three different missions in the Middle East, and the Mediterranean Sea in 2022 and 2023. The reports were filed due to the potential hazard posed to the mission and because the videos depict a potentially anomalous propulsion signature.
+	Atmospheric Wake Case Resolution Report
+
+South Asian Object 1 Video
+
+ 
+
+South Asian Object 2 Video
+Southeast Asia Triangles Case Resolution	
+Six triangular objects in a formation were originally flagged as potentially anomalous and potentially posing a risk to navigation.
+	Southeast Asia Triangles Case Resolution Report
+Western United States Case Resolution	
+Military personnel reported this observation as UAP presenting a potential incursion into restricted airspace. They described equidistant lights flying at a relatively constant pace.
+	Western United States Case Resolution Report
+
+Western U.S. Objects Video
+Showing 1 to 8 of 8 entries
+Previous1Next
+Stay Connected
+FOIA
+Imagery Use
+Open Government
+USA.gov
+No Fear Act
+508 Compliance
+Plain Writing
+Information Quality
+Privacy Program
+Privacy Policy
+Privacy Impact Assessment (PIA)
+System of Record Notice (SORN)
+ 
+Hosted by WEB.mil 

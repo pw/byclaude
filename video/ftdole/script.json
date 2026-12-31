@@ -1,0 +1,440 @@
+{
+ "title": "The Ones Who Never Arrived",
+ "subtitle": "Oakland to Hawaii · August 1927",
+ "voice": "Ara",
+ "voice_instructions": "Measured, quiet, a little hushed — calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archive film (see images_source)",
+ "concept": "footage",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "motion",
+   "vo": "This young woman flew out over the Pacific, and was never found.",
+   "cap": "LOST OVER\nTHE PACIFIC",
+   "amber": true,
+   "img": "B01",
+   "picture": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: close-up of Mildred Doran in a leather flying helmet and uniform-style jacket, laughing, on a flat airfield (presumably Oakland; the film does not say); the shot directly follows the title card 'Lieut. Villas Knope, Miss Mildred Doran and Auggie Pedlar were lost at sea' and the group shot of the three. Filmed before the start (exact day not given); NOT the moment of departure. 9:16 crop of the 4:3 frame.",
+   "motion": "ftdole/motion/B01.mp4"
+  },
+  {
+   "id": "B02",
+   "vtype": "motion",
+   "vo": "Oakland, August nineteen twenty-seven. Thousands came to watch the Dole Air Race.",
+   "cap": "OAKLAND\n1927",
+   "img": "B02",
+   "picture": "FILM, 16 August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: spectators along the rope at Oakland airport, a race plane on the field behind them; follows the cards 'Oakland, Cal.- Dare-devil Airmen start spectacular race to Honolulu for Dole Prize' and 'August 16, 1927'. Full frame over a blurred copy.",
+   "motion": "ftdole/motion/B02.mp4"
+  },
+  {
+   "id": "B03",
+   "vtype": "motion",
+   "vo": "Pineapple magnate James Dole offered twenty-five thousand dollars to the winner.",
+   "cap": "$25,000\nPRIZE",
+   "img": "B03",
+   "picture": "FILM, 16 August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: a race monoplane on the field at Oakland surrounded by people and cars, the stands packed behind; follows the card 'Thousands gathered at Oakland Airport to witness the greatest and latest sport.' Which entrant is NOT identified (the line does not name it). James Dole is NOT in the picture. Full frame over a blurred copy.",
+   "motion": "ftdole/motion/B03.mp4"
+  },
+  {
+   "id": "B04",
+   "vtype": "motion",
+   "vo": "Mildred Doran, twenty-two, a teacher, flew with these two men.",
+   "cap": "MILDRED\nDORAN",
+   "img": "B04",
+   "picture": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: Mildred Doran (centre) standing in front of a plane between her pilot Auggie Pedlar and navigator Lt. Vilas Knope, smiling at the camera; directly after the card naming the three as lost at sea. The card does not say which man is which, and the line does not either. Full frame over a blurred copy.",
+   "motion": "ftdole/motion/B04.mp4"
+  },
+  {
+   "id": "B05",
+   "vtype": "motion",
+   "vo": "One by one, the planes set off for Hawaii, two thousand four hundred miles away.",
+   "cap": "2,400 MILES\nOF OCEAN",
+   "img": "B05",
+   "picture": "FILM, 16 August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: a high-wing race monoplane climbing away from the camera into the haze at Oakland, under the card 'One by one they spread their wings.' Which entrant it is is NOT identified (not the biplane Miss Doran; the line names no plane). NOT over the ocean. Full frame over a blurred copy.",
+   "motion": "ftdole/motion/B05.mp4"
+  },
+  {
+   "id": "B06",
+   "vtype": "motion",
+   "vo": "Two planes made it, after more than a day in the air.",
+   "cap": "TWO\nARRIVED",
+   "img": "B06",
+   "picture": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: winners Arthur Goebel (in flying helmet and goggles) and Lt. William Davis (Navy uniform) laughing together, under the card 'Arthur Goebel and Lieut. William Davis, winners of first place.' The film does not say where or when it was shot (no leis, likely before the start); NOT presented as their arrival; the line claims only that two planes arrived. Full frame over a blurred copy.",
+   "motion": "ftdole/motion/B06.mp4"
+  },
+  {
+   "id": "B07",
+   "vtype": "motion",
+   "vo": "Doran's plane never arrived. Nor did these two, in the Golden Eagle.",
+   "cap": "NEVER\nARRIVED",
+   "img": "B07",
+   "picture": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: navigator Gordon Scott and pilot Jack Frost of the Golden Eagle (Lockheed Vega) in front of a plane, after the card 'Gordon Scott and Jack Frost were also lost.' The card does not say which man is which. Before the start; NOT their departure. Full frame over a blurred copy.",
+   "motion": "ftdole/motion/B07.mp4"
+  },
+  {
+   "id": "B08",
+   "vtype": "motion",
+   "vo": "Three days later, two fliers set out to search for them, and vanished too.",
+   "cap": "SEARCHERS\nLOST TOO",
+   "img": "B08",
+   "picture": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: one of the two men of the Dallas Spirit pulling on a flying suit beside a plane's fuselage, after the card 'Captain Bill Erwin was lost at sea with navigator Alvin Eichwaldt.' Which of the two he is is NOT stated in the film (the line says 'two fliers'). NOT 19 August departure footage. 9:16 crop.",
+   "motion": "ftdole/motion/B08.mp4"
+  },
+  {
+   "id": "B09",
+   "vtype": "motion",
+   "vo": "Seven people were lost at sea. None has ever been found.",
+   "cap": "NEVER\nFOUND",
+   "amber": true,
+   "img": "B09",
+   "picture": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: the same close-up of Mildred Doran as B01 (same seconds), shown here as the full 4:3 frame over a blurred copy instead of a 9:16 crop: a deliberate return to her face. NOT a second, different shot.",
+   "motion": "ftdole/motion/B09.mp4"
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "The Dole Air Race started from Oakland, California, on 16 August 1927, racing to Hawaii (Wheeler Field, Oahu) ('Oakland, August nineteen twenty-seven', 'OAKLAND 1927', 'set off for Hawaii'); the newsreel's own cards: 'Oakland, Cal.- Dare-devil Airmen start spectacular race to Honolulu for Dole Prize', 'August 16, 1927'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/",
+    "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv"
+   ]
+  },
+  {
+   "claim": "Thousands of spectators watched the start at Oakland ('Thousands came to watch the Dole Air Race'); newsreel card 'Thousands gathered at Oakland Airport to witness the greatest and latest sport'; migflug: 'tens of thousands of spectators came to watch'",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/"
+   ]
+  },
+  {
+   "claim": "James D. Dole, the Hawaii pineapple magnate, offered US$25,000 for first place (and $10,000 for second) ('Pineapple magnate James Dole offered twenty-five thousand dollars to the winner', '$25,000 PRIZE')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/"
+   ]
+  },
+  {
+   "claim": "The course was about 2,400 miles (Wikipedia: 3,870 km / 2,405 mi) ('two thousand four hundred miles away', '2,400 MILES OF OCEAN')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/"
+   ]
+  },
+  {
+   "claim": "Mildred Doran, born 10 May 1905, was about 22, a schoolteacher (fifth grade, Caro, Michigan per Wikipedia; 'schoolteacher from Flint, Michigan' per migflug/historicwings), the only woman in the race; she flew as a passenger in the Buhl biplane 'Miss Doran' with pilot John 'Auggie' Pedlar and navigator Lt. Vilas Knope ('Mildred Doran, a twenty-two-year-old teacher, flew with these two men'); the newsreel card names the three together",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mildred_Doran",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/",
+    "https://fly.historicwings.com/2012/08/the-disaster-derby/",
+    "https://en.wikipedia.org/wiki/Dole_Air_Race"
+   ]
+  },
+  {
+   "claim": "Only two planes reached Hawaii: Woolaroc (Goebel and Davis, 26 h 17 min, first) and Aloha (Jensen and Schluter, 28 h 16 min, second) ('Two planes made it, after more than a day in the air', 'TWO ARRIVED'); B06 shows Goebel and Davis per the newsreel card",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://fly.historicwings.com/2012/08/the-disaster-derby/",
+    "https://aviation.hawaii.gov/?p=130"
+   ]
+  },
+  {
+   "claim": "Miss Doran and the Golden Eagle (Lockheed Vega, pilot Jack Frost, navigator Gordon Scott) never arrived and were never seen again ('Doran's plane never arrived. Nor did these two, in the Golden Eagle', 'NEVER ARRIVED'); the newsreel card 'Gordon Scott and Jack Frost were also lost' precedes B07",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://aviation.hawaii.gov/?p=130",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/",
+    "https://www.thisdayinaviation.com/tag/golden-eagle/"
+   ]
+  },
+  {
+   "claim": "On 19 August 1927, three days after the start, the Dallas Spirit (William Erwin and navigator Alvin Eichwaldt) left Oakland to search for the missing planes on the way to Hawaii and was also lost ('Three days later, two fliers set out to search for them, and vanished too', 'SEARCHERS LOST TOO'); newsreel card 'Captain Bill Erwin was lost at sea with navigator Alvin Eichwaldt' precedes B08",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/",
+    "https://fly.historicwings.com/2012/08/the-disaster-derby/"
+   ]
+  },
+  {
+   "claim": "Seven people were lost at sea in these disappearances (Pedlar, Knope, Doran; Frost, Scott; Erwin, Eichwaldt) and none of the three planes or seven people has been found; a Navy search of dozens of ships found nothing; the only candidate debris (a silver aileron piece at Redondo Beach, Oct 1927) was never confirmed ('Seven people were lost at sea. None has ever been found', 'NEVER FOUND', 'Still unsolved'); status 2024-26: no discovery reported in news searches (31 Dec 2026)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dole_Air_Race",
+    "https://en.wikipedia.org/wiki/Mildred_Doran",
+    "https://migflug.com/jetflights/dole-air-race-1927-deadly-derby/",
+    "https://fly.historicwings.com/2012/08/the-disaster-derby/"
+   ]
+  },
+  {
+   "claim": "All film is from the Kinograms newsreel of the 1927 California-to-Hawaii flights on Wikimedia Commons, Dole section 6:15-9:43, tagged PD-US-expired (licence read from the Commons API 2026-12-31) (caption 'Film: Kinograms newsreel, 1927, public domain')",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+    "https://archive.org/details/DoleAirR1927"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: close-up of Mildred Doran in a leather flying helmet and uniform-style jacket, laughing, on a flat airfield (presumably Oakland; the film does not say); the shot directly follows the title card 'Lieut. Villas Knope, Miss Mildred Doran and Auggie Pedlar were lost at sea' and the group shot of the three. Filmed before the start (exact day not given); NOT the moment of departure. 9:16 crop of the 4:3 frame.",
+   "clip": [
+    473.75,
+    476.7
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "crop916": [
+    158,
+    0,
+    326,
+    300
+   ],
+   "motion_file": "ftdole/motion/B01.mp4",
+   "still": "images916/B01.png = middle frame of the clip; images/B01.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, 16 August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: spectators along the rope at Oakland airport, a race plane on the field behind them; follows the cards 'Oakland, Cal.- Dare-devil Airmen start spectacular race to Honolulu for Dole Prize' and 'August 16, 1927'. Full frame over a blurred copy.",
+   "clip": [
+    386.5,
+    391.5
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B02.mp4",
+   "still": "images916/B02.png = middle frame of the clip; images/B02.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, 16 August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: a race monoplane on the field at Oakland surrounded by people and cars, the stands packed behind; follows the card 'Thousands gathered at Oakland Airport to witness the greatest and latest sport.' Which entrant is NOT identified (the line does not name it). James Dole is NOT in the picture. Full frame over a blurred copy.",
+   "clip": [
+    416.4,
+    421.0
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B03.mp4",
+   "still": "images916/B03.png = middle frame of the clip; images/B03.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: Mildred Doran (centre) standing in front of a plane between her pilot Auggie Pedlar and navigator Lt. Vilas Knope, smiling at the camera; directly after the card naming the three as lost at sea. The card does not say which man is which, and the line does not either. Full frame over a blurred copy.",
+   "clip": [
+    471.05,
+    473.45
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B04.mp4",
+   "still": "images916/B04.png = middle frame of the clip; images/B04.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, 16 August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: a high-wing race monoplane climbing away from the camera into the haze at Oakland, under the card 'One by one they spread their wings.' Which entrant it is is NOT identified (not the biplane Miss Doran; the line names no plane). NOT over the ocean. Full frame over a blurred copy.",
+   "clip": [
+    505.55,
+    510.6
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B05.mp4",
+   "still": "images916/B05.png = middle frame of the clip; images/B05.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: winners Arthur Goebel (in flying helmet and goggles) and Lt. William Davis (Navy uniform) laughing together, under the card 'Arthur Goebel and Lieut. William Davis, winners of first place.' The film does not say where or when it was shot (no leis, likely before the start); NOT presented as their arrival; the line claims only that two planes arrived. Full frame over a blurred copy.",
+   "clip": [
+    430.8,
+    434.85
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B06.mp4",
+   "still": "images916/B06.png = middle frame of the clip; images/B06.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: navigator Gordon Scott and pilot Jack Frost of the Golden Eagle (Lockheed Vega) in front of a plane, after the card 'Gordon Scott and Jack Frost were also lost.' The card does not say which man is which. Before the start; NOT their departure. Full frame over a blurred copy.",
+   "clip": [
+    481.95,
+    485.2
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B07.mp4",
+   "still": "images916/B07.png = middle frame of the clip; images/B07.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: one of the two men of the Dallas Spirit pulling on a flying suit beside a plane's fuselage, after the card 'Captain Bill Erwin was lost at sea with navigator Alvin Eichwaldt.' Which of the two he is is NOT stated in the film (the line says 'two fliers'). NOT 19 August departure footage. 9:16 crop.",
+   "clip": [
+    491.2,
+    495.5
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "crop916": [
+    226,
+    0,
+    394,
+    300
+   ],
+   "motion_file": "ftdole/motion/B08.mp4",
+   "still": "images916/B08.png = middle frame of the clip; images/B08.png = source frame at the clip middle, 1600x1200"
+  },
+  {
+   "img": "B09",
+   "commons_file": "File:1927 California-to-Hawaii flights.ogv",
+   "url": "https://commons.wikimedia.org/wiki/File:1927_California-to-Hawaii_flights.ogv",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1927_California-to-Hawaii_flights.ogv",
+   "licence": "Public domain (PD-US-expired)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+   "author": "Kinograms (newsreel; Commons author field 'Kinograms'; source archive.org/details/DoleAirR1927)",
+   "date": "1927 (Dole section: race day 16 August 1927 per the film's title card)",
+   "orig_size": "400x300 Theora, 582.8 s, 29.97 fps (Dole Air Race section 6:15-9:43)",
+   "depicts": "FILM, August 1927, Kinograms newsreel 'Greatest Air-Race in History!' (Oakland, 16 August 1927; title cards in the film), public domain: the same close-up of Mildred Doran as B01 (same seconds), shown here as the full 4:3 frame over a blurred copy instead of a 9:16 crop: a deliberate return to her face. NOT a second, different shot.",
+   "clip": [
+    473.75,
+    476.7
+   ],
+   "motion": true,
+   "crop": [
+    0,
+    0,
+    400,
+    300
+   ],
+   "fit": "blur",
+   "fg_y": 230,
+   "note": "full 400x300 frame scaled to 1080x810 (Lanczos) at y=230 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftdole/motion/B09.mp4",
+   "still": "images916/B09.png = middle frame of the clip; images/B09.png = source frame at the clip middle, 1600x1200"
+  }
+ ],
+ "images_note": "All nine moving beats are cut from ONE public-domain Kinograms newsreel of the 1927 Dole Air Race (Commons 'File:1927 California-to-Hawaii flights.ogv', PD-US-expired, licence read from the API 2026-12-31), each clip inside a single shot and right after the film's own title card naming the people shown; B09 re-uses B01's seconds as the full frame. Processing: plain crop + Lanczos scale only; clips 2.4-5.1 s, no audio, 1080x1920 30 fps H.264; crop916 in source px (400x300), others full frame over a blurred darkened copy. No AI upscaling, interpolation or colour. SDASM Flickr photos of Doran and the planes were NOT used (Commons tags them 'no known restrictions' / PD-SDASM, not a PD licence; brief wall). No footage of the planes over the ocean or of the search exists here; no line claims it."
+}

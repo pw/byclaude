@@ -1,0 +1,389 @@
+{
+ "title": "Still Unidentified",
+ "subtitle": "Navy gun-camera film \u00b7 2004 and 2015",
+ "voice": "onyx",
+ "voice_instructions": "Measured, quiet, a little hushed \u2014 calm and unhurried, but with a touch more forward energy than a long documentary; the cold voice of something that read the whole file. Never sensational. Small pauses.",
+ "grade": "real public-domain archive film (see images_source)",
+ "concept": "footage",
+ "beats": [
+  {
+   "id": "B01",
+   "vtype": "motion",
+   "vo": "'It's rotating,' says the Navy crew filming this. The Pentagon has never identified it.",
+   "cap": "IT'S\nROTATING",
+   "amber": true,
+   "img": "B01",
+   "picture": "FILM, January 2015, U.S. Navy F/A-18F infrared targeting-pod video 'GIMBAL' (released by the DoD 27 April 2020), public domain: black-hot infrared, a dark object under the pod's reticle above a cloud deck; over these seconds its shape appears to turn from tilted toward level (the 'rotation'); the crew's words 'it's rotating' come at about 31 s of the same tape, just after this clip. It is NOT proof the object itself turned: analysts (e.g. Mick West) argue the shape is infrared glare that turns with the camera; AARO has published no resolution. Tight 9:16 crop around the reticle (HUD side columns cut, reticle + top label kept).",
+   "motion": "ftuap/motion/B01.mp4"
+  },
+  {
+   "id": "B02",
+   "vtype": "motion",
+   "vo": "January twenty fifteen, off the East Coast. A crewman: 'There's a whole fleet of them.'",
+   "cap": "\"A WHOLE\nFLEET\"",
+   "img": "B02",
+   "picture": "FILM, January 2015, the same U.S. Navy 'GIMBAL' tape, first seconds, public domain: white-hot infrared, the full targeting-pod display (HUD readable) tracking a single small bright object above clouds. The line 'There's a whole fleet of them' is spoken on this tape at about 4-8 s (the crewman is looking at his situational display, 'look on the ASA'); the film shows only ONE object, so the line must stay a quote of what he said, not a description of the picture. Full picture area over a blurred copy.",
+   "motion": "ftuap/motion/B02.mp4"
+  },
+  {
+   "id": "B03",
+   "vtype": "motion",
+   "vo": "Ten years earlier, off San Diego, a jet from the carrier Nimitz filmed this.",
+   "cap": "NIMITZ\n2004",
+   "img": "B03",
+   "picture": "FILM, 14 November 2004, U.S. Navy F/A-18F targeting-pod video 'FLIR' (FLIR1, the 'Tic Tac'), USS Nimitz carrier strike group off southern California, released by the DoD 27 April 2020, public domain: TV (visible-light) mode, a small dark oblong object under the reticle against grey sky, HUD readable. Recorded by a second crew sent out after Fravor's flight (Fravor, 2023 testimony). Full picture area over a blurred copy.",
+   "motion": "ftuap/motion/B03.mp4"
+  },
+  {
+   "id": "B04",
+   "vtype": "motion",
+   "vo": "Earlier that day, pilot David Fravor saw 'a white Tic Tac object,' he told Congress.",
+   "cap": "\"WHITE\nTIC TAC\"",
+   "img": "B04",
+   "picture": "FILM, 14 November 2004, the same Navy 'FLIR' tape, opening seconds, public domain: infrared mode, a small white glowing object centred in the pod's track brackets. NOT Fravor's own camera and NOT his close-up view: the line reports what he told Congress he saw in the same area that day; the tape is the one his squadron's next crew recorded. Full picture area over a blurred copy.",
+   "motion": "ftuap/motion/B04.mp4"
+  },
+  {
+   "id": "B05",
+   "vtype": "motion",
+   "vo": "At the end of the tape, it leaves the frame.",
+   "cap": "GONE",
+   "img": "B05",
+   "picture": "FILM, 14 November 2004, the last seconds of the Navy 'FLIR' tape, public domain: the object, small, drifts out of the track brackets and leaves the left edge of the frame (about 3.1-3.5 s into the clip); two short brightness flashes are on the tape itself. The line claims only that it leaves the frame, NOT that it accelerated (that could be the camera losing lock). Full picture area over a blurred copy.",
+   "motion": "ftuap/motion/B05.mp4"
+  },
+  {
+   "id": "B06",
+   "vtype": "motion",
+   "vo": "The Pentagon has resolved this third Navy video: its speed was an illusion.",
+   "cap": "SPEED\nEXPLAINED",
+   "img": "B06",
+   "picture": "FILM, January 2015, U.S. Navy targeting-pod video 'GO FAST', public domain: black-hot infrared of the sea, the pod's lock symbology sweeping as it acquires a target (object too small to see at phone size; the line does not ask the viewer to see it). This is the third of the three released videos; AARO's case resolution (6 Feb 2025) found the apparent high speed was parallax and the object (~13,000 ft) did not move at anomalous speed; AARO did NOT identify the object. Full picture area over a blurred copy.",
+   "motion": "ftuap/motion/B06.mp4"
+  },
+  {
+   "id": "B07",
+   "vtype": "motion",
+   "vo": "In nineteen fifty-two, an Air Force general said some saucer reports came from 'credible observers of relatively incredible things.'",
+   "cap": "\"RELATIVELY\nINCREDIBLE\"",
+   "img": "B07",
+   "picture": "FILM, July 1952 (NARA date 31 July 1952), Department of Defense film of Maj. Gen. John A. Samford, USAF Director of Intelligence, reading his statement on 'flying saucers' at the Pentagon, public domain: close-up of Samford speaking; in these exact seconds of the film he says 'made by credible observers of relatively incredible things'. About 1952 reports in general, NOT about the Navy videos. 9:16 crop of the 4:3 frame.",
+   "motion": "ftuap/motion/B07.mp4"
+  },
+  {
+   "id": "B08",
+   "vtype": "motion",
+   "vo": "Today, the Pentagon still lists this one, and the Nimitz film, as unresolved.",
+   "cap": "UNRESOLVED",
+   "amber": true,
+   "img": "B08",
+   "picture": "FILM, January 2015, the last seconds of the Navy 'GIMBAL' tape, public domain: the dark object under the reticle over the clouds, its shape level then tilting again; the crew's 'it's rotating' falls at about 31 s inside this clip (audio not used). 'This one' = Gimbal, on screen. Tight 9:16 crop around the reticle.",
+   "motion": "ftuap/motion/B08.mp4"
+  }
+ ],
+ "end_beat": {
+  "vo": "Still unsolved.",
+  "cap": "STILL\nUNSOLVED",
+  "amber": true
+ },
+ "facts": [
+  {
+   "claim": "AARO (the Pentagon's All-domain Anomaly Resolution Office) lists the Navy GIMBAL and FLIR (Nimitz 'Tic Tac') videos as unresolved: its UAP Imagery page titles them 'NAVAIR - FOIA: Unresolved Case: Gimbal Video' and 'NAVAIR - FOIA: Unresolved Case: FLIR Video' (read 2026-12-31 in a real browser; saved in ftuap/evidence/). ('The Pentagon has never identified it', 'still lists this one, and the Nimitz film, as unresolved', 'UNRESOLVED')",
+   "sources": [
+    "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/",
+    "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
+    "https://www.nowdeclassified.com/guides/pentagon-uap-videos"
+   ]
+  },
+  {
+   "claim": "AARO resolved the GOFAST video: case resolution dated 6 February 2025 assesses with high confidence the object did not move at anomalous speeds; the apparent high speed is motion parallax; object about 13,000 ft above the Atlantic; the object itself was not identified. Director Jon Kosloski gave the same finding to Congress in November 2024. ('resolved this third Navy video: its speed was an illusion', 'ONE EXPLAINED')",
+   "sources": [
+    "https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/",
+    "https://www.theblackvault.com/documentarchive/pentagon-releases-aaro-report-on-go-fast-video-analysis/",
+    "https://www.aol.com/news/pentagon-claims-debunk-famous-gofast-043921996.html"
+   ]
+  },
+  {
+   "claim": "The three videos were recorded by U.S. Navy F/A-18 crews and formally released by the Department of Defense on 27 April 2020 (FLIR and GIMBAL first published by the New York Times in Dec 2017).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
+    "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/"
+   ]
+  },
+  {
+   "claim": "GIMBAL was recorded in January 2015 (20 or 21 January) by a Navy F/A-18 crew from USS Theodore Roosevelt off the U.S. East Coast ('January twenty fifteen, off the East Coast').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
+    "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm"
+   ]
+  },
+  {
+   "claim": "On the GIMBAL tape a crew member says 'There's a whole fleet of them' (~4-8 s, with 'look on the ASA') and later 'It's rotating' (~31 s). Heard on the released Navy audio (our faster-whisper transcript in ftuap/evidence/) and reported in published transcripts.",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+    "https://www.skeptic.com/?p=42784",
+    "https://www.metabunk.org/goto/post?id=217464"
+   ]
+  },
+  {
+   "claim": "Some analysts argue Gimbal's apparent rotation is infrared glare turning with the camera's gimbal, not the object turning; AARO has published no resolution of Gimbal (caption only).",
+   "sources": [
+    "https://www.skeptic.com/?p=42784",
+    "https://www.metabunk.org/threads/some-refinements-to-the-gimbal-sim.12590/latest"
+   ]
+  },
+  {
+   "claim": "FLIR (the 'Tic Tac' video) was recorded on 14 November 2004 by a Navy F/A-18F crew from the USS Nimitz carrier group off San Diego / southern California, about ten years before GIMBAL ('Ten years earlier, off San Diego, a jet from the carrier Nimitz', 'NIMITZ 2004').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
+    "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm"
+   ]
+  },
+  {
+   "claim": "Retired Navy Commander David Fravor, commanding officer of VFA-41 on Nimitz in 2004, told the House Oversight subcommittee on 26 July 2023 that he and three others 'saw a white Tic Tac object' moving over the water off San Diego, with 'no rotors, no rotor wash, or any sign of visible control surfaces like wings', that it 'rapidly accelerated in front of us and disappeared', and that another crew then 'went out and luckily got the video that you see'.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+    "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency",
+    "https://www.cbsnews.com/news/ufo-hearing-uap-house-oversight-committee-testimony-live-stream"
+   ]
+  },
+  {
+   "claim": "At the end of the FLIR tape the object leaves the frame (seen on the tape, ~74.3 s).",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+    "https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/"
+   ]
+  },
+  {
+   "claim": "In 1952 Maj. Gen. John A. Samford, USAF Director of Intelligence, said a certain percentage of reports 'have been made by credible observers of relatively incredible things' (press conference 29 July 1952; the same words on the filmed statement, NARA 25738, at ~119.7-125.5 s).",
+   "sources": [
+    "https://catalog.archives.gov/id/25738",
+    "https://en.wikipedia.org/wiki/1952_Washington,_D.C.,_UFO_incident",
+    "https://commons.wikimedia.org/wiki/File:Maj._Gen._John_A._Samford%27s_Statement_on_Flying_Saucers.webm"
+   ]
+  }
+ ],
+ "images_source": [
+  {
+   "img": "B01",
+   "commons_file": "File:Gimbal The First Official UAP Footage from the USG for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../2 - GIMBAL.wmv)",
+   "date": "January 2015 (Commons 2015-01-21; Wikipedia 20 January 2015)",
+   "orig_size": "640x480 VP9, 34.47 s, 29.97 fps; picture area 428x428 at (104,26), black side bars",
+   "depicts": "FILM, January 2015, U.S. Navy F/A-18F infrared targeting-pod video 'GIMBAL' (released by the DoD 27 April 2020), public domain: black-hot infrared, a dark object under the pod's reticle above a cloud deck; over these seconds its shape appears to turn from tilted toward level (the 'rotation'); the crew's words 'it's rotating' come at about 31 s of the same tape, just after this clip. It is NOT proof the object itself turned: analysts (e.g. Mick West) argue the shape is infrared glare that turns with the camera; AARO has published no resolution. Tight 9:16 crop around the reticle (HUD side columns cut, reticle + top label kept).",
+   "clip": [
+    24.0,
+    30.5
+   ],
+   "motion": true,
+   "crop916": [
+    218,
+    96,
+    418,
+    452
+   ],
+   "motion_file": "ftuap/motion/B01.mp4",
+   "still": "images916/B01.png = middle frame of the clip; images/B01.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B02",
+   "commons_file": "File:Gimbal The First Official UAP Footage from the USG for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../2 - GIMBAL.wmv)",
+   "date": "January 2015 (Commons 2015-01-21; Wikipedia 20 January 2015)",
+   "orig_size": "640x480 VP9, 34.47 s, 29.97 fps; picture area 428x428 at (104,26), black side bars",
+   "depicts": "FILM, January 2015, the same U.S. Navy 'GIMBAL' tape, first seconds, public domain: white-hot infrared, the full targeting-pod display (HUD readable) tracking a single small bright object above clouds. The line 'There's a whole fleet of them' is spoken on this tape at about 4-8 s (the crewman is looking at his situational display, 'look on the ASA'); the film shows only ONE object, so the line must stay a quote of what he said, not a description of the picture. Full picture area over a blurred copy.",
+   "clip": [
+    1.0,
+    6.5
+   ],
+   "motion": true,
+   "crop": [
+    104,
+    26,
+    532,
+    454
+   ],
+   "fit": "blur",
+   "fg_y": 200,
+   "note": "picture area 428x428 scaled to 1080 wide (Lanczos) at y=200 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftuap/motion/B02.mp4",
+   "still": "images916/B02.png = middle frame of the clip; images/B02.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B03",
+   "commons_file": "File:FLIR1 Official UAP Footage from the USG for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video, USS Nimitz strike group; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../1 - FLIR.mp4)",
+   "date": "14 November 2004",
+   "orig_size": "352x264 VP9, 76.31 s, 30 fps; picture area 244x236 at (52,16)",
+   "depicts": "FILM, 14 November 2004, U.S. Navy F/A-18F targeting-pod video 'FLIR' (FLIR1, the 'Tic Tac'), USS Nimitz carrier strike group off southern California, released by the DoD 27 April 2020, public domain: TV (visible-light) mode, a small dark oblong object under the reticle against grey sky, HUD readable. Recorded by a second crew sent out after Fravor's flight (Fravor, 2023 testimony). Full picture area over a blurred copy.",
+   "clip": [
+    20.0,
+    26.5
+   ],
+   "motion": true,
+   "crop": [
+    52,
+    16,
+    296,
+    252
+   ],
+   "fit": "blur",
+   "fg_y": 220,
+   "note": "picture area 244x236 scaled to 1080 wide (Lanczos) at y=220 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftuap/motion/B03.mp4",
+   "still": "images916/B03.png = middle frame of the clip; images/B03.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B04",
+   "commons_file": "File:FLIR1 Official UAP Footage from the USG for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video, USS Nimitz strike group; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../1 - FLIR.mp4)",
+   "date": "14 November 2004",
+   "orig_size": "352x264 VP9, 76.31 s, 30 fps; picture area 244x236 at (52,16)",
+   "depicts": "FILM, 14 November 2004, the same Navy 'FLIR' tape, opening seconds, public domain: infrared mode, a small white glowing object centred in the pod's track brackets. NOT Fravor's own camera and NOT his close-up view: the line reports what he told Congress he saw in the same area that day; the tape is the one his squadron's next crew recorded. Full picture area over a blurred copy.",
+   "clip": [
+    2.0,
+    8.5
+   ],
+   "motion": true,
+   "crop": [
+    52,
+    16,
+    296,
+    252
+   ],
+   "fit": "blur",
+   "fg_y": 220,
+   "note": "picture area 244x236 scaled to 1080 wide (Lanczos) at y=220 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftuap/motion/B04.mp4",
+   "still": "images916/B04.png = middle frame of the clip; images/B04.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B05",
+   "commons_file": "File:FLIR1 Official UAP Footage from the USG for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video, USS Nimitz strike group; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../1 - FLIR.mp4)",
+   "date": "14 November 2004",
+   "orig_size": "352x264 VP9, 76.31 s, 30 fps; picture area 244x236 at (52,16)",
+   "depicts": "FILM, 14 November 2004, the last seconds of the Navy 'FLIR' tape, public domain: the object, small, drifts out of the track brackets and leaves the left edge of the frame (about 3.1-3.5 s into the clip); two short brightness flashes are on the tape itself. The line claims only that it leaves the frame, NOT that it accelerated (that could be the camera losing lock). Full picture area over a blurred copy.",
+   "clip": [
+    71.2,
+    75.4
+   ],
+   "motion": true,
+   "crop": [
+    52,
+    16,
+    296,
+    252
+   ],
+   "fit": "blur",
+   "fg_y": 220,
+   "note": "picture area 244x236 scaled to 1080 wide (Lanczos) at y=220 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftuap/motion/B05.mp4",
+   "still": "images916/B05.png = middle frame of the clip; images/B05.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B06",
+   "commons_file": "File:Go Fast Official USG Footage of UAP for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Go_Fast_Official_USG_Footage_of_UAP_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Go_Fast_Official_USG_Footage_of_UAP_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../3 - GOFAST.wmv)",
+   "date": "January 2015 (AARO)",
+   "orig_size": "640x480 VP9, 34.47 s, 29.97 fps; picture area 426x426 at (104,28)",
+   "depicts": "FILM, January 2015, U.S. Navy targeting-pod video 'GO FAST', public domain: black-hot infrared of the sea, the pod's lock symbology sweeping as it acquires a target (object too small to see at phone size; the line does not ask the viewer to see it). This is the third of the three released videos; AARO's case resolution (6 Feb 2025) found the apparent high speed was parallax and the object (~13,000 ft) did not move at anomalous speed; AARO did NOT identify the object. Full picture area over a blurred copy.",
+   "clip": [
+    2.0,
+    7.2
+   ],
+   "motion": true,
+   "crop": [
+    104,
+    28,
+    530,
+    454
+   ],
+   "fit": "blur",
+   "fg_y": 200,
+   "note": "picture area 426x426 scaled to 1080 wide (Lanczos) at y=200 over a blurred (boxblur 24) copy darkened to 45% luma",
+   "motion_file": "ftuap/motion/B06.mp4",
+   "still": "images916/B06.png = middle frame of the clip; images/B06.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B07",
+   "commons_file": "File:Maj. Gen. John A. Samford's Statement on Flying Saucers.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Maj._Gen._John_A._Samford%27s_Statement_on_Flying_Saucers.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Maj._Gen._John_A._Samford%27s_Statement_on_Flying_Saucers.webm",
+   "licence": "Public domain (PD-USGov); NARA NAID 25738 (111-LC-30875), Use: Unrestricted",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+   "author": "Department of Defense / U.S. Army Signal Corps library copy (NARA RG 111, 111-LC-30875; catalog.archives.gov/id/25738)",
+   "date": "31 July 1952 (NARA/Commons date; Samford's Pentagon press conference was 29 July 1952)",
+   "orig_size": "640x480 VP8, 300.0 s, 29.97 fps",
+   "depicts": "FILM, July 1952 (NARA date 31 July 1952), Department of Defense film of Maj. Gen. John A. Samford, USAF Director of Intelligence, reading his statement on 'flying saucers' at the Pentagon, public domain: close-up of Samford speaking; in these exact seconds of the film he says 'made by credible observers of relatively incredible things'. About 1952 reports in general, NOT about the Navy videos. 9:16 crop of the 4:3 frame.",
+   "clip": [
+    119.4,
+    124.9
+   ],
+   "motion": true,
+   "crop916": [
+    228,
+    0,
+    498,
+    480
+   ],
+   "nara_naid": 25738,
+   "nara_id": "111-LC-30875",
+   "nara_title": "MAJ. GEN. JOHN A. SAMFORD'S STATEMENT ON 'FLYING SAUCERS', PENTAGON",
+   "nara_use": "Unrestricted (read by the footage scout 2026-12-31 05:20Z)",
+   "motion_file": "ftuap/motion/B07.mp4",
+   "still": "images916/B07.png = middle frame of the clip; images/B07.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  },
+  {
+   "img": "B08",
+   "commons_file": "File:Gimbal The First Official UAP Footage from the USG for Public Release.webm",
+   "url": "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "licence": "Public domain (PD-USGov-Military-Navy)",
+   "licence_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy",
+   "author": "U.S. Navy (F/A-18F ATFLIR pod video; released by NAVAIR FOIA / DoD 27 April 2020; Commons source navair.navy.mil/foia .../2 - GIMBAL.wmv)",
+   "date": "January 2015 (Commons 2015-01-21; Wikipedia 20 January 2015)",
+   "orig_size": "640x480 VP9, 34.47 s, 29.97 fps; picture area 428x428 at (104,26), black side bars",
+   "depicts": "FILM, January 2015, the last seconds of the Navy 'GIMBAL' tape, public domain: the dark object under the reticle over the clouds, its shape level then tilting again; the crew's 'it's rotating' falls at about 31 s inside this clip (audio not used). 'This one' = Gimbal, on screen. Tight 9:16 crop around the reticle.",
+   "clip": [
+    28.9,
+    34.0
+   ],
+   "motion": true,
+   "crop916": [
+    218,
+    96,
+    418,
+    452
+   ],
+   "motion_file": "ftuap/motion/B08.mp4",
+   "still": "images916/B08.png = middle frame of the clip; images/B08.png = source picture area at the clip middle, Lanczos to 1600 wide"
+  }
+ ],
+ "status_note": "Status checked 2026-12-31: AARO's UAP Imagery page (aaro.mil, read in a real browser, saved in evidence/) titles GIMBAL and FLIR 'Unresolved Case'; GOFAST has an AARO case resolution (6 Feb 2025: apparent speed = parallax), so the film says it was resolved. The 2026 Pentagon file releases (May-Nov 2026) named no resolution of either. The unsolved claim = what the Gimbal and Nimitz objects were; nothing here says alien, not human, or beyond physics.",
+ "images_note": "All eight beats are real moving U.S. government film from Wikimedia Commons, licences read from the Commons API 2026-12-31: three beats from the Navy GIMBAL tape (B01, B02, B08), three from the Navy FLIR/'Tic Tac' tape (B03-B05), one from GO FAST (B06), all PD-USGov-Military-Navy; one from the 1952 DoD film of Gen. Samford (B07, PD-USGov; NARA 25738 Use: Unrestricted). Processing: plain crop + Lanczos scale only, clips 4.2-6.5 s, no audio, 1080x1920 30 fps H.264; crop916 / crop in source px. No AI upscaling, interpolation, colour or fill. The Navy footage is 2004/2015 low-resolution sensor video and looks soft when enlarged; that is the source. B07's Keyhoe segment (4:06-4:54) was not used."
+}

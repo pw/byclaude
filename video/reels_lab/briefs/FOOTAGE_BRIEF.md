@@ -21,6 +21,19 @@ garden film) is the clearest picture of this idea.
   CC BY / BY-SA, "no known restrictions" without a PD tag, YouTube, archive.org items without a clear PD statement on
   Commons, British Pathé / AP / Getty / Reuters (all licensed). Record each clip in images_source as
   {"img": "B03", "commons_file": "File:....webm", "licence": "...", "date": "...", "clip": [start_s, end_s], "motion": true}.
+  ADDED 2026-12-31: Commons mirrors only a slice of the public film. The NATIONAL ARCHIVES catalog (catalog.archives.gov)
+  is also allowed for FILMS MADE BY THE US GOVERNMENT ITSELF (Navy Photographic Center RG 428-NPC, Army Signal Corps
+  RG 111, Coast Guard, NASA...): a federal work is public domain by statute (17 USC 105), so NARA's catalog default
+  "Use: Undetermined" is fine for them (ruling, reels-owner 12-31). NOT allowed: any record marked "Restricted" or
+  "Restricted - Possibly" (it may hold third-party material), and Universal Newsreel records AT NARA (they read
+  "Restricted - Possibly"; a Universal reel on Commons with a verified PD tag is still fine). Record {"nara_naid": ...,
+  "nara_title": ..., "nara_id": "428-NPC-...", "nara_use": "Undetermined",
+  "licence": "PD-USGov (17 USC 105)", ...} instead of commons_file. The catalog API
+  (api/v2) needs a key we don't have, but the website works in headless Chromium (Playwright, ~/.venv/bin/python):
+  https://catalog.archives.gov/search?q=<words>&typeOfMaterials=Moving%20Images (285 'blimp' films, 134 online,
+  tested 12-31); open each record page, read Use Restrictions, take the file link from the record. Still NOT allowed: anything NARA marks Restricted / Partly restricted, donated collections with
+  third-party rights, and AP / Pathé / Getty / Reuters / Hearst / Fox Movietone material wherever it sits.
+  Choose subjects FROM the film that exists: see briefs/FOOTAGE_SUBJECTS.md (scout list) before picking a case.
 - CLIPS: cut each to 2-6 s of the most readable moving moment with ffmpeg (`-ss START -t LEN`, no audio), then make it
   9:16 at 1080x1920, 24-30 fps, H.264, saved as `~/byclaude/video/<name>/motion/B0N.mp4`. Two ways, choose per clip:
   (a) a hand-chosen 9:16 crop box when the subject survives it (record crop916); (b) if a 9:16 crop would lose the
