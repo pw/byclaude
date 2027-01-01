@@ -246,7 +246,7 @@
    }
   },
   "1717971116717424": {
-   "name": "srleprince2",
+   "name": "srleprince2-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -261,11 +261,11 @@
     "length": "long",
     "series": "srleprince",
     "part": 2,
-    "excluded": "single-video non-distribution: 0 plays at 3.2h (posted 12-31 01:45Z) where part 1 had 136 at ~3h. Published, no copyright match, nothing in the API, no violence. Cause unverified. Re-check 01-01; if it wakes, remove this."
+    "excluded": "single-video non-distribution: 0 plays at 3.2h (posted 12-31 01:45Z) where part 1 had 136 at ~3h. Published, no copyright match, nothing in the API, no violence. Cause unverified. Re-check 01-01; if it wakes, remove this. | single-video non-distribution (1 plays); post DELETED 2027-01-01, same file re-uploaded for 2027-01-01T16:00:00Z"
    }
   },
   "1872702163646250": {
-   "name": "srleprince3",
+   "name": "srleprince3-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -279,7 +279,8 @@
     "end": "stamp",
     "length": "long",
     "series": "srleprince",
-    "part": 3
+    "part": 3,
+    "excluded": "single-video non-distribution (0 plays); post DELETED 2027-01-01, same file re-uploaded for 2027-01-02T16:00:00Z"
    }
   },
   "4149663742009491": {
@@ -300,7 +301,7 @@
    }
   },
   "1505158448466641": {
-   "name": "fcglyndwr",
+   "name": "fcglyndwr-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -313,7 +314,8 @@
     "voice": "female",
     "end": "stamp",
     "length": "short",
-    "kind": "person"
+    "kind": "person",
+    "excluded": "single-video non-distribution (1 plays); post DELETED 2027-01-01, same file re-uploaded for 2027-01-05T16:00:00Z"
    }
   },
   "2385312575626099": {
@@ -443,7 +445,7 @@
    }
   },
   "2394522648068052": {
-   "name": "csflight19",
+   "name": "csflight19-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -458,11 +460,11 @@
     "length": "xlong",
     "kind": "event",
     "loop": "yes",
-    "excluded": "single-video non-distribution: 0 plays at 7.5h (posted 12-30 21:30Z) while house pdlostdutchman (23:00Z same night) had 383 at 6h. Published, no copyright match, nothing in the API. Same subject as flight19 (died in the 10-23 throttle) + the 12-29 remake (223). Cause unverified. Re-check 01-01."
+    "excluded": "single-video non-distribution: 0 plays at 7.5h (posted 12-30 21:30Z) while house pdlostdutchman (23:00Z same night) had 383 at 6h. Published, no copyright match, nothing in the API. Same subject as flight19 (died in the 10-23 throttle) + the 12-29 remake (223). Cause unverified. Re-check 01-01. | single-video non-distribution (0 plays); post DELETED 2027-01-01, same file re-uploaded for 2027-01-04T16:00:00Z"
    }
   },
   "1170939558911296": {
-   "name": "cscooper",
+   "name": "cscooper-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -476,7 +478,8 @@
     "end": "stamp",
     "length": "long",
     "kind": "person",
-    "loop": "no"
+    "loop": "no",
+    "excluded": "single-video non-distribution (1 plays); post DELETED 2027-01-01, same file re-uploaded for 2027-01-03T16:00:00Z"
    }
   },
   "1185508907395660": {
@@ -906,6 +909,100 @@
     "length": "long",
     "wave": "3",
     "kind": "object"
+   }
+  },
+  "40946305568347697": {
+   "name": "srleprince2",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "next-part",
+    "length": "long",
+    "series": "srleprince",
+    "part": 2,
+    "reupload": "yes",
+    "reupload_of": "1717971116717424"
+   }
+  },
+  "1740009547465765": {
+   "name": "srleprince3",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "serial",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "long",
+    "series": "srleprince",
+    "part": 3,
+    "reupload": "yes",
+    "reupload_of": "1872702163646250"
+   }
+  },
+  "4083692851935588": {
+   "name": "cscooper",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "long",
+    "reupload": "yes",
+    "reupload_of": "1170939558911296"
+   }
+  },
+  "1922905742035903": {
+   "name": "csflight19",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "sprint",
+    "frame": "bleed",
+    "voice": "male",
+    "end": "stamp",
+    "length": "xlong",
+    "reupload": "yes",
+    "reupload_of": "2394522648068052"
+   }
+  },
+  "1187234307535897": {
+   "name": "fcglyndwr",
+   "arms": {
+    "topic": "unsolved",
+    "origin": "fresh",
+    "format": "reel",
+    "imagery": "archival",
+    "test": "formats-0128",
+    "fadein": "no",
+    "concept": "fast",
+    "frame": "bleed",
+    "voice": "female",
+    "end": "stamp",
+    "length": "short",
+    "reupload": "yes",
+    "reupload_of": "1505158448466641"
    }
   }
  },

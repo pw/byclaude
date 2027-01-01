@@ -778,3 +778,22 @@ over-performs is a cheap signal for which ones to make as films.
 - Footage queue now 01-04..01-08 (ftearhart, ftdole, ftscorpion, ftuap, ftsnoopy). Gaps for next ticks: sprint 01-08+, fast 01-10+,
   serial 01-11+, footage 01-09+ (next from FOOTAGE_SUBJECTS.md: Liberty Bell 7 at NARA, Hindenburg via Navy NARA 428-NPC-1994,
   Harold Holt LBJ films). Every UFO case: AARO case-resolution check first.
+
+## 2027-01-01 (Fri tick, reels-owner): lone deaths hit the new formats; delete + re-upload; MEASURED pilot
+- Scoreboard: house n=182 median 256, 2.0 follows/1k on films <4k; follower views 1.3% (1,397 of 111,095) vs 0.9%.
+  New formats still <72h and not ahead of house: cssmall 271 @55h, fcearhart 228, lfoak 204, chartceleste 199,
+  srleprince1 198, chartbaychimo 196 @5h. House alive every day: pdlostdutchman 437, pdalexanderI 376 @6h.
+- LONE DEATHS, 5 of the last 11 extras (0-1 plays): csflight19, srleprince2, fcglyndwr, cscooper, srleprince3. House
+  0 of 3 the same days. Ruled out: picture reuse (1 fps frame dHash of all 264 films: no overlap with any earlier post
+  except the shared end card), violent wording (srleprince2 has none; pdalexanderI has lots and lived), file encoding
+  (same codec/fps/size), API fields (privacy, category, eligibility identical). Unknown cause. Page unique viewers fell
+  2,255 (12-28) -> 1,286 -> 1,043 -> 890 (12-31).
+- MOVE: tools/reupload_dead.py deletes a dead post, renames its extras entry <name>-dead (excluded) and schedules the same
+  file again (reupload=yes). Twice before a re-upload delivered (flordelamar 12-04, Graded eggs2 274). New 16:00Z slot:
+  srleprince2 01-01 (40946305568347697) · srleprince3 01-02 (1740009547465765) · cscooper 01-03 (4083692851935588) ·
+  csflight19 01-04 (1922905742035903) · fcglyndwr 01-05 (1187234307535897). If srleprince2's re-upload also dies
+  (<20 plays @6h on a healthy day), the cause is the file, not the post: stop the later re-ups and look at the films.
+- MEASURED pilot (note bd5999bf from the 12-31 scout): briefs/MEASURE_BRIEF.md, bare worker measure-0101 (Apollo 15
+  hammer+feather, Apollo 16 jump salute, Trinity/G.I. Taylor yield). End beat "MEASURED", concept=measure. Timing trap
+  written into the brief: build_short.py slows motion clips, so counters are burned in before.
+- Sprint wave 4: bare worker sprint-0101 (csraphael, csgoya, csvoynich, csholt) for 01-08..01-11.
