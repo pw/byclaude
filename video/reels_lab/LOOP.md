@@ -821,3 +821,7 @@ over-performs is a cheap signal for which ones to make as films.
   a measured 1.46 and called our frame count NASA's; Trinity "top secret" overclaim + card arithmetic. Fixes + build +
   R2 handed back to the builders (sprint-0101, measure-0101). live_queue `ready_when` holds each until "FIX+BUILT <name>:".
 - Read 01-05: live extras vs house at 6 h. If live extras die while house lives, it is volume or the formats, not scheduling.
+- Looks checked by eye mid-build (test renders): native = full-screen picture, white Montserrat 2-4-word subtitles low-centre,
+  small case name, no band; reel-film = sepia vignette, rounded film frame, Courier date slate, Baskerville subtitles. Both read
+  as different in frame 1. Builder still finishing + uploading at tick end (looks-progress.md). Meta app limit (total_time 106%)
+  did not clear in ~45 min; srfranklin1 delete left to the 01-03 tick (not due before 01-04 01:45Z; runner holds it).
