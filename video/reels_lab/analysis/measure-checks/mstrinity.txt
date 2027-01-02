@@ -1,0 +1,14 @@
+VERDICT: FIX
+WORDS:
+1. su vo B01 "This blast's power was top secret. Its own photos gave it away." -> "This blast's exact power was secret. Its own photos gave a good estimate." ("top secret" is too flat: on 6 Aug 1945 Truman announced Hiroshima at over 20,000 tons of TNT https://www.presidency.ucsb.edu/documents/statement-the-president-announcing-the-use-the-bomb-hiroshima). cap "TOP SECRET" -> "SECRET NUMBER".
+2. vo B04 "The bomb's power" -> "Its exact power"; cap -> "EXACT POWER SECRET". Same in title ("The bomb's exact power") and caption ("while its exact yield stayed secret").
+3. B10 "Officially, twenty-one." -> "Officially twenty-one; a newer study, about twenty-five." (24.8±2, https://arxiv.org/abs/2103.06258). Otherwise the film leaves 17 looking right.
+4. End vo "Seventeen kilotons, from a photograph." -> "Roughly seventeen kilotons, from photographs."
+5. caption "the fireball radius was" -> "the blast radius was" (at 0.062 s we measured the shock shell outside the glow); add "using sea-level air density; the thinner desert air would give about 15".
+6. caption "(16.8 to 18.4)" -> "(about 17 to 18, each uncertain by a few kilotons)".
+7. vo B08 "nineteen fifty rule" -> "rule, published nineteen fifty" (derived 1941).
+PICTURES:
+- B08: arithmetic error. 1.25×129^5/0.025^2 = 7.1×10^13 J, card says 7.0. Fix to 7.1 (still 17 kt).
+- B09: rows don't reproduce from the shown radii: 129 m gives 17.1 (shown 16.8), 186 m gives 17.3 (shown 17.4). Show 128.6 and 186.3 m, or 17.1 and 17.3. Drop decimals if possible ("≈18, 17, 17"): edge error is about ±3 kt.
+- B07: circle sits well outside the white ball; add a small label "SHOCK FRONT (dark rim)".
+CHECKED OK: radii follow from the bar pixels in measure.json; all three give 17-18 kt at 1.25 kg/m^3; Taylor 16,800 tons and 23,700 alternative, declassified Mack 1947 pictures (Taylor Part II); official 21 kt; Los Alamos 2021 24.8±2. Clips match the DOE Trinity film and are labelled slowed. Commons pictures/film are public domain US government (the 0.090 s frame in B04 has no file named, not checked).

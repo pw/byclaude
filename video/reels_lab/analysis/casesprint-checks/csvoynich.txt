@@ -1,0 +1,16 @@
+VERDICT: FIX
+
+Checked 2027-01-02. The stamp holds: no accepted decipherment as of now (2025-26 work such as the Naibbe cipher study proposes methods, not a reading).
+
+WORDS
+- su vo B11: "Then it vanished for two hundred years." -> "Then the record goes quiet for two centuries." There are no records for about 200 years, but it was probably in the Jesuit Collegio Romano library all along, so "vanished" overstates it. https://en.wikipedia.org/wiki/Voynich_manuscript
+- su cap B11: "VANISHED" -> "NO RECORD" (same source).
+- caption.txt: "Then it disappears for two hundred years, until the book dealer" -> "Then the record goes quiet for about two hundred years, until the book dealer" (same source).
+- su footer: "archive images · public domain · maps drawn" -> "archive images · public domain · cards drawn". No beat has a map; B17 and B18 are drawn text cards.
+
+PICTURES
+- B02 (File:Voynich manuscript (head).jpg): weak licence basis. It is a Yale photograph of a 3-D object (the book's edge) tagged PD-Art / PD-US-unpublished, which does not cover such a photo. Yale's open-access terms may well allow it, but that is not PD or CC0 as our rule requires. Replace with a flat page scan, e.g. a different crop of File:Voynich Manuscript (141).jpg (PD-Art, flat page), and drop "THE BOOK" from the label. https://commons.wikimedia.org/wiki/File:Voynich_manuscript_(head).jpg
+
+Everything else passed. Checked: 600 ducats for Rudolf II (attributed to a later letter, correctly); vellum 1404-1438 at 95%, Arizona 2009, four samples; Friedman's study group from 1944; 1912 purchase at Villa Mondragone. Portraits, Voynich photo and villa postcard are labelled with their dates and read honestly. No walls hit.
+
+Not independently re-read: the Commons licence text for B01/B20 was read from the API summary only (Public domain, flat page).

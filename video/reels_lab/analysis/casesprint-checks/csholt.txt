@@ -1,0 +1,15 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B20: "The law required him to be found first." -> "At first, the law required a body." The bar ended in 1985, not 2005, so the current line is false beside "thirty-eight years". https://en.wikipedia.org/wiki/Disappearance_of_Harold_Holt ; https://blogs.loc.gov/law/2017/12/disappearance-of-a-prime-minister/
+2. Stamp scope. The manner of death is officially settled (2005: accidental drowning; no credible challenge found, nothing new in 2026). Only the body is missing, so a bare "Still unsolved." after the ruling is fairly contested.
+ su vo B22: "Harold Holt has never been found." -> "But where he lies is still unknown."
+ su cap B22: "NEVER / BEEN FOUND" -> "WHERE IS HE?"
+ caption.txt last line: "Still unsolved." -> "His body has never been found. That part is still unsolved."
+ If the Page requires the cause itself to be open, this case does not qualify. https://www.smh.com.au/national/harold-holt-drowned-coroner-finds-20050902-gdlzs9.html
+
+PICTURES:
+1. B19: licence fails. This is William Pidgeon's 1970 painting; he died in 1981, so it is very likely in Australian copyright to the end of 2051. The Commons PD-Australia tag is not a sound basis. Replace with File:Harold Holt SEATO.jpg (already used at B20) or File:Holt-1-7-1966.JPEG (B07), labelled "HAROLD HOLT, 1966". https://www.awm.gov.au/exhibitions/william-pidgeon ; https://www.aph.gov.au/Visit_Parliament/Art/Stories/HMC/Prime_Ministers/Harold_Edward_Holt_CH
+
+CHECKED AND HOLDING: "PM advised to swim less" (The Australian; whether he saw it unknown); more than 340 searchers and "one of the largest searches"; 22 December memorial with Johnson and Prince Charles; pool; map; coroner card. Modern surf, wreck and June 1967 photos are labelled honestly. No living private person named; no speculation about the death.
+Minor, no change needed: the Portsea 1966 photo rests on Australian government copyright expiry (US status less certain).

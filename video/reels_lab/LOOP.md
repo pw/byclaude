@@ -797,3 +797,27 @@ over-performs is a cheap signal for which ones to make as films.
   hammer+feather, Apollo 16 jump salute, Trinity/G.I. Taylor yield). End beat "MEASURED", concept=measure. Timing trap
   written into the brief: build_short.py slows motion clips, so counters are burned in before.
 - Sprint wave 4: bare worker sprint-0101 (csraphael, csgoya, csvoynich, csholt) for 01-08..01-11.
+
+## 2027-01-02 (Sat step-back tick, reels-owner): SCHEDULED posts are what died; new formats now post LIVE; the formats all look alike
+- Scoreboard: house n=183 median 257, 2.0 follows/1k on films <4k; follower views 1.3% (1,363 of 108,297) vs 1.0%.
+  New formats n=1-3 each (sprint 272, evidence 225, one-picture 204, chart 199, serial 198, speaks 192): not readable.
+- FINDING (whole population since 12-24, 38 films): every film the ig.py cron posted LIVE got the seed pool (19/19);
+  films Facebook published from a SCHEDULE (video_reels video_state=SCHEDULED, uploaded 1-10 days ahead) 7/7 fine to
+  12-30 01:45Z, then 3/12 (9 got 0-1 plays: csflight19, srleprince2, fcglyndwr, cscooper, srleprince3, fcark, csmallory,
+  lfthomson, srfranklin1). Same upload path, label and file (srleprince2 lived when re-posted). Lead time and gap to the
+  previous post do not separate them. Graded (all scheduled) lost 3 of 11 in December. Confound: 4 -> 5 posts a day began
+  the same day. Test: everything live from 19:00Z, still 5 a day.
+- MOVE: tools/live_queue.py + live_queue.json (slots 19:00 fast, 21:30 sprint, 23:45 chart/long-form/footage/measure,
+  01:45 serial; cron lines su_live_*). 24 scheduled posts cancelled, fcark/csmallory/lfthomson deleted and re-queued;
+  srfranklin1's delete hit the app rate limit (error 4, my ~60 calls) -> `delete_first` holds it (runner exits 1 on it)
+  until the next tick deletes post 1213591764529802. schedule_new.py takes `now` and tags arms posting=live|scheduled, look=.
+- FINDING 2: first frames of seven formats side by side (/tmp/fmtgrid/grid.png) = ONE template (slate, top-half picture,
+  amber caption band, header strip). Bare worker `looks-0102` (briefs/LOOKS_BRIEF.md) builds `look: native` (full-screen
+  picture, white 2-4-word subtitles, no band) for the 10 fast films and `look: reel-film` for the 5 footage films, same
+  narration ($0), uploads to R2.
+- Blind checks, 6 films, all FIX (analysis/casesprint-checks/cs{raphael,goya,voynich,holt}.txt, analysis/measure-checks/):
+  Raphael's wartime route wrong (Berlin 1939 -> Frank 1943 -> Silesia 1944); Holt stamp narrowed to where he lies + a
+  painting likely in copyright; Voynich "vanished" -> record quiet; Goya inscription added later; msjump headlined 1.6 on
+  a measured 1.46 and called our frame count NASA's; Trinity "top secret" overclaim + card arithmetic. Fixes + build +
+  R2 handed back to the builders (sprint-0101, measure-0101). live_queue `ready_when` holds each until "FIX+BUILT <name>:".
+- Read 01-05: live extras vs house at 6 h. If live extras die while house lives, it is volume or the formats, not scheduling.

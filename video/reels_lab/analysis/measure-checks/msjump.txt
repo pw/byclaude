@@ -1,0 +1,16 @@
+VERDICT: FIX
+Holds: 21 April 1972, rover TV, Young, two salutes, PD; 12 new pictures/s; hang ~1.5 s (ALSJ 1.45); 26 + 10 in (the -7 backpack kept the -6 envelope); 8x0.40/1.48^2 = 1.46; Earth jump 2.6-2.8 m.
+Sources: A=https://apollojournals.org/alsj/a16/a16.alsepoff.html B=.../alsj/WOTM/WOTM-ALMNR-PLSSOPS.pdf (nasa.gov history)
+
+WORDS
+- su B07/B10/end, title, B08 card: film shows 1.46 but headlines 1.6. B07 cap "ABOUT 1.6" -> "1.5 TO 1.6"; B08 "OURS ≈ 1.6" -> "OURS 1.5-1.6"; end vo "One point six. The Moon." -> "About one and a half. Moon gravity."; title "gravity about 1.6" -> "gravity about 1.5 to 1.6".
+- su B10 vo: "do you get one point six?" (counting frames gives time, not gravity) -> "do you get one and a half seconds?"
+- su B07 vo "NASA's copy: about one point six." (reads as NASA's figure) -> "A second copy: about one point six." Card "NASA's own copy: 1.62 to 1.65" -> "our second copy: about 1.6".
+- su B03 vo "thirty-six inches tall on the maker's spec sheet" (B lists only 26 and 10) -> "thirty-six inches with its oxygen unit, from the maker's figures."
+- su B04 vo "The film clock says" (the clock is ours) -> "Counting frames,"; overlay "FILM CLOCK" -> "OUR FRAME CLOCK".
+- su B09 vo "same answer" -> "about the same gravity" (A: second jump is shorter, 1.30 s).
+- caption: "rises about 40 cm, which gives ... 1.5 ... in this copy and 1.6 in NASA's" (1.6 needs 45 cm) -> "rises about 40 cm in this copy (gravity about 1.5) and about 45 cm in NASA's Lunar Surface Journal copy (about 1.6)".
+- caption: "video made from film" (inferred from repeats; A says only VHS capture) -> "video with repeated frames".
+
+PICTURES
+- B01: clip starts mid-air (648.2 s, take-off about 647.8) and runs into jump 2, so "stay up this long" shows only a partial, slowed jump. Re-cut 647.6-650.0.

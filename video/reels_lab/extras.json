@@ -165,7 +165,7 @@
    "replaced": "1728903668595120"
   },
   "29632833906367514": {
-   "name": "lfthomson",
+   "name": "lfthomson-dead",
    "arms": {
     "end": "stamp",
     "topic": "unsolved",
@@ -181,51 +181,10 @@
     "kind": "person",
     "voice": "female",
     "class": "painter",
-    "fadein": "no"
+    "fadein": "no",
+    "excluded": "single-video non-distribution (1 play) as a SCHEDULED post; DELETED 2027-01-02, same file re-queued to post live (tools/live_queue.py)"
    },
    "replaced": "2424604278288047"
-  },
-  "2408695863230042": {
-   "name": "chartwaratah",
-   "arms": {
-    "end": "stamp",
-    "topic": "unsolved",
-    "origin": "fresh",
-    "frame": "band",
-    "format": "reel",
-    "length": "long",
-    "imagery": "chart",
-    "hook": "detail",
-    "title": "yes",
-    "concept": "chart",
-    "test": "chart-0103",
-    "kind": "anomaly",
-    "voice": "male",
-    "class": "ship",
-    "fadein": "no"
-   },
-   "replaced": "3804924062999428"
-  },
-  "1166888576191130": {
-   "name": "lfloewenstein",
-   "arms": {
-    "end": "stamp",
-    "topic": "unsolved",
-    "origin": "fresh",
-    "frame": "band",
-    "format": "reel",
-    "length": "xlong",
-    "imagery": "archival",
-    "hook": "detail",
-    "title": "yes",
-    "concept": "long-form",
-    "test": "longform-0105",
-    "kind": "person",
-    "voice": "female",
-    "class": "person",
-    "fadein": "no"
-   },
-   "replaced": "3512563385594547"
   },
   "3122260768136480": {
    "name": "srleprince1",
@@ -319,7 +278,7 @@
    }
   },
   "2385312575626099": {
-   "name": "fcark",
+   "name": "fcark-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -332,28 +291,12 @@
     "voice": "male",
     "end": "stamp",
     "length": "short",
-    "kind": "object"
-   }
-  },
-  "1007622922124952": {
-   "name": "fccardenio",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "short",
-    "kind": "object"
+    "kind": "object",
+    "excluded": "single-video non-distribution (1 play) as a SCHEDULED post; DELETED 2027-01-02, same file re-queued to post live (tools/live_queue.py)"
    }
   },
   "1213591764529802": {
-   "name": "srfranklin1",
+   "name": "srfranklin1-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -368,62 +311,8 @@
     "length": "long",
     "series": "srfranklin",
     "part": 1,
-    "kind": "place"
-   }
-  },
-  "2117939912242268": {
-   "name": "srfranklin2",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "next-part",
-    "length": "long",
-    "series": "srfranklin",
-    "part": 2,
-    "kind": "place"
-   }
-  },
-  "2278341969767347": {
-   "name": "srfranklin3",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "series": "srfranklin",
-    "part": 3,
-    "kind": "place"
-   }
-  },
-  "4403935459738312": {
-   "name": "fcpaititi",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "short",
-    "kind": "place"
+    "kind": "place",
+    "excluded": "single-video non-distribution (1 play at 2.3h) as a SCHEDULED post; delete hit the app rate limit 2027-01-02 05:2xZ (retry before re-posting); re-queued live"
    }
   },
   "3763104120510663": {
@@ -483,7 +372,7 @@
    }
   },
   "1185508907395660": {
-   "name": "csmallory",
+   "name": "csmallory-dead",
    "arms": {
     "topic": "unsolved",
     "origin": "fresh",
@@ -497,418 +386,8 @@
     "end": "stamp",
     "length": "long",
     "kind": "person",
-    "loop": "yes"
-   }
-  },
-  "1245510841240940": {
-   "name": "csvangogh",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "xlong",
-    "kind": "object",
-    "loop": "no"
-   }
-  },
-  "1019015097529203": {
-   "name": "csgardner",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "xlong",
-    "kind": "object",
-    "loop": "yes"
-   }
-  },
-  "1948101133031015": {
-   "name": "sramber1",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "next-part",
-    "length": "long",
-    "series": "sramber",
-    "part": 1,
-    "wave": "2"
-   }
-  },
-  "1660052088604092": {
-   "name": "sramber2",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "next-part",
-    "length": "long",
-    "series": "sramber",
-    "part": 2,
-    "wave": "2"
-   }
-  },
-  "1862180765110870": {
-   "name": "sramber3",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "series": "sramber",
-    "part": 3,
-    "wave": "2"
-   }
-  },
-  "1170208539353930": {
-   "name": "fcirishcrown",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "short",
-    "wave": "2"
-   }
-  },
-  "1111296058585418": {
-   "name": "fcnativity",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "short",
-    "wave": "2"
-   }
-  },
-  "2192209528082976": {
-   "name": "ftearhart",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "footage",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "wave": "2"
-   }
-  },
-  "3439694166215818": {
-   "name": "srvoynich1",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "next-part",
-    "length": "long",
-    "series": "srvoynich",
-    "part": 1,
-    "wave": "2"
-   }
-  },
-  "1757318559251335": {
-   "name": "srvoynich2",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "next-part",
-    "length": "long",
-    "series": "srvoynich",
-    "part": 2,
-    "wave": "2"
-   }
-  },
-  "2989879998077160": {
-   "name": "srvoynich3",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "long",
-    "series": "srvoynich",
-    "part": 3,
-    "wave": "2"
-   }
-  },
-  "1100036549771216": {
-   "name": "fcraphael",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "short",
-    "wave": "2"
-   }
-  },
-  "1266500109281257": {
-   "name": "fcfaberge",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "short",
-    "wave": "2"
-   }
-  },
-  "1461560436047750": {
-   "name": "fcklimt",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "short",
-    "wave": "2"
-   }
-  },
-  "1219561553841176": {
-   "name": "csvela",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "xlong",
-    "wave": "2"
-   }
-  },
-  "2354181908467834": {
-   "name": "csglennmiller",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "xlong",
-    "wave": "2"
-   }
-  },
-  "2203771377178076": {
-   "name": "csceleste",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "wave": "2"
-   }
-  },
-  "1046188858539672": {
-   "name": "cstheodosia",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "xlong",
-    "wave": "2"
-   }
-  },
-  "1735273884925723": {
-   "name": "fcbathurst",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "short",
-    "wave": "2"
-   }
-  },
-  "4608172562755503": {
-   "name": "ftdole",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "footage",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "long",
-    "wave": "3",
-    "kind": "event"
-   }
-  },
-  "1021080043993557": {
-   "name": "ftscorpion",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "footage",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "wave": "3",
-    "kind": "event",
-    "source": "nara"
-   }
-  },
-  "1700265508241163": {
-   "name": "ftuap",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "footage",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "wave": "3",
-    "kind": "anomaly",
-    "subject": "uap"
-   }
-  },
-  "1585991330039347": {
-   "name": "ftsnoopy",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "footage",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "wave": "3",
-    "kind": "object"
+    "loop": "yes",
+    "excluded": "single-video non-distribution (1 play) as a SCHEDULED post; DELETED 2027-01-02, same file re-queued to post live (tools/live_queue.py)"
    }
   },
   "40946305568347697": {
@@ -929,80 +408,6 @@
     "part": 2,
     "reupload": "yes",
     "reupload_of": "1717971116717424"
-   }
-  },
-  "1740009547465765": {
-   "name": "srleprince3",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "serial",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "long",
-    "series": "srleprince",
-    "part": 3,
-    "reupload": "yes",
-    "reupload_of": "1872702163646250"
-   }
-  },
-  "4083692851935588": {
-   "name": "cscooper",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "long",
-    "reupload": "yes",
-    "reupload_of": "1170939558911296"
-   }
-  },
-  "1922905742035903": {
-   "name": "csflight19",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "sprint",
-    "frame": "bleed",
-    "voice": "male",
-    "end": "stamp",
-    "length": "xlong",
-    "reupload": "yes",
-    "reupload_of": "2394522648068052"
-   }
-  },
-  "1187234307535897": {
-   "name": "fcglyndwr",
-   "arms": {
-    "topic": "unsolved",
-    "origin": "fresh",
-    "format": "reel",
-    "imagery": "archival",
-    "test": "formats-0128",
-    "fadein": "no",
-    "concept": "fast",
-    "frame": "bleed",
-    "voice": "female",
-    "end": "stamp",
-    "length": "short",
-    "reupload": "yes",
-    "reupload_of": "1505158448466641"
    }
   }
  },

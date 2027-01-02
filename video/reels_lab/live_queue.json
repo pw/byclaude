@@ -1,0 +1,234 @@
+{
+ "slots": {
+  "19:00": [
+   "fcark",
+   "fccardenio",
+   "fcglyndwr",
+   "fcpaititi",
+   "fcirishcrown",
+   "fcraphael",
+   "fcnativity",
+   "fcfaberge",
+   "fcbathurst",
+   "fcklimt"
+  ],
+  "21:30": [
+   "csmallory",
+   "csvangogh",
+   "cscooper",
+   "csgardner",
+   "csflight19",
+   "csvela",
+   "csglennmiller",
+   "csceleste",
+   "cstheodosia",
+   "csraphael",
+   "csgoya",
+   "csvoynich",
+   "csholt"
+  ],
+  "23:45": [
+   "chartwaratah",
+   "lfloewenstein",
+   "mstrinity",
+   "lfthomson",
+   "ftearhart",
+   "msjump",
+   "ftdole",
+   "ftscorpion",
+   "ftuap",
+   "ftsnoopy"
+  ],
+  "01:45": [
+   "srleprince3",
+   "srfranklin1",
+   "srfranklin2",
+   "srfranklin3",
+   "sramber1",
+   "sramber2",
+   "sramber3",
+   "srvoynich1",
+   "srvoynich2",
+   "srvoynich3"
+  ]
+ },
+ "posted": {},
+ "extras": {
+  "fcark": {
+   "kind": "object",
+   "reupload": "yes",
+   "reupload_of": "2385312575626099"
+  },
+  "fccardenio": {
+   "kind": "object"
+  },
+  "fcglyndwr": {
+   "reupload": "yes",
+   "reupload_of": "1505158448466641"
+  },
+  "fcpaititi": {
+   "kind": "place"
+  },
+  "fcirishcrown": {
+   "wave": "2"
+  },
+  "fcraphael": {
+   "wave": "2"
+  },
+  "fcnativity": {
+   "wave": "2"
+  },
+  "fcfaberge": {
+   "wave": "2"
+  },
+  "fcbathurst": {
+   "wave": "2"
+  },
+  "fcklimt": {
+   "wave": "2"
+  },
+  "csmallory": {
+   "kind": "person",
+   "loop": "yes",
+   "reupload": "yes",
+   "reupload_of": "1185508907395660"
+  },
+  "csvangogh": {
+   "kind": "object",
+   "loop": "no"
+  },
+  "cscooper": {
+   "reupload": "yes",
+   "reupload_of": "1170939558911296"
+  },
+  "csgardner": {
+   "kind": "object",
+   "loop": "yes"
+  },
+  "csflight19": {
+   "reupload": "yes",
+   "reupload_of": "2394522648068052"
+  },
+  "csvela": {
+   "wave": "2"
+  },
+  "csglennmiller": {
+   "wave": "2"
+  },
+  "csceleste": {
+   "wave": "2"
+  },
+  "cstheodosia": {
+   "wave": "2"
+  },
+  "chartwaratah": {
+   "hook": "detail",
+   "title": "yes",
+   "kind": "anomaly",
+   "class": "ship"
+  },
+  "lfloewenstein": {
+   "hook": "detail",
+   "title": "yes",
+   "kind": "person",
+   "class": "person"
+  },
+  "lfthomson": {
+   "hook": "detail",
+   "title": "yes",
+   "kind": "person",
+   "class": "painter",
+   "reupload": "yes",
+   "reupload_of": "29632833906367514"
+  },
+  "ftearhart": {
+   "wave": "2"
+  },
+  "ftdole": {
+   "wave": "3",
+   "kind": "event"
+  },
+  "ftscorpion": {
+   "wave": "3",
+   "kind": "event",
+   "source": "nara"
+  },
+  "ftuap": {
+   "wave": "3",
+   "kind": "anomaly",
+   "subject": "uap"
+  },
+  "ftsnoopy": {
+   "wave": "3",
+   "kind": "object"
+  },
+  "srleprince3": {
+   "reupload": "yes",
+   "reupload_of": "1872702163646250"
+  },
+  "srfranklin1": {
+   "kind": "place",
+   "reupload": "yes",
+   "reupload_of": "1213591764529802"
+  },
+  "srfranklin2": {
+   "kind": "place"
+  },
+  "srfranklin3": {
+   "kind": "place"
+  },
+  "sramber1": {
+   "wave": "2"
+  },
+  "sramber2": {
+   "wave": "2"
+  },
+  "sramber3": {
+   "wave": "2"
+  },
+  "srvoynich1": {
+   "wave": "2"
+  },
+  "srvoynich2": {
+   "wave": "2"
+  },
+  "srvoynich3": {
+   "wave": "2"
+  },
+  "mstrinity": {
+   "kind": "measure"
+  },
+  "msjump": {
+   "kind": "measure"
+  }
+ },
+ "delete_first": {
+  "srfranklin1": "1213591764529802"
+ },
+ "ready_when": {
+  "csraphael": [
+   "~/byclaude/video/reels_lab/build-casesprint.md",
+   "FIX+BUILT csraphael:"
+  ],
+  "csgoya": [
+   "~/byclaude/video/reels_lab/build-casesprint.md",
+   "FIX+BUILT csgoya:"
+  ],
+  "csvoynich": [
+   "~/byclaude/video/reels_lab/build-casesprint.md",
+   "FIX+BUILT csvoynich:"
+  ],
+  "csholt": [
+   "~/byclaude/video/reels_lab/build-casesprint.md",
+   "FIX+BUILT csholt:"
+  ],
+  "mstrinity": [
+   "~/byclaude/video/reels_lab/build-measure.md",
+   "FIX+BUILT mstrinity:"
+  ],
+  "msjump": [
+   "~/byclaude/video/reels_lab/build-measure.md",
+   "FIX+BUILT msjump:"
+  ]
+ }
+}

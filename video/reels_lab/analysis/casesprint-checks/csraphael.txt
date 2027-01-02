@@ -1,0 +1,19 @@
+VERDICT: FIX (stamp holds: still missing; the wartime middle is wrong)
+Sources: [M] http://dzielautracone.gov.pl/artykuly/100-portret-mlodzienca-losy-zaginionego-obrazu (Culture Ministry: Berlin 1939, Kraków 1943, Silesia 1944); [F] https://www.mmwf.org/wwii-most-wanted/raphael/portrait-of-a-man ; [K] https://historia.org.pl/2012/08/01/portret-mlodzienca-rafaela-odzyskany-msz-na-tropie/
+WORDS (su vo / cap):
+- B04 "Then a Polish prince brought it home." -> "Then a Polish prince brought it to Poland."
+- B10 "They went to Hans Frank, the Nazi governor." / HANS FRANK -> "They were sent to Berlin." / BERLIN [M]
+- B11 "They decorated his Kraków residence." -> "Marked for Hitler's museum." / FOR HITLER [M]
+- B12 "Then to Germany, for Hitler's collection." / FOR HITLER -> "But Hans Frank, the Nazi governor, wanted them." / HANS FRANK [M]
+- B14 "In January forty-five, Frank brought them back." / JANUARY -> "In 'forty-three, Frank got them, in Kraków." / 1943 [M][F]
+- B15 "Then they were moved west, to Silesia." -> "In 'forty-four, they went west, to Silesia." [M]
+- B16 "Its trail ends there." -> "There, in January 'forty-five, its trail ends." [M]
+- B21-22 "a Polish official said / it had been found, in a bank vault." -> "a Polish official said / it was safe, in a bank vault." [K]
+- B23 "It never came back." / NEVER CAME BACK -> "His ministry walked that back." / WALKED BACK https://www.gazetaprawna.pl/wiadomosci/artykuly/637170,nie-ma-sensacji-msz-nie-wie-gdzie-jest-zaginiony-portret-mlodzienca-rafaela.html
+- caption.txt "and they hung in the residence of Hans Frank, the Nazi governor. In January 1945 the works were taken west to Lower Silesia, where" -> "and took them to Berlin. In 1943 Hans Frank, the Nazi governor, got them back to Kraków. In 1944 they were taken to Lower Silesia, where"
+PICTURES:
+- B15 card "JANUARY 1945" -> "1944" (false).
+- B21 card "A SPOKESMAN SAID IT WAS FOUND" -> "AN OFFICIAL SAID IT WAS SAFE" (it was envoy W. Kowalski; the spokesman denied it) [K]; 
+- B10-B11 Frank at Wawel 1940 imply Frank had it then (it was in Berlin). Use painting details on B10-B11, Frank on B12.
+- B08 card "SEPTEMBER 1939" -> "AUGUST 1939" (hidden before the war) [M].
+Licences: PD plausible; NAC photos (B10, B14, unknown author) weakest but acceptable.

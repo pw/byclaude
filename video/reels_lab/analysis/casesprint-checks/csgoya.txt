@@ -1,0 +1,12 @@
+VERDICT: FIX
+
+WORDS:
+1. su vo B18: "On the back: the skull of Goya." -> "Later, someone wrote on the back: Goya's skull." After "a young painter painted this", a viewer hears that the painter labelled it at the time. The museum that holds it says the words were added later, over an earlier number on the stretcher, in a different ink; who wrote them and when is not given. http://www.museodezaragoza.es/el-craneo-de-goya-pintado-por-dionisio-fierros/
+2. caption.txt: "is inscribed on the back as Goya's skull, but that has never been proved" -> "carries a later note on the back calling it Goya's skull, but that has never been proved" (same source).
+3. su vo B01: "This painter's skull went missing from his grave." -> "This painter's skull was missing from his grave." It is not known that it left the grave: one open theory (same museum page) is that it was given away for study and never buried with him.
+
+PICTURES: none need replacing. Each is labelled with what it is, and no stand-in reads as the event. The card numbers and telegrams match the record and are marked "as reported".
+
+LICENCE: all Commons files are tagged public domain; bases plausible. The 1926 drawing's artist, Antonio Got, died 1938/39, so it is PD (the file's credit line mentions BNE CC BY 4.0 for the scan).
+
+CHECKED HARDEST: still missing (no 2025-26 find or DNA result seen); telegram wording (popular sources agree, wording varies, no archival copy seen) https://okdiario.com/historia/donde-esta-cabeza-goya-8153687 ; 1888 tomb, 1899 return of both men, 1919 joint reburial https://www.eldebate.com/historia/20260603/misterio-craneo-goya-pintor-enterrado-cabeza_423427.html https://es.wikipedia.org/wiki/Ermita_de_San_Antonio_de_la_Florida
