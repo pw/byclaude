@@ -312,7 +312,7 @@
     "series": "srfranklin",
     "part": 1,
     "kind": "place",
-    "excluded": "single-video non-distribution (1 play at 2.3h) as a SCHEDULED post; delete hit the app rate limit 2027-01-02 05:2xZ (retry before re-posting); re-queued live"
+    "excluded": "single-video non-distribution (1 play at 2.3h) as a SCHEDULED post; DELETED 2027-01-02 after a rate-limit retry; re-queued live"
    }
   },
   "3763104120510663": {

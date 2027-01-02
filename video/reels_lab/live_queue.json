@@ -202,9 +202,7 @@
    "kind": "measure"
   }
  },
- "delete_first": {
-  "srfranklin1": "1213591764529802"
- },
+ "delete_first": {},
  "ready_when": {
   "csraphael": [
    "~/byclaude/video/reels_lab/build-casesprint.md",
